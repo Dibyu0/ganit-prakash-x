@@ -1,5 +1,5 @@
 /* Madhyamik X / Ganit Prakash X — offline service worker (active only on HTTPS / localhost). */
-const CACHE = 'gp10-v4';
+const CACHE = 'gp10-v5';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

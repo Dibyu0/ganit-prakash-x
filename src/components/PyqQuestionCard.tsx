@@ -345,8 +345,12 @@ export const PyqQuestionCard: React.FC<Props> = ({ q, subject, year, highlight =
                     <span className="text-[11px] font-bold text-[var(--accent-emerald)] block">
                       {tr('মাধ্যমিক পর্ষদ মানের যাচাইকৃত উত্তর', 'Verified WBBSE Board Answer')}
                     </span>
-                    <div className="text-[15px] text-[var(--ink-primary)] font-medium leading-relaxed whitespace-pre-line">
-                      <MathText text={answerText} />
+                    <div className="text-[15px] text-[var(--ink-primary)] font-medium leading-[1.8] space-y-2.5">
+                      {answerText.split(/\n{2,}/).map((para, pIdx) => (
+                        <p key={pIdx} className="whitespace-pre-line">
+                          <MathText text={para.trim()} />
+                        </p>
+                      ))}
                     </div>
                     {subject.paperMedium === 'en-primary' && appLang === 'bn' && !flipLang && q.answerBn && q.answerBn !== q.answerEn && (
                       <div className="pt-1.5 mt-1.5 border-t border-[var(--accent-emerald)]/20 text-xs text-[var(--ink-secondary)] leading-relaxed whitespace-pre-line">
@@ -359,10 +363,13 @@ export const PyqQuestionCard: React.FC<Props> = ({ q, subject, year, highlight =
 
                 {/* Detailed Steps / Points */}
                 {steps.length > 0 && (
-                  <ol className="space-y-2">
+                  <ol className="space-y-2.5">
                     {steps.map((step, i) => (
-                      <li key={i} className="flex gap-2.5 text-[14.5px] leading-relaxed text-[var(--ink-secondary)]">
-                        <span className="shrink-0 w-6 h-6 mt-0.5 rounded-full bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] text-[11px] font-bold text-[var(--ink-muted)] flex items-center justify-center">
+                      <li
+                        key={i}
+                        className="flex gap-3 text-[14.5px] leading-[1.78] text-[var(--ink-secondary)] rounded-xl bg-[var(--bg-surface-alt)]/35 border border-[var(--border-subtle)]/70 px-3.5 py-2.5"
+                      >
+                        <span className="shrink-0 w-6 h-6 mt-0.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-strong)] text-[11px] font-bold text-[var(--ink-muted)] flex items-center justify-center">
                           {n(i + 1)}
                         </span>
                         <div className="min-w-0 flex-1 whitespace-pre-line">

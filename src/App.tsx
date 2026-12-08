@@ -1,11 +1,29 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Search, Sun, Moon, Settings as SettingsIcon, X, Home, BookOpen, Brain, ClipboardCheck, RotateCcw, Flame, Sigma, Compass } from 'lucide-react';
+import {
+  Search,
+  Sun,
+  Moon,
+  Settings as SettingsIcon,
+  X,
+  Home,
+  BookOpen,
+  Brain,
+  ClipboardCheck,
+  RotateCcw,
+  Flame,
+  Sigma,
+  Compass,
+  FileStack,
+} from 'lucide-react';
 import { SettingsProvider, useSettings } from './lib/settings';
 import { ProgressProvider } from './lib/progress';
 import { BookProvider, useBook } from './lib/book';
+import { PyqProvider } from './lib/pyq';
 import { readJSON, writeJSON } from './lib/storage';
 import type { AppView, DeckSpec, Nav } from './lib/nav';
+import type { PyqYear, SubjectId } from './types/pyq';
 import { HomeView } from './components/HomeView';
+import { PyqView } from './components/PyqView';
 import { ChapterView, THEOREMS_TAB } from './components/ChapterView';
 import { ChapterList } from './components/ChapterList';
 import { PracticeView } from './components/PracticeView';
@@ -22,6 +40,8 @@ interface UiState {
   view: AppView;
   chapterId: number;
   exerciseId: string;
+  pyqSubject: SubjectId;
+  pyqYear: PyqYear;
 }
 
 const UI_KEY = 'gp10-ui';
@@ -33,7 +53,13 @@ function Shell() {
 
   const [ui, setUi] = useState<UiState>(() => {
     const saved = readJSON<Partial<UiState>>(UI_KEY, {});
-    return { view: saved.view ?? 'home', chapterId: saved.chapterId ?? 1, exerciseId: saved.exerciseId ?? '1.1' };
+    return {
+      view: saved.view ?? 'home',
+      chapterId: saved.chapterId ?? 1,
+      exerciseId: saved.exerciseId ?? '1.1',
+      pyqSubject: saved.pyqSubject ?? 'physical-science',
+      pyqYear: saved.pyqYear ?? 2026,
+    };
   });
   const [target, setTarget] = useState<string | null>(null);
   const [pendingDeck, setPendingDeck] = useState<DeckSpec | 'formulas' | null>(null);
@@ -55,7 +81,10 @@ function Shell() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const firstExercise = useCallback((chapterId: number) => chapters.find((c) => c.id === chapterId)?.exercises[0]?.id ?? 'ALL', [chapters]);
+  const firstExercise = useCallback(
+    (chapterId: number) => chapters.find((c) => c.id === chapterId)?.exercises[0]?.id ?? 'ALL',
+    [chapters]
+  );
 
   const nav: Nav = useMemo(
     () => ({
@@ -65,18 +94,29 @@ function Shell() {
         window.scrollTo({ top: 0 });
       },
       openChapter: (chapterId, exerciseId) => {
-        setUi({ view: 'chapter', chapterId, exerciseId: exerciseId ?? firstExercise(chapterId) });
+        setUi((u) => ({ ...u, view: 'chapter', chapterId, exerciseId: exerciseId ?? firstExercise(chapterId) }));
         setPickerOpen(false);
         window.scrollTo({ top: 0 });
       },
       openQuestion: (chapterId, exerciseId, questionId) => {
-        setUi({ view: 'chapter', chapterId, exerciseId });
+        setUi((u) => ({ ...u, view: 'chapter', chapterId, exerciseId }));
         setTarget(questionId);
         setPickerOpen(false);
       },
       openTheorem: (chapterId, num) => {
-        setUi({ view: 'chapter', chapterId, exerciseId: THEOREMS_TAB });
+        setUi((u) => ({ ...u, view: 'chapter', chapterId, exerciseId: THEOREMS_TAB }));
         setTarget(`theorem-${num}`);
+        setPickerOpen(false);
+      },
+      openPyq: (subjectId, year, questionId) => {
+        setUi((u) => ({
+          ...u,
+          view: 'pyq',
+          pyqSubject: subjectId ?? u.pyqSubject,
+          pyqYear: year ?? u.pyqYear,
+        }));
+        if (questionId) setTarget(questionId);
+        else window.scrollTo({ top: 0 });
         setPickerOpen(false);
       },
       startPractice: (deck) => {
@@ -94,9 +134,10 @@ function Shell() {
 
   const desktopNav: { id: AppView; label: string; icon: React.ReactNode }[] = [
     { id: 'home', label: tr('হোম', 'Home'), icon: <Home className="w-4 h-4" /> },
-    { id: 'chapter', label: tr('পড়া', 'Study'), icon: <BookOpen className="w-4 h-4" /> },
+    { id: 'pyq', label: tr('PYQ (১৭–২৬)', 'PYQs 17–26'), icon: <FileStack className="w-4 h-4" /> },
+    { id: 'chapter', label: tr('গণিত বই', 'Math Book'), icon: <BookOpen className="w-4 h-4" /> },
     { id: 'practice', label: tr('অনুশীলন', 'Practice'), icon: <Brain className="w-4 h-4" /> },
-    { id: 'mock', label: tr('মক টেস্ট', 'Mock test'), icon: <ClipboardCheck className="w-4 h-4" /> },
+    { id: 'mock', label: tr('মক টেস্ট', 'Mock'), icon: <ClipboardCheck className="w-4 h-4" /> },
     { id: 'revision', label: tr('রিভিশন', 'Revision'), icon: <RotateCcw className="w-4 h-4" /> },
     { id: 'radar', label: tr('সাজেশন', 'Radar'), icon: <Flame className="w-4 h-4" /> },
     { id: 'vault', label: tr('সূত্র', 'Formulas'), icon: <Sigma className="w-4 h-4" /> },
@@ -111,14 +152,20 @@ function Shell() {
       <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/92 backdrop-blur-md pt-[env(safe-area-inset-top)]">
         <div className="max-w-[1600px] mx-auto px-3 sm:px-4 h-16 flex items-center gap-2">
           <button type="button" onClick={() => nav.go('home')} className="flex items-center gap-2.5 text-left cursor-pointer shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-[var(--accent-vermilion)] text-white flex items-center justify-center font-bengali font-bold text-lg shadow-xs">গ</div>
+            <div className="w-10 h-10 rounded-xl bg-[var(--accent-vermilion)] text-white flex items-center justify-center font-bengali font-bold text-lg shadow-xs">
+              ম
+            </div>
             <div className="leading-tight hidden sm:block">
-              <div className="font-bold text-base font-bengali text-[var(--accent-vermilion)]">গণিত প্রকাশ X</div>
-              <div className="text-[11px] text-[var(--ink-muted)]">{tr('দশম শ্রেণি · মাধ্যমিক', 'Class 10 · Madhyamik')}</div>
+              <div className="font-bold text-base font-bengali text-[var(--accent-vermilion)]">
+                {tr('মাধ্যমিক X · গণিত প্রকাশ', 'Madhyamik X · Ganit Prakash')}
+              </div>
+              <div className="text-[11px] text-[var(--ink-muted)]">
+                {tr('৭ বিষয় PYQ (২০১৭–২৬) + সম্পূর্ণ গণিত বই', '7 Subjects PYQs (2017–26) + Full Math Book')}
+              </div>
             </div>
           </button>
 
-          <nav className="hidden xl:flex items-center gap-0.5 p-1 rounded-xl bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] mx-auto">
+          <nav className="hidden 2xl:flex items-center gap-0.5 p-1 rounded-xl bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] mx-auto shrink-0">
             {desktopNav.map((item) => {
               const active = ui.view === item.id;
               return (
@@ -126,7 +173,7 @@ function Shell() {
                   key={item.id}
                   type="button"
                   onClick={() => nav.go(item.id)}
-                  className={`h-9 px-3 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${
+                  className={`h-9 px-2.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 whitespace-nowrap shrink-0 transition cursor-pointer ${
                     active ? 'bg-[var(--bg-surface)] text-[var(--ink-primary)] shadow-xs' : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
                   }`}
                 >
@@ -137,15 +184,15 @@ function Shell() {
             })}
           </nav>
 
-          <div className="flex items-center gap-1.5 ml-auto xl:ml-0">
+          <div className="flex items-center gap-1.5 ml-auto 2xl:ml-0 shrink-0">
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="h-11 md:w-56 px-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-sm text-[var(--ink-muted)] flex items-center gap-2 cursor-pointer"
+              className="h-11 md:w-52 px-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-sm text-[var(--ink-muted)] flex items-center gap-2 cursor-pointer"
               aria-label={tr('খোঁজো', 'Search')}
             >
-              <Search className="w-4 h-4" />
-              <span className="hidden md:inline truncate">{tr('প্রশ্ন বা উপপাদ্য খোঁজো…', 'Search questions…')}</span>
+              <Search className="w-4 h-4 shrink-0" />
+              <span className="hidden md:inline truncate">{tr('৭ বিষয় PYQ বা গণিত খোঁজো…', 'Search PYQs or Math…')}</span>
             </button>
             <div className="inline-flex items-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-alt)] p-0.5" role="group" aria-label="Language">
               <button
@@ -174,7 +221,7 @@ function Shell() {
             <button
               type="button"
               onClick={() => nav.go('settings')}
-              className="hidden xl:flex w-11 h-11 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] items-center justify-center cursor-pointer"
+              className="hidden 2xl:flex w-11 h-11 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] items-center justify-center cursor-pointer"
               aria-label="Settings"
             >
               <SettingsIcon className="w-5 h-5" />
@@ -185,13 +232,24 @@ function Shell() {
 
       <div className="flex-1 max-w-[1600px] w-full mx-auto flex">
         {showSidebar && (
-          <aside className="hidden lg:block sticky top-16 h-[calc(100vh-4rem)] w-72 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] overflow-y-auto">
+          <aside className="hidden lg:block sticky top-16 h-[calc(100vh-4rem)] w-72 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] overflow-y-auto pb-28 2xl:pb-6">
             <ChapterList activeId={ui.chapterId} onPick={(id) => nav.openChapter(id)} />
           </aside>
         )}
 
-        <main className="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 pb-28 xl:pb-10">
+        <main className="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-5 pb-28 2xl:pb-10">
           {ui.view === 'home' && <HomeView nav={nav} />}
+          {ui.view === 'pyq' && (
+            <PyqView
+              subjectId={ui.pyqSubject}
+              year={ui.pyqYear}
+              targetId={target}
+              clearTarget={clearTarget}
+              onSelectSubject={(pyqSubject) => setUi((u) => ({ ...u, pyqSubject }))}
+              onSelectYear={(pyqYear) => setUi((u) => ({ ...u, pyqYear }))}
+              nav={nav}
+            />
+          )}
           {ui.view === 'chapter' && (
             <ChapterView
               chapterId={ui.chapterId}
@@ -243,7 +301,9 @@ export default function App() {
     <SettingsProvider>
       <ProgressProvider>
         <BookProvider>
-          <Shell />
+          <PyqProvider>
+            <Shell />
+          </PyqProvider>
         </BookProvider>
       </ProgressProvider>
     </SettingsProvider>

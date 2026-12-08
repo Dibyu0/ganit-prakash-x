@@ -1,0 +1,2862 @@
+{
+  "subjectId": "math",
+  "year": 2024,
+  "titleBn": "মাধ্যমিক ২০২৪ — গণিত প্রশ্নপত্র ও সম্পূর্ণ সমাধান",
+  "titleEn": "Madhyamik 2024 — Mathematics Question Paper & Complete Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত প্রকৃত বোর্ড প্রশ্নপত্রের সম্পূর্ণ, ধাপ-ভিত্তিক ও যাচাইকৃত সমাধান (সকল বিকল্প প্রশ্নসহ)।",
+  "boardNoteEn": "Complete, step-by-step verified solutions to the official WBBSE Madhyamik board question paper (including all alternative questions).",
+  "sections": [
+    {
+      "id": "A",
+      "titleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "titleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "instructionBn": "প্রশ্ন ১ (৬টি MCQ), প্রশ্ন ২ (৬টির মধ্যে ৫টি শূন্যস্থান পূরণ) ও প্রশ্ন ৩ (৬টির মধ্যে ৫টি সত্য/মিথ্যা) — এখানে সবকটি ১৮টি প্রশ্নের সম্পূর্ণ সমাধান দেওয়া হলো।",
+      "instructionEn": "Q1 (6 MCQs), Q2 (any 5 of 6 Fill in the Blanks), and Q3 (any 5 of 6 True/False) — all 18 sub-questions are completely solved here.",
+      "marksInfoBn": "১×৬ + ১×৫ + ১×৫ = ১৬",
+      "marksInfoEn": "1×6 + 1×5 + 1×5 = 16"
+    },
+    {
+      "id": "B",
+      "titleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "titleEn": "Section B — Very Short Answer Questions (Q4)",
+      "instructionBn": "প্রদত্ত ১২টি প্রশ্নের মধ্যে যে-কোনো ১০টি প্রশ্নের উত্তর দাও (এখানে সবকটি ১২টি প্রশ্নের বিস্তারিত সমাধান দেওয়া হলো)।",
+      "instructionEn": "Answer any 10 out of the 12 questions (all 12 questions are solved in full detail here).",
+      "marksInfoBn": "২ × ১০ = ২০",
+      "marksInfoEn": "2 × 10 = 20"
+    },
+    {
+      "id": "C",
+      "titleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "titleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "instructionBn": "প্রশ্ন ৫ (পাটিগণিত ৫ নম্বর), প্রশ্ন ৬ (দ্বিঘাত সমীকরণ ৩ নম্বর), প্রশ্ন ৭ (করণী/ভেদ ৩ নম্বর) ও প্রশ্ন ৮ (অনুপাত ও সমানুপাত ৩ নম্বর) থেকে প্রতিটি দাগের একটি করে উত্তর দাও (উভয় বিকল্প সমাধানসহ প্রদত্ত)।",
+      "instructionEn": "Answer any one alternative from each of Q5 (Arithmetic 5M), Q6 (Quadratic 3M), Q7 (Surds/Variation 3M), and Q8 (Ratio & Proportion 3M) — both alternatives are fully solved here.",
+      "marksInfoBn": "৫ + ৩ + ৩ + ৩ = ১৪",
+      "marksInfoEn": "5 + 3 + 3 + 3 = 14"
+    },
+    {
+      "id": "D",
+      "titleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "titleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "instructionBn": "প্রশ্ন ৯ (উপপাদ্য প্রমাণ ৫ নম্বর), প্রশ্ন ১০ (জ্যামিতিক প্রয়োগ ৩ নম্বর) ও প্রশ্ন ১১ (সম্পাদ্য অঙ্কন ৫ নম্বর) থেকে প্রতিটি দাগের একটি করে উত্তর দাও (উভয় বিকল্প চিত্রসহ সমাধান প্রদত্ত)।",
+      "instructionEn": "Answer any one alternative from each of Q9 (Theorem Proof 5M), Q10 (Rider/Application 3M), and Q11 (Geometric Construction 5M) — both alternatives are solved with diagrams here.",
+      "marksInfoBn": "৫ + ৩ + ৫ = ১৩",
+      "marksInfoEn": "5 + 3 + 5 = 13"
+    },
+    {
+      "id": "E",
+      "titleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "titleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "instructionBn": "প্রশ্ন ১২ (ত্রিকোণমিতি ৩×২=৬), প্রশ্ন ১৩ (উচ্চতা ও দূরত্ব ৫×১=৫), প্রশ্ন ১৪ (পরিমিতি ৪×২=৮) ও প্রশ্ন ১৫ (রাশিবিজ্ঞান ৪×২=৮) — সকল বিকল্প প্রশ্নসহ সম্পূর্ণ সমাধান প্রদত্ত।",
+      "instructionEn": "Q12 (Trigonometry 3×2=6), Q13 (Heights & Distances 5×1=5), Q14 (Mensuration 4×2=8), and Q15 (Statistics 4×2=8) — all alternatives are completely solved here.",
+      "marksInfoBn": "৬ + ৫ + ৮ + ৮ = ২৭",
+      "marksInfoEn": "6 + 5 + 8 + 8 = 27"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-math-2024-q1.i",
+      "qNo": "1.i",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "চক্রবৃদ্ধি সুদ ও সমহার বৃদ্ধি বা হ্রাস",
+      "topicEn": "Compound Interest & Uniform Rate of Increase/Decrease",
+      "questionBn": "সরল সুদ ও চক্রবৃদ্ধি সুদের হার বার্ষিক $10\\%$ হলে, দ্বিতীয় বছরে কোনো মূলধনের সরল সুদ ও চক্রবৃদ্ধি সুদের অনুপাত —",
+      "questionEn": "If the rates of simple interest and compound interest are $10\\%$ per annum, then the ratio of simple interest to compound interest on a principal in the second year is —",
+      "answerBn": "(b) $10 : 11$",
+      "answerEn": "(b) $10 : 11$",
+      "stepsBn": [
+        "ধরি, আসল $= P$ টাকা এবং বার্ষিক সুদের হার $r = 10\\%$।",
+        "দ্বিতীয় বছরের (কেবল ২য় বছরের) সরল সুদ $= \\frac{P \\times 10 \\times 1}{100} = \\frac{10P}{100}$ টাকা।",
+        "১ম বছর শেষে সমূল চক্রবৃদ্ধি $= P + \\frac{10P}{100} = \\frac{110P}{100}$ টাকা।",
+        "সুতরাং দ্বিতীয় বছরের (কেবল ২য় বছরের) চক্রবৃদ্ধি সুদ $= \\frac{110P}{100} \\times \\frac{10}{100} = \\frac{11P}{100}$ টাকা।",
+        "নির্ণেয় অনুপাত $= \\frac{10P}{100} : \\frac{11P}{100} = 10 : 11$।"
+      ],
+      "stepsEn": [
+        "Let principal be ₹$P$ and rate $r = 10\\%$ p.a.",
+        "Simple interest in the 2nd year alone $= \\frac{10P}{100}$.",
+        "Amount at the end of 1st year $= P\\left(1 + \\frac{10}{100}\\right) = \\frac{110P}{100}$.",
+        "Compound interest earned during the 2nd year alone $= \\frac{110P}{100} \\times \\frac{10}{100} = \\frac{11P}{100}$.",
+        "Required ratio $= \\frac{10P}{100} : \\frac{11P}{100} = 10 : 11$."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2024
+      ],
+      "examinerTipBn": "খেয়াল রেখো: 'দ্বিতীয় বছরে' (2nd year alone) বললে অনুপাত $10:11$, কিন্তু '২ বছরে মোট' (total for 2 years) বললে $20:21$ হয়!",
+      "examinerTipEn": "Careful distinction: 'in the 2nd year' gives $10:11$, whereas 'total for 2 years' would give $20:21$!",
+      "optionsBn": [
+        "$20 : 21$",
+        "$10 : 11$",
+        "$5 : 6$",
+        "$1 : 1$"
+      ],
+      "optionsEn": [
+        "$20 : 21$",
+        "$10 : 11$",
+        "$5 : 6$",
+        "$1 : 1$"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "pyq-math-2024-q1.ii",
+      "qNo": "1.ii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "একচলবিশিষ্ট দ্বিঘাত সমীকরণ",
+      "topicEn": "Quadratic Equations with One Variable",
+      "questionBn": "$ax^2 + abcx + bc = 0 \\ (a \\neq 0)$ দ্বিঘাত সমীকরণের একটি বীজ অপর বীজের অন্যোন্যক হলে —",
+      "questionEn": "If one root of the quadratic equation $ax^2 + abcx + bc = 0 \\ (a \\neq 0)$ is the reciprocal of the other, then —",
+      "answerBn": "(d) $a = bc$",
+      "answerEn": "(d) $a = bc$",
+      "stepsBn": [
+        "ধরি, সমীকরণটির বীজ দুটি $\\alpha$ এবং $\\frac{1}{\\alpha}$।",
+        "বীজদ্বয়ের গুণফল = ধ্রুবক পদ / ($x^2$-এর সহগ), অর্থাৎ $\\alpha \\times \\frac{1}{\\alpha} = \\frac{bc}{a}$।",
+        "$\\Rightarrow 1 = \\frac{bc}{a} \\Rightarrow a = bc$।"
+      ],
+      "stepsEn": [
+        "Let the two roots be $\\alpha$ and $\\frac{1}{\\alpha}$.",
+        "Product of roots $= \\frac{\\text{constant term}}{\\text{coeff. of } x^2} \\Rightarrow \\alpha \\cdot \\frac{1}{\\alpha} = \\frac{bc}{a}$.",
+        "Hence $1 = \\frac{bc}{a} \\Rightarrow a = bc$."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024
+      ],
+      "optionsBn": [
+        "$abc = 1$",
+        "$b = ac$",
+        "$bc = 1$",
+        "$a = bc$"
+      ],
+      "optionsEn": [
+        "$abc = 1$",
+        "$b = ac$",
+        "$bc = 1$",
+        "$a = bc$"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "pyq-math-2024-q1.iii",
+      "qNo": "1.iii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বৃত্তের স্পর্শক সংক্রান্ত উপপাদ্য",
+      "topicEn": "Theorems Related to Tangent to a Circle",
+      "questionBn": "$5$ সেমি ও $7$ সেমি ব্যাস বিশিষ্ট দুটি বৃত্ত পরস্পরকে অন্তঃস্থভাবে স্পর্শ করলে তাদের কেন্দ্রদ্বয়ের মধ্যে দূরত্ব —",
+      "questionEn": "If two circles of diameters $5$ cm and $7$ cm touch each other internally, the distance between their centres is —",
+      "answerBn": "(a) $1$ সেমি",
+      "answerEn": "(a) $1$ cm",
+      "stepsBn": [
+        "প্রথম বৃত্তের ব্যাসার্ধ $r_1 = \\frac{5}{2} = 2.5$ সেমি এবং দ্বিতীয় বৃত্তের ব্যাসার্ধ $r_2 = \\frac{7}{2} = 3.5$ সেমি।",
+        "দুটি বৃত্ত পরস্পরকে অন্তঃস্পর্শ করলে কেন্দ্রদ্বয়ের দূরত্ব $= r_2 - r_1 = 3.5 - 2.5 = 1$ সেমি।"
+      ],
+      "stepsEn": [
+        "Radii of the two circles are $r_1 = \\frac{5}{2} = 2.5$ cm and $r_2 = \\frac{7}{2} = 3.5$ cm.",
+        "For internally touching circles, distance between centres $= r_2 - r_1 = 3.5 - 2.5 = 1$ cm."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ],
+      "examinerTipBn": "প্রশ্নে 'ব্যাস' (diameter) দেওয়া আছে, ব্যাসার্ধ নয়! সরাসরি $7 - 5 = 2$ করলে ভুল হবে।",
+      "examinerTipEn": "Notice that diameters ($5$ cm and $7$ cm) are given, not radii! Subtracting $7 - 5 = 2$ is the classic trap.",
+      "optionsBn": [
+        "$1$ সেমি",
+        "$2$ সেমি",
+        "$3$ সেমি",
+        "$4$ সেমি"
+      ],
+      "optionsEn": [
+        "$1$ cm",
+        "$2$ cm",
+        "$3$ cm",
+        "$4$ cm"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "pyq-math-2024-q1.iv",
+      "qNo": "1.iv",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ত্রিকোণমিতিক অনুপাত এবং ত্রিকোণমিতিক অভেদাবলি",
+      "topicEn": "Trigonometric Ratios and Identities",
+      "questionBn": "$0^\\circ < \\theta < 90^\\circ$ হলে $\\tan\\theta + \\cot\\theta$-এর সর্বনিম্ন মান —",
+      "questionEn": "For $0^\\circ < \\theta < 90^\\circ$, the minimum value of $\\tan\\theta + \\cot\\theta$ is —",
+      "answerBn": "(b) $2$",
+      "answerEn": "(b) $2$",
+      "stepsBn": [
+        "$0^\\circ < \\theta < 90^\\circ$-এর জন্য $\\tan\\theta > 0$ এবং $\\cot\\theta = \\frac{1}{\\tan\\theta} > 0$।",
+        "$\\tan\\theta + \\cot\\theta = \\left(\\sqrt{\\tan\\theta} - \\sqrt{\\cot\\theta}\\right)^2 + 2\\sqrt{\\tan\\theta \\cdot \\cot\\theta} = \\left(\\sqrt{\\tan\\theta} - \\sqrt{\\cot\\theta}\\right)^2 + 2$।",
+        "যেহেতু যে-কোনো বাস্তব রাশির বর্গ $\\ge 0$, তাই $\\tan\\theta + \\cot\\theta \\ge 2$। ($\\theta = 45^\\circ$ হলে মান $2$ হয়)।"
+      ],
+      "stepsEn": [
+        "For $0^\\circ < \\theta < 90^\\circ$, both $\\tan\\theta > 0$ and $\\cot\\theta > 0$.",
+        "$\\tan\\theta + \\cot\\theta = \\left(\\sqrt{\\tan\\theta} - \\sqrt{\\cot\\theta}\\right)^2 + 2\\sqrt{\\tan\\theta\\cot\\theta} = \\left(\\sqrt{\\tan\\theta} - \\sqrt{\\cot\\theta}\\right)^2 + 2 \\ge 2$.",
+        "Thus the minimum value is $2$ (attained at $\\theta = 45^\\circ$)."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ],
+      "optionsBn": [
+        "$0$",
+        "$2$",
+        "$-2$",
+        "$1$"
+      ],
+      "optionsEn": [
+        "$0$",
+        "$2$",
+        "$-2$",
+        "$1$"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "pyq-math-2024-q1.v",
+      "qNo": "1.v",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বিভিন্ন ঘনবস্তু সংক্রান্ত বাস্তব সমস্যা",
+      "topicEn": "Problems Related to Different Solid Objects",
+      "questionBn": "সমান ভূমি বিশিষ্ট একটি নিরেট অর্ধগোলক ও একটি নিরেট চোঙের উচ্চতা সমান হলে তাদের ঘনফলের অনুপাত —",
+      "questionEn": "If a solid hemisphere and a solid right circular cylinder have equal bases and equal heights, the ratio of their volumes is —",
+      "answerBn": "(c) $2 : 3$",
+      "answerEn": "(c) $2 : 3$",
+      "stepsBn": [
+        "ধরি, উভয়ের ভূমির ব্যাসার্ধ $r$। অর্ধগোলকের উচ্চতা তার ব্যাসার্ধের সমান, অর্থাৎ $h = r$।",
+        "সুতরাং চোঙটির উচ্চতাও $h = r$।",
+        "অর্ধগোলকের ঘনফল $= \\frac{2}{3}\\pi r^3$ এবং চোঙের ঘনফল $= \\pi r^2 h = \\pi r^2 \\cdot r = \\pi r^3$।",
+        "নির্ণেয় অনুপাত $= \\frac{2}{3}\\pi r^3 : \\pi r^3 = 2 : 3$।"
+      ],
+      "stepsEn": [
+        "Let the common base radius be $r$. Since the height of a hemisphere equals its radius, $h = r$ for both solids.",
+        "Volume of hemisphere $= \\frac{2}{3}\\pi r^3$; volume of cylinder $= \\pi r^2 (r) = \\pi r^3$.",
+        "Required ratio $= \\frac{2}{3}\\pi r^3 : \\pi r^3 = 2 : 3$."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2024,
+        2025
+      ],
+      "optionsBn": [
+        "$1 : 3$",
+        "$1 : 2$",
+        "$2 : 3$",
+        "$3 : 4$"
+      ],
+      "optionsEn": [
+        "$1 : 3$",
+        "$1 : 2$",
+        "$2 : 3$",
+        "$3 : 4$"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "pyq-math-2024-q1.vi",
+      "qNo": "1.vi",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "প্রথম দশটি স্বাভাবিক সংখ্যার গড় $A$ এবং মধ্যমা $M$ হলে সম্পর্কটি —",
+      "questionEn": "If the mean and median of the first ten natural numbers are $A$ and $M$ respectively, then the relation between them is —",
+      "answerBn": "(d) $A = M$",
+      "answerEn": "(d) $A = M$",
+      "stepsBn": [
+        "প্রথম দশটি স্বাভাবিক সংখ্যা: $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$।",
+        "গড় $A = \\frac{1 + 2 + \\dots + 10}{10} = \\frac{55}{10} = 5.5$।",
+        "যেহেতু $n = 10$ (জোড়), মধ্যমা $M = \\frac{5\\text{-th} + 6\\text{-th}}{2} = \\frac{5 + 6}{2} = 5.5$।",
+        "অতএব, $A = M$।"
+      ],
+      "stepsEn": [
+        "The first ten natural numbers are $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$.",
+        "Mean $A = \\frac{1+2+\\dots+10}{10} = \\frac{55}{10} = 5.5$.",
+        "Since $n = 10$ (even), Median $M = \\frac{5 + 6}{2} = 5.5$.",
+        "Therefore, $A = M$."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2024
+      ],
+      "optionsBn": [
+        "$A > M$",
+        "$A < M$",
+        "$A = 2M$",
+        "$A = M$"
+      ],
+      "optionsEn": [
+        "$A > M$",
+        "$A < M$",
+        "$A = 2M$",
+        "$A = M$"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "pyq-math-2024-q2.i",
+      "qNo": "2.i",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "একচলবিশিষ্ট দ্বিঘাত সমীকরণ",
+      "topicEn": "Quadratic Equations with One Variable",
+      "questionBn": "$P$-এর মান _______ হলে $(P - 3)x^2 + 5x + 10 = 0$ সমীকরণটি দ্বিঘাত সমীকরণ হবে না।",
+      "questionEn": "For $P =$ _______, the equation $(P - 3)x^2 + 5x + 10 = 0$ will not be a quadratic equation.",
+      "answerBn": "$3$",
+      "answerEn": "$3$",
+      "stepsBn": [
+        "$ax^2 + bx + c = 0$ দ্বিঘাত সমীকরণ হবে না যদি $x^2$-এর সহগ শূন্য হয়।",
+        "অর্থাৎ $P - 3 = 0 \\Rightarrow P = 3$।"
+      ],
+      "stepsEn": [
+        "A quadratic equation degenerates to linear when the coefficient of $x^2$ vanishes.",
+        "Setting $P - 3 = 0$ gives $P = 3$."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q2.ii",
+      "qNo": "2.ii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "চক্রবৃদ্ধি সুদ ও সমহার বৃদ্ধি বা হ্রাস",
+      "topicEn": "Compound Interest & Uniform Rate of Increase/Decrease",
+      "questionBn": "আসল বা মূলধন এবং কোনো নির্দিষ্ট সময়ের চক্রবৃদ্ধি সুদের সমষ্টিকে _______ বলে।",
+      "questionEn": "The sum of principal and compound interest for a given period is called _______.",
+      "answerBn": "সমূল চক্রবৃদ্ধি",
+      "answerEn": "Compound Amount",
+      "stepsBn": [
+        "আসল ($P$) ও নির্দিষ্ট সময়ের চক্রবৃদ্ধি সুদ ($CI$)-এর সমষ্টিকে সমূল চক্রবৃদ্ধি বা চক্রবৃদ্ধি সুদ-আসল ($A$) বলে।"
+      ],
+      "stepsEn": [
+        "The sum of principal ($P$) and compound interest ($CI$) over a given time period is known as the Compound Amount ($A$)."
+      ],
+      "importanceScore": 78,
+      "importanceTier": "Important",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q2.iii",
+      "qNo": "2.iii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "সদৃশতা",
+      "topicEn": "Similarity",
+      "questionBn": "দুটি সদৃশ ত্রিভুজের অনুরূপ বাহুগুলি _______।",
+      "questionEn": "The corresponding sides of two similar triangles are _______.",
+      "answerBn": "সমানুপাতী",
+      "answerEn": "proportional",
+      "stepsBn": [
+        "সদৃশতার সংজ্ঞানুসারে, দুটি সদৃশ ত্রিভুজের অনুরূপ কোণগুলি সমান এবং অনুরূপ বাহুগুলি পরস্পর সমানুপাতী হয়।"
+      ],
+      "stepsEn": [
+        "By definition of similarity, two similar triangles have equal corresponding angles and proportional corresponding sides."
+      ],
+      "importanceScore": 80,
+      "importanceTier": "Important",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q2.iv",
+      "qNo": "2.iv",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "ত্রিকোণমিতিক অনুপাত এবং ত্রিকোণমিতিক অভেদাবলি",
+      "topicEn": "Trigonometric Ratios and Identities",
+      "questionBn": "$\\sin(\\theta - 30^\\circ) = \\frac{1}{2}$ হলে, $\\cos\\theta$-এর মান হবে _______।",
+      "questionEn": "If $\\sin(\\theta - 30^\\circ) = \\frac{1}{2}$, then the value of $\\cos\\theta$ will be _______.",
+      "answerBn": "$\\frac{1}{2}$",
+      "answerEn": "$\\frac{1}{2}$",
+      "stepsBn": [
+        "$\\sin(\\theta - 30^\\circ) = \\frac{1}{2} = \\sin 30^\\circ \\Rightarrow \\theta - 30^\\circ = 30^\\circ \\Rightarrow \\theta = 60^\\circ$।",
+        "অতএব, $\\cos\\theta = \\cos 60^\\circ = \\frac{1}{2}$।"
+      ],
+      "stepsEn": [
+        "$\\sin(\\theta - 30^\\circ) = \\frac{1}{2} = \\sin 30^\\circ \\Rightarrow \\theta = 60^\\circ$.",
+        "Therefore, $\\cos\\theta = \\cos 60^\\circ = \\frac{1}{2}$."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q2.v",
+      "qNo": "2.v",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "লম্ব বৃত্তাকার শঙ্কু",
+      "topicEn": "Right Circular Cone",
+      "questionBn": "লম্ব বৃত্তাকার শঙ্কুর আয়তন $V$, ভূমির ব্যাসার্ধ $R$ এবং উচ্চতা $H$ হলে, $H =$ _______।",
+      "questionEn": "If the volume of a right circular cone is $V$, base radius is $R$, and height is $H$, then $H =$ _______.",
+      "answerBn": "$\\frac{3V}{\\pi R^2}$",
+      "answerEn": "$\\frac{3V}{\\pi R^2}$",
+      "stepsBn": [
+        "আমরা জানি, শঙ্কুর আয়তন $V = \\frac{1}{3}\\pi R^2 H$।",
+        "$\\Rightarrow \\pi R^2 H = 3V \\Rightarrow H = \\frac{3V}{\\pi R^2}$।"
+      ],
+      "stepsEn": [
+        "Volume of a cone is $V = \\frac{1}{3}\\pi R^2 H$.",
+        "Solving for $H$ gives $H = \\frac{3V}{\\pi R^2}$."
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q2.vi",
+      "qNo": "2.vi",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "ঊর্ধ্বক্রমানুসারে সাজানো $8, 9, 12, 17, x + 2, x + 4, 30, 34, 39$ তথ্যের মধ্যমা $24$ হলে $x$-এর মান _______।",
+      "questionEn": "If the median of the data $8, 9, 12, 17, x + 2, x + 4, 30, 34, 39$ arranged in ascending order is $24$, then the value of $x$ is _______.",
+      "answerBn": "$22$",
+      "answerEn": "$22$",
+      "stepsBn": [
+        "প্রদত্ত তথ্যে মোট পদসংখ্যা $n = 9$ (বিজোড় সংখ্যা)।",
+        "সুতরাং মধ্যমা $= \\frac{9 + 1}{2}$-তম পদ $= 5$-তম পদ $= x + 2$।",
+        "শর্তানুসারে, $x + 2 = 24 \\Rightarrow x = 22$। (যাচাই: $x + 2 = 24, x + 4 = 26$, যা $17 < 24 < 26 < 30$ ক্রম বজায় রাখে)।"
+      ],
+      "stepsEn": [
+        "Total number of observations is $n = 9$ (odd).",
+        "Hence Median $= \\left(\\frac{9+1}{2}\\right)$-th term $= 5$-th term $= x + 2$.",
+        "Setting $x + 2 = 24$ yields $x = 22$. (Check: $17 < 24 < 26 < 30$ preserves ascending order.)"
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2024,
+        2025
+      ],
+      "examinerTipBn": "পদসংখ্যা আগে অবশ্যই গুনে নেবে! পাঠ্যবইয়ের অঙ্কে $10$ টি পদ ছিল, কিন্তু ২০২৪ বোর্ডের প্রশ্নে $31$ বাদ থাকায় মোট $9$ টি পদ — তাই $x = 22$ (২১ নয়)।",
+      "examinerTipEn": "Always count $n$ carefully! Unlike the 10-term textbook exercise, the 2024 board paper omitted 31 leaving $n = 9$, so the median is the 5th term $x + 2 = 24 \\Rightarrow x = 22$."
+    },
+    {
+      "id": "pyq-math-2024-q3.i",
+      "qNo": "3.i",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অংশীদারি কারবার",
+      "topicEn": "Partnership Business",
+      "questionBn": "অংশীদারি কারবারে তিনজন সদস্যের মূলধনের অনুপাত $a : b : c$ এবং নিয়োজিত সময়ের অনুপাত $x : y : z$ হলে তাদের লাভের অনুপাত হবে $ax : by : cz$।",
+      "questionEn": "In a partnership business, if the capitals of three partners are in the ratio $a : b : c$ and their investment times are in the ratio $x : y : z$, then their profit ratio will be $ax : by : cz$.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "stepsBn": [
+        "মিশ্র অংশীদারি কারবারে লভ্যাংশের অনুপাত = (মূলধন × সময়)-এর অনুপাত $= ax : by : cz$।",
+        "অতএব বিবৃতিটি সত্য।"
+      ],
+      "stepsEn": [
+        "In a compound partnership, profit shares are proportional to $(\\text{capital} \\times \\text{time})$, giving $ax : by : cz$.",
+        "Hence the statement is True."
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q3.ii",
+      "qNo": "3.ii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "ভেদ",
+      "topicEn": "Variation",
+      "questionBn": "যদি $a \\propto b$, $b \\propto \\frac{1}{c}$ এবং $c \\propto d$ হয়, তবে $a \\propto \\frac{1}{d}$ হবে।",
+      "questionEn": "If $a \\propto b$, $b \\propto \\frac{1}{c}$, and $c \\propto d$, then $a \\propto \\frac{1}{d}$.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "stepsBn": [
+        "$a = k_1 b$, $b = \\frac{k_2}{c}$ এবং $c = k_3 d$ (যেখানে $k_1, k_2, k_3$ অশূন্য ধ্রুবক)।",
+        "মান বসিয়ে পাই: $a = k_1 \\cdot \\frac{k_2}{k_3 d} = \\left(\\frac{k_1 k_2}{k_3}\\right) \\cdot \\frac{1}{d} \\Rightarrow a \\propto \\frac{1}{d}$।",
+        "সুতরাং বিবৃতিটি সত্য।"
+      ],
+      "stepsEn": [
+        "Write $a = k_1 b$, $b = \\frac{k_2}{c}$, $c = k_3 d$ ($k_1, k_2, k_3 \\neq 0$).",
+        "Substituting gives $a = \\frac{k_1 k_2}{k_3} \\cdot \\frac{1}{d}$, so $a \\propto \\frac{1}{d}$.",
+        "Hence the statement is True."
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q3.iii",
+      "qNo": "3.iii",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "বৃত্ত সম্পর্কিত উপপাদ্য",
+      "topicEn": "Theorems Related to Circle",
+      "questionBn": "কোনো বৃত্তের দুটি জ্যা কেন্দ্র থেকে সমদূরবর্তী হলে তারা অবশ্যই সমান্তরাল হবে।",
+      "questionEn": "If two chords of a circle are equidistant from the centre, they must be parallel.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "stepsBn": [
+        "কেন্দ্র থেকে সমদূরবর্তী দুটি জ্যা সর্বদা দৈর্ঘ্যে সমান হয়, কিন্তু তারা পরস্পর সমান্তরাল নাও হতে পারে (এমনকি পরস্পরকে ছেদও করতে পারে)।",
+        "সুতরাং বিবৃতিটি মিথ্যা।"
+      ],
+      "stepsEn": [
+        "Two chords equidistant from the centre are always equal in length, but they need not be parallel (they may even intersect).",
+        "Hence the statement is False."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q3.iv",
+      "qNo": "3.iv",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "ত্রিকোণমিতি: কোণ পরিমাপের ধারণা",
+      "topicEn": "Trigonometry: Concept of Measurement of Angle",
+      "questionBn": "একটি ঘড়ির ঘণ্টার কাঁটা $2$ ঘণ্টায় $\\frac{\\pi}{6}$ রেডিয়ান কোণ আবর্তন করে।",
+      "questionEn": "The hour hand of a clock rotates through an angle of $\\frac{\\pi}{6}$ radian in $2$ hours.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "stepsBn": [
+        "ঘড়ির ঘণ্টার কাঁটা $12$ ঘণ্টায় $2\\pi$ রেডিয়ান কোণ আবর্তন করে।",
+        "সুতরাং $2$ ঘণ্টায় আবর্তিত কোণ $= \\frac{2\\pi}{12} \\times 2 = \\frac{\\pi}{3}$ রেডিয়ান ($\\neq \\frac{\\pi}{6}$ রেডিয়ান)।",
+        "অতএব বিবৃতিটি মিথ্যা।"
+      ],
+      "stepsEn": [
+        "The hour hand completes $2\\pi$ radians in $12$ hours.",
+        "In $2$ hours it rotates by $\\frac{2}{12} \\times 2\\pi = \\frac{\\pi}{3}$ radian ($\\neq \\frac{\\pi}{6}$ radian).",
+        "Hence the statement is False."
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q3.v",
+      "qNo": "3.v",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "গোলক",
+      "topicEn": "Sphere",
+      "questionBn": "একই ব্যাসার্ধ বিশিষ্ট নিরেট গোলক ও নিরেট অর্ধগোলকের সমগ্রতলের ক্ষেত্রফলের অনুপাত $2 : 1$।",
+      "questionEn": "The ratio of the total surface areas of a solid sphere and a solid hemisphere of the same radius is $2 : 1$.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "stepsBn": [
+        "$r$ ব্যাসার্ধের নিরেট গোলকের সমগ্রতলের ক্ষেত্রফল $= 4\\pi r^2$ এবং নিরেট অর্ধগোলকের সমগ্রতলের ক্ষেত্রফল $= 3\\pi r^2$।",
+        "অনুপাত $= 4\\pi r^2 : 3\\pi r^2 = 4 : 3$ ($\\neq 2 : 1$)। সুতরাং বিবৃতিটি মিথ্যা।"
+      ],
+      "stepsEn": [
+        "Total surface area of solid sphere $= 4\\pi r^2$, while total surface area of solid hemisphere $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$.",
+        "Their ratio is $4 : 3 \\neq 2 : 1$. Hence the statement is False."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q3.vi",
+      "qNo": "3.vi",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয়, শূন্যস্থান পূরণ ও সত্য-মিথ্যা (প্রশ্ন ১–৩)",
+      "groupTitleEn": "Section A — MCQ, Fill in the Blanks & True/False (Q1–Q3)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "একটি শ্রেণিতে $n$ সংখ্যক সংখ্যার গড় $x$। যদি প্রথম $(n - 1)$ সংখ্যার সমষ্টি $K$ হয়, তাহলে $n$-তম সংখ্যাটি হবে $(n - 1)x + K$।",
+      "questionEn": "The mean of $n$ numbers is $x$. If the sum of the first $(n - 1)$ numbers is $K$, then the $n$-th number will be $(n - 1)x + K$.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "stepsBn": [
+        "$n$ টি সংখ্যার মোট সমষ্টি $= n \\times x = nx$।",
+        "সুতরাং $n$-তম সংখ্যাটি হবে $= nx - K$ ($\\neq (n - 1)x + K$)।",
+        "অতএব বিবৃতিটি মিথ্যা।"
+      ],
+      "stepsEn": [
+        "Total sum of all $n$ numbers $= nx$.",
+        "Hence the $n$-th number is $nx - K$, not $(n - 1)x + K$.",
+        "Therefore the statement is False."
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.i",
+      "qNo": "4.i",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "চক্রবৃদ্ধি সুদ ও সমহার বৃদ্ধি বা হ্রাস",
+      "topicEn": "Compound Interest & Uniform Rate of Increase/Decrease",
+      "questionBn": "$500$ টাকার বার্ষিক $10\\%$ চক্রবৃদ্ধি সুদের হারে কত বছরের সুদ $105$ টাকা হয়, নির্ণয় করো।",
+      "questionEn": "In how many years will the compound interest on ₹$500$ at $10\\%$ per annum be ₹$105$?",
+      "answerBn": "$2$ বছর",
+      "answerEn": "$2$ years",
+      "stepsBn": [
+        "আসল $P = 500$ টাকা, সুদের হার $r = 10\\%$, চক্রবৃদ্ধি সুদ $CI = 105$ টাকা।",
+        "সমূল চক্রবৃদ্ধি $A = P + CI = 500 + 105 = 605$ টাকা।",
+        "ধরি সময় $n$ বছর। শর্তানুসারে, $500\\left(1 + \\frac{10}{100}\\right)^n = 605 \\Rightarrow \\left(\\frac{11}{10}\\right)^n = \\frac{605}{500} = \\frac{121}{100} = \\left(\\frac{11}{10}\\right)^2$।",
+        "তুলনা করে পাই, $n = 2$ বছর।"
+      ],
+      "stepsEn": [
+        "Principal $P =$ ₹$500$, rate $r = 10\\%$, compound interest $CI =$ ₹$105$, so amount $A = 500 + 105 =$ ₹$605$.",
+        "Using $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $500\\left(\\frac{11}{10}\\right)^n = 605 \\Rightarrow \\left(\\frac{11}{10}\\right)^n = \\frac{121}{100} = \\left(\\frac{11}{10}\\right)^2$.",
+        "Hence $n = 2$ years."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.ii",
+      "qNo": "4.ii",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "অংশীদারি কারবার",
+      "topicEn": "Partnership Business",
+      "questionBn": "একটি অংশীদারি কারবারে ইলা, রহিমা ও বেলার মূলধনের অনুপাত $3 : 8 : 5$। ইলার লাভ বেলার লাভের চেয়ে $600$ টাকা কম হলে, ব্যবসায়ে মোট কত টাকা লাভ হয়েছিল?",
+      "questionEn": "In a partnership business, the capitals of Ila, Rahima, and Bela are in the ratio $3 : 8 : 5$. If Ila's profit is ₹$600$ less than Bela's profit, what was the total profit in the business?",
+      "answerBn": "$4,800$ টাকা",
+      "answerEn": "₹$4,800$",
+      "stepsBn": [
+        "ধরি, ইলা, রহিমা ও বেলার লভ্যাংশ যথাক্রমে $3x$, $8x$ এবং $5x$ টাকা।",
+        "শর্তানুসারে, $5x - 3x = 600 \\Rightarrow 2x = 600 \\Rightarrow x = 300$।",
+        "ব্যবসায়ে মোট লাভ $= 3x + 8x + 5x = 16x = 16 \\times 300 = 4,800$ টাকা।"
+      ],
+      "stepsEn": [
+        "Let the profits of Ila, Rahima, and Bela be ₹$3x$, ₹$8x$, and ₹$5x$ respectively.",
+        "Given $5x - 3x = 600 \\Rightarrow 2x = 600 \\Rightarrow x = 300$.",
+        "Total profit $= (3 + 8 + 5)x = 16 \\times 300 =$ ₹$4,800$."
+      ],
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.iii",
+      "qNo": "4.iii",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "একচলবিশিষ্ট দ্বিঘাত সমীকরণ",
+      "topicEn": "Quadratic Equations with One Variable",
+      "questionBn": "$x^2 - 22x + 105 = 0$ সমীকরণের বীজদ্বয় $\\alpha, \\beta$ হলে, $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$-এর মান নির্ণয় করো।",
+      "questionEn": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^2 - 22x + 105 = 0$, find the value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$.",
+      "answerBn": "$\\frac{22}{105}$",
+      "answerEn": "$\\frac{22}{105}$",
+      "stepsBn": [
+        "প্রদত্ত সমীকরণ $x^2 - 22x + 105 = 0$-কে $ax^2 + bx + c = 0$-এর সাথে তুলনা করে পাই $a = 1, b = -22, c = 105$।",
+        "বীজদ্বয়ের সমষ্টি $\\alpha + \\beta = -\\frac{b}{a} = 22$ এবং গুণফল $\\alpha\\beta = \\frac{c}{a} = 105$।",
+        "অতএব, $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{22}{105}$।"
+      ],
+      "stepsEn": [
+        "For $x^2 - 22x + 105 = 0$, sum of roots $\\alpha + \\beta = 22$ and product of roots $\\alpha\\beta = 105$.",
+        "Therefore, $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{22}{105}$."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.iv",
+      "qNo": "4.iv",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "অনুপাত ও সমানুপাত",
+      "topicEn": "Ratio and Proportion",
+      "questionBn": "যদি $(3x - 2y) : (3x + 2y) = 4 : 5$ হয়, তবে $(x + y) : (x - y)$-এর মান কত?",
+      "questionEn": "If $(3x - 2y) : (3x + 2y) = 4 : 5$, find the value of $(x + y) : (x - y)$.",
+      "answerBn": "$7 : 5$",
+      "answerEn": "$7 : 5$",
+      "stepsBn": [
+        "$\\frac{3x - 2y}{3x + 2y} = \\frac{4}{5} \\Rightarrow 5(3x - 2y) = 4(3x + 2y)$।",
+        "$\\Rightarrow 15x - 10y = 12x + 8y \\Rightarrow 3x = 18y \\Rightarrow \\frac{x}{y} = \\frac{6}{1}$।",
+        "যোগভাগ প্রক্রিয়া প্রয়োগ করে পাই: $\\frac{x + y}{x - y} = \\frac{6 + 1}{6 - 1} = \\frac{7}{5}$, অর্থাৎ $(x + y) : (x - y) = 7 : 5$।"
+      ],
+      "stepsEn": [
+        "$\\frac{3x - 2y}{3x + 2y} = \\frac{4}{5} \\Rightarrow 15x - 10y = 12x + 8y \\Rightarrow 3x = 18y \\Rightarrow \\frac{x}{y} = \\frac{6}{1}$.",
+        "By componendo and dividendo: $\\frac{x + y}{x - y} = \\frac{6 + 1}{6 - 1} = \\frac{7}{5}$, i.e., $7 : 5$."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.v",
+      "qNo": "4.v",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "বৃত্তস্থ চতুর্ভুজ সংক্রান্ত উপপাদ্য",
+      "topicEn": "Theorems Related to Cyclic Quadrilateral",
+      "questionBn": "$O$ কেন্দ্রীয় বৃত্তে $BOC$ ব্যাস, $ABCD$ বৃত্তস্থ চতুর্ভুজ এবং $\\angle ADC = 110^\\circ$ হলে $\\angle ACB$-এর মান নির্ণয় করো।",
+      "questionEn": "In a circle with centre $O$, $BOC$ is a diameter and $ABCD$ is a cyclic quadrilateral. If $\\angle ADC = 110^\\circ$, find the value of $\\angle ACB$.",
+      "answerBn": "$20^\\circ$",
+      "answerEn": "$20^\\circ$",
+      "stepsBn": [
+        "$ABCD$ বৃত্তস্থ চতুর্ভুজ হওয়ায় $\\angle ABC + \\angle ADC = 180^\\circ \\Rightarrow \\angle ABC = 180^\\circ - 110^\\circ = 70^\\circ$।",
+        "যেহেতু $BOC$ বৃত্তের ব্যাস, তাই অর্ধবৃত্তস্থ কোণ $\\angle BAC = 90^\\circ$।",
+        "এখন $\\triangle ABC$-এ $\\angle ACB = 180^\\circ - (\\angle BAC + \\angle ABC) = 180^\\circ - (90^\\circ + 70^\\circ) = 20^\\circ$।"
+      ],
+      "stepsEn": [
+        "Since $ABCD$ is cyclic, $\\angle ABC = 180^\\circ - \\angle ADC = 180^\\circ - 110^\\circ = 70^\\circ$.",
+        "Because $BOC$ is a diameter, the angle in a semicircle is $\\angle BAC = 90^\\circ$.",
+        "In $\\triangle ABC$, $\\angle ACB = 180^\\circ - 90^\\circ - 70^\\circ = 20^\\circ$."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.vi",
+      "qNo": "4.vi",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "সদৃশতা",
+      "topicEn": "Similarity",
+      "questionBn": "$ABCD$ ট্রাপিজিয়ামের $BC \\parallel AD$ এবং $AD = 4$ সেমি। $AC$ ও $BD$ কর্ণদ্বয় এমনভাবে $O$ বিন্দুতে ছেদ করেছে যে $\\frac{AO}{OC} = \\frac{DO}{OB} = \\frac{1}{2}$ হয়, তাহলে $BC$-এর দৈর্ঘ্য কত?",
+      "questionEn": "In trapezium $ABCD$, $BC \\parallel AD$ and $AD = 4$ cm. Its diagonals $AC$ and $BD$ intersect at $O$ such that $\\frac{AO}{OC} = \\frac{DO}{OB} = \\frac{1}{2}$. Find the length of $BC$.",
+      "answerBn": "$8$ সেমি",
+      "answerEn": "$8$ cm",
+      "stepsBn": [
+        "$\\triangle AOD$ ও $\\triangle COB$-এ: $\\angle AOD = \\angle COB$ (বিপ্রতীপ কোণ) এবং $\\angle OAD = \\angle OCB$ (একান্তর কোণ, যেহেতু $AD \\parallel BC$)।",
+        "অতএব, $\\triangle AOD \\sim \\triangle COB$ (AA সদৃশতা)।",
+        "সদৃশ ত্রিভুজের অনুরূপ বাহুর অনুপাত সমান হওয়ায় $\\frac{AD}{BC} = \\frac{AO}{OC} = \\frac{1}{2}$।",
+        "$\\Rightarrow \\frac{4}{BC} = \\frac{1}{2} \\Rightarrow BC = 8$ সেমি।"
+      ],
+      "stepsEn": [
+        "In $\\triangle AOD$ and $\\triangle COB$: $\\angle AOD = \\angle COB$ (vertically opposite) and $\\angle OAD = \\angle OCB$ (alternate angles, $AD \\parallel BC$).",
+        "Hence $\\triangle AOD \\sim \\triangle COB$ by AA similarity.",
+        "Therefore $\\frac{AD}{BC} = \\frac{AO}{OC} = \\frac{1}{2} \\Rightarrow \\frac{4}{BC} = \\frac{1}{2} \\Rightarrow BC = 8$ cm."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.vii",
+      "qNo": "4.vii",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "পিথাগোরাসের উপপাদ্য",
+      "topicEn": "Pythagoras Theorem",
+      "questionBn": "$\\triangle ABC$-এর $\\angle ABC = 90^\\circ$, $AB = 6$ সেমি ও $BC = 8$ সেমি হলে, $\\triangle ABC$-এর পরিব্যাসার্ধের দৈর্ঘ্য কত?",
+      "questionEn": "In $\\triangle ABC$, $\\angle ABC = 90^\\circ$, $AB = 6$ cm, and $BC = 8$ cm. Find the length of the circumradius of $\\triangle ABC$.",
+      "answerBn": "$5$ সেমি",
+      "answerEn": "$5$ cm",
+      "stepsBn": [
+        "সমকোণী $\\triangle ABC$-এ পিথাগোরাসের উপপাদ্য অনুযায়ী অতিভুজ $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ সেমি।",
+        "আমরা জানি, সমকোণী ত্রিভুজের পরিবৃত্তের কেন্দ্র অতিভুজের মধ্যবিন্দুতে থাকে; তাই পরিব্যাসার্ধ $= \\frac{AC}{2} = \\frac{10}{2} = 5$ সেমি।"
+      ],
+      "stepsEn": [
+        "By Pythagoras theorem in right $\\triangle ABC$, hypotenuse $AC = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$ cm.",
+        "The circumcentre of a right triangle is the midpoint of its hypotenuse, so circumradius $R = \\frac{AC}{2} = \\frac{10}{2} = 5$ cm."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.viii",
+      "qNo": "4.viii",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "ত্রিকোণমিতিক অনুপাত এবং ত্রিকোণমিতিক অভেদাবলি",
+      "topicEn": "Trigonometric Ratios and Identities",
+      "questionBn": "$r\\cos\\theta = 2$, $r\\sin\\theta = 2\\sqrt{3}$ এবং $0^\\circ < \\theta < 90^\\circ$ হলে, $r$ এবং $\\theta$-এর মান নির্ণয় করো।",
+      "questionEn": "If $r\\cos\\theta = 2$, $r\\sin\\theta = 2\\sqrt{3}$, and $0^\\circ < \\theta < 90^\\circ$, find the values of $r$ and $\\theta$.",
+      "answerBn": "$r = 4$ এবং $\\theta = 60^\\circ$",
+      "answerEn": "$r = 4$ and $\\theta = 60^\\circ$",
+      "stepsBn": [
+        "সমীকরণ দুটিকে বর্গ করে যোগ করি: $r^2\\cos^2\\theta + r^2\\sin^2\\theta = 2^2 + (2\\sqrt{3})^2 = 4 + 12 = 16$।",
+        "$\\Rightarrow r^2(\\cos^2\\theta + \\sin^2\\theta) = 16 \\Rightarrow r^2 = 16 \\Rightarrow r = 4$ (যেহেতু $r > 0$ এবং $0^\\circ < \\theta < 90^\\circ$)।",
+        "আবার দ্বিতীয় সমীকরণকে প্রথমটি দিয়ে ভাগ করে পাই: $\\frac{r\\sin\\theta}{r\\cos\\theta} = \\frac{2\\sqrt{3}}{2} \\Rightarrow \\tan\\theta = \\sqrt{3} = \\tan 60^\\circ \\Rightarrow \\theta = 60^\\circ$।"
+      ],
+      "stepsEn": [
+        "Squaring and adding both equations: $r^2(\\cos^2\\theta + \\sin^2\\theta) = 2^2 + (2\\sqrt{3})^2 = 4 + 12 = 16$.",
+        "Since $r > 0$ (as $0^\\circ < \\theta < 90^\\circ$ and $\\cos\\theta > 0$), $r = 4$.",
+        "Dividing the second equation by the first: $\\tan\\theta = \\frac{2\\sqrt{3}}{2} = \\sqrt{3} \\Rightarrow \\theta = 60^\\circ$."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.ix",
+      "qNo": "4.ix",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "ত্রিকোণমিতিক অনুপাত এবং ত্রিকোণমিতিক অভেদাবলি",
+      "topicEn": "Trigonometric Ratios and Identities",
+      "questionBn": "$\\sin(A + B) = 1$ এবং $\\cos(A - B) = 1$ হলে, $\\cot 2A$-এর মান নির্ণয় করো।",
+      "questionEn": "If $\\sin(A + B) = 1$ and $\\cos(A - B) = 1$, find the value of $\\cot 2A$.",
+      "answerBn": "$0$",
+      "answerEn": "$0$",
+      "stepsBn": [
+        "$\\sin(A + B) = 1 = \\sin 90^\\circ \\Rightarrow A + B = 90^\\circ$।",
+        "$\\cos(A - B) = 1 = \\cos 0^\\circ \\Rightarrow A - B = 0^\\circ$।",
+        "উভয় সমীকরণ যোগ করে পাই: $2A = 90^\\circ$।",
+        "অতএব, $\\cot 2A = \\cot 90^\\circ = 0$।"
+      ],
+      "stepsEn": [
+        "$\\sin(A + B) = 1 \\Rightarrow A + B = 90^\\circ$, and $\\cos(A - B) = 1 \\Rightarrow A - B = 0^\\circ$.",
+        "Adding the two equations directly gives $2A = 90^\\circ$.",
+        "Therefore, $\\cot 2A = \\cot 90^\\circ = 0$."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.x",
+      "qNo": "4.x",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "গোলক",
+      "topicEn": "Sphere",
+      "questionBn": "একটি গোলকের ব্যাসার্ধের দৈর্ঘ্য দ্বিগুণ করলে বক্রতলের ক্ষেত্রফল শতকরা কত বৃদ্ধি পাবে?",
+      "questionEn": "If the radius of a sphere is doubled, by what percentage will its curved surface area increase?",
+      "answerBn": "$300\\%$",
+      "answerEn": "$300\\%$",
+      "stepsBn": [
+        "ধরি, গোলকটির প্রাথমিক ব্যাসার্ধ $r$ একক; প্রাথমিক বক্রতলের ক্ষেত্রফল $S_1 = 4\\pi r^2$ বর্গ একক।",
+        "ব্যাসার্ধ দ্বিগুণ হয়ে $2r$ হলে নতুন বক্রতলের ক্ষেত্রফল $S_2 = 4\\pi (2r)^2 = 16\\pi r^2$ বর্গ একক।",
+        "ক্ষেত্রফল বৃদ্ধি $= 16\\pi r^2 - 4\\pi r^2 = 12\\pi r^2$ বর্গ একক।",
+        "শতকরা বৃদ্ধি $= \\frac{12\\pi r^2}{4\\pi r^2} \\times 100\\% = 300\\%$।"
+      ],
+      "stepsEn": [
+        "Let initial radius be $r$; initial CSA $S_1 = 4\\pi r^2$.",
+        "When radius becomes $2r$, new CSA $S_2 = 4\\pi(2r)^2 = 16\\pi r^2$.",
+        "Increase $= 16\\pi r^2 - 4\\pi r^2 = 12\\pi r^2$.",
+        "Percentage increase $= \\frac{12\\pi r^2}{4\\pi r^2} \\times 100\\% = 300\\%$."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.xi",
+      "qNo": "4.xi",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "আয়তঘন",
+      "topicEn": "Rectangular Parallelepiped or Cuboid",
+      "questionBn": "একটি ঘনকের প্রতিটি তলের কর্ণের দৈর্ঘ্য $5\\sqrt{2}$ সেমি হলে, ঘনকটির সমগ্রতলের ক্ষেত্রফল কত?",
+      "questionEn": "If the length of the diagonal of each face of a cube is $5\\sqrt{2}$ cm, find the total surface area of the cube.",
+      "answerBn": "$150$ বর্গ সেমি",
+      "answerEn": "$150\\text{ cm}^2$",
+      "stepsBn": [
+        "ধরি, ঘনকটির একটি বাহুর দৈর্ঘ্য $= a$ সেমি।",
+        "একটি তলের কর্ণের দৈর্ঘ্য $= a\\sqrt{2}$ সেমি।",
+        "শর্তানুসারে, $a\\sqrt{2} = 5\\sqrt{2} \\Rightarrow a = 5$ সেমি।",
+        "অতএব, ঘনকটির সমগ্রতলের ক্ষেত্রফল $= 6a^2 = 6 \\times 5^2 = 6 \\times 25 = 150$ বর্গ সেমি।"
+      ],
+      "stepsEn": [
+        "Let the edge length of the cube be $a$ cm.",
+        "Diagonal of each square face $= a\\sqrt{2} = 5\\sqrt{2} \\Rightarrow a = 5$ cm.",
+        "Total surface area $= 6a^2 = 6 \\times 25 = 150\\text{ cm}^2$."
+      ],
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q4.xii",
+      "qNo": "4.xii",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (প্রশ্ন ৪)",
+      "groupTitleEn": "Section B — Very Short Answer Questions (Q4)",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "একটি পরিসংখ্যা বিভাজনের গড় $7$ এবং $\\sum f_i x_i = 140$ হলে $\\sum f_i$-এর মান নির্ণয় করো।",
+      "questionEn": "If the arithmetic mean of a frequency distribution is $7$ and $\\sum f_i x_i = 140$, find the value of $\\sum f_i$.",
+      "answerBn": "$20$",
+      "answerEn": "$20$",
+      "stepsBn": [
+        "আমরা জানি, যৌগিক গড় $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$।",
+        "মান বসিয়ে পাই: $7 = \\frac{140}{\\sum f_i} \\Rightarrow \\sum f_i = \\frac{140}{7} = 20$।"
+      ],
+      "stepsEn": [
+        "Using $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$, we have $7 = \\frac{140}{\\sum f_i}$.",
+        "Hence $\\sum f_i = \\frac{140}{7} = 20$."
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q5.i",
+      "qNo": "5.i",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "সরল সুদকষা",
+      "topicEn": "Simple Interest",
+      "questionBn": "গোবিন্দবাবু কর্মক্ষেত্র থেকে অবসর নেওয়ার সময় $5,00,000$ টাকা পেলেন। ওই টাকার কিছুটা ব্যাঙ্কে ও বাকিটা পোস্ট অফিসে জমা রাখেন। প্রতি বছর সুদ বাবদ $33,600$ টাকা পান। ব্যাঙ্ক ও পোস্ট অফিসে বার্ষিক সরল সুদের হার যথাক্রমে $6\\%$ ও $7.2\\%$। তিনি কোথায় কত টাকা রেখেছিলেন তা নির্ণয় করো।",
+      "questionEn": "Gobinda Babu received ₹$5,00,000$ upon retirement. He deposited part of it in a bank and the rest in a post office, earning ₹$33,600$ annually as total simple interest. If the annual rates of simple interest in the bank and post office are $6\\%$ and $7.2\\%$ respectively, find the amount he deposited in each.",
+      "answerBn": "ব্যাঙ্কে $2,00,000$ টাকা এবং পোস্ট অফিসে $3,00,000$ টাকা",
+      "answerEn": "Bank: ₹$2,00,000$ and Post Office: ₹$3,00,000$",
+      "stepsBn": [
+        "ধরি, গোবিন্দবাবু ব্যাঙ্কে জমা রেখেছিলেন $x$ টাকা এবং পোস্ট অফিসে জমা রেখেছিলেন $(5,00,000 - x)$ টাকা।",
+        "ব্যাঙ্ক থেকে বার্ষিক সুদ $= \\frac{x \\times 6 \\times 1}{100} = \\frac{6x}{100}$ টাকা।",
+        "পোস্ট অফিস থেকে বার্ষিক সুদ $= \\frac{(5,00,000 - x) \\times 7.2 \\times 1}{100}$ টাকা।",
+        "শর্তানুসারে, $\\frac{6x}{100} + \\frac{7.2(5,00,000 - x)}{100} = 33,600$।",
+        "$\\Rightarrow 6x + 36,00,000 - 7.2x = 33,60,000 \\Rightarrow -1.2x = -2,40,000 \\Rightarrow x = \\frac{2,40,000}{1.2} = 2,00,000$।",
+        "সুতরাং ব্যাঙ্কে জমা রেখেছিলেন $2,00,000$ টাকা এবং পোস্ট অফিসে জমা রেখেছিলেন $(5,00,000 - 2,00,000) = 3,00,000$ টাকা।"
+      ],
+      "stepsEn": [
+        "Let Gobinda Babu deposit ₹$x$ in the bank and ₹$(5,00,000 - x)$ in the post office.",
+        "Annual bank interest $= \\frac{6x}{100}$; annual post office interest $= \\frac{7.2(5,00,000 - x)}{100}$.",
+        "Given total annual interest $= 33,600$: $\\frac{6x + 36,00,000 - 7.2x}{100} = 33,600$.",
+        "$\\Rightarrow 36,00,000 - 1.2x = 33,60,000 \\Rightarrow 1.2x = 2,40,000 \\Rightarrow x = 2,00,000$.",
+        "Hence, Bank deposit $=$ ₹$2,00,000$ and Post Office deposit $=$ ₹$3,00,000$."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q5.ii",
+      "qNo": "5.ii",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "চক্রবৃদ্ধি সুদ ও সমহার বৃদ্ধি বা হ্রাস",
+      "topicEn": "Compound Interest & Uniform Rate of Increase/Decrease",
+      "questionBn": "আমন $25,000$ টাকা $3$ বছরের জন্য এমনভাবে ধার করলেন যে, প্রথম, দ্বিতীয় ও তৃতীয় বছরে বার্ষিক চক্রবৃদ্ধি সুদের হার যথাক্রমে $4\\%$, $5\\%$ ও $6\\%$। $3$ বছর শেষে আমন সুদে-আসলে কত টাকা জমা দেবে?",
+      "questionEn": "Aman borrowed ₹$25,000$ for $3$ years such that the annual rates of compound interest for the 1st, 2nd, and 3rd years are $4\\%$, $5\\%$, and $6\\%$ respectively. How much total amount will Aman repay at the end of $3$ years?",
+      "answerBn": "$28,938$ টাকা",
+      "answerEn": "₹$28,938$",
+      "stepsBn": [
+        "এখানে আসল $P = 25,000$ টাকা এবং তিন বছরের সুদের হার যথাক্রমে $r_1 = 4\\%$, $r_2 = 5\\%$, $r_3 = 6\\%$।",
+        "$3$ বছর শেষে সমূল চক্রবৃদ্ধি $A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)\\left(1 + \\frac{r_3}{100}\\right)$।",
+        "$= 25,000 \\times \\left(1 + \\frac{4}{100}\\right)\\left(1 + \\frac{5}{100}\\right)\\left(1 + \\frac{6}{100}\\right)$।",
+        "$= 25,000 \\times \\frac{104}{100} \\times \\frac{105}{100} \\times \\frac{106}{100} = 25,000 \\times \\frac{26}{25} \\times \\frac{21}{20} \\times \\frac{53}{50}$।",
+        "$= 26 \\times 21 \\times 53 = 546 \\times 53 = 28,938$ টাকা।"
+      ],
+      "stepsEn": [
+        "Given $P =$ ₹$25,000$, $r_1 = 4\\%$, $r_2 = 5\\%$, $r_3 = 6\\%$.",
+        "Amount after $3$ years $A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)\\left(1 + \\frac{r_3}{100}\\right)$.",
+        "$= 25,000 \\times \\frac{26}{25} \\times \\frac{21}{20} \\times \\frac{53}{50} = 26 \\times 21 \\times 53 =$ ₹$28,938$."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q6.i",
+      "qNo": "6.i",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "একচলবিশিষ্ট দ্বিঘাত সমীকরণ",
+      "topicEn": "Quadratic Equations with One Variable",
+      "questionBn": "$A$-এর গতিবেগ $B$-এর গতিবেগের থেকে $1$ মিটার/সেকেন্ড বেশি। $180$ মিটার দৌড়াতে গিয়ে $A$, $B$-এর থেকে $2$ সেকেন্ড আগে পৌঁছায়। $B$-এর গতিবেগ প্রতি সেকেন্ডে কত মিটার?",
+      "questionEn": "The speed of $A$ is $1$ m/s more than the speed of $B$. In running $180$ m, $A$ reaches $2$ seconds earlier than $B$. Find the speed of $B$ in m/s.",
+      "answerBn": "$9$ মিটার/সেকেন্ড",
+      "answerEn": "$9$ m/s",
+      "stepsBn": [
+        "ধরি, $B$-এর গতিবেগ $= x$ মিটার/সেকেন্ড ($x > 0$); তাহলে $A$-এর গতিবেগ $= (x + 1)$ মিটার/সেকেন্ড।",
+        "$180$ মিটার দৌড়াতে $B$-এর সময় লাগে $\\frac{180}{x}$ সেকেন্ড এবং $A$-এর সময় লাগে $\\frac{180}{x + 1}$ সেকেন্ড।",
+        "শর্তানুসারে, $\\frac{180}{x} - \\frac{180}{x + 1} = 2 \\Rightarrow 90 \\cdot \\frac{(x + 1) - x}{x(x + 1)} = 1 \\Rightarrow x^2 + x - 90 = 0$।",
+        "উৎপাদকে বিশ্লেষণ: $(x + 10)(x - 9) = 0 \\Rightarrow x = 9$ (যেহেতু গতিবেগ ঋণাত্মক হতে পারে না, $x \\neq -10$)।",
+        "অতএব, $B$-এর গতিবেগ প্রতি সেকেন্ডে $9$ মিটার।"
+      ],
+      "stepsEn": [
+        "Let the speed of $B$ be $x$ m/s ($x > 0$), so $A$'s speed is $(x + 1)$ m/s.",
+        "Times to run $180$ m are $\\frac{180}{x}$ s and $\\frac{180}{x + 1}$ s respectively.",
+        "Given $\\frac{180}{x} - \\frac{180}{x + 1} = 2 \\Rightarrow \\frac{90}{x(x + 1)} = 1 \\Rightarrow x^2 + x - 90 = 0$.",
+        "Factoring: $(x + 10)(x - 9) = 0 \\Rightarrow x = 9$ m/s (rejecting $x = -10 < 0$)."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q6.ii",
+      "qNo": "6.ii",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "একচলবিশিষ্ট দ্বিঘাত সমীকরণ",
+      "topicEn": "Quadratic Equations with One Variable",
+      "questionBn": "সমাধান করো: $\\frac{1}{a + b + x} = \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{x} \\quad (x \\neq 0, -(a + b))$।",
+      "questionEn": "Solve: $\\frac{1}{a + b + x} = \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{x} \\quad (x \\neq 0, -(a + b))$.",
+      "answerBn": "$x = -a$ অথবা $x = -b$",
+      "answerEn": "$x = -a$ or $x = -b$",
+      "stepsBn": [
+        "$\\frac{1}{a + b + x} - \\frac{1}{x} = \\frac{1}{a} + \\frac{1}{b}$।",
+        "$\\Rightarrow \\frac{x - (a + b + x)}{x(a + b + x)} = \\frac{b + a}{ab} \\Rightarrow \\frac{-(a + b)}{x(a + b + x)} = \\frac{a + b}{ab}$।",
+        "উভয় পক্ষকে $(a + b)$ দ্বারা ভাগ করে পাই ($a + b \\neq 0$): $\\frac{-1}{x(a + b + x)} = \\frac{1}{ab}$।",
+        "$\\Rightarrow x^2 + ax + bx + ab = 0 \\Rightarrow (x + a)(x + b) = 0 \\Rightarrow x = -a$ অথবা $x = -b$।"
+      ],
+      "stepsEn": [
+        "Rearrange to group terms with $x$: $\\frac{1}{a + b + x} - \\frac{1}{x} = \\frac{1}{a} + \\frac{1}{b}$.",
+        "Simplify both sides: $\\frac{-(a + b)}{x(a + b + x)} = \\frac{a + b}{ab}$.",
+        "Dividing by $(a + b) \\neq 0$: $x(a + b + x) = -ab \\Rightarrow x^2 + ax + bx + ab = 0$.",
+        "Factoring gives $(x + a)(x + b) = 0 \\Rightarrow x = -a$ or $x = -b$."
+      ],
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ],
+      "examinerTipBn": "$\\frac{1}{x}$-কে বামদিকে এনে লসাগু করলে লবে $-(a+b)$ চলে আসে এবং উভয় পক্ষ থেকে $(a+b)$ সহজেই কেটে যায়!",
+      "examinerTipEn": "Always bring $\\frac{1}{x}$ to the LHS first; the numerator immediately simplifies to $-(a + b)$ and cancels cleanly with the RHS!"
+    },
+    {
+      "id": "pyq-math-2024-q7.i",
+      "qNo": "7.i",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "ভেদ",
+      "topicEn": "Variation",
+      "questionBn": "যদি $(\\sqrt{a} + \\sqrt{b}) \\propto (\\sqrt{a} - \\sqrt{b})$ হয়, তবে দেখাও যে $(a + b) \\propto \\sqrt{ab}$।",
+      "questionEn": "If $(\\sqrt{a} + \\sqrt{b}) \\propto (\\sqrt{a} - \\sqrt{b})$, show that $(a + b) \\propto \\sqrt{ab}$.",
+      "answerBn": "প্রমাণিত ($\\frac{a + b}{\\sqrt{ab}} =$ ধ্রুবক)",
+      "answerEn": "Proved ($\\frac{a + b}{\\sqrt{ab}} =$ constant)",
+      "stepsBn": [
+        "শর্তানুসারে, $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} - \\sqrt{b}} = k$ (অশূন্য ভেদধ্রুবক, $k \\neq 1$)।",
+        "যোগভাগ প্রক্রিয়া প্রয়োগ করে পাই: $\\frac{(\\sqrt{a} + \\sqrt{b}) + (\\sqrt{a} - \\sqrt{b})}{(\\sqrt{a} + \\sqrt{b}) - (\\sqrt{a} - \\sqrt{b})} = \\frac{k + 1}{k - 1} \\Rightarrow \\frac{\\sqrt{a}}{\\sqrt{b}} = \\frac{k + 1}{k - 1} = m$ (ধ্রুবক)।",
+        "সুতরাং $\\sqrt{a} = m\\sqrt{b} \\Rightarrow a = m^2 b$।",
+        "এখন $\\frac{a + b}{\\sqrt{ab}} = \\frac{m^2 b + b}{\\sqrt{m^2 b \\cdot b}} = \\frac{b(m^2 + 1)}{mb} = \\frac{m^2 + 1}{m} =$ ধ্রুবক।",
+        "অতএব, $(a + b) \\propto \\sqrt{ab}$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Let $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} - \\sqrt{b}} = k$ (non-zero constant, $k \\neq 1$).",
+        "By componendo and dividendo: $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\frac{k + 1}{k - 1} = m$ (constant), so $\\sqrt{a} = m\\sqrt{b}$ and $a = m^2 b$.",
+        "Then $\\frac{a + b}{\\sqrt{ab}} = \\frac{(m^2 + 1)b}{mb} = \\frac{m^2 + 1}{m}$, which is constant.",
+        "Hence $(a + b) \\propto \\sqrt{ab}$ (Proved)."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q7.ii",
+      "qNo": "7.ii",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "দ্বিঘাত করণী",
+      "topicEn": "Quadratic Surds",
+      "questionBn": "যদি $x = \\sqrt{3} + \\sqrt{2}$ এবং $y = \\frac{1}{x}$ হয়, তবে $\\left(x + \\frac{1}{x}\\right)^2 + \\left(\\frac{1}{y} - y\\right)^2$-এর মান কত?",
+      "questionEn": "If $x = \\sqrt{3} + \\sqrt{2}$ and $y = \\frac{1}{x}$, find the value of $\\left(x + \\frac{1}{x}\\right)^2 + \\left(\\frac{1}{y} - y\\right)^2$.",
+      "answerBn": "$20$",
+      "answerEn": "$20$",
+      "stepsBn": [
+        "$x = \\sqrt{3} + \\sqrt{2}$ এবং $y = \\frac{1}{x} = \\frac{1}{\\sqrt{3} + \\sqrt{2}} = \\frac{\\sqrt{3} - \\sqrt{2}}{(\\sqrt{3})^2 - (\\sqrt{2})^2} = \\sqrt{3} - \\sqrt{2}$।",
+        "আবার $\\frac{1}{y} = x = \\sqrt{3} + \\sqrt{2}$।",
+        "তাহলে $x + \\frac{1}{x} = (\\sqrt{3} + \\sqrt{2}) + (\\sqrt{3} - \\sqrt{2}) = 2\\sqrt{3}$।",
+        "এবং $\\frac{1}{y} - y = (\\sqrt{3} + \\sqrt{2}) - (\\sqrt{3} - \\sqrt{2}) = 2\\sqrt{2}$।",
+        "অতএব, প্রদত্ত রাশি $= (2\\sqrt{3})^2 + (2\\sqrt{2})^2 = 12 + 8 = 20$।"
+      ],
+      "stepsEn": [
+        "$x = \\sqrt{3} + \\sqrt{2}$ and $y = \\frac{1}{x} = \\frac{\\sqrt{3} - \\sqrt{2}}{3 - 2} = \\sqrt{3} - \\sqrt{2}$; also $\\frac{1}{y} = x$.",
+        "$x + \\frac{1}{x} = 2\\sqrt{3}$ and $\\frac{1}{y} - y = x - \\frac{1}{x} = 2\\sqrt{2}$.",
+        "Therefore, $\\left(x + \\frac{1}{x}\\right)^2 + \\left(\\frac{1}{y} - y\\right)^2 = (2\\sqrt{3})^2 + (2\\sqrt{2})^2 = 12 + 8 = 20$."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q8.i",
+      "qNo": "8.i",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "অনুপাত ও সমানুপাত",
+      "topicEn": "Ratio and Proportion",
+      "questionBn": "$\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y}$ হলে দেখাও যে প্রতিটি অনুপাতের মান $\\frac{1}{2}$ অথবা $-1$।",
+      "questionEn": "If $\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y}$, show that the value of each ratio is either $\\frac{1}{2}$ or $-1$.",
+      "answerBn": "প্রমাণিত (প্রতিটি অনুপাতের মান $\\frac{1}{2}$ অথবা $-1$)",
+      "answerEn": "Proved (each ratio equals $\\frac{1}{2}$ or $-1$)",
+      "stepsBn": [
+        "ধরি, $\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y} = k$।",
+        "তাহলে $x = k(y + z)$, $y = k(z + x)$ এবং $z = k(x + y)$।",
+        "তিনটি সমীকরণ যোগ করে পাই: $x + y + z = 2k(x + y + z) \\Rightarrow (x + y + z)(2k - 1) = 0$।",
+        "ক্ষেত্র ১: যদি $x + y + z \\neq 0$ হয়, তবে $2k - 1 = 0 \\Rightarrow k = \\frac{1}{2}$।",
+        "ক্ষেত্র ২: যদি $x + y + z = 0$ হয়, তবে $y + z = -x \\Rightarrow k = \\frac{x}{y + z} = \\frac{x}{-x} = -1$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Let $\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y} = k$.",
+        "Then $x = k(y + z)$, $y = k(z + x)$, $z = k(x + y)$. Adding gives $x + y + z = 2k(x + y + z)$.",
+        "Hence $(x + y + z)(2k - 1) = 0$.",
+        "If $x + y + z \\neq 0$, then $k = \\frac{1}{2}$; if $x + y + z = 0$, then $y + z = -x \\Rightarrow k = \\frac{x}{-x} = -1$ (Proved)."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q8.ii",
+      "qNo": "8.ii",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — পাটিগণিত ও বীজগণিত (প্রশ্ন ৫–৮)",
+      "groupTitleEn": "Section C — Arithmetic & Algebra (Q5–Q8)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "অনুপাত ও সমানুপাত",
+      "topicEn": "Ratio and Proportion",
+      "questionBn": "$a, b$ এবং $c$ ক্রমিক সমানুপাতী হলে প্রমাণ করো যে, $\\frac{1}{b} = \\frac{1}{b - a} + \\frac{1}{b - c}$।",
+      "questionEn": "If $a, b,$ and $c$ are in continued proportion, prove that $\\frac{1}{b} = \\frac{1}{b - a} + \\frac{1}{b - c}$.",
+      "answerBn": "প্রমাণিত ($\\text{RHS} = \\frac{2b - a - c}{b(2b - a - c)} = \\frac{1}{b}$)",
+      "answerEn": "Proved ($\\text{RHS} = \\frac{2b - a - c}{b(2b - a - c)} = \\frac{1}{b}$)",
+      "stepsBn": [
+        "যেহেতু $a, b, c$ ক্রমিক সমানুপাতী, তাই $\\frac{a}{b} = \\frac{b}{c} \\Rightarrow b^2 = ac$।",
+        "ডানপক্ষ $= \\frac{1}{b - a} + \\frac{1}{b - c} = \\frac{(b - c) + (b - a)}{(b - a)(b - c)} = \\frac{2b - a - c}{b^2 - bc - ab + ac}$।",
+        "হরে $ac = b^2$ বসিয়ে পাই: $= \\frac{2b - a - c}{b^2 - ab - bc + b^2} = \\frac{2b - a - c}{2b^2 - ab - bc}$।",
+        "$= \\frac{2b - a - c}{b(2b - a - c)} = \\frac{1}{b} =$ বামপক্ষ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Since $a, b, c$ are in continued proportion, $b^2 = ac$.",
+        "$\\text{RHS} = \\frac{1}{b - a} + \\frac{1}{b - c} = \\frac{2b - a - c}{b^2 - ab - bc + ac}$.",
+        "Substitute $ac = b^2$ in the denominator: $= \\frac{2b - a - c}{2b^2 - ab - bc} = \\frac{2b - a - c}{b(2b - a - c)} = \\frac{1}{b} = \\text{LHS}$ (Proved)."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q9.i",
+      "qNo": "9.i",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বৃত্তস্থ কোণ সম্পর্কিত উপপাদ্য",
+      "topicEn": "Theorems Related to Angles in a Circle",
+      "questionBn": "প্রমাণ করো: একই বৃত্তাংশস্থ সকল কোণের মান সমান।",
+      "questionEn": "Prove that angles in the same segment of a circle are equal.",
+      "answerBn": "প্রমাণিত ($\\angle ACB = \\angle ADB$)",
+      "answerEn": "Proved ($\\angle ACB = \\angle ADB$)",
+      "stepsBn": [
+        "প্রদত্ত: $O$ কেন্দ্রীয় বৃত্তে $APB$ বৃত্তচাপের ওপর অবস্থিত দুটি বৃত্তস্থ কোণ $\\angle ACB$ এবং $\\angle ADB$ একই বৃত্তাংশে অবস্থিত।",
+        "প্রামাণ্য বিষয়: $\\angle ACB = \\angle ADB$।",
+        "অঙ্কন: $O, A$ এবং $O, B$ যুক্ত করা হলো।",
+        "প্রমাণ: $APB$ বৃত্তচাপের ওপর অবস্থিত কেন্দ্রস্থ কোণ $\\angle AOB$ এবং বৃত্তস্থ কোণ $\\angle ACB$।",
+        "উপপাদ্য ৩৪ অনুযায়ী, কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ; সুতরাং $\\angle AOB = 2\\angle ACB$।",
+        "আবার একই চাপ $APB$-এর ওপর অবস্থিত বৃত্তস্থ কোণ $\\angle ADB$ হওয়ায় $\\angle AOB = 2\\angle ADB$।",
+        "উভয় সম্পর্ক তুলনা করে পাই: $2\\angle ACB = 2\\angle ADB \\Rightarrow \\angle ACB = \\angle ADB$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Given: In a circle with centre $O$, $\\angle ACB$ and $\\angle ADB$ are two angles in the same segment standing on arc $APB$.",
+        "To Prove: $\\angle ACB = \\angle ADB$.",
+        "Construction: Join $OA$ and $OB$.",
+        "Proof: On arc $APB$, the central angle is $\\angle AOB$ and the inscribed angle is $\\angle ACB$. By Theorem 34, $\\angle AOB = 2\\angle ACB$.",
+        "Similarly, for inscribed angle $\\angle ADB$ standing on the same arc $APB$, $\\angle AOB = 2\\angle ADB$.",
+        "Comparing both gives $2\\angle ACB = 2\\angle ADB \\Rightarrow \\angle ACB = \\angle ADB$ (Proved)."
+      ],
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Theorem 35: Angles in the Same Segment Are Equal",
+        "caption": "∠ACB = ∠ADB = (1/2) ∠AOB on the same arc APB",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "circles": [
+          {
+            "cx": 220,
+            "cy": 152,
+            "r": 104,
+            "color": "teal"
+          }
+        ],
+        "points": [
+          {
+            "id": "O",
+            "x": 220,
+            "y": 152,
+            "label": "O",
+            "dx": 0,
+            "dy": -14,
+            "style": "center"
+          },
+          {
+            "id": "A",
+            "x": 146.5,
+            "y": 225.5,
+            "label": "A",
+            "dx": -14,
+            "dy": 10
+          },
+          {
+            "id": "B",
+            "x": 293.5,
+            "y": 225.5,
+            "label": "B",
+            "dx": 14,
+            "dy": 10
+          },
+          {
+            "id": "C",
+            "x": 171.2,
+            "y": 60.2,
+            "label": "C",
+            "dx": -10,
+            "dy": -13
+          },
+          {
+            "id": "D",
+            "x": 279.7,
+            "y": 66.8,
+            "label": "D",
+            "dx": 12,
+            "dy": -11
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "C",
+            "color": "teal",
+            "thick": true
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "color": "teal",
+            "thick": true
+          },
+          {
+            "from": "A",
+            "to": "D",
+            "color": "gold",
+            "thick": true
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "color": "gold",
+            "thick": true
+          },
+          {
+            "from": "O",
+            "to": "A",
+            "color": "vermilion",
+            "dashed": true
+          },
+          {
+            "from": "O",
+            "to": "B",
+            "color": "vermilion",
+            "dashed": true
+          }
+        ],
+        "angleMarkers": [
+          {
+            "vertex": "C",
+            "p1": "A",
+            "p2": "B",
+            "radius": 24,
+            "label": "θ",
+            "color": "teal"
+          },
+          {
+            "vertex": "D",
+            "p1": "A",
+            "p2": "B",
+            "radius": 24,
+            "label": "θ",
+            "color": "gold"
+          },
+          {
+            "vertex": "O",
+            "p1": "A",
+            "p2": "B",
+            "radius": 24,
+            "label": "2θ",
+            "color": "vermilion"
+          }
+        ],
+        "annotations": [
+          {
+            "x": 220,
+            "y": 274,
+            "text": "Arc APB: ∠ACB = ∠ADB = (1/2)∠AOB",
+            "color": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-math-2024-q9.ii",
+      "qNo": "9.ii",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বৃত্তের স্পর্শক সংক্রান্ত উপপাদ্য",
+      "topicEn": "Theorems Related to Tangent to a Circle",
+      "questionBn": "প্রমাণ করো যে, বৃত্তের বহিঃস্থ কোনো বিন্দু থেকে যে দুটি স্পর্শক অঙ্কন করা যায়, তাদের স্পর্শবিন্দু দুটির সঙ্গে বহিঃস্থ বিন্দুর সংযোজক সরলরেখাংশ দুটির দৈর্ঘ্য সমান এবং তারা কেন্দ্রে সমান কোণ উৎপন্ন করে।",
+      "questionEn": "Prove that if two tangents are drawn to a circle from an external point, then the lengths of the two tangent segments from the external point to the points of contact are equal, and they subtend equal angles at the centre.",
+      "answerBn": "প্রমাণিত ($PA = PB$ এবং $\\angle POA = \\angle POB$)",
+      "answerEn": "Proved ($PA = PB$ and $\\angle POA = \\angle POB$)",
+      "stepsBn": [
+        "প্রদত্ত: $O$ কেন্দ্রীয় বৃত্তের বহিঃস্থ বিন্দু $P$ থেকে $PA$ ও $PB$ দুটি স্পর্শক অঙ্কন করা হয়েছে যাদের স্পর্শবিন্দু যথাক্রমে $A$ ও $B$।",
+        "প্রামাণ্য বিষয়: (i) $PA = PB$ এবং (ii) $\\angle POA = \\angle POB$।",
+        "অঙ্কন: $O, A$; $O, B$ এবং $O, P$ যুক্ত করা হলো।",
+        "প্রমাণ: স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের ওপর লম্ব হওয়ায় $OA \\perp PA$ এবং $OB \\perp PB$, অর্থাৎ $\\angle OAP = \\angle OBP = 90^\\circ$।",
+        "সমকোণী $\\triangle OAP$ এবং সমকোণী $\\triangle OBP$-এ: (১) $\\angle OAP = \\angle OBP = 90^\\circ$, (২) অতিভুজ $OP$ সাধারণ বাহু, এবং (৩) $OA = OB$ (একই বৃত্তের ব্যাসার্ধ)।",
+        "সুতরাং $\\triangle OAP \\cong \\triangle OBP$ (RHS সর্বসমতা শর্তানুসারে)।",
+        "সর্বসম ত্রিভুজের অনুরূপ অংশ সমান হওয়ায় $PA = PB$ এবং $\\angle POA = \\angle POB$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Given: From an external point $P$, tangents $PA$ and $PB$ touch a circle with centre $O$ at $A$ and $B$ respectively.",
+        "To Prove: (i) $PA = PB$ and (ii) $\\angle POA = \\angle POB$.",
+        "Construction: Join $OA$, $OB$, and $OP$.",
+        "Proof: Since radius $\\perp$ tangent at the point of contact, $\\angle OAP = \\angle OBP = 90^\\circ$.",
+        "In right triangles $\\triangle OAP$ and $\\triangle OBP$: $\\angle OAP = \\angle OBP = 90^\\circ$, hypotenuse $OP = OP$ (common), and $OA = OB$ (radii).",
+        "Therefore $\\triangle OAP \\cong \\triangle OBP$ by RHS congruence.",
+        "Hence $PA = PB$ and $\\angle POA = \\angle POB$ (Proved)."
+      ],
+      "importanceScore": 97,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Theorem 41: Two Tangents from an External Point",
+        "caption": "ΔOAP ≅ ΔOBP (RHS) ⇒ PA = PB and ∠POA = ∠POB",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "circles": [
+          {
+            "cx": 150,
+            "cy": 150,
+            "r": 82,
+            "color": "teal"
+          }
+        ],
+        "points": [
+          {
+            "id": "O",
+            "x": 150,
+            "y": 150,
+            "label": "O",
+            "dx": -14,
+            "dy": 0,
+            "style": "center"
+          },
+          {
+            "id": "P",
+            "x": 375,
+            "y": 150,
+            "label": "P",
+            "dx": 14,
+            "dy": 0
+          },
+          {
+            "id": "A",
+            "x": 179.9,
+            "y": 73.6,
+            "label": "A",
+            "dx": 4,
+            "dy": -14
+          },
+          {
+            "id": "B",
+            "x": 179.9,
+            "y": 226.4,
+            "label": "B",
+            "dx": 4,
+            "dy": 16
+          }
+        ],
+        "segments": [
+          {
+            "from": "P",
+            "to": "A",
+            "color": "vermilion",
+            "thick": true,
+            "ticks": 2
+          },
+          {
+            "from": "P",
+            "to": "B",
+            "color": "vermilion",
+            "thick": true,
+            "ticks": 2
+          },
+          {
+            "from": "O",
+            "to": "A",
+            "color": "teal",
+            "ticks": 1
+          },
+          {
+            "from": "O",
+            "to": "B",
+            "color": "teal",
+            "ticks": 1
+          },
+          {
+            "from": "O",
+            "to": "P",
+            "color": "gold",
+            "dashed": true
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "A",
+            "p1": "O",
+            "p2": "P",
+            "size": 12
+          },
+          {
+            "vertex": "B",
+            "p1": "O",
+            "p2": "P",
+            "size": 12
+          }
+        ],
+        "angleMarkers": [
+          {
+            "vertex": "O",
+            "p1": "P",
+            "p2": "A",
+            "radius": 24,
+            "color": "gold"
+          },
+          {
+            "vertex": "O",
+            "p1": "B",
+            "p2": "P",
+            "radius": 24,
+            "color": "gold"
+          }
+        ],
+        "annotations": [
+          {
+            "x": 310,
+            "y": 266,
+            "text": "PA = PB & ∠POA = ∠POB",
+            "color": "vermilion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-math-2024-q10.i",
+      "qNo": "10.i",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "বৃত্তের স্পর্শক সংক্রান্ত উপপাদ্য",
+      "topicEn": "Theorems Related to Tangent to a Circle",
+      "questionBn": "$O$ কেন্দ্রীয় বৃত্তের পরিলিখিত চতুর্ভুজ $ABCD$ হলে প্রমাণ করো যে, $AB + CD = AD + BC$।",
+      "questionEn": "If a quadrilateral $ABCD$ circumscribes a circle with centre $O$, prove that $AB + CD = AD + BC$.",
+      "answerBn": "প্রমাণিত ($AB + CD = AD + BC$)",
+      "answerEn": "Proved ($AB + CD = AD + BC$)",
+      "stepsBn": [
+        "ধরি, পরিলিখিত চতুর্ভুজ $ABCD$-এর $AB, BC, CD, DA$ বাহু চারটি $O$ কেন্দ্রীয় বৃত্তকে যথাক্রমে $P, Q, R, S$ বিন্দুতে স্পর্শ করেছে।",
+        "আমরা জানি, বৃত্তের বহিঃস্থ কোনো বিন্দু থেকে অঙ্কিত স্পর্শকদ্বয়ের দৈর্ঘ্য সমান।",
+        "অতএব, $AP = AS$, $BP = BQ$, $CR = CQ$ এবং $DR = DS$।",
+        "সমীকরণ চারটি যোগ করে পাই: $(AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)$।",
+        "$\\Rightarrow AB + CD = AD + BC$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Let sides $AB, BC, CD, DA$ touch the circle at $P, Q, R, S$ respectively.",
+        "Since tangents from an external point to a circle are equal: $AP = AS$, $BP = BQ$, $CR = CQ$, and $DR = DS$.",
+        "Adding all four equations: $(AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)$.",
+        "Hence $AB + CD = AD + BC$ (Proved)."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q10.ii",
+      "qNo": "10.ii",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "পিথাগোরাসের উপপাদ্য",
+      "topicEn": "Pythagoras Theorem",
+      "questionBn": "$PQR$ সমকোণী ত্রিভুজের $\\angle P = 90^\\circ$ এবং $PS$, অতিভুজ $QR$-এর ওপর লম্ব। প্রমাণ করো যে $\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$।",
+      "questionEn": "In right-angled $\\triangle PQR$, $\\angle P = 90^\\circ$ and $PS \\perp QR$. Prove that $\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$.",
+      "answerBn": "প্রমাণিত ($\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$)",
+      "answerEn": "Proved ($\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$)",
+      "stepsBn": [
+        "সমকোণী $\\triangle PQR$-এর ক্ষেত্রফল দুইভাবে প্রকাশ করি: $\\frac{1}{2} \\cdot PQ \\cdot PR = \\frac{1}{2} \\cdot QR \\cdot PS \\Rightarrow QR = \\frac{PQ \\cdot PR}{PS}$।",
+        "পিথাগোরাসের উপপাদ্য অনুযায়ী: $QR^2 = PQ^2 + PR^2$।",
+        "$QR$-এর মান বসিয়ে পাই: $\\frac{PQ^2 \\cdot PR^2}{PS^2} = PQ^2 + PR^2$।",
+        "উভয় পক্ষকে $PQ^2 \\cdot PR^2$ দ্বারা ভাগ করে পাই: $\\frac{1}{PS^2} = \\frac{1}{PR^2} + \\frac{1}{PQ^2}$।",
+        "পক্ষান্তর করে পাই: $\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Equating two expressions for the area of right $\\triangle PQR$: $\\frac{1}{2}PQ \\cdot PR = \\frac{1}{2}QR \\cdot PS \\Rightarrow QR = \\frac{PQ \\cdot PR}{PS}$.",
+        "By Pythagoras theorem: $QR^2 = PQ^2 + PR^2 \\Rightarrow \\frac{PQ^2 \\cdot PR^2}{PS^2} = PQ^2 + PR^2$.",
+        "Dividing both sides by $PQ^2 \\cdot PR^2$: $\\frac{1}{PS^2} = \\frac{1}{PR^2} + \\frac{1}{PQ^2}$.",
+        "Rearranging gives $\\frac{1}{PS^2} - \\frac{1}{PQ^2} = \\frac{1}{PR^2}$ (Proved)."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q11.i",
+      "qNo": "11.i",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "সম্পাদ্য: বৃত্তের স্পর্শক অঙ্কন",
+      "topicEn": "Construction: Tangent to a Circle",
+      "questionBn": "$4$ সেমি ব্যাসার্ধ বিশিষ্ট একটি বৃত্ত অঙ্কন করো। ওই বৃত্তের কেন্দ্র থেকে $9$ সেমি দূরত্বে একটি বিন্দু থেকে বৃত্তের ওপর স্পর্শক অঙ্কন করো। (কেবলমাত্র অঙ্কন চিহ্ন দিতে হবে)",
+      "questionEn": "Draw a circle of radius $4$ cm. Construct a tangent to this circle from a point at a distance of $9$ cm from its centre. (Only traces of construction are required.)",
+      "answerBn": "বহিঃস্থ বিন্দু $P$ থেকে বৃত্তের স্পর্শক $PA$ (ও $PB$) অঙ্কিত হলো (স্পর্শকের দৈর্ঘ্য $\\sqrt{9^2 - 4^2} = \\sqrt{65} \\approx 8.06$ সেমি)",
+      "answerEn": "Tangent $PA$ (and $PB$) constructed from external point $P$ (length $= \\sqrt{9^2 - 4^2} = \\sqrt{65} \\approx 8.06$ cm)",
+      "stepsBn": [
+        "১. স্কেল ও কম্পাসের সাহায্যে $O$ কেন্দ্রবিশিষ্ট $4$ সেমি ব্যাসার্ধের একটি বৃত্ত অঙ্কন করি।",
+        "২. $O$ থেকে $9$ সেমি দূরে একটি বহিঃস্থ বিন্দু $P$ নিই এবং $O, P$ যুক্ত করি।",
+        "৩. $OP$ সরলরেখাংশের লম্ব সমদ্বিখণ্ডক অঙ্কন করে $OP$-এর মধ্যবিন্দু $M$ নির্ণয় করি।",
+        "৪. $M$-কে কেন্দ্র করে $OM$ (অর্থাৎ $4.5$ সেমি) ব্যাসার্ধ নিয়ে একটি বৃত্ত অঙ্কন করি যা পূর্বের বৃত্তকে $A$ ও $B$ বিন্দুতে ছেদ করে।",
+        "৫. $P, A$ (এবং $P, B$) যুক্ত করি। অর্ধবৃত্তস্থ কোণ $\\angle OAP = 90^\\circ$ হওয়ায় $PA$ নির্ণেয় স্পর্শক ($PA = \\sqrt{81 - 16} = \\sqrt{65} \\approx 8.06$ সেমি)।"
+      ],
+      "stepsEn": [
+        "1. Draw a circle of radius $4$ cm with centre $O$.",
+        "2. Mark a point $P$ at distance $OP = 9$ cm from $O$ and join $OP$.",
+        "3. Construct the perpendicular bisector of $OP$ to locate its midpoint $M$.",
+        "4. With centre $M$ and radius $MO = 4.5$ cm, draw an auxiliary circle intersecting the given circle at $A$ and $B$.",
+        "5. Join $PA$ (and $PB$). Since $\\angle OAP = 90^\\circ$ (angle in a semicircle), $PA$ is the required tangent ($PA = \\sqrt{65} \\approx 8.06$ cm)."
+      ],
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Tangent from External Point (r = 4 cm, OP = 9 cm)",
+        "caption": "Circle (O, r = 4 cm), OP = 9 cm, tangent PT = √(9² − 4²) ≈ 8.06 cm",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "circles": [
+          {
+            "cx": 151.2,
+            "cy": 150.0,
+            "r": 86.2,
+            "color": "teal",
+            "step": 1
+          },
+          {
+            "cx": 248.1,
+            "cy": 150.0,
+            "r": 96.9,
+            "color": "gold",
+            "dashed": true,
+            "step": 4
+          }
+        ],
+        "points": [
+          {
+            "id": "O",
+            "x": 151.2,
+            "y": 150.0,
+            "label": "O",
+            "dx": -14,
+            "dy": -6,
+            "style": "center",
+            "step": 1
+          },
+          {
+            "id": "P",
+            "x": 345.0,
+            "y": 150.0,
+            "label": "P",
+            "dx": 14,
+            "dy": 0,
+            "step": 2
+          },
+          {
+            "id": "M",
+            "x": 248.1,
+            "y": 150.0,
+            "label": "M",
+            "dx": 0,
+            "dy": 16,
+            "style": "dot",
+            "step": 3
+          },
+          {
+            "id": "A",
+            "x": 189.5,
+            "y": 72.8,
+            "label": "A",
+            "dx": 4,
+            "dy": -14,
+            "step": 4
+          },
+          {
+            "id": "B",
+            "x": 189.5,
+            "y": 227.2,
+            "label": "B",
+            "dx": 4,
+            "dy": 16,
+            "step": 4
+          },
+          {
+            "id": "Mb1",
+            "x": 248.1,
+            "y": 55.0,
+            "style": "none",
+            "step": 3
+          },
+          {
+            "id": "Mb2",
+            "x": 248.1,
+            "y": 245.0,
+            "style": "none",
+            "step": 3
+          }
+        ],
+        "segments": [
+          {
+            "from": "O",
+            "to": "P",
+            "thick": true,
+            "label": "9 cm",
+            "labelOffset": [
+              0,
+              -12
+            ],
+            "step": 2
+          },
+          {
+            "from": "Mb1",
+            "to": "Mb2",
+            "color": "gold",
+            "dashed": true,
+            "step": 3
+          },
+          {
+            "from": "O",
+            "to": "A",
+            "color": "teal",
+            "dashed": true,
+            "label": "4 cm",
+            "labelOffset": [
+              -18,
+              -8
+            ],
+            "step": 5
+          },
+          {
+            "from": "P",
+            "to": "A",
+            "color": "vermilion",
+            "thick": true,
+            "step": 5
+          },
+          {
+            "from": "P",
+            "to": "B",
+            "color": "vermilion",
+            "thick": true,
+            "step": 5
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "A",
+            "p1": "O",
+            "p2": "P",
+            "size": 11,
+            "step": 5
+          }
+        ],
+        "constructionSteps": [
+          {
+            "step": 1,
+            "title": "Draw Circle (O, r)",
+            "description": "Draw a circle of radius $r = 4$ cm with centre $O$."
+          },
+          {
+            "step": 2,
+            "title": "Mark External Point P",
+            "description": "Mark external point $P$ at distance $OP = 9$ cm from $O$ and join $OP$."
+          },
+          {
+            "step": 3,
+            "title": "Bisect Segment OP",
+            "description": "Construct the perpendicular bisector of $OP$ to locate its midpoint $M$."
+          },
+          {
+            "step": 4,
+            "title": "Draw Auxiliary Circle on Diameter OP",
+            "description": "With centre $M$ and radius $MO$, draw a circle intersecting the given circle at $A$ and $B$."
+          },
+          {
+            "step": 5,
+            "title": "Draw Tangents PA and PB",
+            "description": "Join $PA$ (and $PB$). Since $\\angle OAP = 90^\\circ$, $PA$ is the required tangent ($PA \\approx 8.06$ cm)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-math-2024-q11.ii",
+      "qNo": "11.ii",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — জ্যামিতি: উপপাদ্য, প্রয়োগ ও সম্পাদ্য (প্রশ্ন ৯–১১)",
+      "groupTitleEn": "Section D — Geometry: Theorems, Riders & Constructions (Q9–Q11)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "সম্পাদ্য: ত্রিভুজের পরিবৃত্ত ও অন্তর্বৃত্ত অঙ্কন",
+      "topicEn": "Construction: Circumcircle and Incircle of a Triangle",
+      "questionBn": "একটি সমকোণী ত্রিভুজ অঙ্কন করো যার সমকোণ সংলগ্ন বাহুদ্বয় $4$ সেমি এবং $5$ সেমি। ওই ত্রিভুজটির একটি পরিবৃত্ত অঙ্কন করো। (কেবলমাত্র অঙ্কন চিহ্ন দিতে হবে)",
+      "questionEn": "Construct a right-angled triangle whose sides containing the right angle are $4$ cm and $5$ cm. Draw the circumcircle of this triangle. (Only traces of construction are required.)",
+      "answerBn": "সমকোণী $\\triangle ABC$-এর পরিবৃত্ত অঙ্কিত হলো (পরিব্যাসার্ধ $R = \\frac{\\sqrt{41}}{2} \\approx 3.20$ সেমি)",
+      "answerEn": "Circumcircle of right $\\triangle ABC$ constructed (circumradius $R = \\frac{\\sqrt{41}}{2} \\approx 3.20$ cm)",
+      "stepsBn": [
+        "১. ভূমি $BC = 5$ সেমি অঙ্কন করে $B$ বিন্দুতে $90^\\circ$ কোণ আঁকি এবং লম্ব রশ্মি থেকে $BA = 4$ সেমি কেটে নিয়ে $A, C$ যুক্ত করে সমকোণী $\\triangle ABC$ অঙ্কন করি।",
+        "২. $BC$ এবং $AB$ বাহুর লম্ব সমদ্বিখণ্ডক অঙ্কন করি; এরা পরস্পরকে অতিভুজ $AC$-এর মধ্যবিন্দু $O$-তে ছেদ করে।",
+        "৩. $O$-কে কেন্দ্র করে $OA$ ($= OB = OC \\approx 3.20$ সেমি) ব্যাসার্ধ নিয়ে বৃত্ত অঙ্কন করি।",
+        "৪. এই বৃত্তটি $A, B, C$ তিনটি শীর্ষবিন্দু দিয়েই যায়; এটিই $\\triangle ABC$-এর নির্ণেয় পরিবৃত্ত।"
+      ],
+      "stepsEn": [
+        "1. Draw $BC = 5$ cm, construct $\\angle ABC = 90^\\circ$, cut $BA = 4$ cm, and join $AC$ to complete right $\\triangle ABC$.",
+        "2. Draw perpendicular bisectors of $BC$ and $AB$; they meet at circumcentre $O$ (which lies at the midpoint of hypotenuse $AC$).",
+        "3. With centre $O$ and radius $OA = \\frac{\\sqrt{4^2 + 5^2}}{2} = \\frac{\\sqrt{41}}{2} \\approx 3.20$ cm, draw the circumcircle passing through $A, B, C$."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Circumcircle of Right ΔABC (BC = 5 cm, AB = 4 cm)",
+        "caption": "ΔABC with BC = 5 cm, AB = 4 cm, ∠B = 90°, circumradius R ≈ 3.20 cm",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "polygons": [
+          {
+            "points": [
+              "A",
+              "B",
+              "C"
+            ],
+            "fill": "rgba(15,92,110,0.06)",
+            "step": 1
+          }
+        ],
+        "points": [
+          {
+            "id": "B",
+            "x": 140.4,
+            "y": 215.7,
+            "label": "B",
+            "dx": -14,
+            "dy": 10,
+            "step": 1
+          },
+          {
+            "id": "C",
+            "x": 299.6,
+            "y": 215.7,
+            "label": "C",
+            "dx": 14,
+            "dy": 10,
+            "step": 1
+          },
+          {
+            "id": "A",
+            "x": 140.4,
+            "y": 88.3,
+            "label": "A",
+            "dx": -4,
+            "dy": -14,
+            "step": 1
+          },
+          {
+            "id": "O",
+            "x": 220.0,
+            "y": 152.0,
+            "label": "O",
+            "dx": 13,
+            "dy": -8,
+            "style": "center",
+            "step": 3
+          },
+          {
+            "id": "M1",
+            "x": 220.0,
+            "y": 215.7,
+            "style": "dot",
+            "step": 2
+          },
+          {
+            "id": "M2",
+            "x": 140.4,
+            "y": 152.0,
+            "style": "dot",
+            "step": 3
+          },
+          {
+            "id": "P1a",
+            "x": 220.0,
+            "y": 105.7,
+            "style": "none",
+            "step": 2
+          },
+          {
+            "id": "P1b",
+            "x": 220.0,
+            "y": 243.7,
+            "style": "none",
+            "step": 2
+          },
+          {
+            "id": "P2a",
+            "x": 220.4,
+            "y": 152.0,
+            "style": "none",
+            "step": 3
+          },
+          {
+            "id": "P2b",
+            "x": 95.4,
+            "y": 152.0,
+            "style": "none",
+            "step": 3
+          }
+        ],
+        "segments": [
+          {
+            "from": "B",
+            "to": "C",
+            "thick": true,
+            "label": "5 cm",
+            "labelOffset": [
+              0,
+              16
+            ],
+            "step": 1
+          },
+          {
+            "from": "B",
+            "to": "A",
+            "thick": true,
+            "label": "4 cm",
+            "labelOffset": [
+              -24,
+              -6
+            ],
+            "step": 1
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "thick": true,
+            "step": 1
+          },
+          {
+            "from": "P1a",
+            "to": "P1b",
+            "color": "gold",
+            "dashed": true,
+            "step": 2
+          },
+          {
+            "from": "P2a",
+            "to": "P2b",
+            "color": "gold",
+            "dashed": true,
+            "step": 3
+          },
+          {
+            "from": "O",
+            "to": "A",
+            "color": "vermilion",
+            "dashed": true,
+            "label": "R",
+            "labelOffset": [
+              12,
+              0
+            ],
+            "step": 4
+          }
+        ],
+        "circles": [
+          {
+            "cx": 220.0,
+            "cy": 152.0,
+            "r": 102.0,
+            "color": "vermilion",
+            "step": 5
+          }
+        ],
+        "constructionSteps": [
+          {
+            "step": 1,
+            "title": "Construct ΔABC",
+            "description": "Draw $BC = 5$ cm, construct $\\angle ABC = 90^\\circ$, cut $BA = 4$ cm, and join $AC$."
+          },
+          {
+            "step": 2,
+            "title": "Perpendicular Bisector of BC",
+            "description": "With radius $> \\frac{1}{2}BC$, draw intersecting arcs from $B$ and $C$ to construct the perpendicular bisector of $BC$."
+          },
+          {
+            "step": 3,
+            "title": "Perpendicular Bisector of AB",
+            "description": "Similarly draw the perpendicular bisector of $AB$. Both bisectors intersect at the circumcentre $O$."
+          },
+          {
+            "step": 4,
+            "title": "Measure Circumradius OA",
+            "description": "Join $OA$; then $OA = OB = OC = R \\approx 3.20$ cm."
+          },
+          {
+            "step": 5,
+            "title": "Draw the Circumcircle",
+            "description": "With centre $O$ and radius $OA$, draw the required circumcircle passing through $A$, $B$, and $C$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-math-2024-q12.i",
+      "qNo": "12.i",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "ত্রিকোণমিতি: কোণ পরিমাপের ধারণা",
+      "topicEn": "Trigonometry: Concept of Measurement of Angle",
+      "questionBn": "কোনো সমকোণী ত্রিভুজের দুটি সূক্ষ্ম কোণের অন্তর $72^\\circ$ হলে কোণ দুটির বৃত্তীয় মান নির্ণয় করো।",
+      "questionEn": "If the difference between the two acute angles of a right-angled triangle is $72^\\circ$, find the circular measures of the two angles.",
+      "answerBn": "$\\frac{9\\pi}{20}$ রেডিয়ান এবং $\\frac{\\pi}{20}$ রেডিয়ান",
+      "answerEn": "$\\frac{9\\pi}{20}$ radian and $\\frac{\\pi}{20}$ radian",
+      "stepsBn": [
+        "ধরি, সমকোণী ত্রিভুজের সূক্ষ্ম কোণ দুটি $x$ এবং $y$ ($x > y$)।",
+        "সমকোণী ত্রিভুজের সূক্ষ্ম কোণদ্বয়ের সমষ্টি $x + y = 90^\\circ$ এবং প্রদত্ত অন্তর $x - y = 72^\\circ$।",
+        "যোগ করে পাই: $2x = 162^\\circ \\Rightarrow x = 81^\\circ$; বিয়োগ করে পাই: $2y = 18^\\circ \\Rightarrow y = 9^\\circ$।",
+        "বৃত্তীয় মান: $81^\\circ = 81 \\times \\frac{\\pi}{180} = \\frac{9\\pi}{20}$ রেডিয়ান এবং $9^\\circ = 9 \\times \\frac{\\pi}{180} = \\frac{\\pi}{20}$ রেডিয়ান।"
+      ],
+      "stepsEn": [
+        "Let the two acute angles be $x$ and $y$ ($x > y$). Then $x + y = 90^\\circ$ and $x - y = 72^\\circ$.",
+        "Solving: $x = \\frac{90^\\circ + 72^\\circ}{2} = 81^\\circ$ and $y = 90^\\circ - 81^\\circ = 9^\\circ$.",
+        "In radians: $81^\\circ = 81 \\times \\frac{\\pi}{180} = \\frac{9\\pi}{20}$ rad and $9^\\circ = 9 \\times \\frac{\\pi}{180} = \\frac{\\pi}{20}$ rad."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q12.ii",
+      "qNo": "12.ii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "ত্রিকোণমিতিক অনুপাত এবং ত্রিকোণমিতিক অভেদাবলি",
+      "topicEn": "Trigonometric Ratios and Identities",
+      "questionBn": "$5\\sin^2\\theta + 4\\cos^2\\theta = \\frac{9}{2}$ সম্পর্ক থেকে $\\tan\\theta$-এর মান নির্ণয় করো।",
+      "questionEn": "Find the value of $\\tan\\theta$ from the relation $5\\sin^2\\theta + 4\\cos^2\\theta = \\frac{9}{2}$.",
+      "answerBn": "$\\tan\\theta = 1$ (সূক্ষ্মকোণ $\\theta$-এর জন্য; সাধারণত $\\pm 1$)",
+      "answerEn": "$\\tan\\theta = 1$ (for acute $\\theta$; generally $\\pm 1$)",
+      "stepsBn": [
+        "$5\\sin^2\\theta + 4\\cos^2\\theta = \\frac{9}{2} \\Rightarrow \\sin^2\\theta + 4(\\sin^2\\theta + \\cos^2\\theta) = \\frac{9}{2}$।",
+        "$\\Rightarrow \\sin^2\\theta + 4(1) = \\frac{9}{2} \\Rightarrow \\sin^2\\theta = \\frac{9}{2} - 4 = \\frac{1}{2}$।",
+        "সুতরাং $\\cos^2\\theta = 1 - \\sin^2\\theta = 1 - \\frac{1}{2} = \\frac{1}{2}$।",
+        "অতএব, $\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta} = 1 \\Rightarrow \\tan\\theta = 1$ (ধনাত্মক সূক্ষ্মকোণ $\\theta$-এর জন্য)।"
+      ],
+      "stepsEn": [
+        "Rewrite as $\\sin^2\\theta + 4(\\sin^2\\theta + \\cos^2\\theta) = \\frac{9}{2} \\Rightarrow \\sin^2\\theta + 4 = \\frac{9}{2}$.",
+        "Thus $\\sin^2\\theta = \\frac{1}{2}$ and $\\cos^2\\theta = 1 - \\frac{1}{2} = \\frac{1}{2}$.",
+        "Hence $\\tan^2\\theta = \\frac{\\sin^2\\theta}{\\cos^2\\theta} = 1 \\Rightarrow \\tan\\theta = 1$ (for acute $\\theta$)."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q12.iii",
+      "qNo": "12.iii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "পূরক কোণের ত্রিকোণমিতিক অনুপাত",
+      "topicEn": "Trigonometric Ratios of Complementary Angles",
+      "questionBn": "যদি $\\sin 17^\\circ = \\frac{x}{y}$ হয়, তাহলে দেখাও যে, $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$।",
+      "questionEn": "If $\\sin 17^\\circ = \\frac{x}{y}$, show that $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$.",
+      "answerBn": "প্রমাণিত ($\\text{LHS} = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$)",
+      "answerEn": "Proved ($\\text{LHS} = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$)",
+      "stepsBn": [
+        "$\\sin 17^\\circ = \\frac{x}{y} \\Rightarrow \\cos 17^\\circ = \\sqrt{1 - \\sin^2 17^\\circ} = \\sqrt{1 - \\frac{x^2}{y^2}} = \\frac{\\sqrt{y^2 - x^2}}{y}$।",
+        "সুতরাং $\\sec 17^\\circ = \\frac{1}{\\cos 17^\\circ} = \\frac{y}{\\sqrt{y^2 - x^2}}$ এবং $\\sin 73^\\circ = \\sin(90^\\circ - 17^\\circ) = \\cos 17^\\circ = \\frac{\\sqrt{y^2 - x^2}}{y}$।",
+        "বামপক্ষ $= \\sec 17^\\circ - \\sin 73^\\circ = \\frac{y}{\\sqrt{y^2 - x^2}} - \\frac{\\sqrt{y^2 - x^2}}{y}$।",
+        "$= \\frac{y^2 - (y^2 - x^2)}{y\\sqrt{y^2 - x^2}} = \\frac{x^2}{y\\sqrt{y^2 - x^2}} =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "stepsEn": [
+        "Since $\\sin 17^\\circ = \\frac{x}{y}$, we get $\\cos 17^\\circ = \\frac{\\sqrt{y^2 - x^2}}{y}$ and $\\sec 17^\\circ = \\frac{y}{\\sqrt{y^2 - x^2}}$.",
+        "By complementary angles, $\\sin 73^\\circ = \\sin(90^\\circ - 17^\\circ) = \\cos 17^\\circ = \\frac{\\sqrt{y^2 - x^2}}{y}$.",
+        "$\\text{LHS} = \\frac{y}{\\sqrt{y^2 - x^2}} - \\frac{\\sqrt{y^2 - x^2}}{y} = \\frac{y^2 - (y^2 - x^2)}{y\\sqrt{y^2 - x^2}} = \\frac{x^2}{y\\sqrt{y^2 - x^2}} = \\text{RHS}$ (Proved)."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q13.i",
+      "qNo": "13.i",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "ত্রিকোণমিতিক অনুপাতের প্রয়োগ: উচ্চতা ও দূরত্ব",
+      "topicEn": "Application of Trigonometric Ratios: Heights & Distances",
+      "questionBn": "কোনো স্তম্ভের একই পার্শ্বে এবং পাদবিন্দুগামী একই অনুভূমিক সরলরেখায় অবস্থিত দুটি বিন্দু থেকে স্তম্ভের শীর্ষের উন্নতি কোণ যথাক্রমে $\\theta$ এবং $\\phi$ ($\\theta > \\phi$)। স্তম্ভের উচ্চতা $h$ হলে বিন্দু দুটির মধ্যবর্তী দূরত্ব নির্ণয় করো।",
+      "questionEn": "From two points on the same side of a pillar and on the same horizontal straight line passing through its foot, the angles of elevation of the top of the pillar are $\\theta$ and $\\phi$ ($\\theta > \\phi$) respectively. If the height of the pillar is $h$, find the distance between the two points.",
+      "answerBn": "$h(\\cot\\phi - \\cot\\theta)$ (বা সাধারণভাবে $h|\\cot\\phi - \\cot\\theta|$)",
+      "answerEn": "$h(\\cot\\phi - \\cot\\theta)$ (or generally $h|\\cot\\phi - \\cot\\theta|$)",
+      "stepsBn": [
+        "ধরি, স্তম্ভটি $AB = h$ এবং একই পার্শ্বে ভূতলের ওপর অবস্থিত দুটি বিন্দু $C$ ও $D$ থেকে শীর্ষ $A$-এর উন্নতি কোণ যথাক্রমে $\\angle ACB = \\theta$ ও $\\angle ADB = \\phi$ (যেখানে $\\theta > \\phi$, তাই $C$ স্তম্ভের নিকটবর্তী)।",
+        "সমকোণী $\\triangle ABC$-এ: $\\cot\\theta = \\frac{BC}{AB} = \\frac{BC}{h} \\Rightarrow BC = h\\cot\\theta$।",
+        "সমকোণী $\\triangle ABD$-এ: $\\cot\\phi = \\frac{BD}{AB} = \\frac{BD}{h} \\Rightarrow BD = h\\cot\\phi$।",
+        "অতএব, বিন্দু দুটির মধ্যবর্তী দূরত্ব $CD = BD - BC = h\\cot\\phi - h\\cot\\theta = h(\\cot\\phi - \\cot\\theta)$।",
+        "(যদি $\\phi > \\theta$ হয়, তবে দূরত্ব $= h(\\cot\\theta - \\cot\\phi)$।)"
+      ],
+      "stepsEn": [
+        "Let the pillar be $AB = h$, and $C, D$ be two points on the same side such that $\\angle ACB = \\theta$ and $\\angle ADB = \\phi$ with $\\theta > \\phi$ ($C$ closer to $B$).",
+        "In right $\\triangle ABC$: $\\cot\\theta = \\frac{BC}{h} \\Rightarrow BC = h\\cot\\theta$.",
+        "In right $\\triangle ABD$: $\\cot\\phi = \\frac{BD}{h} \\Rightarrow BD = h\\cot\\phi$.",
+        "Distance between the two points $= CD = BD - BC = h(\\cot\\phi - \\cot\\theta)$ (or $h|\\cot\\phi - \\cot\\theta|$ in general)."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ],
+      "diagram": {
+        "type": "heights",
+        "title": "Two Points on Same Side of a Pillar (Angles θ & φ)",
+        "caption": "BC = h cot θ, BD = h cot φ ⇒ CD = h(cot φ − cot θ)",
+        "scene": "two-points-same-side",
+        "labels": {
+          "height": "h",
+          "base1": "h cot θ",
+          "distBetween": "h(cot φ − cot θ)",
+          "angle1": "φ",
+          "angle2": "θ"
+        }
+      }
+    },
+    {
+      "id": "pyq-math-2024-q13.ii",
+      "qNo": "13.ii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "ত্রিকোণমিতিক অনুপাতের প্রয়োগ: উচ্চতা ও দূরত্ব",
+      "topicEn": "Application of Trigonometric Ratios: Heights & Distances",
+      "questionBn": "$120$ মিটার চওড়া রাস্তার দু-পাশে ঠিক বিপরীতে $A$ ও $B$ বিন্দুতে দুটি সমান উচ্চতার স্তম্ভ আছে। স্তম্ভ দুটির পাদবিন্দুর সংযোজক রেখার ওপর $C$ বিন্দু থেকে $A$ ও $B$ বিন্দুতে স্তম্ভ দুটির শীর্ষের উন্নতি কোণ যথাক্রমে $60^\\circ$ ও $30^\\circ$ হলে $AC$-এর মান নির্ণয় করো।",
+      "questionEn": "Two pillars of equal height stand directly opposite each other at points $A$ and $B$ on either side of a $120$ m wide road. From a point $C$ on the line joining their feet, the angles of elevation of the tops of the pillars at $A$ and $B$ are $60^\\circ$ and $30^\\circ$ respectively. Find the length of $AC$.",
+      "answerBn": "$AC = 30$ মিটার",
+      "answerEn": "$AC = 30$ m",
+      "stepsBn": [
+        "ধরি, প্রতিটি স্তম্ভের উচ্চতা $PA = QB = h$ মিটার এবং $AC = x$ মিটার। তাহলে $BC = (120 - x)$ মিটার।",
+        "সমকোণী $\\triangle PAC$-এ: $\\tan 60^\\circ = \\frac{PA}{AC} \\Rightarrow \\sqrt{3} = \\frac{h}{x} \\Rightarrow h = x\\sqrt{3} \\quad \\text{--- (i)}$।",
+        "সমকোণী $\\triangle QBC$-এ: $\\tan 30^\\circ = \\frac{QB}{BC} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{h}{120 - x} \\Rightarrow h = \\frac{120 - x}{\\sqrt{3}} \\quad \\text{--- (ii)}$।",
+        "(i) ও (ii) তুলনা করে পাই: $x\\sqrt{3} = \\frac{120 - x}{\\sqrt{3}} \\Rightarrow 3x = 120 - x \\Rightarrow 4x = 120 \\Rightarrow x = 30$।",
+        "অতএব, $AC = 30$ মিটার (এবং প্রতিটি স্তম্ভের উচ্চতা $h = 30\\sqrt{3}$ মিটার)।"
+      ],
+      "stepsEn": [
+        "Let each pillar have height $h$ m and let $AC = x$ m, so $BC = (120 - x)$ m.",
+        "In right $\\triangle PAC$: $\\tan 60^\\circ = \\frac{h}{x} \\Rightarrow h = x\\sqrt{3}$.",
+        "In right $\\triangle QBC$: $\\tan 30^\\circ = \\frac{h}{120 - x} \\Rightarrow h = \\frac{120 - x}{\\sqrt{3}}$.",
+        "Equating $h$: $3x = 120 - x \\Rightarrow 4x = 120 \\Rightarrow x = 30$. Thus $AC = 30$ m."
+      ],
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2025
+      ],
+      "diagram": {
+        "type": "heights",
+        "title": "Two Equal Pillars Across a 120 m Road (60° & 30°)",
+        "caption": "AC = 30 m, BC = 90 m, and equal pillar height h = 30√3 m",
+        "scene": "two-points-opposite",
+        "labels": {
+          "topLabel": "Top",
+          "footLabel": "Foot",
+          "p1Label": "A",
+          "p2Label": "B",
+          "height": "h = 30√3 m",
+          "base1": "AC = 30 m",
+          "base2": "BC = 90 m",
+          "angle1": "60°",
+          "angle2": "30°"
+        }
+      }
+    },
+    {
+      "id": "pyq-math-2024-q14.i",
+      "qNo": "14.i",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "বিভিন্ন ঘনবস্তু সংক্রান্ত বাস্তব সমস্যা",
+      "topicEn": "Problems Related to Different Solid Objects",
+      "questionBn": "একটি আইসক্রিমের নীচের অংশ শঙ্কু আকৃতির ও ওপরের অংশ অর্ধগোলাকৃতি যাদের ভূমি একই। শঙ্কুর উচ্চতা $9$ সেমি এবং ভূমির ব্যাসার্ধ $2.5$ সেমি হলে, আইসক্রিমের আয়তন নির্ণয় করো।",
+      "questionEn": "The lower part of an ice cream is conical and the upper part is hemispherical on the same base. If the height of the cone is $9$ cm and the base radius is $2.5$ cm, find the volume of the ice cream.",
+      "answerBn": "$91\\frac{2}{3}$ ঘন সেমি (বা $91.67$ ঘন সেমি)",
+      "answerEn": "$91\\frac{2}{3}\\text{ cm}^3$ (approx. $91.67\\text{ cm}^3$)",
+      "stepsBn": [
+        "শঙ্কু ও অর্ধগোলকের সাধারণ ব্যাসার্ধ $r = 2.5 = \\frac{5}{2}$ সেমি এবং শঙ্কুর উচ্চতা $h = 9$ সেমি।",
+        "আইসক্রিমের মোট আয়তন = শঙ্কুর আয়তন + অর্ধগোলকের আয়তন $= \\frac{1}{3}\\pi r^2 h + \\frac{2}{3}\\pi r^3$।",
+        "$= \\frac{1}{3}\\pi r^2 (h + 2r) = \\frac{1}{3} \\times \\frac{22}{7} \\times \\left(\\frac{5}{2}\\right)^2 \\times (9 + 5)$।",
+        "$= \\frac{1}{3} \\times \\frac{22}{7} \\times \\frac{25}{4} \\times 14 = \\frac{275}{3} = 91\\frac{2}{3}$ ঘন সেমি ($\\approx 91.67$ ঘন সেমি)।"
+      ],
+      "stepsEn": [
+        "Common radius $r = 2.5 = \\frac{5}{2}$ cm; cone height $h = 9$ cm.",
+        "Total volume $V = \\frac{1}{3}\\pi r^2 h + \\frac{2}{3}\\pi r^3 = \\frac{1}{3}\\pi r^2 (h + 2r)$.",
+        "$= \\frac{1}{3} \\times \\frac{22}{7} \\times \\frac{25}{4} \\times (9 + 5) = \\frac{275}{3} = 91\\frac{2}{3}\\text{ cm}^3$ ($\\approx 91.67\\text{ cm}^3$)."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ],
+      "diagram": {
+        "type": "solid3d",
+        "title": "Ice Cream Solid: Cone + Hemisphere",
+        "caption": "r = 2.5 cm, cone height h = 9 cm ⇒ V = (1/3)πr²(h + 2r) = 275/3 cm³",
+        "shape": "cone-on-hemisphere",
+        "dimensions": {
+          "r": "2.5 cm",
+          "h": "9 cm",
+          "H": "11.5 cm"
+        },
+        "accentNote": "V = 91⅔ cm³ ≈ 91.67 cm³"
+      }
+    },
+    {
+      "id": "pyq-math-2024-q14.ii",
+      "qNo": "14.ii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "লম্ব বৃত্তাকার চোঙ",
+      "topicEn": "Right Circular Cylinder",
+      "questionBn": "একটি ফাঁপা চোঙাকৃতি পাইপের বাইরের ও ভিতরের বক্রতলের ক্ষেত্রফলের অন্তর $44$ বর্গ সেমি এবং পাইপের দৈর্ঘ্য $14$ সেমি। পাইপটির পদার্থের ঘনফল $99$ ঘন সেমি হলে পাইপটির বাইরের ও ভিতরের ব্যাসার্ধ নির্ণয় করো।",
+      "questionEn": "The difference between the outer and inner curved surface areas of a hollow cylindrical pipe is $44\\text{ cm}^2$ and the length of the pipe is $14$ cm. If the volume of the material of the pipe is $99\\text{ cm}^3$, find the outer and inner radii of the pipe.",
+      "answerBn": "বাইরের ব্যাসার্ধ $2.5$ সেমি এবং ভিতরের ব্যাসার্ধ $2$ সেমি",
+      "answerEn": "Outer radius $= 2.5$ cm and Inner radius $= 2$ cm",
+      "stepsBn": [
+        "ধরি, পাইপটির বাইরের ব্যাসার্ধ $R$ সেমি ও ভিতরের ব্যাসার্ধ $r$ সেমি ($R > r$); দৈর্ঘ্য $h = 14$ সেমি।",
+        "প্রথম শর্তানুসারে, $2\\pi R h - 2\\pi r h = 44 \\Rightarrow 2 \\times \\frac{22}{7} \\times 14 (R - r) = 44 \\Rightarrow 88(R - r) = 44 \\Rightarrow R - r = 0.5 \\quad \\text{--- (i)}$।",
+        "দ্বিতীয় শর্তানুসারে, পদার্থের ঘনফল $\\pi (R^2 - r^2) h = 99 \\Rightarrow \\frac{22}{7} \\times 14 (R + r)(R - r) = 99$।",
+        "$\\Rightarrow 44(R + r)(0.5) = 99 \\Rightarrow 22(R + r) = 99 \\Rightarrow R + r = \\frac{99}{22} = 4.5 \\quad \\text{--- (ii)}$।",
+        "(i) ও (ii) যোগ করে পাই: $2R = 5 \\Rightarrow R = 2.5$ সেমি এবং $r = 4.5 - 2.5 = 2$ সেমি।"
+      ],
+      "stepsEn": [
+        "Let outer radius $= R$ cm, inner radius $= r$ cm ($R > r$), height $h = 14$ cm.",
+        "Given $2\\pi h(R - r) = 44 \\Rightarrow 2 \\times \\frac{22}{7} \\times 14(R - r) = 44 \\Rightarrow R - r = 0.5 \\quad \\text{--- (i)}$.",
+        "Given material volume $\\pi h(R^2 - r^2) = 99 \\Rightarrow 44(R + r)(0.5) = 99 \\Rightarrow R + r = 4.5 \\quad \\text{--- (ii)}$.",
+        "Solving (i) and (ii): $R = 2.5$ cm and $r = 2$ cm."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024,
+        2026
+      ],
+      "diagram": {
+        "type": "solid3d",
+        "title": "Hollow Cylindrical Pipe (R = 2.5 cm, r = 2 cm)",
+        "caption": "R − r = 0.5 cm from ΔCSA = 44 cm²; R + r = 4.5 cm from V = 99 cm³",
+        "shape": "hollow-cylinder",
+        "dimensions": {
+          "R": "2.5 cm",
+          "r": "2 cm",
+          "h": "14 cm"
+        },
+        "accentNote": "V = π(R² − r²)h = 99 cm³"
+      }
+    },
+    {
+      "id": "pyq-math-2024-q14.iii",
+      "qNo": "14.iii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "আয়তঘন",
+      "topicEn": "Rectangular Parallelepiped or Cuboid",
+      "questionBn": "ঘনকাকৃতি একটি সম্পূর্ণ জলপূর্ণ চৌবাচ্চা থেকে সমান মাপের $75$ বালতি জল তুলে নিলে চৌবাচ্চাটির $\\frac{2}{5}$ অংশ জলপূর্ণ থাকে। চৌবাচ্চাটির একটি ধারের দৈর্ঘ্য $1.5$ মিটার হলে প্রতি বালতিতে কত লিটার জল ধরে?",
+      "questionEn": "If $75$ equal buckets of water are drawn from a completely full cubical water tank, $\\frac{2}{5}$ of the tank remains filled. If the length of one edge of the cubical tank is $1.5$ m, how many litres of water does each bucket hold?",
+      "answerBn": "$27$ লিটার",
+      "answerEn": "$27$ litres",
+      "stepsBn": [
+        "চৌবাচ্চাটির একটি ধারের দৈর্ঘ্য $a = 1.5$ মিটার $= 15$ ডেসিমিটার।",
+        "সম্পূর্ণ চৌবাচ্চার আয়তন $= a^3 = 15^3 = 3375$ ঘন ডেসিমিটার $= 3375$ লিটার (যেহেতু $1$ ঘন ডেসিমি $= 1$ লিটার)।",
+        "$75$ বালতি জল তুলে নেওয়ার পর বাকি থাকে $\\frac{2}{5}$ অংশ; সুতরাং তুলে নেওয়া জলের পরিমাণ $= \\left(1 - \\frac{2}{5}\\right) = \\frac{3}{5}$ অংশ।",
+        "তুলে নেওয়া মোট জল $= \\frac{3}{5} \\times 3375 = 3 \\times 675 = 2025$ লিটার।",
+        "অতএব, প্রতি বালতিতে জল ধরে $= \\frac{2025}{75} = 27$ লিটার।"
+      ],
+      "stepsEn": [
+        "Edge of the cubical tank $a = 1.5\\text{ m} = 15$ dm; full capacity $= 15^3 = 3375\\text{ dm}^3 = 3375$ litres.",
+        "Fraction of water drawn out $= 1 - \\frac{2}{5} = \\frac{3}{5}$.",
+        "Volume of water drawn by $75$ buckets $= \\frac{3}{5} \\times 3375 = 2025$ litres.",
+        "Capacity of each bucket $= \\frac{2025}{75} = 27$ litres."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-math-2024-q15.i",
+      "qNo": "15.i",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "নীচের তথ্যের সংখ্যাগুরু মান নির্ণয় করো:",
+      "questionEn": "Find the mode of the following distribution:",
+      "answerBn": "$21.76$ (প্রায়)",
+      "answerEn": "$21.76$ (approx.)",
+      "stepsBn": [
+        "প্রদত্ত বিভাজনে সর্বোচ্চ পরিসংখ্যা $22$, যা $20\\text{--}25$ শ্রেণিতে অবস্থিত। সুতরাং সংখ্যাগুরু শ্রেণি $= 20\\text{--}25$।",
+        "এখানে $l = 20$, $f_1 = 22$, $f_0 = 16$, $f_2 = 11$ এবং শ্রেণি দৈর্ঘ্য $h = 5$।",
+        "সংখ্যাগুরু মান $= l + \\frac{f_1 - f_0}{2f_1 - f_0 - f_2} \\times h = 20 + \\frac{22 - 16}{2(22) - 16 - 11} \\times 5$।",
+        "$= 20 + \\frac{6}{44 - 27} \\times 5 = 20 + \\frac{30}{17} = 20 + 1.7647 \\approx 21.76$।"
+      ],
+      "stepsEn": [
+        "The highest frequency is $22$ in class $20\\text{--}25$, so the modal class is $20\\text{--}25$.",
+        "Here $l = 20$, $f_1 = 22$, $f_0 = 16$, $f_2 = 11$, and $h = 5$.",
+        "$\\text{Mode} = 20 + \\frac{22 - 16}{44 - 16 - 11} \\times 5 = 20 + \\frac{30}{17} \\approx 21.76$."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "Class",
+          "$0-5$",
+          "$5-10$",
+          "$10-15$",
+          "$15-20$",
+          "$20-25$",
+          "$25-30$",
+          "$30-35$",
+          "$35-40$"
+        ],
+        "rows": [
+          [
+            "Frequency ($f$)",
+            "$2$",
+            "$6$",
+            "$10$",
+            "$16$ ($f_0$)",
+            "$22$ ($f_1$)",
+            "$11$ ($f_2$)",
+            "$8$",
+            "$5$"
+          ]
+        ],
+        "caption": "Modal class $20-25$ ($l = 20, h = 5$); Mode $\\approx 21.76$"
+      },
+      "diagram": {
+        "type": "statistics",
+        "title": "Histogram & Mode Construction (2024 Q15.i)",
+        "caption": "Modal class 20–25 (f₁ = 22); Mode = 20 + 30/17 ≈ 21.76",
+        "chartType": "histogram-mode",
+        "xLabel": "Class Interval",
+        "yLabel": "Frequency",
+        "bars": [
+          {
+            "label": "0-5",
+            "x0": 0,
+            "x1": 5,
+            "y": 2
+          },
+          {
+            "label": "5-10",
+            "x0": 5,
+            "x1": 10,
+            "y": 6
+          },
+          {
+            "label": "10-15",
+            "x0": 10,
+            "x1": 15,
+            "y": 10
+          },
+          {
+            "label": "15-20",
+            "x0": 15,
+            "x1": 20,
+            "y": 16
+          },
+          {
+            "label": "20-25",
+            "x0": 20,
+            "x1": 25,
+            "y": 22,
+            "isModal": true
+          },
+          {
+            "label": "25-30",
+            "x0": 25,
+            "x1": 30,
+            "y": 11
+          },
+          {
+            "label": "30-35",
+            "x0": 30,
+            "x1": 35,
+            "y": 8
+          },
+          {
+            "label": "35-40",
+            "x0": 35,
+            "x1": 40,
+            "y": 5
+          }
+        ],
+        "modeMarker": {
+          "x": 21.76,
+          "label": "Mode ≈ 21.76"
+        }
+      }
+    },
+    {
+      "id": "pyq-math-2024-q15.ii",
+      "qNo": "15.ii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "নিম্নলিখিত পরিসংখ্যা বিভাজন ছক থেকে যে-কোনো পদ্ধতিতে গড় নির্ণয় করো:",
+      "questionEn": "Find the arithmetic mean from the following frequency distribution table using any method:",
+      "answerBn": "$138.2$",
+      "answerEn": "$138.2$",
+      "stepsBn": [
+        "ক্রমবিচ্যুতি পদ্ধতি প্রয়োগ করি: কল্পিত গড় $a = 135$ এবং শ্রেণি দৈর্ঘ্য $h = 20$।",
+        "প্রতিটি শ্রেণির মধ্যমান $x_i = 95, 115, 135, 155, 175, 195$ এবং $u_i = \\frac{x_i - 135}{20} = -2, -1, 0, 1, 2, 3$।",
+        "মোট পরিসংখ্যা $\\sum f_i = 3 + 12 + 18 + 10 + 5 + 2 = 50$।",
+        "$\\sum f_i u_i = 3(-2) + 12(-1) + 18(0) + 10(1) + 5(2) + 2(3) = -6 - 12 + 0 + 10 + 10 + 6 = 8$।",
+        "নির্ণেয় গড় $\\bar{x} = a + \\left(\\frac{\\sum f_i u_i}{\\sum f_i}\\right) \\times h = 135 + \\frac{8}{50} \\times 20 = 135 + 3.2 = 138.2$।"
+      ],
+      "stepsEn": [
+        "Using step-deviation method with assumed mean $a = 135$ and class width $h = 20$.",
+        "Class midpoints $x_i$: $95, 115, 135, 155, 175, 195$; $u_i = \\frac{x_i - 135}{20}$: $-2, -1, 0, 1, 2, 3$.",
+        "$\\sum f_i = 50$ and $\\sum f_i u_i = -6 - 12 + 0 + 10 + 10 + 6 = 8$.",
+        "$\\bar{x} = a + \\frac{\\sum f_i u_i}{\\sum f_i} \\times h = 135 + \\frac{8}{50} \\times 20 = 135 + 3.2 = 138.2$."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "Class Interval",
+          "Midpoint ($x_i$)",
+          "Frequency ($f_i$)",
+          "$u_i = \\frac{x_i - 135}{20}$",
+          "$f_i u_i$"
+        ],
+        "rows": [
+          [
+            "$85 - 105$",
+            "$95$",
+            "$3$",
+            "$-2$",
+            "$-6$"
+          ],
+          [
+            "$105 - 125$",
+            "$115$",
+            "$12$",
+            "$-1$",
+            "$-12$"
+          ],
+          [
+            "$125 - 145$",
+            "$135$",
+            "$18$",
+            "$0$",
+            "$0$"
+          ],
+          [
+            "$145 - 165$",
+            "$155$",
+            "$10$",
+            "$1$",
+            "$10$"
+          ],
+          [
+            "$165 - 185$",
+            "$175$",
+            "$5$",
+            "$2$",
+            "$10$"
+          ],
+          [
+            "$185 - 205$",
+            "$195$",
+            "$2$",
+            "$3$",
+            "$6$"
+          ],
+          [
+            "Total",
+            "—",
+            "$\\sum f_i = 50$",
+            "—",
+            "$\\sum f_i u_i = 8$"
+          ]
+        ],
+        "caption": "Step-Deviation Mean Calculation: $\\bar{x} = 135 + \\frac{8}{50} \\times 20 = 138.2$"
+      }
+    },
+    {
+      "id": "pyq-math-2024-q15.iii",
+      "qNo": "15.iii",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — ত্রিকোণমিতি, পরিমিতি ও রাশিবিজ্ঞান (প্রশ্ন ১২–১৫)",
+      "groupTitleEn": "Section E — Trigonometry, Mensuration & Statistics (Q12–Q15)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "রাশিবিজ্ঞান: গড়, মধ্যমা, ওজাইভ, সংখ্যাগুরু মান",
+      "topicEn": "Statistics: Mean, Median, Ogive, Mode",
+      "questionBn": "নীচের পরিসংখ্যা বিভাজন থেকে তথ্যটির মধ্যমা নির্ণয় করো:",
+      "questionEn": "Find the median of the following frequency distribution:",
+      "answerBn": "$34.62$ (প্রায়)",
+      "answerEn": "$34.62$ (approx.)",
+      "stepsBn": [
+        "প্রদত্ত তালিকাটি ক্ষুদ্রতর সূচক ক্রমযৌগিক পরিসংখ্যা সারণি। এ থেকে শ্রেণিভিত্তিক পরিসংখ্যা ($f$) নির্ণয় করি: $0\\text{--}10: 8$, $10\\text{--}20: 7$, $20\\text{--}30: 14$, $30\\text{--}40: 13$, $40\\text{--}50: 18$, $50\\text{--}60: 10$।",
+        "মোট পরিসংখ্যা $N = 70 \\Rightarrow \\frac{N}{2} = 35$।",
+        "$35$-এর ঠিক বেশি ক্রমযৌগিক পরিসংখ্যা $42$, যা $30\\text{--}40$ শ্রেণিতে অবস্থিত। সুতরাং মধ্যমা শ্রেণি $= 30\\text{--}40$।",
+        "এখানে $l = 30$, $cf = 29$, $f = 13$ এবং $h = 10$।",
+        "মধ্যমা $= l + \\frac{\\frac{N}{2} - cf}{f} \\times h = 30 + \\frac{35 - 29}{13} \\times 10 = 30 + \\frac{60}{13} \\approx 34.62$।"
+      ],
+      "stepsEn": [
+        "The given table is already a less-than cumulative frequency distribution; individual class frequencies are $8, 7, 14, 13, 18, 10$.",
+        "$N = 70 \\Rightarrow \\frac{N}{2} = 35$, which falls in class $30\\text{--}40$ (cumulative frequency $42 > 35$).",
+        "Here $l = 30$, $cf = 29$, $f = 13$, and $h = 10$.",
+        "$\\text{Median} = 30 + \\frac{35 - 29}{13} \\times 10 = 30 + \\frac{60}{13} \\approx 34.62$."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "Marks (Less than)",
+          "Class Interval",
+          "Frequency ($f$)",
+          "Cumulative Freq ($cf$)"
+        ],
+        "rows": [
+          [
+            "$< 10$",
+            "$0 - 10$",
+            "$8$",
+            "$8$"
+          ],
+          [
+            "$< 20$",
+            "$10 - 20$",
+            "$7$",
+            "$15$"
+          ],
+          [
+            "$< 30$",
+            "$20 - 30$",
+            "$14$",
+            "$29$ ($cf$)"
+          ],
+          [
+            "$< 40$",
+            "$30 - 40$",
+            "$13$ ($f$, Median Class)",
+            "$42$"
+          ],
+          [
+            "$< 50$",
+            "$40 - 50$",
+            "$18$",
+            "$60$"
+          ],
+          [
+            "$< 60$",
+            "$50 - 60$",
+            "$10$",
+            "$70$"
+          ]
+        ],
+        "caption": "Median Class $30-40$ ($N/2 = 35$); Median $\\approx 34.62$"
+      },
+      "diagram": {
+        "type": "statistics",
+        "title": "Less-than Ogive & Median (2024 Q15.iii)",
+        "caption": "N/2 = 35 maps to Median ≈ 34.62 in class 30–40",
+        "chartType": "less-than-ogive",
+        "xLabel": "Upper Class Limit (Marks)",
+        "yLabel": "Cumulative Frequency",
+        "points": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 8
+          },
+          {
+            "x": 20,
+            "y": 15
+          },
+          {
+            "x": 30,
+            "y": 29
+          },
+          {
+            "x": 40,
+            "y": 42
+          },
+          {
+            "x": 50,
+            "y": 60
+          },
+          {
+            "x": 60,
+            "y": 70
+          }
+        ],
+        "medianMarker": {
+          "x": 34.62,
+          "y": 35,
+          "label": "Median ≈ 34.62"
+        }
+      }
+    }
+  ]
+}

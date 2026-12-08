@@ -239,7 +239,7 @@ export const QuestionCard: React.FC<Props> = ({ question, exerciseTitle, chapter
           <button
             type="button"
             onClick={() => setShowAudit((v) => !v)}
-            className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-semibold cursor-pointer ${tierStyle.bg} ${tierStyle.text} ${tierStyle.border}`}
+            className={`inline-flex items-center gap-1 min-h-9 px-2.5 py-1 rounded-full border text-[11px] font-semibold cursor-pointer ${tierStyle.bg} ${tierStyle.text} ${tierStyle.border}`}
           >
             <Flame className="w-3 h-3" />
             {fmtNum(question.importance.score, lang)} · {TIER_LABELS[lang][question.importance.tier]}

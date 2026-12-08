@@ -11,17 +11,22 @@ import {
   ChevronRight,
   TrendingUp,
   Clock,
+  FileStack,
 } from 'lucide-react';
 import { useBook } from '../lib/book';
+import { usePyq } from '../lib/pyq';
 import { useProgress } from '../lib/progress';
 import { useSettings } from '../lib/settings';
 import { todayKey, shuffle } from '../lib/storage';
 import type { Nav } from '../lib/nav';
 import { BRANCH_LABELS, fmtNum } from '../data/i18n';
+import { SUBJECTS, subjectFromPyqId } from '../data/subjects';
+import type { SubjectId } from '../types/pyq';
 import { ProgressRing } from './StudyControls';
 
 export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
   const { chapters, allQ, chapterTotals } = useBook();
+  const { manifest, subjectPaperCount, subjectQuestionCount } = usePyq();
   const { state, today, streak, dueIds } = useProgress();
   const { settings, tr } = useSettings();
   const lang = settings.lang;
@@ -55,6 +60,19 @@ export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
     }
     return { per, mastered, learning };
   }, [allQ, state.q]);
+
+  const pyqMastery = useMemo(() => {
+    const map = new Map<SubjectId, { total: number; mastered: number }>();
+    for (const s of SUBJECTS) map.set(s.id, { total: subjectQuestionCount(s.id), mastered: 0 });
+    for (const [id, p] of Object.entries(state.q)) {
+      if (p?.s !== 'mastered') continue;
+      const sid = subjectFromPyqId(id);
+      if (!sid) continue;
+      const cur = map.get(sid);
+      if (cur) cur.mastered++;
+    }
+    return map;
+  }, [subjectQuestionCount, state.q]);
 
   const focusChapters = useMemo(() => {
     return chapters
@@ -118,7 +136,7 @@ export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
         <div className="md:col-span-2 rounded-3xl bg-[var(--accent-vermilion)] text-white p-5 flex items-center gap-4 shadow-sm">
           <CalendarClock className="w-10 h-10 shrink-0 opacity-90" />
           <div>
-            <div className="text-xs font-semibold opacity-85">{tr('মাধ্যমিক গণিত পরীক্ষা', 'Madhyamik Maths exam')}</div>
+            <div className="text-xs font-semibold opacity-85">{tr('মাধ্যমিক বোর্ড পরীক্ষা', 'Madhyamik Board Exam')}</div>
             {daysLeft !== null && daysLeft > 0 ? (
               <div className="text-3xl font-bold leading-tight">
                 {n(daysLeft)} <span className="text-base font-semibold">{tr('দিন বাকি', 'days left')}</span>
@@ -170,7 +188,7 @@ export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
         </div>
         <button
           type="button"
-          onClick={() => (dueIds.length ? nav.startPractice({ title: tr('আজকের রিভিশন', "Today's revision"), ids: dueIds }) : nav.go('revision'))}
+          onClick={() => nav.go('revision')}
           className="text-left rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-center gap-3 cursor-pointer hover:border-[var(--accent-gold)] transition"
         >
           <div className="w-14 h-14 rounded-full bg-[var(--accent-indigo)]/12 flex items-center justify-center shrink-0">
@@ -198,6 +216,70 @@ export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
               {n(mastery.learning)} {tr('রিভিশনে', 'in revision')}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* All 7 Subjects Madhyamik PYQ Archive (2017-2026) */}
+      <section className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold text-[var(--ink-primary)] flex items-center gap-2">
+              <FileStack className="w-5 h-5 text-[var(--accent-vermilion)]" />
+              {tr('সব ৭টি বিষয়ের মাধ্যমিক PYQ (২০১৭–২০২৬)', 'All 7 Subjects Madhyamik PYQs (2017–2026)')}
+            </h2>
+            <p className="text-xs text-[var(--ink-muted)]">
+              {tr(
+                `৯টি বোর্ড পরীক্ষার সম্পূর্ণ সমাধান (২০২১ বাতিল) · ${n(manifest.totalPapers)}টি প্রশ্নপত্র · ${n(manifest.totalQuestions)}টি প্রশ্ন`,
+                `9 board exam years solved (2021 cancelled) · ${manifest.totalPapers} papers · ${manifest.totalQuestions} solved questions`
+              )}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => nav.go('pyq')}
+            className="h-10 px-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-bold text-[var(--accent-teal)] flex items-center gap-1 cursor-pointer hover:border-[var(--accent-teal)]"
+          >
+            {tr('সব PYQ দেখো', 'Open PYQ archive')}
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
+          {SUBJECTS.map((subj) => {
+            const st = pyqMastery.get(subj.id) ?? { total: 0, mastered: 0 };
+            const papers = subjectPaperCount(subj.id);
+            return (
+              <button
+                key={subj.id}
+                type="button"
+                onClick={() => nav.openPyq(subj.id, 2026)}
+                className="text-left rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-center gap-3 cursor-pointer hover:border-[var(--border-strong)] transition shadow-2xs"
+              >
+                <ProgressRing
+                  value={st.total > 0 ? st.mastered / st.total : 0}
+                  size={48}
+                  stroke={5}
+                  color={subj.accentColor}
+                >
+                  <span className="text-xs font-bold" style={{ color: subj.accentColor }}>
+                    {subj.badgeChar}
+                  </span>
+                </ProgressRing>
+                <div className="min-w-0 flex-1">
+                  <div className="text-sm font-bold text-[var(--ink-primary)] truncate">
+                    {lang === 'bn' ? subj.shortBn : subj.shortEn}
+                  </div>
+                  <div className="text-[11px] text-[var(--ink-muted)] mt-0.5">
+                    {n(papers)} {tr('বছর (১৭–২৬)', 'years (17–26)')} · {n(st.total)} {tr('প্রশ্ন', 'Qs')}
+                  </div>
+                  <div className="text-[11px] font-semibold mt-0.5" style={{ color: subj.accentColor }}>
+                    {n(st.mastered)}/{n(st.total)} {tr('আয়ত্ত', 'mastered')}
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-[var(--ink-muted)] shrink-0" />
+              </button>
+            );
+          })}
         </div>
       </section>
 
@@ -323,7 +405,9 @@ export const HomeView: React.FC<{ nav: Nav }> = ({ nav }) => {
 
       {/* All chapters */}
       <section>
-        <h2 className="text-lg font-bold text-[var(--ink-primary)] mb-3">{tr('সব অধ্যায়', 'All chapters')}</h2>
+        <h2 className="text-lg font-bold text-[var(--ink-primary)] mb-3">
+          {tr('গণিত প্রকাশ পাঠ্যবই — সব ২৬টি অধ্যায় (১.১–২৬.৪)', 'Ganit Prakash Textbook — All 26 Chapters (1.1–26.4)')}
+        </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
           {chapters.map((ch) => {
             const totalQ = chapterTotals.get(ch.id) ?? 0;

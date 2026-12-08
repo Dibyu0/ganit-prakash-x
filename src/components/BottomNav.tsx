@@ -1,5 +1,18 @@
 import React, { useState } from 'react';
-import { Home, BookOpen, Brain, RotateCcw, LayoutGrid, Flame, Compass, Sigma, Settings, ClipboardCheck, X } from 'lucide-react';
+import {
+  Home,
+  BookOpen,
+  Brain,
+  RotateCcw,
+  LayoutGrid,
+  Flame,
+  Compass,
+  Sigma,
+  Settings,
+  ClipboardCheck,
+  FileStack,
+  X,
+} from 'lucide-react';
 import { useSettings } from '../lib/settings';
 import { useProgress } from '../lib/progress';
 import type { AppView } from '../lib/nav';
@@ -10,16 +23,24 @@ export const BottomNav: React.FC<{ view: AppView; go: (v: AppView) => void }> = 
   const { dueIds } = useProgress();
   const [moreOpen, setMoreOpen] = useState(false);
 
-  const isMore = view === 'radar' || view === 'diagrams' || view === 'vault' || view === 'settings';
+  const isMore =
+    view === 'practice' ||
+    view === 'mock' ||
+    view === 'radar' ||
+    view === 'diagrams' ||
+    view === 'vault' ||
+    view === 'settings';
+
   const items: { id: AppView | 'more'; label: string; icon: React.ReactNode; active: boolean; badge?: number }[] = [
     { id: 'home', label: tr('হোম', 'Home'), icon: <Home className="w-6 h-6" />, active: view === 'home' },
-    { id: 'chapter', label: tr('পড়া', 'Study'), icon: <BookOpen className="w-6 h-6" />, active: view === 'chapter' },
-    { id: 'practice', label: tr('অনুশীলন', 'Practice'), icon: <Brain className="w-6 h-6" />, active: view === 'practice' || view === 'mock' },
+    { id: 'pyq', label: tr('PYQ (১৭–২৬)', 'PYQs'), icon: <FileStack className="w-6 h-6" />, active: view === 'pyq' },
+    { id: 'chapter', label: tr('গণিত বই', 'Math Book'), icon: <BookOpen className="w-6 h-6" />, active: view === 'chapter' },
     { id: 'revision', label: tr('রিভিশন', 'Revision'), icon: <RotateCcw className="w-6 h-6" />, active: view === 'revision', badge: dueIds.length },
     { id: 'more', label: tr('আরও', 'More'), icon: <LayoutGrid className="w-6 h-6" />, active: isMore },
   ];
 
   const more: { id: AppView; label: string; icon: React.ReactNode }[] = [
+    { id: 'practice', label: tr('ফ্ল্যাশকার্ড অনুশীলন', 'Practice cards'), icon: <Brain className="w-6 h-6 text-[var(--accent-teal)]" /> },
     { id: 'mock', label: tr('মক টেস্ট', 'Mock test'), icon: <ClipboardCheck className="w-6 h-6 text-[var(--accent-vermilion)]" /> },
     { id: 'radar', label: tr('মাধ্যমিক সাজেশন', 'Exam radar'), icon: <Flame className="w-6 h-6 text-[var(--accent-vermilion)]" /> },
     { id: 'vault', label: tr('উপপাদ্য ও সূত্র', 'Theorems & formulas'), icon: <Sigma className="w-6 h-6 text-[var(--accent-gold)]" /> },
@@ -29,7 +50,7 @@ export const BottomNav: React.FC<{ view: AppView; go: (v: AppView) => void }> = 
 
   return (
     <>
-      <nav className="xl:hidden fixed bottom-0 inset-x-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 backdrop-blur-md pb-[env(safe-area-inset-bottom)]">
+      <nav className="2xl:hidden fixed bottom-0 inset-x-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 backdrop-blur-md pb-[env(safe-area-inset-bottom)]">
         <div className="max-w-3xl mx-auto grid grid-cols-5">
           {items.map((it) => (
             <button
@@ -54,7 +75,7 @@ export const BottomNav: React.FC<{ view: AppView; go: (v: AppView) => void }> = 
       </nav>
 
       {moreOpen && (
-        <div className="xl:hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-end" onClick={() => setMoreOpen(false)}>
+        <div className="2xl:hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-end" onClick={() => setMoreOpen(false)}>
           <div
             className="w-full rounded-t-3xl bg-[var(--bg-surface)] p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] animate-slide-up"
             onClick={(e) => e.stopPropagation()}
@@ -66,7 +87,7 @@ export const BottomNav: React.FC<{ view: AppView; go: (v: AppView) => void }> = 
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="grid grid-cols-3 sm:grid-cols-5 gap-3 max-w-3xl mx-auto">
+            <div className="grid grid-cols-3 sm:grid-cols-6 gap-3 max-w-3xl mx-auto">
               {more.map((m) => (
                 <button
                   key={m.id}

@@ -1,0 +1,2022 @@
+{
+  "subjectId": "bengali",
+  "year": 2026,
+  "titleBn": "মাধ্যমিক ২০২৬ — বাংলা (প্রথম ভাষা) প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2026 — Bengali (First Language) Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত প্রকৃত বোর্ড প্রশ্নপত্রের সম্পূর্ণ ও যাচাইকৃত সমাধান।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik board question paper.",
+  "sections": [
+    {
+      "id": "1",
+      "titleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "titleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "instructionBn": "সঠিক উত্তরটি নির্বাচন করে লেখো (১৭টি প্রশ্নই আবশ্যিক)।",
+      "instructionEn": "Choose the correct alternative (All 17 questions are compulsory).",
+      "marksInfoBn": "১ × ১৭ = ১৭",
+      "marksInfoEn": "1 × 17 = 17"
+    },
+    {
+      "id": "2",
+      "titleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "titleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "instructionBn": "কম-বেশি ২০টি শব্দে উত্তর দাও — ২.১ গল্প (যেকোনো ৪টি), ২.২ কবিতা (যেকোনো ৪টি), ২.৩ প্রবন্ধ (যেকোনো ৩টি), ২.৪ ব্যাকরণ (যেকোনো ৮টি)। এখানে সব ২৪টি প্রশ্নেরই সম্পূর্ণ সমাধান দেওয়া হল।",
+      "instructionEn": "Answer in about 20 words — 2.1 Prose (any 4 of 5), 2.2 Poetry (any 4 of 5), 2.3 Essay (any 3 of 4), 2.4 Grammar (any 8 of 10). All 24 board questions are solved below.",
+      "marksInfoBn": "১ × ১৯ = ১৯",
+      "marksInfoEn": "1 × 19 = 19"
+    },
+    {
+      "id": "3",
+      "titleBn": "বিভাগ ৩ — প্রসঙ্গ নির্দেশসহ সংক্ষিপ্ত উত্তর (গল্প ও কবিতা)",
+      "titleEn": "Section 3 — Short Contextual Answers (Prose & Poetry)",
+      "instructionBn": "প্রসঙ্গ নির্দেশসহ কম-বেশি ৬০টি শব্দে উত্তর দাও — ৩.১ গল্প (যেকোনো ১টি) এবং ৩.২ কবিতা (যেকোনো ১টি)।",
+      "instructionEn": "Answer with textual context in about 60 words — 3.1 Prose (any 1 of 2) and 3.2 Poetry (any 1 of 2).",
+      "marksInfoBn": "৩ + ৩ = ৬",
+      "marksInfoEn": "3 + 3 = 6"
+    },
+    {
+      "id": "4",
+      "titleBn": "বিভাগ ৪ — রচনাধর্মী প্রশ্ন (গল্প ও কবিতা)",
+      "titleEn": "Section 4 — Descriptive Questions (Prose & Poetry)",
+      "instructionBn": "কম-বেশি ১৫০ শব্দে উত্তর দাও — প্রশ্ন ৪ (গল্প: যেকোনো ১টি) এবং প্রশ্ন ৫ (কবিতা: যেকোনো ১টি)।",
+      "instructionEn": "Answer in about 150 words — Q4 (Prose: any 1 of 2) and Q5 (Poetry: any 1 of 2).",
+      "marksInfoBn": "৫ + ৫ = ১০",
+      "marksInfoEn": "5 + 5 = 10"
+    },
+    {
+      "id": "5",
+      "titleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "titleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "instructionBn": "প্রশ্ন ৬ (প্রবন্ধ, ১৫০ শব্দ: ১×৫ = ৫), প্রশ্ন ৭ (সিরাজদ্দৌলা, ১২৫ শব্দ: ১×৪ = ৪), প্রশ্ন ৮ (কোনি, ১৫০ শব্দ: ২×৫ = ১০)।",
+      "instructionEn": "Q6 (Essay, ~150 words: 1×5 = 5), Q7 (Siraj-ud-Daulah, ~125 words: 1×4 = 4), Q8 (Koni, ~150 words: 2×5 = 10).",
+      "marksInfoBn": "৫ + ৪ + ১০ = ১৯",
+      "marksInfoEn": "5 + 4 + 10 = 19"
+    },
+    {
+      "id": "6",
+      "titleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "titleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "instructionBn": "প্রশ্ন ৯ (চলিত গদ্যে বঙ্গানুবাদ: ৪), প্রশ্ন ১০ (কাল্পনিক সংলাপ বা প্রতিবেদন রচনা, ১৫০ শব্দ: ৫), প্রশ্ন ১১ (প্রবন্ধ রচনা, ৪০০ শব্দ: ১০)।",
+      "instructionEn": "Q9 (English-to-Bengali translation: 4), Q10 (Imaginary Dialogue or Newspaper Report, ~150 words: 5), Q11 (Essay Composition, ~400 words: 10).",
+      "marksInfoBn": "৪ + ৫ + ১০ = ১৯",
+      "marksInfoEn": "4 + 5 + 10 = 19"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-ben-2026-1.1",
+      "qNo": "1.1",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "গল্প: বহুরূপী (সুবোধ ঘোষ)",
+      "topicEn": "Prose: Bahurupi (Subodh Ghosh)",
+      "questionBn": "“ছদ্মবেশে সেদিন হরিদার রোজগার মন্দ হয়নি।” — কোন্ ছদ্মবেশে?",
+      "questionEn": "'Harida's earnings in disguise that day were not bad at all.' — In which disguise?",
+      "answerBn": "(গ) বাইজি।",
+      "answerEn": "(C) Baiji (courtesan).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "পুলিশ",
+        "পাগল",
+        "বাইজি",
+        "বৈরাগী"
+      ],
+      "optionsEn": [
+        "Policeman",
+        "Madman",
+        "Baiji (dancing girl/courtesan)",
+        "Ascetic (Bairagi)"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "সুবোধ ঘোষের ‘বহুরূপী’ গল্পে বাইজি সেজে সন্ধ্যায় ঘুঙুর বাজিয়ে নেচে সেদিন হরিদার রোজগার হয়েছিল আট টাকা দশ আনা।"
+      ],
+      "stepsEn": [
+        "In Subodh Ghosh's 'Bahurupi', dressed as a dancing Baiji, Harida earned eight rupees and ten annas—not bad at all for a day."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.2",
+      "qNo": "1.2",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "গল্প: পথের দাবী (শরৎচন্দ্র চট্টোপাধ্যায়)",
+      "topicEn": "Prose: Pather Dabi (Sarat Chandra Chattopadhyay)",
+      "questionBn": "“আমি বাবু ভারী ধর্মভীরু মানুষ।” — ‘ধর্মভীরু’ মানুষটি কে?",
+      "questionEn": "'Sir, I am a deeply God-fearing man.' — Who is this 'God-fearing' (dharmabhiru) man?",
+      "answerBn": "(খ) গিরীশ মহাপাত্র।",
+      "answerEn": "(B) Girish Mahapatra.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "রামদাস",
+        "গিরীশ মহাপাত্র",
+        "জগদীশবাবু",
+        "নিমাইবাবু"
+      ],
+      "optionsEn": [
+        "Ramdas",
+        "Girish Mahapatra",
+        "Jagadishbabu",
+        "Nimaibabu"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "শরৎচন্দ্র চট্টোপাধ্যায়ের ‘পথের দাবী’ গদ্যাংশে পুলিশ স্টেশনে জেরার সময় ছদ্মবেশী বিপ্লবী গিরীশ মহাপাত্র অপূর্ব ও পুলিশকর্তাদের সামনে নিজেকে নিরীহ সাজাতে এই উক্তিটি করেছিলেন।",
+        "মনে রেখো: ‘পথের দাবী’-র জগদীশবাবু একজন পুলিশ অফিসার, তিনি এই কথা বলেননি।"
+      ],
+      "stepsEn": [
+        "In Sarat Chandra's 'Pather Dabi', Girish Mahapatra (Sabyasachi in disguise) utters this line during police questioning to project innocent simplicity.",
+        "Note: Jagadishbabu in 'Pather Dabi' is a police officer, NOT the speaker."
+      ],
+      "examinerTipBn": "জরুরি সতর্কতা: একাধিক অনলাইন ওয়েবসাইটে ভুলবশত উত্তর ‘জগদীশবাবু’ দেওয়া হয়েছে! মূল ‘পথের দাবী’ পাঠ্যবই অনুসারে সঠিক উত্তর নিঃসন্দেহে ‘(খ) গিরীশ মহাপাত্র’।",
+      "examinerTipEn": "Crucial board correction: Some scraped sites wrongly say 'Jagadishbabu'; the verified primary-text speaker in 'Pather Dabi' is Girish Mahapatra!",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.3",
+      "qNo": "1.3",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "গল্প: অদল বদল (পান্নালাল প্যাটেল)",
+      "topicEn": "Prose: Adal Badal (Pannalal Patel)",
+      "questionBn": "অমৃতের মতো ছেলে পেলে ইসাবের বাবা কতজনকে পালন করতে পারেন?",
+      "questionEn": "How many boys like Amrit did Isab's father say he would gladly bring up?",
+      "answerBn": "(ঘ) একুশজনকে।",
+      "answerEn": "(D) Twenty-one (ekushjanke).",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "এগারোজনকে",
+        "চোদ্দোজনকে",
+        "কুড়িজনকে",
+        "একুশজনকে"
+      ],
+      "optionsEn": [
+        "Eleven",
+        "Fourteen",
+        "Twenty",
+        "Twenty-one (ekushjanke)"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "‘অদল বদল’ গল্পে অমৃতের অকৃত্রিম ভালোবাসায় মুগ্ধ হয়ে ইসাবের বাবা পাঠান অমৃতের মাকে বলেছিলেন—অমৃতের মতো ছেলে পেলে তিনি একুশজনকেও পালন করতে রাজি আছেন।"
+      ],
+      "stepsEn": [
+        "Deeply touched by Amrit's selfless love for Isab, Pathan tells Amrit's mother he would gladly raise even twenty-one sons like Amrit."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.4",
+      "qNo": "1.4",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "কবিতা: আয় আরো বেঁধে বেঁধে থাকি (শঙ্খ ঘোষ)",
+      "topicEn": "Poetry: Aay Aaro Bendhe Bendhe Thaki (Shankha Ghosh)",
+      "questionBn": "“আমাদের ডান পাশে ধস আমাদের বাঁয়ে —”",
+      "questionEn": "'To our right lies a landslide, to our left —' (complete the line from Shankha Ghosh's poem)",
+      "answerBn": "(খ) গিরিখাদ।",
+      "answerEn": "(B) Mountain gorge / chasm (girikhad).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "সমুদ্র",
+        "গিরিখাদ",
+        "পর্বত",
+        "জনপদ"
+      ],
+      "optionsEn": [
+        "Ocean",
+        "Mountain gorge / chasm (girikhad)",
+        "Mountain",
+        "Settlement"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "শঙ্খ ঘোষের ‘আয় আরো বেঁধে বেঁধে থাকি’ কবিতার প্রারম্ভিক পঙ্‌ক্তি: “আমাদের ডান পাশে ধস / আমাদের বাঁয়ে গিরিখাদ”।"
+      ],
+      "stepsEn": [
+        "Opening lines of Shankha Ghosh's poem: 'Amader dan pashe dhas / amader banye girikhad.'"
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.5",
+      "qNo": "1.5",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "কবিতা: প্রলয়োল্লাস (কাজী নজরুল ইসলাম)",
+      "topicEn": "Poetry: Pralayollas (Kazi Nazrul Islam)",
+      "questionBn": "‘প্রলয়োল্লাস’ কবিতার উৎসগ্রন্থ —",
+      "questionEn": "Which poetry anthology is the source of Kazi Nazrul Islam's 'Pralayollas'?",
+      "answerBn": "(ক) অগ্নিবীণা।",
+      "answerEn": "(A) Agnibina (1922).",
+      "importanceScore": 90,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "অগ্নিবীণা",
+        "সাম্যবাদী",
+        "প্রলয়শিখা",
+        "সর্বহারা"
+      ],
+      "optionsEn": [
+        "Agnibina",
+        "Samyabadi",
+        "Pralayshikha",
+        "Sarbahara"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "‘প্রলয়োল্লাস’ কবিতাটি বিদ্রোহী কবি কাজী নজরুল ইসলামের প্রথম ও বিখ্যাত কাব্যগ্রন্থ ‘অগ্নিবীণা’ (১৯২২)-র প্রথম কবিতা।"
+      ],
+      "stepsEn": [
+        "'Pralayollas' is the opening poem of Kazi Nazrul Islam's landmark collection 'Agnibina' (1922)."
+      ],
+      "repeatedYears": [
+        2019,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.6",
+      "qNo": "1.6",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "কবিতা: অভিষেক (মাইকেল মধুসূদন দত্ত)",
+      "topicEn": "Poetry: Abhishek (Michael Madhusudan Dutt)",
+      "questionBn": "কুম্ভকর্ণের দেহ কোথায় ভূপতিত?",
+      "questionEn": "Where did Kumbhakarna's fallen body lie according to 'Abhishek'?",
+      "answerBn": "(গ) সিন্ধুতীরে।",
+      "answerEn": "(C) On the seashore (sindhutire).",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "গঙ্গাতীরে",
+        "যমুনাতীরে",
+        "সিন্ধুতীরে",
+        "সরযূতীরে"
+      ],
+      "optionsEn": [
+        "On the banks of the Ganga",
+        "On the banks of the Yamuna",
+        "On the seashore (sindhutire)",
+        "On the banks of the Sarayu"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "‘অভিষেক’ কাব্যাংশে রাবণ শোকাতুর কণ্ঠে বলেছেন—“কুম্ভকর্ণ, মম / ভ্রাতা, ... সিন্ধুতীরে ভূপতিত” (শূলীশম্ভুনিভ কুম্ভকর্ণের বিশাল দেহ সিন্ধুতীরে গিরিশৃঙ্গের মতো পড়ে আছে)।"
+      ],
+      "stepsEn": [
+        "In 'Abhishek', Ravana laments that his giant brother Kumbhakarna lies fallen like a shattered mountain peak on the seashore ('sindhutire')."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.7",
+      "qNo": "1.7",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "প্রবন্ধ: বাংলা ভাষায় বিজ্ঞান (রাজশেখর বসু)",
+      "topicEn": "Essay: Bangla Bhashay Bigyan (Rajsekhar Basu)",
+      "questionBn": "“বৈজ্ঞানিক সাহিত্যে যত কম থাকে ততই ভালো।” — কী কম থাকলে ভালো হয়?",
+      "questionEn": "'The less of it in scientific literature, the better.' — What should be kept minimal in scientific writing?",
+      "answerBn": "(খ) অলংকার।",
+      "answerEn": "(B) Literary figures / ornamentation (alankar).",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "ছন্দ",
+        "অলংকার",
+        "পরিভাষা",
+        "আভিধানিক অর্থ"
+      ],
+      "optionsEn": [
+        "Metre/rhythm",
+        "Literary figures/ornamentation (alankar)",
+        "Terminology",
+        "Dictionary meaning"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "রাজশেখর বসুর ‘বাংলা ভাষায় বিজ্ঞান’ প্রবন্ধ অনুসারে: “উপমা, রূপক, উৎপেক্ষা প্রভৃতি অলংকারের সার্থক প্রয়োগ কেবল কাব্যেই হতে পারে, বৈজ্ঞানিক সাহিত্যে যত কম থাকে ততই ভালো।”"
+      ],
+      "stepsEn": [
+        "Rajsekhar Basu states that figurative ornamentation ('alankar') belongs to poetry; the less it appears in scientific writing, the clearer the exposition."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.8",
+      "qNo": "1.8",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "প্রবন্ধ: হারিয়ে যাওয়া কালি কলম (শ্রীপান্থ)",
+      "topicEn": "Essay: Hariye Jaowa Kali Kalam (Sripantha)",
+      "questionBn": "“নিবের কলমের মানমর্যাদা বাঁচিয়ে রেখেছিলেন একমাত্র —”",
+      "questionEn": "'The dignity of the nib pen was preserved till the end solely by —'",
+      "answerBn": "(ঘ) সত্যজিৎ রায়।",
+      "answerEn": "(D) Satyajit Ray.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "অন্নদাশঙ্কর রায়",
+        "সুভাষ মুখোপাধ্যায়",
+        "সুকুমার রায়",
+        "সত্যজিৎ রায়"
+      ],
+      "optionsEn": [
+        "Annada Shankar Ray",
+        "Subhash Mukhopadhyay",
+        "Sukumar Ray",
+        "Satyajit Ray"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "শ্রীপান্থের ‘হারিয়ে যাওয়া কালি কলম’ প্রবন্ধের অতি পরিচিত তথ্য—সত্যজিৎ রায়। (২০২৩ ও ২০২৪ সালেও একই প্রশ্ন এসেছে!)"
+      ],
+      "stepsEn": [
+        "Classic board repeat from 'Hariye Jaowa Kali Kalam' (2023, 2024, 2026): Satyajit Ray."
+      ],
+      "repeatedYears": [
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.9",
+      "qNo": "1.9",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "প্রবন্ধ: বাংলা ভাষায় বিজ্ঞান (রাজশেখর বসু)",
+      "topicEn": "Essay: Bangla Bhashay Bigyan (Rajsekhar Basu)",
+      "questionBn": "পরিভাষার উদ্দেশ্য হল —",
+      "questionEn": "What is the purpose of technical terminology ('paribhasha')?",
+      "answerBn": "(গ) ভাষার সংক্ষেপ ও অর্থ সুনির্দিষ্ট করা।",
+      "answerEn": "(C) Conciseness of language and precision of meaning.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "কোনো বিষয়কে বর্ণনা করা",
+        "অর্থ সুনির্দিষ্ট করা",
+        "ভাষার সংক্ষেপ ও অর্থ সুনির্দিষ্ট করা",
+        "অর্থের ব্যাখ্যা দেওয়া"
+      ],
+      "optionsEn": [
+        "Describing a topic",
+        "Fixing meaning",
+        "Conciseness of language and precision of meaning",
+        "Explaining meanings"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "রাজশেখর বসুর মূল উক্তি: “পরিভাষার উদ্দেশ্য ভাষার সংক্ষেপ এবং অর্থ সুনির্দিষ্ট করা।” (২০২৫-এ ২.৩.৩ VSA হিসেবে এসেছিল!)"
+      ],
+      "stepsEn": [
+        "Exact quote from Rajsekhar Basu: 'The purpose of terminology is conciseness of language and precision of meaning' (also asked as SAQ in 2025)."
+      ],
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.10",
+      "qNo": "1.10",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: কারক ও বিভক্তি",
+      "topicEn": "Grammar: Case (Ablative of Comparison)",
+      "questionBn": "‘রামের চেয়ে’ শ্যাম ভালো খেলে। — রেখাঙ্কিত অংশ (‘রামের চেয়ে’) হল —",
+      "questionEn": "'Shyam plays better than Ram' ('Ramer cheye') — Identify the case of the underlined phrase:",
+      "answerBn": "(ক) অপাদান কারক।",
+      "answerEn": "(A) Apadan Karak (Ablative case of comparison).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "অপাদান কারক",
+        "সম্বন্ধ পদ",
+        "কর্তৃকারক",
+        "কর্মকারক"
+      ],
+      "optionsEn": [
+        "Ablative case (Apadan Karak)",
+        "Possessive relation (Sambandha Pad)",
+        "Nominative (Kartrikarak)",
+        "Objective (Karmakarak)"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "ব্যাকরণের নিয়ম অনুযায়ী তুলনা বা উৎকর্ষ-অপকর্ষ বোঝাতে ‘চেয়ে’, ‘অপেক্ষা’, ‘হইতে’ অনুসর্গ যুক্ত হলে ‘তুলনায় অপাদান কারক’ হয়।"
+      ],
+      "stepsEn": [
+        "In Bengali grammar, comparisons using 'cheye' (than) take Apadan Karak (Ablative of comparison)."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.11",
+      "qNo": "1.11",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: কারক (কর্তৃকারক)",
+      "topicEn": "Grammar: Cognate Subject (Samadhatuja Karta)",
+      "questionBn": "বাক্যে কর্তা ও ক্রিয়া যদি একই ধাতু থেকে নিষ্পন্ন হয় তবে সেই কর্তাকে বলে —",
+      "questionEn": "When both the subject and the verb in a sentence derive from the same root (dhatu), the subject is called —",
+      "answerBn": "(গ) সমধাতুজ কর্তা।",
+      "answerEn": "(C) Samadhatuja Karta (Cognate subject).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "উহ্য কর্তা",
+        "সহযোগী কর্তা",
+        "সমধাতুজ কর্তা",
+        "প্রযোজক কর্তা"
+      ],
+      "optionsEn": [
+        "Uhya Karta (Implied)",
+        "Sahajogi Karta (Co-operative)",
+        "Samadhatuja Karta (Cognate subject)",
+        "Prayojak Karta (Causative)"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "যেমন: ‘গায়ক গান গাইছে’, ‘খেলোয়াড় খেলছে’, ‘পড়ুয়া পড়ছে’ — এখানে কর্তা ও ক্রিয়া একই ধাতু (গৈ, খেল্, পঠ্) থেকে জাত হওয়ায় এটি সমধাতুজ কর্তা।"
+      ],
+      "stepsEn": [
+        "Examples: 'Gayak gaan gaichhe' (The singer sings), 'Khelowar khelchhe' — subject and verb share the same root."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.12",
+      "qNo": "1.12",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: সমাস",
+      "topicEn": "Grammar: Nitya Samas",
+      "questionBn": "যে সমাসের সাধারণ নিয়মে ব্যাসবাক্য হয় না কিংবা ব্যাসবাক্য নির্ণয় করতে গেলে অন্য পদের প্রয়োজন হয়, সেই সমাসের নাম —",
+      "questionEn": "The compound that has no regular Byasbakya or requires substituting another word to expand it is called —",
+      "answerBn": "(ঘ) নিত্য সমাস।",
+      "answerEn": "(D) Nitya Samas.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "দ্বন্দ্ব সমাস",
+        "দ্বিগু সমাস",
+        "অলোপ সমাস",
+        "নিত্য সমাস"
+      ],
+      "optionsEn": [
+        "Dwandwa Samas",
+        "Dwigu Samas",
+        "Alop Samas",
+        "Nitya Samas (Invariable compound)"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "যেমন: ‘গ্রামান্তর’ = অন্য গ্রাম, ‘কৃষ্ণসর্প’ = কৃষ্ণবর্ণের সর্প (কালসাপ), ‘কালসাপ’ — এদের সমস্যমান পদ দিয়ে সাধারণ ব্যাসবাক্য হয় না; তাই এগুলি নিত্য সমাস।"
+      ],
+      "stepsEn": [
+        "Example: 'Gramantar' = anya gram (another village) — requires external words to expand, hence Nitya Samas."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.13",
+      "qNo": "1.13",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: সমাস",
+      "topicEn": "Grammar: Byapti Tatpurush Samas",
+      "questionBn": "‘ক্ষণস্থায়ী’ — পদটির সমাস হল —",
+      "questionEn": "Identify the Samas of 'Kshanasthayi' (momentary/short-lived):",
+      "answerBn": "(গ) ব্যাপ্তি তৎপুরুষ।",
+      "answerEn": "(C) Byapti Tatpurush.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "করণ তৎপুরুষ",
+        "নিমিত্ত তৎপুরুষ",
+        "ব্যাপ্তি তৎপুরুষ",
+        "অপাদান তৎপুরুষ"
+      ],
+      "optionsEn": [
+        "Karan Tatpurush",
+        "Nimitta Tatpurush",
+        "Byapti Tatpurush (Durational)",
+        "Apadan Tatpurush"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "ব্যাসবাক্য: ‘ক্ষণকাল ব্যাপিয়া স্থায়ী’ = ক্ষণস্থায়ী। সময়ের ব্যাপ্তি বোঝানোয় এটি ব্যাপ্তি তৎপুরুষ সমাস (২০২৩-এ ‘চিরসুখী’ একই নিয়ম থেকে এসেছে)।"
+      ],
+      "stepsEn": [
+        "Byasbakya: 'Kshanakal byapiya sthayi' (lasting for a moment) -> Byapti Tatpurush (mirrors 'chirasukhi' in 2023)."
+      ],
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.14",
+      "qNo": "1.14",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: বাক্য (গঠনগত শ্রেণিবিভাগ)",
+      "topicEn": "Grammar: Compound Sentence (Jougik Bakya)",
+      "questionBn": "দুটি সরল বাক্য যখন সংযোজক অব্যয় দ্বারা যুক্ত হয় তখন তাকে বলে —",
+      "questionEn": "When two simple sentences are joined by a coordinating conjunction (sanyojak abyay), it is called a —",
+      "answerBn": "(খ) যৌগিক বাক্য।",
+      "answerEn": "(B) Jougik Bakya (Compound sentence).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "জটিল বাক্য",
+        "যৌগিক বাক্য",
+        "মিশ্র বাক্য",
+        "নির্দেশক বাক্য"
+      ],
+      "optionsEn": [
+        "Complex sentence (Jatil)",
+        "Compound sentence (Jougik)",
+        "Mixed sentence (Mishra)",
+        "Declarative sentence (Nirdeshak)"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "দুই বা ততোধিক স্বাধীন সরল বাক্য ‘এবং’, ‘ও’, ‘কিন্তু’, ‘অথবা’, ‘নতুবা’ ইত্যাদি সংযোজক/বিয়োজক অব্যয় দ্বারা যুক্ত হয়ে একটি বাক্য গঠন করলে তাকে যৌগিক বাক্য বলে।"
+      ],
+      "stepsEn": [
+        "Joining independent simple clauses with coordinating conjunctions ('ebang', 'kintu', 'athaba') yields a Jougik Bakya."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.15",
+      "qNo": "1.15",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: বাক্য (গঠনগত শ্রেণিবিভাগ)",
+      "topicEn": "Grammar: Simple Sentence Identification",
+      "questionBn": "‘ফেলে আসা দিনগুলি আমার মনে পড়ে গেল।’ — বাক্যটি হল —",
+      "questionEn": "'Phelea asa dinguli amar mane pare gelo.' (The bygone days came back to my mind.) — Identify the sentence type:",
+      "answerBn": "(ক) সরল বাক্য।",
+      "answerEn": "(A) Saral Bakya (Simple sentence).",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "সরল বাক্য",
+        "জটিল বাক্য",
+        "যৌগিক বাক্য",
+        "মিশ্র বাক্য"
+      ],
+      "optionsEn": [
+        "Simple sentence (Saral)",
+        "Complex sentence (Jatil)",
+        "Compound sentence (Jougik)",
+        "Mixed sentence (Mishra)"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "এখানে একটিমাত্র সমাপিকা ক্রিয়া (‘মনে পড়ে গেল’) ও একটিমাত্র উদ্দেশ্য (‘ফেলে আসা দিনগুলি’) রয়েছে (‘ফেলে আসা’ অসমাপিকা ক্রিয়া/বিশেষণ স্থানীয়), তাই এটি সরল বাক্য।"
+      ],
+      "stepsEn": [
+        "It contains only one finite verb ('mane pare gelo') and one main clause, making it a simple sentence (Saral Bakya)."
+      ],
+      "repeatedYears": [
+        2017,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.16",
+      "qNo": "1.16",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: বাচ্য",
+      "topicEn": "Grammar: Passive Voice (Karmabachya)",
+      "questionBn": "যে বাচ্যে কর্ম প্রধান হয়ে ওঠে তাকে বলে —",
+      "questionEn": "The voice in which the object (karma) becomes predominant is called —",
+      "answerBn": "(খ) কর্মবাচ্য।",
+      "answerEn": "(B) Karmabachya (Passive voice).",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "কর্তৃবাচ্য",
+        "কর্মবাচ্য",
+        "ভাববাচ্য",
+        "কর্মকর্তৃবাচ্য"
+      ],
+      "optionsEn": [
+        "Kartribachya (Active)",
+        "Karmabachya (Passive)",
+        "Bhabbachya (Impersonal)",
+        "Karmakartribachya (Quasi-passive)"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "কর্মবাচ্যে কর্মই প্রধান হয়ে ওঠে এবং ক্রিয়াপদ কর্মের অনুসারী হয় (যেমন: ‘তাঁর দ্বারা বইটি পঠিত হল’)।"
+      ],
+      "stepsEn": [
+        "In Karmabachya, the object dominates and governs the verb."
+      ],
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-1.17",
+      "qNo": "1.17",
+      "group": "1",
+      "groupTitleBn": "বিভাগ ১ — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Section 1 — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ব্যাকরণ: বাচ্য",
+      "topicEn": "Grammar: Active Voice Identification",
+      "questionBn": "‘তোমার গল্প আমি ছাপিয়ে দেব।’ — এটি কোন্ বাচ্যের উদাহরণ?",
+      "questionEn": "'Tomar galpa ami chhapiye debo.' (I will get your story printed.) — Which voice is this?",
+      "answerBn": "(ক) কর্তৃবাচ্য।",
+      "answerEn": "(A) Kartribachya (Active voice).",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "কর্তৃবাচ্য",
+        "কর্মকর্তৃবাচ্য",
+        "কর্মবাচ্য",
+        "ভাববাচ্য"
+      ],
+      "optionsEn": [
+        "Active voice (Kartribachya)",
+        "Quasi-passive (Karmakartribachya)",
+        "Passive voice (Karmabachya)",
+        "Impersonal voice (Bhabbachya)"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "এখানে কর্তা ‘আমি’ (উত্তম পুরুষ) প্রধান এবং সমাপিকা ক্রিয়া ‘ছাপিয়ে দেব’ কর্তা অনুযায়ী হয়েছে; তাই এটি কর্তৃবাচ্য।"
+      ],
+      "stepsEn": [
+        "The subject 'Ami' (I) is primary and the verb 'chhapiye debo' agrees with it, making it Kartribachya."
+      ],
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.1.1",
+      "qNo": "2.1.1",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গল্প: বহুরূপী",
+      "topicEn": "Prose: Bahurupi",
+      "questionBn": "“কী আশ্চর্য! চমকে ওঠে ভবতোষ।” — ভবতোষের চমকে ওঠার কারণ কী?",
+      "questionEn": "'How astonishing! Bhabatosh starts in surprise.' — Why was Bhabatosh startled?",
+      "answerBn": "সুবোধ ঘোষের ‘বহুরূপী’ গল্পে হরিদার ঘরে গিয়ে কথক ও বন্ধুরা যখন জানতে পারলেন যে একটু আগে জগদীশবাবুর বাড়িতে যে অলৌকিক বিরাগী সন্ন্যাসী এসে ১০১ টাকা প্রত্যাখ্যান করে গিয়েছিলেন তিনি আসলে স্বয়ং হরিদা—তখনই অবিশ্বাস্য বিস্ময়ে ভবতোষ চমকে উঠেছিল।",
+      "answerEn": "Upon visiting Harida's room, Bhabatosh was stunned to discover that the remarkably serene ascetic ('Biragi') who had just refused 101 rupees at Jagadishbabu's house was none other than Harida himself.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.1.2",
+      "qNo": "2.1.2",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গল্প: অদল বদল",
+      "topicEn": "Prose: Adal Badal",
+      "questionBn": "অমৃতের বয়স কত?",
+      "questionEn": "How old was Amrit in 'Adal Badal'?",
+      "answerBn": "পান্নালাল প্যাটেলের ‘অদল বদল’ গল্পে অমৃতের বয়স দশ বছর (অমৃত ও ইসাব দুজনেই সমবয়সি, দশ বছরের ছেলে)।",
+      "answerEn": "Amrit was ten years old (the same age as his best friend Isab).",
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.1.3",
+      "qNo": "2.1.3",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গল্প: নদীর বিদ্রোহ",
+      "topicEn": "Prose: Nodir Bidroho",
+      "questionBn": "“এই ভীষণ মধুর শব্দ শুনিতে শুনিতে সর্বাঙ্গ অবশ, অবসন্ন হইয়া আসিতেছে।” — কোন্ ‘ভীষণ মধুর শব্দ’ উদ্দিষ্ট ব্যক্তিকে অবসন্ন করেছিল?",
+      "questionEn": "'Listening to this terribly sweet sound, his entire body was growing numb and exhausted.' — Which sound had this effect on Naderchand?",
+      "answerBn": "মানিক বন্দ্যোপাধ্যায়ের ‘নদীর বিদ্রোহ’ গল্পে বর্ষার জলে পুষ্ট উত্তাল নদীর ভয়ংকর জলস্রোতের গর্জন ও তার ওপর মুষলধারে বৃষ্টির ঝমঝম শব্দের সম্মিলিত ধ্বনি—এই ‘ভীষণ মধুর শব্দ’-ই নদেরচাঁদের সর্বাঙ্গ অবশ ও অবসন্ন করে তুলেছিল।",
+      "answerEn": "The combined symphony of the raging, rain-swollen river's roar and the rhythmic downpour of torrential rain upon its waters numbed and exhausted Naderchand.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.1.4",
+      "qNo": "2.1.4",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গল্প: পথের দাবী",
+      "topicEn": "Prose: Pather Dabi",
+      "questionBn": "“মুখ ফিরাইয়া হাসি গোপন করিল” — হাসি গোপন করার কারণ কী?",
+      "questionEn": "'He turned his face away to hide his laughter.' — Why did Apurba hide his laughter?",
+      "answerBn": "শরৎচন্দ্র চট্টোপাধ্যায়ের ‘পথের দাবী’ গদ্যাংশে পুলিশ স্টেশনে আটক গিরীশ মহাপাত্রের অদ্ভুত ও হাস্যকর বেশভূষা (নেবুর তেলের উগ্র গন্ধ, রামধনু রঙের জাপানি সিল্কের চুড়িদার পাঞ্জাবি, বাঘ-আঁকা রুমাল, কালো মখমল-পাড় শাড়ি ও সবুজ মোজা) দেখে অপূর্ব নিজের হাসি সংবরণ করতে না পেরে মুখ ফিরিয়ে তা গোপন করেছিল।",
+      "answerEn": "At the police station, Apurba turned away to suppress his laughter upon seeing Girish Mahapatra's ludicrous, flamboyant attire (strong lemon-scented hair oil, rainbow silk panjabi, tiger-printed handkerchief, velvet-bordered dhoti/sari, and green socks).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "examinerTipBn": "সতর্কতা: গিরীশ মহাপাত্রের অদ্ভুত ও হাস্যকর সাজপোশাকই অপূর্বর হাসির প্রকৃত কারণ (নিমাইবাবুর বিদ্রূপ নয়!)।",
+      "examinerTipEn": "Correction: Apurba hid his laughter at Girish Mahapatra's bizarre, comical attire (NOT at any taunt by Nimaibabu).",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.1.5",
+      "qNo": "2.1.5",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গল্প: জ্ঞানচক্ষু",
+      "topicEn": "Prose: Gyanchakshu",
+      "questionBn": "“সারা বাড়িতে শোরগোল পড়ে যায়,” — কী নিয়ে শোরগোল পড়ে?",
+      "questionEn": "'An uproar breaks out across the whole house.' — What caused the uproar in 'Gyanchakshu'?",
+      "answerBn": "আশাপূর্ণা দেবীর ‘জ্ঞানচক্ষু’ গল্পে তপনের লেখা প্রথম গল্প ‘প্রথম দিন’ ‘সন্ধ্যাতারা’ পত্রিকায় সত্যি সত্যি ছাপা হয়ে বেরিয়েছে—এই খবর জানতে পেরেই তপনদের সারা বাড়িতে শোরগোল পড়ে যায়।",
+      "answerEn": "Uproar broke out throughout Tapan's house upon learning that his maiden story ('Pratham Din') had actually been published in 'Sandhyatara' magazine.",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.2.1",
+      "qNo": "2.2.1",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "কবিতা: সিন্ধুতীরে",
+      "topicEn": "Poetry: Sindhutire",
+      "questionBn": "“দণ্ডচারি এই মতে” — এক দণ্ড মানে কত সময়?",
+      "questionEn": "'For four dandas in this manner' — How much time equals one 'danda'?",
+      "answerBn": "প্রাচীন ভারতীয় সময় গণনা অনুসারে এক দণ্ড মানে ২৪ মিনিট (অর্থাৎ চার দণ্ড = ৯৬ মিনিট বা ১ ঘণ্টা ৩৬ মিনিট)।",
+      "answerEn": "In traditional Indian timekeeping, one 'danda' equals 24 minutes (so four dandas = 96 minutes).",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.2.2",
+      "qNo": "2.2.2",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "কবিতা: আফ্রিকা",
+      "topicEn": "Poetry: Africa",
+      "questionBn": "“ক্ষমা করো” — এই উক্তির মধ্য দিয়ে কবির কী মনোভাব প্রকাশ পেয়েছে?",
+      "questionEn": "'Forgive me' — What attitude of the poet is expressed through this plea in 'Africa'?",
+      "answerBn": "রবীন্দ্রনাথ ঠাকুরের ‘আফ্রিকা’ কবিতায় “ক্ষমা করো” উক্তির মধ্য দিয়ে হিংস্র ইউরোপীয় সাম্রাজ্যবাদের বর্বরতার বিরুদ্ধে কবির তীব্র প্রতিবাদ, অপমানিত আফ্রিকার প্রতি গভীর অনুশোচনা এবং বিশ্বমানবতাবোধ ও সৌজন্যের মনোভাব প্রকাশ পেয়েছে।",
+      "answerEn": "It expresses Tagore's condemnation of savage European imperialism, deep remorse on behalf of civilization, and profound humanistic empathy toward humiliated Africa.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.2.3",
+      "qNo": "2.2.3",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "কবিতা: অভিষেক",
+      "topicEn": "Poetry: Abhishek",
+      "questionBn": "“প্রণমিয়া, ধাত্রীর চরণে,” — এই ‘ধাত্রীর’ পরিচয় দাও।",
+      "questionEn": "'Bowing at the feet of the nursemaid (dhatri)' — Identify this 'dhatri' in 'Abhishek'.",
+      "answerBn": "মাইকেল মধুসূদন দত্তের ‘অভিষেক’ কাব্যাংশে ‘ধাত্রী’ হলেন ইন্দ্রজিতের ধাত্রীমাতা প্রভাষা, যাঁর ছদ্মবেশ ধারণ করে অম্বুরাশি-সুতা দেবী লক্ষ্মী (রমা) প্রমোদকাননে ইন্দ্রজিতের কাছে এসেছিলেন।",
+      "answerEn": "She is Goddess Lakshmi (Rama, daughter of the ocean) disguised as Indrajit's nursemaid Prabhasha.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.2.4",
+      "qNo": "2.2.4",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "কবিতা: অসুখী একজন",
+      "topicEn": "Poetry: Asukhi Ekjan",
+      "questionBn": "“সমস্ত সমতলে ধরে গেল আগুন” — আগুন ধরার কারণ কী?",
+      "questionEn": "'Fire engulfed the entire plain.' — What caused the fire in 'Asukhi Ekjan'?",
+      "answerBn": "পাবলো নেরুদার (অনুবাদ: নবারুণ ভট্টাচার্য) ‘অসুখী একজন’ কবিতায় রক্তের এক আগ্নেয় পাহাড়ের মতো ভয়াবহ যুদ্ধের আবির্ভাব ও ধ্বংসলীলার কারণেই সমস্ত সমতলে আগুন ধরে গিয়েছিল।",
+      "answerEn": "The eruption of devastating war—descending 'like a fiery mountain of blood'—set the entire plain ablaze.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.2.5",
+      "qNo": "2.2.5",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "কবিতা: আয় আরো বেঁধে বেঁধে থাকি",
+      "topicEn": "Poetry: Aay Aaro Bendhe Bendhe Thaki",
+      "questionBn": "“আমাদের পথ নেই আর” — তাহলে আমাদের কী করণীয়?",
+      "questionEn": "'We have no path left anymore.' — What then must we do according to Shankha Ghosh?",
+      "answerBn": "চারদিকে বিপন্ন ও পথরুদ্ধ এই অস্থির সময়ে কবি শঙ্খ ঘোষের মতে আমাদের করণীয় হল—সমস্ত বিভেদ ভুলে হাতে হাত রেখে, পরস্পরের পাশে দাঁড়িয়ে আরও নিবিড়ভাবে ঐক্যবদ্ধ ও সংঘবদ্ধ (‘বেঁধে বেঁধে’) হয়ে থাকা।",
+      "answerEn": "In this crisis with no escape route left, Shankha Ghosh urges us to cast aside divisions, join hands, and stay tightly united ('bendhe bendhe thaka').",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.3.1",
+      "qNo": "2.3.1",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "প্রবন্ধ: হারিয়ে যাওয়া কালি কলম",
+      "topicEn": "Essay: Hariye Jaowa Kali Kalam",
+      "questionBn": "“তুমি সবল, আমি দুর্বল। তুমি সাহসী, আমি ভীরু।” — এখানে ‘তুমি’ বলতে লেখক আসলে কাকে ইঙ্গিত করেছেন?",
+      "questionEn": "'You are strong, I am weak; you are brave, I am timid.' — Whom does 'you' actually refer to here?",
+      "answerBn": "শ্রীপান্থের ‘হারিয়ে যাওয়া কালি কলম’ প্রবন্ধে এখানে ‘তুমি’ বলতে লেখক আসলে ‘কলম’-কে (নিজের হাতের লেখার শক্তি ও লেখনীকে) ইঙ্গিত করেছেন।",
+      "answerEn": "In Sripantha's 'Hariye Jaowa Kali Kalam', 'you' symbolizes the Pen ('kalam') itself.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.3.2",
+      "qNo": "2.3.2",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "প্রবন্ধ: হারিয়ে যাওয়া কালি কলম",
+      "topicEn": "Essay: Hariye Jaowa Kali Kalam",
+      "questionBn": "“যিনি কানে কলম গুঁজে দুনিয়া খোঁজেন,” — তাঁকে কী বলে?",
+      "questionEn": "'One who tucks a pen behind his ear and searches the world' — What is such a person called?",
+      "answerBn": "শ্রীপান্থের ‘হারিয়ে যাওয়া কালি কলম’ প্রবন্ধের বিখ্যাত চিনা প্রবাদ অনুসারে “যিনি কানে কলম গুঁজে দুনিয়া খোঁজেন”, তাঁকে বলে ‘দার্শনিক’।",
+      "answerEn": "According to the witty epigram quoted in Sripantha's essay, such a person is called a 'Philosopher' ('Darshanik').",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.3.3",
+      "qNo": "2.3.3",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "প্রবন্ধ: বাংলা ভাষায় বিজ্ঞান",
+      "topicEn": "Essay: Bangla Bhashay Bigyan",
+      "questionBn": "“বিজ্ঞানচর্চায় এখনও নানা রকম বাধা আছে।” — কোন্ বিষয়ে এখনও বাধা আছে?",
+      "questionEn": "'There are still various obstacles in the practice of science.' — In what specific field do these obstacles remain?",
+      "answerBn": "রাজশেখর বসুর ‘বাংলা ভাষায় বিজ্ঞান’ প্রবন্ধ অনুসারে ‘বাংলা ভাষায়’ বিজ্ঞানচর্চা তথা বাংলা ভাষায় বিজ্ঞানবিষয়ক সাহিত্য ও গ্রন্থ রচনার ক্ষেত্রে (পারিভাষিক শব্দের অভাব, ইংরেজির আক্ষরিক অনুবাদ, পাঠকের সংস্কার ইত্যাদি) এখনও নানা রকম বাধা আছে।",
+      "answerEn": "According to Rajsekhar Basu, numerous obstacles remain specifically in writing and studying science in the Bengali language (shortage of terminology, literal English translation, reader bias).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.3.4",
+      "qNo": "2.3.4",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "প্রবন্ধ: বাংলা ভাষায় বিজ্ঞান",
+      "topicEn": "Essay: Bangla Bhashay Bigyan",
+      "questionBn": "কলিকাতা বিশ্ববিদ্যালয়ের পরিভাষা সমিতির সঙ্গে কারা কাজ করেছিলেন?",
+      "questionEn": "Who worked together on the University of Calcutta Scientific Terminology Committee?",
+      "answerBn": "১৯৩৬ সালে নিযুক্ত কলিকাতা বিশ্ববিদ্যালয়ের পরিভাষা সমিতির সঙ্গে বিভিন্ন বিষয়ের বিজ্ঞানের অধ্যাপক, ভাষাতত্ত্বজ্ঞ, সংস্কৃতজ্ঞ পণ্ডিত এবং কয়েকজন প্রখ্যাত সাহিত্যিক একযোগে কাজ করেছিলেন।",
+      "answerEn": "Science professors from various disciplines, linguists, Sanskrit scholars, and several eminent Bengali writers collaborated on Calcutta University's 1936 Terminology Committee.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.1",
+      "qNo": "2.4.1",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: কারক (কর্তৃকারক)",
+      "topicEn": "Grammar: Anukta Karta (Secondary/Non-dominant Subject)",
+      "questionBn": "অনুক্ত কর্তা কাকে বলে?",
+      "questionEn": "Define 'Anukta Karta' (Non-dominant/Secondary Subject).",
+      "answerBn": "কর্মবাচ্য ও ভাববাচ্যের বাক্যে কর্তা প্রাধান্য হারায় এবং ক্রিয়ার পুরুষ কর্তাকে অনুসরণ করে না; এরূপ অপ্রধান বা গৌণ কর্তাকে অনুক্ত কর্তা বলে। যেমন: ‘আমার দ্বারা কাজটি করা হল’ — এখানে ‘আমার’ অনুক্ত কর্তা।",
+      "answerEn": "In passive (Karmabachya) or impersonal (Bhabbachya) sentences, the agent loses dominance and does not govern the verb; this non-dominant subject is called Anukta Karta (e.g., 'amar' in 'amar dwara kajti kara holo').",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.2",
+      "qNo": "2.4.2",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: কারক (কর্মকারক)",
+      "topicEn": "Grammar: Distributive Object (Bipsa Karma)",
+      "questionBn": "‘জনে জনে’ নিমন্ত্রণ করেছি — নিম্নরেখ (‘জনে জনে’) পদটি কী জাতীয় কর্ম?",
+      "questionEn": "'Jane jane nimantran karechhi' (I invited each and every person) — What type of object is 'jane jane'?",
+      "answerBn": "‘জনে জনে’ পদটি হল ‘বীপ্সা কর্ম’ (বা বীপ্সাসূচক কর্মকারক) — কারণ কর্মপদটির পুনরাবৃত্তির মাধ্যমে সকলকে আলাদা আলাদাভাবে বা ব্যাপ্তি অর্থে বোঝানো হয়েছে।",
+      "answerEn": "'Jane jane' is 'Bipsa Karma' (distributive/reduplicated object, indicating 'each and every person').",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.3",
+      "qNo": "2.4.3",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: সমাস",
+      "topicEn": "Grammar: Samas Analysis",
+      "questionBn": "‘আকাশবাণী’ — সমাসবদ্ধ পদটির ব্যাসবাক্যসহ সমাসের নাম লেখো।",
+      "questionEn": "Write the Byasbakya and name the Samas of 'Akashbani' (voice from the sky / radio).",
+      "answerBn": "আকাশবাণী = আকাশ থেকে আগত (বা প্রেরিত) বাণী — মধ্যপদলোপী কর্মধারয় সমাস। (বিকল্পে: আকাশের বাণী — সম্বন্ধ তৎপুরুষ; তবে মধ্যপদলোপী কর্মধারয়ই সর্বাধিক প্রামাণ্য।)",
+      "answerEn": "Akashbani = Akash theke agata bani (voice coming from the sky) — Madhyapadalopi Karmadharay Samas.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.4",
+      "qNo": "2.4.4",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: সমাস (দ্বিগু সমাস)",
+      "topicEn": "Grammar: Dwigu Samas Example",
+      "questionBn": "দ্বিগু সমাসের একটি উদাহরণ দাও।",
+      "questionEn": "Give one example of Dwigu Samas (numeral-collective compound).",
+      "answerBn": "উদাহরণ: ‘তেপান্তর’ (তিন প্রান্তরের সমাহার) অথবা ‘চৌরাস্তা’ (চার রাস্তার সমাহার) অথবা ‘ত্রিভুবন’ (তিন ভুবনের সমাহার)।",
+      "answerEn": "Example: 'Tepantar' (confluence of three plains), 'Chourasta' (crossroads of four streets), or 'Tribhuban' (three worlds).",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.5",
+      "qNo": "2.4.5",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: সমাস (অলোপ সমাস)",
+      "topicEn": "Grammar: Definition of Alop Samas",
+      "questionBn": "অলোপ সমাস কাকে বলে?",
+      "questionEn": "Define 'Alop Samas' (Non-eliding compound).",
+      "answerBn": "যে সমাসে পূর্বপদের (সমস্যমান পদের) বিভক্তি সমস্তপদে লুপ্ত না হয়ে অবশিষ্ট থাকে, তাকে অলোপ সমাস বলে। যেমন: ঘোড়ার ডিম = ঘোড়ারডিম (অলোপ তৎপুরুষ), জলে ও স্থলে = জলে-স্থলে (অলোপ দ্বন্দ্ব)।",
+      "answerEn": "A Samas in which the inflectional suffix of the constituent word is retained rather than dropped in the compound is called Alop Samas (e.g., jale-sthale, tele-bhaja).",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.6",
+      "qNo": "2.4.6",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: বাক্য নির্মাণের শর্ত",
+      "topicEn": "Grammar: Three Essential Conditions of a Sentence",
+      "questionBn": "বাক্য নির্মাণের শর্তগুলির নাম উল্লেখ করো।",
+      "questionEn": "Name the essential conditions for constructing a valid Bengali sentence.",
+      "answerBn": "বাক্য নির্মাণের তিনটি শর্ত হল— ১. আকাঙ্ক্ষা, ২. যোগ্যতা এবং ৩. আসত্তি (নৈকট্য)।",
+      "answerEn": "The three conditions of a valid sentence are: 1. Akanksha (Expectancy), 2. Yogyata (Semantic compatibility), and 3. Asatti (Proper word order/proximity).",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.7",
+      "qNo": "2.4.7",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: বাক্য পরিবর্তন",
+      "topicEn": "Grammar: Compound Sentence Transformation",
+      "questionBn": "‘হয় বাংলা পড়ো, নয় ইংরেজি পড়ো।’ — যৌগিক বাক্যে পরিবর্তন করো।",
+      "questionEn": "Convert to a Compound Sentence (Jougik Bakya): 'Hay Bangla paro, nay Ingreji paro.'",
+      "answerBn": "তুমি বাংলা পড়ো অথবা ইংরেজি পড়ো। (অথবা, বাংলা পড়ো নতুবা ইংরেজি পড়ো।) [দ্রষ্টব্য: প্রদত্ত বাক্যটি ‘হয়... নয়...’ অব্যয়যোগে গঠিত একটি বৈকল্পিক যৌগিক বাক্যেরই রূপ; ‘অথবা’/‘নতুবা’ যোগে এর স্পষ্টতর যৌগিক রূপ লেখা হল।]",
+      "answerEn": "Tumi Bangla paro athaba Ingreji paro (Read Bengali or read English). [Note: The original 'hay... nay...' is already a disjunctive compound structure; rewriting with 'athaba'/'natuba' gives its canonical compound form.]",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.8",
+      "qNo": "2.4.8",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: বাক্য (অর্থগত শ্রেণিবিভাগ)",
+      "topicEn": "Grammar: Exclamatory Sentence (Abegsuchak Bakya)",
+      "questionBn": "আবেগসূচক বাক্যের একটি উদাহরণ দাও।",
+      "questionEn": "Give one example of an Exclamatory Sentence (Abegsuchak Bakya).",
+      "answerBn": "উদাহরণ: “আহা! কী মনোরম দৃশ্য!” অথবা “বাহ্! ভারত খেলায় জিতে গেছে!”",
+      "answerEn": "Example: 'Aha! Ki manoram drishya!' (Oh! What a lovely scene!)",
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.9",
+      "qNo": "2.4.9",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: বাচ্য পরিবর্তন",
+      "topicEn": "Grammar: Transformation to Passive Voice",
+      "questionBn": "‘বাড়িতে খবর দিয়েছেন।’ — কর্মবাচ্যে রূপান্তর করো।",
+      "questionEn": "Transform into Passive Voice (Karmabachya): 'Barite khabar diyechen.'",
+      "answerBn": "তাঁর দ্বারা বাড়িতে খবর দেওয়া হয়েছে। (অথবা, বাড়িতে খবর দেওয়া হয়েছে।)",
+      "answerEn": "Tar dwara barite khabar deowa hoyechhe. (News has been sent home by him/her.)",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-2.4.10",
+      "qNo": "2.4.10",
+      "group": "2",
+      "groupTitleBn": "বিভাগ ২ — অতিসংক্ষিপ্ত প্রশ্ন ও বাংলা ব্যাকরণ (SAQ ও ব্যাকরণ)",
+      "groupTitleEn": "Section 2 — Very Short Answer & Bengali Grammar (SAQ)",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ: বাচ্য (কর্মকর্তৃবাচ্য)",
+      "topicEn": "Grammar: Quasi-Passive Voice Example",
+      "questionBn": "কর্মকর্তৃবাচ্যের একটি উদাহরণ দাও।",
+      "questionEn": "Give one example of Karmakartribachya (Quasi-passive voice).",
+      "answerBn": "উদাহরণ: “বাঁশি বাজে।” অথবা “শাঁখ বাজছে।” অথবা “ঘণ্টা বাজে।” (এখানে কর্তা উহ্য, কর্মই কর্তারূপে প্রতীয়মান।)",
+      "answerEn": "Example: 'Banshi baje' (The flute plays) or 'Shankh bajchhe' (The conch blows).",
+      "importanceScore": 90,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-3.1.1",
+      "qNo": "3.1.1",
+      "group": "3",
+      "groupTitleBn": "বিভাগ ৩ — প্রসঙ্গ নির্দেশসহ সংক্ষিপ্ত উত্তর (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 3 — Short Contextual Answers (Prose & Poetry)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "গল্প: বহুরূপী (সুবোধ ঘোষ)",
+      "topicEn": "Prose: Bahurupi (Subodh Ghosh)",
+      "questionBn": "“শুনেছেন হরিদা, কী কাণ্ড হয়েছে?” — কে একথা বলেছেন? ‘কাণ্ড’টা কী ছিল? (১+২)",
+      "questionEn": "'Have you heard, Harida, what an extraordinary thing happened?' — Who said this, and what was the incident? (1+2)",
+      "answerBn": "বক্তা (১ নম্বর): সুবোধ ঘোষ রচিত ‘বহুরূপী’ গল্পে উক্তিটির বক্তা হলেন কথকের বন্ধু ও হরিদার আড্ডার নিয়মিত সঙ্গী ভবতোষ।\n\n‘কাণ্ড’-টির বিবরণ (২ নম্বর): ভবতোষের বর্ণিত ‘কাণ্ড’-টি হল—সম্প্রতি শহরের অতি ধনী ও কৃপণ জগদীশবাবুর বাড়িতে এক দুর্লভ ও অদ্ভুত সন্ন্যাসী টানা সাত দিন অবস্থান করে চলে গেছেন। শোনা যায়, সেই সন্ন্যাসী হিমালয়ের গুহায় থাকেন, সারা বছরে কেবল একটিমাত্র হরীতকী খান এবং তাঁর বয়স হাজার বছরেরও বেশি। অত্যন্ত কঠোর সাধক হওয়ায় তিনি কাউকেই নিজের পায়ের ধুলো নিতে দিতেন না। কিন্তু চতুর জগদীশবাবু একজোড়া কাঠের খড়মে সোনার বোল লাগিয়ে সন্ন্যাসীর পায়ের কাছে ধরলে সন্ন্যাসী বাধ্য হয়ে পা এগিয়ে দেন এবং সেই ফাঁকে জগদীশবাবু তাঁর পায়ের ধুলো সংগ্রহ করেন। এমনকি বিদায়ের সময় জগদীশবাবু তাঁর ঝোলার ভেতর একশো টাকার একটি নোটও গুঁজে দিয়েছিলেন—এই ঘটনাই ছিল ‘কাণ্ড’।",
+      "answerEn": "Speaker (1 mark): Bhabatosh, one of the young friends visiting Harida's room in Subodh Ghosh's 'Bahurupi'.\n\nThe incident (2 marks): An extraordinary Himalayan ascetic—rumoured to be over a thousand years old and surviving on a single myrobalan (haritaki) a year—had stayed for seven days at rich, miserly Jagadishbabu's house. Though he never allowed anyone to touch his feet, clever Jagadishbabu fitted gold-plated straps onto wooden sandals and placed them before him; as the saint stepped in, Jagadishbabu managed to take the dust of his feet and slipped a 100-rupee note into his bag before his departure.",
+      "importanceScore": 90,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. বক্তা: ভবতোষ (‘বহুরূপী’ গল্প) (১ নম্বর)।",
+        "২. হিমালয়ের গুহাবাসী, বছরে একটি হরীতকী খাওয়া হাজার বছরের সন্ন্যাসীর জগদীশবাবুর বাড়িতে সাত দিন অবস্থান।",
+        "৩. সোনার বোল লাগানো খড়ম পরানোর ছলে জগদীশবাবুর পায়ের ধুলো নেওয়া ও ঝোলায় ১০০ টাকার নোট দেওয়া (২ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify speaker Bhabatosh (1 mark).",
+        "2. Describe the rare Himalayan ascetic staying 7 days at Jagadishbabu's house.",
+        "3. Detail the trick with gold-strapped wooden sandals to touch his feet (2 marks)."
+      ],
+      "examinerTipBn": "‘বছরে একটি হরীতকী’, ‘সাত দিন অবস্থান’ এবং ‘সোনার বোল লাগানো কাঠের খড়ম’—এই তিনটি পাঠ্যতথ্য অবশ্যই লিখবে।",
+      "examinerTipEn": "Mention 'one haritaki a year', 'seven-day stay', and 'gold-strapped wooden sandals' for full 3/3.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-3.1.2",
+      "qNo": "3.1.2",
+      "group": "3",
+      "groupTitleBn": "বিভাগ ৩ — প্রসঙ্গ নির্দেশসহ সংক্ষিপ্ত উত্তর (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 3 — Short Contextual Answers (Prose & Poetry)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "গল্প: নদীর বিদ্রোহ (মানিক বন্দ্যোপাধ্যায়)",
+      "topicEn": "Prose: Nodir Bidroho (Manik Bandyopadhyay)",
+      "questionBn": "“একটু মমতা বোধ করিল বটে,” — কীসের প্রতি কার ‘মমতা বোধ’ হয়েছিল? তার মমতা বোধের কারণ কী? (১+২)",
+      "questionEn": "'He did feel a touch of tenderness indeed.' — Who felt tenderness toward what, and why? (1+2)",
+      "answerBn": "উৎস ও পরিচয় (১ নম্বর): মানিক বন্দ্যোপাধ্যায় রচিত ‘নদীর বিদ্রোহ’ গল্পে ত্রিশ বছর বয়সী স্টেশনমাস্টার নদেরচাঁদের তার নিজের হাতে লেখা চিঠিটির প্রতি একটু মমতা বোধ হয়েছিল।\n\nমমতা বোধের কারণ (২ নম্বর): টানা পাঁচ দিন প্রবল বৃষ্টির কারণে নদীর কাছে যেতে না পেরে নদেরচাঁদ গত দু’দিন ধরে ঘরের মধ্যে বসে বৃষ্টির ছন্দের সঙ্গে তাল মিলিয়ে প্রিয়তমা স্ত্রীকে একটি দীর্ঘ পাঁচ পৃষ্ঠার বিরহবেদনাপূর্ণ চিঠি লিখেছিল। চিঠিটি লিখতে গিয়ে তার অন্তরের গভীর প্রেম, নিঃসঙ্গতা ও আবেগ উজাড় করে দিয়েছিল বলে চিঠিটি তার কাছে অত্যন্ত প্রিয় হয়ে উঠেছিল। কিন্তু ষষ্ঠ দিন বিকেলে ব্রিজের ওপর বসে নদীর প্রতি পাগলামি-সুলভ আবেগের বশে সে পকেট থেকে সেই চিঠিটি বের করে পাতাগুলো একে একে নদীর জলে ভাসিয়ে দিতে থাকে; প্রিয় চিঠিটি স্রোতের টানে অদৃশ্য হয়ে যাচ্ছে দেখে নিজের সৃষ্টির প্রতি তার মনে একটু মমতা ও অনুশোচনা জেগে উঠেছিল।",
+      "answerEn": "Identity (1 mark): In Manik Bandyopadhyay's 'Nodir Bidroho', stationmaster Naderchand felt tenderness toward the letter he had written to his wife.\n\nReason (2 marks): Confined indoors during torrential rain, he had poured his deepest loneliness and affection over two days into a five-page letter to his wife. Later, sitting on the railway bridge in a whimsical impulse, he tore and floated its pages down the rushing current—feeling a pang of tenderness as his heartfelt creation vanished into the swirling water.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. নদেরচাঁদের নিজের লেখা চিঠিটির প্রতি মমতা বোধ (১ নম্বর)।",
+        "২. দু’দিন ধরে বৃষ্টির সঙ্গে সুর মিলিয়ে স্ত্রীকে লেখা পাঁচ পৃষ্ঠার বিরহ-চিঠি।",
+        "৩. আবেগের বশে ব্রিজ থেকে চিঠির পাতা নদীর স্রোতে ভাসিয়ে দেওয়ার পর প্রিয় সৃষ্টির প্রতি মমতা জাগা (২ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Naderchand's tenderness toward his own letter (1 mark).",
+        "2. Explain the heartfelt 5-page letter written over two rainy days to his wife.",
+        "3. Describe floating its pages on the river and feeling a pang of regret/affection (2 marks)."
+      ],
+      "examinerTipBn": "‘দু’দিন ধরে লেখা পাঁচ পৃষ্ঠার বিরহ-চিঠি’—এই তথ্যটি দিলে ৩ নম্বর একেবারে নিশ্চিত।",
+      "examinerTipEn": "Include 'five-page letter written over two days' to anchor the answer firmly in the text.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-3.2.1",
+      "qNo": "3.2.1",
+      "group": "3",
+      "groupTitleBn": "বিভাগ ৩ — প্রসঙ্গ নির্দেশসহ সংক্ষিপ্ত উত্তর (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 3 — Short Contextual Answers (Prose & Poetry)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "কবিতা: অভিষেক (মাইকেল মধুসূদন দত্ত)",
+      "topicEn": "Poetry: Abhishek (Michael Madhusudan Dutt)",
+      "questionBn": "“হাসিবে মেঘবাহন”, — ‘মেঘবাহন’ কে? তিনি হাসবেন কেন? (১+২)",
+      "questionEn": "'Meghbahan will laugh!' — Who is 'Meghbahan', and why would he laugh? (1+2)",
+      "answerBn": "‘মেঘবাহন’-এর পরিচয় (১ নম্বর): মাইকেল মধুসূদন দত্তের ‘অভিষেক’ কাব্যাংশে ‘মেঘবাহন’ বলতে স্বর্গরাজ্যের অধীশ্বর দেবরাজ ইন্দ্রকে বোঝানো হয়েছে (মেঘ যাঁর বাহন)।\n\nতাঁর হাসার কারণ (২ নম্বর): রাবণপুত্র মেঘনাদ একদা ঘোর যুদ্ধে স্বর্গরাজ দেবরাজ ইন্দ্রকে পরাজিত ও বন্দি করে ‘ইন্দ্রজিৎ’ উপাধি লাভ করেছিলেন। কিন্তু বীরবাহুর মৃত্যুর পর শোকার্ত বৃদ্ধ পিতা রাবণ যখন স্বয়ং রামচন্দ্রের বিরুদ্ধে যুদ্ধে যাওয়ার প্রস্তুতি নেন, তখন ইন্দ্রজিৎ তীব্র আত্মসম্মানবোধে পিতাকে বাধা দিয়ে বলেন—তাঁর মতো বীরপুত্র জীবিত থাকতে পিতা রাবণ নিজে রণক্ষেত্রে গেলে পরাজিত শত্রু দেবরাজ ইন্দ্র (‘মেঘবাহন’) ইন্দ্রজিতের বীরত্ব নিয়ে বিদ্রূপ ও উপহাস করে হাসবেন, আর মর্ত্যলোকেও লঙ্কার কলঙ্ক রটবে।",
+      "answerEn": "Who 'Meghbahan' is (1 mark): In Michael Madhusudan Dutt's 'Abhishek', 'Meghbahan' (he whose chariot/mount is the clouds) is Indra, King of Heaven.\n\nWhy he would laugh (2 marks): Meghnad had once vanquished Indra in battle to earn the title 'Indrajit'. If aging King Ravana had to march to war himself while his mighty son Indrajit was alive, defeated rival Indra would mockingly laugh at Indrajit's valour, bringing everlasting disgrace upon him.",
+      "importanceScore": 90,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. ‘মেঘবাহন’ = দেবরাজ ইন্দ্র (১ নম্বর)।",
+        "২. ইন্দ্রকে জয় করেই মেঘনাদের ‘ইন্দ্রজিৎ’ নামলাভ।",
+        "৩. ইন্দ্রজিৎ জীবিত থাকতে বৃদ্ধ পিতা রাবণ যুদ্ধে গেলে ইন্দ্র উপহাস করে হাসবেন ও ইন্দ্রজিতের বীরত্ব কলঙ্কিত হবে (২ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Meghbahan as Lord Indra (1 mark).",
+        "2. Recall Meghnad earned the name 'Indrajit' by defeating Indra.",
+        "3. Explain Indrajit's fear of Indra's scorn if Ravana fought while Indrajit lived (2 marks)."
+      ],
+      "examinerTipBn": "‘মেঘবাহন = দেবরাজ ইন্দ্র’ এবং ‘ইন্দ্রকে পরাজিত করে ইন্দ্রজিৎ নামলাভ’—এই পৌরাণিক সূত্রটি অবশ্যই দেবে।",
+      "examinerTipEn": "Connect 'Meghbahan = Indra' directly with how Meghnad won the title 'Indrajit'.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-3.2.2",
+      "qNo": "3.2.2",
+      "group": "3",
+      "groupTitleBn": "বিভাগ ৩ — প্রসঙ্গ নির্দেশসহ সংক্ষিপ্ত উত্তর (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 3 — Short Contextual Answers (Prose & Poetry)",
+      "marks": 3,
+      "type": "short",
+      "topicBn": "কবিতা: প্রলয়োল্লাস (কাজী নজরুল ইসলাম)",
+      "topicEn": "Poetry: Pralayollas (Kazi Nazrul Islam)",
+      "questionBn": "“আসছে নবীন — জীবনহারা অ-সুন্দরে করতে ছেদন!” — উদ্ধৃতিটির তাৎপর্য ব্যাখ্যা করো। (৩)",
+      "questionEn": "'The New is arriving — to sever the lifeless, ugly old order!' — Explain the significance of this line. (3)",
+      "answerBn": "উৎস ও প্রসঙ্গ: বিদ্রোহী কবি কাজী নজরুল ইসলামের ‘অগ্নিবীণা’ কাব্যগ্রন্থের অন্তর্গত ‘প্রলয়োল্লাস’ কবিতা থেকে প্রশ্নোদ্ধৃত পঙ্‌ক্তিটি নেওয়া হয়েছে।\n\nতাৎপর্য বিশ্লেষণ: কবি নজরুল ছিলেন পরাধীনতার শৃঙ্খলভাঙা বিপ্লব ও সত্য-শিব-সুন্দরের পূজারি। ব্রিটিশ ঔপনিবেশিক শাসনে পরাধীন ভারতের জরাজীর্ণ, প্রাণহীন, অত্যাচারী ও অসুন্দর সমাজব্যবস্থা কবিকে গভীরভাবে ব্যথিত করেছিল। তাই তিনি ‘নবীন’ অর্থাৎ ব্রিটিশ-বিরোধী তরুণ বিপ্লবী শক্তি ও কালবৈশাখী-সদৃশ নবযুগের আগমনকে উল্লাসের সঙ্গে স্বাগত জানিয়েছেন। কবির দৃঢ় বিশ্বাস, এই নবীন শক্তি কোনো অহেতুক ধ্বংস নয়—বরং প্রাণহীন, পচা-গলা ‘জীবনহারা অ-সুন্দর’ পরাধীনতাকে নির্মূল (‘ছেদন’) করে তার ধ্বংসস্তূপের ওপর এক স্বাধীন, সুন্দর ও প্রাণবন্ত নতুন ভারতবর্ষ নির্মাণ করবে।",
+      "answerEn": "Source: Kazi Nazrul Islam's 'Pralayollas' (from 'Agnibina').\n\nSignificance: Under oppressive British colonial rule, Indian society had become stagnant, lifeless, and ugly ('jibanhara a-sundar'). Here 'Nabin' (the New) symbolizes fiery young revolutionaries and the tempestuous dawn of a new era. Nazrul assures readers that this storm arrives not for senseless ruin, but to surgically sever ('chhedan') colonial bondage and decay so a free, vibrant, and beautiful new order can emerge.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. উৎস: কাজী নজরুল ইসলামের ‘অগ্নিবীণা’ কাব্যগ্রন্থের ‘প্রলয়োল্লাস’।",
+        "২. ‘নবীন’ = তরুণ বিপ্লবী শক্তি ও কালবৈশাখী-সম নবযুগের দূত; ‘জীবনহারা অ-সুন্দর’ = পরাধীনতার জীর্ণ, অত্যাচারী ব্যবস্থা।",
+        "৩. তাৎপর্য: প্রলয় ও ছেদনের মধ্য দিয়েই স্বাধীন, সুন্দর নবসৃষ্টির সূচনা।"
+      ],
+      "stepsEn": [
+        "1. Cite Nazrul's 'Pralayollas' from 'Agnibina'.",
+        "2. Decode 'Nabin' (revolutionary youth/new age) and 'jibanhara a-sundar' (decayed colonial bondage).",
+        "3. Emphasize purposeful destruction ushering in freedom and beauty."
+      ],
+      "examinerTipBn": "২০১৭ সালের মাধ্যমিকে হুবহু এই প্রশ্নটিই ৩.২.১ দাগে এসেছিল! ‘নবীন’ ও ‘জীবনহারা অ-সুন্দর’—দুটি প্রতীকের ব্যাখ্যা স্পষ্ট রাখবে।",
+      "examinerTipEn": "Verbatim repeat from 2017! Decode both metaphors ('Nabin' and 'jibanhara a-sundar') cleanly.",
+      "repeatedYears": [
+        2017,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-4.1",
+      "qNo": "4.1",
+      "group": "4",
+      "groupTitleBn": "বিভাগ ৪ — রচনাধর্মী প্রশ্ন (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 4 — Descriptive Questions (Prose & Poetry)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "গল্প: জ্ঞানচক্ষু (আশাপূর্ণা দেবী)",
+      "topicEn": "Prose: Gyanchakshu (Ashapurna Devi)",
+      "questionBn": "“তার চেয়ে দুঃখের কিছু নেই, তার থেকে অপমানের!” — কার এমন দুঃখ-অপমান বোধ হয়েছিল? তার এমন মনে হওয়ার কারণ কী? (১+৪)",
+      "questionEn": "'There is nothing sadder than that, nothing more humiliating!' — Who felt this grief and humiliation, and why? (1+4)",
+      "answerBn": "উৎস ও চরিত্র (১ নম্বর): আশাপূর্ণা দেবী রচিত ‘জ্ঞানচক্ষু’ গল্পের কেন্দ্রীয় চরিত্র কিশোর তপনের মনে এই গভীর দুঃখ ও অপমানবোধ জেগেছিল।\n\nএমন মনে হওয়ার কারণ (৪ নম্বর):\n১. গল্প প্রকাশের স্বপ্ন ও পরিবারের উত্তেজনা: মামাবাড়িতে বসে জীবনের প্রথম গল্প ‘প্রথম দিন’ লিখে তপন যখন জানতে পারল যে লেখক ছোটোমেসোর সাহায্যে ‘সন্ধ্যাতারা’ পত্রিকায় সেটি ছাপা হয়ে বেরিয়েছে, তখন সারা বাড়িতে শোরগোল পড়ে গেল। তপনও রোমাঞ্চিত হল এই ভেবে যে হাজার হাজার ছেলেমেয়ের হাতে ঘুরবে তার লেখা গল্প।\n২. মেসোর ‘কারেকশান’-এর নামে মৌলিকতা ধ্বংস: মায়ের কথায় গলা পরিষ্কার করে তপন যখন পরিবারের সবার সামনে ছাপা গল্পটি পড়তে শুরু করল, তখনই ঘটল চরম বিপর্যয়! সে স্তম্ভিত হয়ে দেখল, ছোটোমেসো ‘একটু-আধটু কারেকশান’ করার নামে তপনের গল্পটি আগাগোড়া বদলে নিজের পাকা হাতে সম্পূর্ণ নতুন করে লিখে দিয়েছেন—প্রতিটি লাইন তপনের কাছে অচেনা ও আনকোরা।\n৩. নিজের নামে পরের লেখা পড়ার লজ্জা ও গ্লানি: গল্পের ওপরে লেখকের নাম হিসেবে ‘শ্রীতপনকুমার রায়’ ছাপা থাকলেও তপন নিজের সৃষ্টির কোনো চিহ্নই সেখানে খুঁজে পেল না। এদিকে বাড়ির সবাই তপনের প্রতিভার বদলে ছোটোমেসোর ‘মহত্ত্ব’ ও কৃপার প্রশংসায় পঞ্চমুখ। নিজের গল্প পড়তে বসে অন্যের লেখা লাইন পাঠ করতে হওয়ার চেয়ে বড়ো দুঃখ ও অপমান একজন সচেতন কিশোর লেখকের কাছে আর কিছু হতে পারে না।\n৪. জ্ঞানচক্ষু উন্মীলন ও দৃঢ় সংকল্প: গভীর লজ্জা ও অভিমানে তপন ছাদে উঠে শার্টের তলা দিয়ে চোখের জল মোছে এবং সেদিনই তার প্রকৃত ‘জ্ঞানচক্ষু’ খুলে যায়—সে প্রতিজ্ঞা করে, কখনো যদি লেখা ছাপতে দেয় তবে নিজে গিয়ে দেবে, নিজের কাঁচা লেখা; ছাপা হোক বা না হোক, আর কারও করুণা ও ‘কারেকশান’-এর ওপর নির্ভর করবে না।",
+      "answerEn": "Identity (1 mark): Teenaged protagonist Tapan in Ashapurna Devi's 'Gyanchakshu'.\n\nReasons for his grief & humiliation (4 marks):\n1. High hopes: Thrilled that his first story 'Pratham Din' was printed in 'Sandhyatara' through his writer-uncle Chhoto Meso, Tapan felt proud amidst family excitement.\n2. Total erasure of his own voice: Ordered by his mother to read it aloud, Tapan is devastated to discover that under the pretext of minor corrections, Chhoto Meso has completely rewritten every single sentence in his polished adult hand.\n3. Bitter humiliation: Seeing 'Sri Tapankumar Ray' printed above lines that aren't his own—while relatives lavish praise solely on Meso's generosity—fills Tapan with unbearable shame. Reading another's words under one's own name felt like the deepest possible indignity.\n4. Awakening: Weeping privately on the roof, Tapan gains true insight ('gyanchakshu') and vows never again to depend on anyone's favours, submitting only his own raw writing himself.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. চরিত্র: কিশোর তপন (‘জ্ঞানচক্ষু’, আশাপূর্ণা দেবী) (১ নম্বর)।",
+        "২. ‘সন্ধ্যাতারা’ পত্রিকায় ‘প্রথম দিন’ গল্প প্রকাশের উত্তেজনা।",
+        "৩. পড়তে গিয়ে মেসোর ‘কারেকশান’-এর নামে সম্পূর্ণ নতুন করে লেখা দেখে স্তম্ভিত হওয়া।",
+        "৪. নিজের নামে অন্যের লেখা পড়ার লজ্জা, পরিবারে মেসোর মহত্ত্বের প্রশংসা ও ছাদে উঠে তপনের স্বনির্ভর সংকল্প (৪ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Tapan from Ashapurna Devi's 'Gyanchakshu' (1 mark).",
+        "2. Initial excitement at seeing 'Pratham Din' in 'Sandhyatara'.",
+        "3. Shock of discovering Meso completely rewrote every line.",
+        "4. Humiliation of reading another's words under his name, culminating in his rooftop vow (4 marks)."
+      ],
+      "examinerTipBn": "২০২৩ সালের ৪.২ প্রশ্নের সঙ্গে এর গভীর সাদৃশ্য রয়েছে। ‘নিজের গল্প পড়তে বসে অন্যের লেখা লাইন পড়া’-র যন্ত্রণা এবং তপনের শেষ সংকল্প অবশ্যই স্পষ্ট করে লিখবে।",
+      "examinerTipEn": "Closely echoes 2023 Q4.2—highlight the exact sting of reading someone else's lines under one's own name and Tapan's final resolve.",
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-4.2",
+      "qNo": "4.2",
+      "group": "4",
+      "groupTitleBn": "বিভাগ ৪ — রচনাধর্মী প্রশ্ন (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 4 — Descriptive Questions (Prose & Poetry)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "গল্প: পথের দাবী (শরৎচন্দ্র চট্টোপাধ্যায়)",
+      "topicEn": "Prose: Pather Dabi (Sarat Chandra Chattopadhyay)",
+      "questionBn": "“এই জানোয়ারটাকে ওয়াচ করবার দরকার নেই।” — ‘জানোয়ারটা’ বলতে কাকে বোঝানো হয়েছে? তাকে ‘ওয়াচ’ করবার দরকার নেই কেন লেখো। (১+৪)",
+      "questionEn": "'There is no need to keep watch on this creature.' — Who is referred to as 'this creature' (janoyarta), and why did the speaker deem watching him unnecessary? (1+4)",
+      "answerBn": "উৎস ও ‘জানোয়ারটা’-র পরিচয় (১ নম্বর): শরৎচন্দ্র চট্টোপাধ্যায় রচিত ‘পথের দাবী’ গদ্যাংশে পুলিশ অফিসার জগদীশবাবু উদ্ধৃত তাচ্ছিল্যপূর্ণ উক্তিটি করেছেন; এখানে ‘জানোয়ারটা’ বলতে দুর্ধর্ষ বিপ্লবী সব্যসাচী মল্লিক সন্দেহে পুলিশ স্টেশনে আটক গিরীশ মহাপাত্রকে বোঝানো হয়েছে।\n\n‘ওয়াচ’ (নজরদারি) করবার দরকার নেই মনে করার কারণ (৪ নম্বর):\n১. রুগ্‌ণ ও ভগ্ন শারীরিক অবস্থা: গিরীশ মহাপাত্রের বয়স বছর ত্রিশ-বত্রিশ হলেও রোদে-পোড়া তামাটে গায়ের রং, শীর্ণ ও দুর্বল দেহ এবং সামান্য কাশির পরিশ্রমেই হাঁপিয়ে ওঠার লক্ষণ দেখে পুলিশ নিশ্চিত হয় যে লোকটি দুরারোগ্য রোগে আক্রান্ত এবং প্রায় মৃত্যুশয্যাগত। প্রবল শক্তিধর বিপ্লবী সব্যসাচী এমন ভগ্নস্বাস্থ্যের হতে পারেন না।\n২. অদ্ভুত ও বাহারি বেশভূষা: তার মাথায় উগ্র নেবুর তেলের গন্ধ, সামনের চুল বড়ো অথচ ঘাড়-কানের দিক ছাঁটা, পরনে কালো মখমল-পাড় বিলাতি মিলের শাড়ি, গায়ে রামধনু রঙের জাপানি সিল্কের চুড়িদার পাঞ্জাবি, পকেটে বাঘ-আঁকা রুমাল এবং পায়ে সবুজ মোজা ও বার্নিশ-করা পাম্প শু। এমন হাস্যকর বাবুগিরি-প্রবণ সামান্য কারখানার মিস্ত্রি কোনোমতেই বিদেশি ডিগ্রিধারী অসামান্য পণ্ডিত সব্যসাচী হতে পারে না বলে পুলিশের দৃঢ় ধারণা জন্মে।\n৩. গাঁজার কলকে উদ্ধার ও সাধারণ নেশাখোরের ভান: খানাতল্লাশিতে তার ট্যাঁক ও পকেট থেকে গাঁজার কলকে, লোহার কম্পাস, ফুটরুল, বিড়ি ও দেশলাই উদ্ধার হয়। গিরীশ গাঁজা খাওয়ার কথা অস্বীকার করলেও আঙুলের দাগ দেখে জগদীশবাবু ধরে নেন সে একজন নিতান্তই মিথ্যেবাদী, নেশাগ্রস্ত ও মামুলি ভবঘুরে মানুষ।\n৪. ছদ্মবেশের চতুর সাফল্য: এভাবেই গিরীশ মহাপাত্র (আসলে স্বয়ং সব্যসাচী মল্লিক) তাঁর নিখুঁত অভিনয় ও অদ্ভুত ছদ্মবেশে ঝানু পুলিশকর্তা নিমাইবাবু ও জগদীশবাবুকে সম্পূর্ণ বোকা বানান; তাই জগদীশবাবু নিশ্চিত হয়ে বলেন যে এই নিরীহ ‘জানোয়ারটাকে’ আর ওয়াচ করার কোনো দরকার নেই।",
+      "answerEn": "Identity (1 mark): Spoken disdainfully by police officer Jagadishbabu in Sarat Chandra's 'Pather Dabi', referring to Girish Mahapatra, detained on suspicion of being revolutionary Sabyasachi Mallick.\n\nWhy watching him was deemed unnecessary (4 marks):\n1. Frail, sickly physique: Despite being around 30–32, his sunburnt complexion, emaciated frame, and breathless coughing fits convinced police he was dying of consumption—nothing like the formidable Sabyasachi.\n2. Ludicrous foppish attire: Drenched in lemon hair oil, wearing a rainbow Japanese silk panjabi, tiger-printed handkerchief, velvet-bordered dhoti/sari, green socks, and varnished shoes, he looked like an eccentric factory mechanic, totally unlike the foreign-educated intellectual Sabyasachi.\n3. Hemp pipe & petty-addict image: Finding a hemp pipe (ganjar kalke), bidis, compass, and foot-rule in his pockets—paired with his flimsy denials—persuaded Jagadishbabu he was a harmless, lying addict.\n4. Triumph of disguise: Fooled completely by Sabyasachi's masterful impersonation, Jagadishbabu dismissed him as a worthless 'creature' not worth wasting surveillance on.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. বক্তা জগদীশবাবু; ‘জানোয়ারটা’ = গিরীশ মহাপাত্র (১ নম্বর)।",
+        "২. ভগ্ন স্বাস্থ্য, হাঁপ ধরা কাশি ও দুর্বল চেহারা।",
+        "৩. অদ্ভুত বাহারি সাজপোশাক (রামধনু পাঞ্জাবি, নেবুর তেল, বাঘ-আঁকা রুমাল, সবুজ মোজা) যা শিক্ষিত সব্যসাচীর সঙ্গে বেমানান।",
+        "৪. পকেট থেকে গাঁজার কলকে উদ্ধার ও নেশাগ্রস্ত মামুলি লোক বলে জগদীশবাবুর ভুল সিদ্ধান্ত (৪ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify speaker (Jagadishbabu) and subject (Girish Mahapatra) (1 mark).",
+        "2. Frail health and coughing fits.",
+        "3. Comical, eccentric clothing mismatched with brilliant doctor Sabyasachi.",
+        "4. Discovery of hemp pipe convincing police he was a trivial addict (4 marks)."
+      ],
+      "examinerTipBn": "গিরীশের তল্লাশিতে প্রাপ্ত সামগ্রী (গাঁজার কলকে, কম্পাস, ফুটরুল, বিড়ি) এবং তাঁর অদ্ভুত সাজপোশাকের নিখুঁত বিবরণ দিলে পূর্ণ ৫ নম্বর নিশ্চিত।",
+      "examinerTipEn": "List both his bizarre attire and pocket contents (hemp pipe, compass, foot-rule) to secure full 5/5.",
+      "repeatedYears": [
+        2017,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-5.1",
+      "qNo": "5.1",
+      "group": "4",
+      "groupTitleBn": "বিভাগ ৪ — রচনাধর্মী প্রশ্ন (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 4 — Descriptive Questions (Prose & Poetry)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "কবিতা: অস্ত্রের বিরুদ্ধে গান (জয় গোস্বামী)",
+      "topicEn": "Poetry: Astrer Biruddhe Gaan (Joy Goswami)",
+      "questionBn": "“অস্ত্র ফ্যালো, অস্ত্র রাখো পায়ে” — কবি অস্ত্র ফেলতে বলেছেন কেন? অস্ত্র পায়ে রাখার তাৎপর্য কী? (২+৩)",
+      "questionEn": "'Drop your weapons, lay them at my feet' — Why does the poet urge abandoning weapons? What is the significance of laying weapons at the feet (of song)? (2+3)",
+      "answerBn": "উৎস ও প্রসঙ্গ: কবি জয় গোস্বামীর ‘পাতার পোশাক’ কাব্যগ্রন্থের অন্তর্গত ‘অস্ত্রের বিরুদ্ধে গান’ কবিতার সূচনাতেই যুদ্ধবাজ ও হিংস্র পৃথিবীর প্রতি কবির এই উদাত্ত আহ্বান ধ্বনিত হয়েছে।\n\nকবি অস্ত্র ফেলতে বলেছেন কেন (২ নম্বর):\nঅস্ত্র হল হিংসা, রক্তপাত, যুদ্ধ, আধিপত্যবাদ ও ধ্বংসের প্রতীক। যুগে যুগে মানুষের তৈরি মারণাস্ত্র অসংখ্য নিরপরাধ প্রাণ কেড়ে নিয়েছে, সভ্যতাকে রক্তাক্ত করেছে এবং শান্তি, ভ্রাতৃত্ব ও মানবিক মূল্যবোধকে ধ্বংস করেছে। শকুন-চিলের মতো যুদ্ধবাজ শক্তির হাতে উদ্যত অস্ত্র আজ সমগ্র মানবজাতির অস্তিত্বের সংকট ডেকে এনেছে। তাই রক্তপাত থামিয়ে একটি শান্তিপূর্ণ ও বাসযোগ্য পৃথিবী গড়তেই কবি মানবসমাজকে অস্ত্র ত্যাগ (‘অস্ত্র ফ্যালো’) করতে বলেছেন।\n\nঅস্ত্র পায়ে রাখার তাৎপর্য (৩ নম্বর):\n১. হিংসার ওপর প্রেম ও শিল্পের চূড়ান্ত বিজয়: কবিতার শেষে কবি স্পষ্ট করে বলেছেন—“অস্ত্র ফ্যালো, অস্ত্র রাখো গানের দুটি পায়ে।” ‘পায়ে রাখা’ হল বিনম্র আত্মসমর্পণ ও শ্রদ্ধানিবেদনের চিরন্তন ভারতীয় প্রতীক। এর তাৎপর্য হল—পেশিশক্তি, বুলেট ও যুদ্ধের দম্ভকে বিসর্জন দিয়ে মানবিকতা, সৌন্দর্য ও সুরের (গানের) কাছে নতিস্বীকার করা।\n২. ‘গানের বর্ম’ ও নৈতিক শক্তির প্রতিষ্ঠা: কবি বিশ্বাস করেন, অস্ত্রের জবাব পালটা অস্ত্র নয়; বরং মানুষের শুভবুদ্ধি, সংগীত ও ভালোবাসার ‘গানের বর্ম’ বুলেটকে প্রতিহত করতে পারে এবং গানের গায়ে হাত রেখেই যুদ্ধের রক্ত মুছে ফেলা সম্ভব।\n৩. চিরন্তন মানবিকতার জাগরণ: যাঁরা ক্ষমতার অহংকারে অস্ত্র হাতে তুলে নিয়েছেন, তাঁরাও যেন একদিন নিজের বিবেকবোধে জাগ্রত হয়ে হিংস্রতা ত্যাগ করেন এবং কোকিলের সহস্র গানের মতো মানবিকতার সুরে বিশ্বকে ভরিয়ে তোলেন—‘অস্ত্র পায়ে রাখা’-র মধ্যে এই মহান শান্তিবাদী স্বপ্নই নিহিত রয়েছে।",
+      "answerEn": "Source: Opening refrain of Joy Goswami's 'Astrer Biruddhe Gaan' (from 'Patar Poshak').\n\nWhy drop weapons (2 marks):\nWeapons embody violence, domination, bloodshed, and the ruin of civilization. Brandished by predatory warmongers ('vultures and kites'), arms threaten human survival and destroy peace and brotherhood; hence the poet commands humanity to renounce them.\n\nSignificance of laying weapons at the feet (3 marks):\n1. Surrender of violence to art & love: Completed later as 'lay your weapons at the two feet of song', placing something at the feet signifies humble surrender and reverence—submitting brute force to compassion and harmony.\n2. Triumph of moral strength: Rather than answering arms with arms, the 'armour of song' deflects bullets and wipes away bloodstains.\n3. Awakening of conscience: It envisions a world where even aggressors lay down arms in humility and join humanity's thousand songs of peace.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. উৎস: জয় গোস্বামীর ‘পাতার পোশাক’ কাব্যগ্রন্থের ‘অস্ত্রের বিরুদ্ধে গান’।",
+        "২. অস্ত্র ফেলার কারণ: অস্ত্র হিংসা, রক্তপাত ও মানবসভ্যতার ধ্বংসের প্রতীক; শান্তি প্রতিষ্ঠার জন্য অস্ত্রবর্জন অপরিহার্য (২ নম্বর)।",
+        "৩. পায়ে রাখার তাৎপর্য: ‘গানের দুটি পায়ে’ সমর্পণ = যুদ্ধ ও দম্ভের আত্মসমর্পণ, প্রেম-শিল্প-মানবিকতার বিজয় ও গানের বর্মে বুলেট প্রতিরোধ (৩ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Cite Joy Goswami's 'Patar Poshak'.",
+        "2. Explain why weapons must be discarded (war, bloodshed, ruin) (2 marks).",
+        "3. Decode 'at the feet (of song)' as surrender of aggression to love, art, and moral humanism (3 marks)."
+      ],
+      "examinerTipBn": "প্রথম অংশে ‘অস্ত্র ফেলা’-র কারণ (২ নম্বর) এবং দ্বিতীয় অংশে ‘গানের দুটি পায়ে রাখা’-র আত্মসমর্পণ ও শান্তিবাদী তাৎপর্য (৩ নম্বর) আলাদা করে ব্যাখ্যা করবে।",
+      "examinerTipEn": "Clearly separate the 2-mark reason for disarmament from the 3-mark symbolic significance of laying weapons at the feet of song.",
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-5.2",
+      "qNo": "5.2",
+      "group": "4",
+      "groupTitleBn": "বিভাগ ৪ — রচনাধর্মী প্রশ্ন (গল্প ও কবিতা)",
+      "groupTitleEn": "Section 4 — Descriptive Questions (Prose & Poetry)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "কবিতা: অসুখী একজন (পাবলো নেরুদা)",
+      "topicEn": "Poetry: Asukhi Ekjan (Pablo Neruda, trans. Nabarun Bhattacharya)",
+      "questionBn": "“সে জানত না আমি আর কখনো ফিরে আসব না।” — বক্তা কে? ‘সে’ বলতে কাকে বোঝানো হয়েছে? বক্তার ফিরে না আসার কারণ কী? (১+১+৩)",
+      "questionEn": "'She did not know I would never return again.' — Who is the speaker? Whom does 'she' refer to? Why did the speaker never return? (1+1+3)",
+      "answerBn": "উৎস ও বক্তা (১ নম্বর): চিলির নোবেলজয়ী কবি পাবলো নেরুদা রচিত এবং নবারুণ ভট্টাচার্য অনূদিত ‘অসুখী একজন’ কবিতায় প্রশ্নোদ্ধৃত পঙ্‌ক্তিটির বক্তা হলেন কবিতার কথক (স্বয়ং কবি বা এক বিপ্লবী স্বদেশত্যাগী সৈনিক)।\n\n‘সে’-র পরিচয় (১ নম্বর): এখানে ‘সে’ বলতে দরজায় অপেক্ষারত কথকের প্রিয়তমা সেই মেয়েটিকে বোঝানো হয়েছে—যিনি বৃহত্তর ব্যঞ্জনায় কথকের স্বদেশ, মাতৃভূমি, প্রেম ও শাশ্বত প্রতীক্ষার প্রতীক।\n\nবক্তার ফিরে না আসার কারণ (৩ নম্বর):\n১. কর্তব্য ও সংগ্রামের অনিবার্য আহ্বান: জীবনের বৃহত্তর কর্তব্য, স্বদেশ-স্বাধীনতার সংগ্রাম অথবা অনিবার্য নির্বাসনের টানে কথক তাঁর প্রিয় ঘর, বারান্দা, ঝুলন্ত বিছানা এবং ভালোবাসার মানুষটিকে পেছনে ফেলে দূর থেকে দূরতর প্রান্তে পাড়ি জমান।\n২. সময়ের অনন্ত প্রবাহ ও বিস্মৃতির ব্যবধান: কথকের চলে যাওয়ার পর একটি কুকুর চলে গেল, গির্জার এক নান হেঁটে গেল, এক সপ্তাহ, একটি বছর পেরিয়ে গেল—বৃষ্টি এসে কথকের পায়ের দাগ ধুয়ে দিল, পরিত্যক্ত রাস্তায় ঘাস জন্মাল, আর পাথরের মতো ভারী বছরগুলো মেয়েটির মাথার ওপর দিয়ে পরপর নেমে এল। দীর্ঘ বিচ্ছেদ ও অনিবার্য নিয়তির টানে কথকের আর কখনো ফিরে আসা সম্ভব হল না।\n৩. ভয়াবহ যুদ্ধের বিভীষিকা: এরপর রক্তের এক আগ্নেয় পাহাড়ের মতো নেমে এল সর্বগ্রাসী যুদ্ধ। সমতলে আগুন ধরে গেল, শিশু-বাড়িঘর, কবির মিষ্টি বাড়ি ও গোলাপি গাছ, শান্ত হলুদ দেবতারা—সব চূর্ণ হয়ে গেল, শহর হয়ে গেল কাঠকয়লা আর রক্তের কালো দাগ। যুদ্ধ ও মৃত্যুর এই নির্মম বাস্তবতা কথকের ফিরে আসার সমস্ত পথ চিরতরে রুদ্ধ করে দিল। অথচ মৃত্যুহীন ভালোবাসা নিয়ে সেই ‘অসুখী’ মেয়েটি অনন্তকাল ধরে তাঁরই প্রতীক্ষায় দাঁড়িয়ে রইল।",
+      "answerEn": "Speaker (1 mark): The narrator/poet himself (or a departing revolutionary/soldier) in Pablo Neruda's 'Asukhi Ekjan' (translated by Nabarun Bhattacharya).\n\nWho 'she' is (1 mark): The beloved woman left waiting at the doorway—symbolizing timeless love, home, and the motherland.\n\nReasons for never returning (3 marks):\n1. Call of duty/exile: Compelled by struggle, duty, or exile, the narrator leaves his cherished home and beloved behind to journey far away.\n2. Relentless passage of time: Weeks and stone-heavy years roll by; rain washes away his footprints and grass covers the street, turning temporary parting into permanent separation.\n3. Cataclysm of war: War erupts 'like a fiery mountain of blood', burning plains, shattering his sweet home, pink tree, and ancient gods, turning the city into charcoal and bloodstains. War and fate permanently sever any path of return—leaving the faithful woman eternally waiting.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. বক্তা: কবিতার কথক/কবি (পাবলো নেরুদা, অনুবাদ: নবারুণ ভট্টাচার্য) (১ নম্বর)।",
+        "২. ‘সে’ = দরজায় অপেক্ষমাণ প্রিয়তমা মেয়েটি তথা স্বদেশ-সত্তার প্রতীক (১ নম্বর)।",
+        "৩. ফিরে না আসার কারণ: দূর-দূরান্তরে যাত্রা/সংগ্রামের আহ্বান, দীর্ঘ সময়ের ব্যবধান (বৃষ্টিতে পায়ের দাগ মোছা, ঘাস জন্মানো) এবং সর্বগ্রাসী রক্তক্ষয়ী যুদ্ধের ধ্বংসলীলা (৩ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify narrator/poet (Neruda / trans. Nabarun Bhattacharya) (1 mark).",
+        "2. Identify 'she' as the waiting beloved/homeland symbol (1 mark).",
+        "3. Explain departure for struggle/exile, passage of years, and devastating war closing all paths of return (3 marks)."
+      ],
+      "examinerTipBn": "১+১+৩ নম্বর বিভাজন অনুযায়ী তিনটি স্পষ্ট অনুচ্ছেদে উত্তর লিখবে; ‘রক্তের এক আগ্নেয় পাহাড়ের মতো যুদ্ধ’ ও ‘পাথরের মতো বছর’—এই চিত্রকল্পগুলি অবশ্যই যুক্ত করবে।",
+      "examinerTipEn": "Structure strictly into 3 paragraphs (1+1+3) and cite Neruda's striking images ('stone-heavy years', 'war like a fiery mountain of blood').",
+      "repeatedYears": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-6.1",
+      "qNo": "6.1",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "প্রবন্ধ: হারিয়ে যাওয়া কালি কলম (শ্রীপান্থ)",
+      "topicEn": "Essay: Hariye Jaowa Kali Kalam (Sripantha)",
+      "questionBn": "“আশ্চর্য, সবই আজ অবলুপ্তির পথে।” — কোন্ জিনিস অবলুপ্তির পথে? কীভাবে জিনিসটি অবলুপ্তির পথে গেল আলোচনা করো। (১+৪)",
+      "questionEn": "'Strangely, all of them are nearing extinction today.' — What things are nearing extinction, and how did they come to face extinction? (1+4)",
+      "answerBn": "উৎস ও অবলুপ্তির পথে থাকা জিনিস (১ নম্বর): শ্রীপান্থ (নিখিল সরকার) রচিত ‘হারিয়ে যাওয়া কালি কলম’ প্রবন্ধে প্রশ্নোদ্ধৃত উক্তিতে হাতে লেখার ঐতিহ্যবাহী উপকরণ—অর্থাৎ নানা ধরনের ফাউন্টেন পেন (ঝরনা কলম), নিবের কলম, রকমারি কালি, কাচ-মাটি-পিতল-সোনা-রুপোর দোয়াত, কলমদানি ও ব্লটিং পেপার—এসবেরই অবলুপ্তির কথা বলা হয়েছে।\n\nকীভাবে এগুলি অবলুপ্তির পথে গেল (৪ নম্বর):\n১. সস্তা বলপেন বা ডটপেনের আগ্রাসন: একসময়ে মানুষ যত্ন করে বাঁশের কঞ্চি, খাগের কলম, পালকের কুইল, কাঠের হাতলে নিব-কলম এবং পরে ফাউন্টেন পেন ব্যবহার করত। কিন্তু বাজারে সহজলভ্য, সস্তা এবং ঝামেলাহীন বলপেন (ডটপেন) আসার পর কালি ভরার ও নিব যত্ন নেওয়ার ঝক্কি এড়াতে সাধারণ মানুষ দ্রুত ফাউন্টেন পেন, কালি ও দোয়াত ত্যাগ করল।\n২. আধুনিক যন্ত্র ও কম্পিউটারের সর্বগ্রাসী দাপট: লেখক লক্ষ্য করেছেন, একসময় কলকাতার অফিস-কাছারি, সংবাদপত্র দপ্তর ও সাহিত্যিকদের টেবিলে কলম ছিল অপরিহার্য; কিন্তু এখন সর্বত্র কম্পিউটার ও টাইপরাইটারের জয়জয়কার। তাঁর নিজের অফিসের সকলের সামনেই কম্পিউটার—একমাত্র লেখক নিজেই তখনো কলম ধরে বসে ছিলেন। আজকের যুগে ল্যাপটপ ও স্মার্টফোন হাতে লেখার প্রয়োজন প্রায় শূন্যে নামিয়ে এনেছে।\n৩. ফাউন্টেন পেনের জৌলুস ও শিল্পীমনের অবসান: একসময় শৈলজানন্দ মুখোপাধ্যায়, শরৎচন্দ্র চট্টোপাধ্যায়, রবীন্দ্রনাথ কিংবা সত্যজিৎ রায়ের মতো মনীষীরা কলম ও নিবের মর্যাদা রক্ষা করতেন। কিন্তু আধুনিক ব্যস্ত জীবনে সুন্দর হস্তাক্ষর (ক্যালিগ্রাফি) ও কালি-কলমের প্রতি সেই শিল্পীসুলভ ভালোবাসা আজ হারিয়ে গেছে।\n৪. লেখকের গভীর আক্ষেপ: লেখক আশঙ্কা করেছেন, এমন দিন হয়তো খুব দূরে নয় যেদিন বাংলায় ‘কালি নেই, কলম নেই, বলে আমি মুন্সি’ প্রবাদটি সত্যি হয়ে দাঁড়াবে এবং দোয়াত-কলম কেবল জাদুঘরের দ্রষ্টব্য বস্তুতে পরিণত হবে।",
+      "answerEn": "What is facing extinction (1 mark): In Sripantha's 'Hariye Jaowa Kali Kalam', traditional handwriting instruments—fountain pens, nib pens, assorted inks, glass/brass/gold/earthen inkpots, pen-stands, and blotting paper—are all heading toward extinction.\n\nHow they came to face extinction (4 marks):\n1. Invasion of cheap ballpoint pens: Requiring no refilling or nib maintenance, cheap, hassle-free ballpoints swiftly displaced inkpots, nibs, and fountain pens from daily use.\n2. Dominance of computers & digital devices: Offices, newsrooms, and writers' desks have been taken over by computers—Sripantha remarks that he was the lone pen-holder left in his computerized office.\n3. Decline of calligraphic appreciation: The artistic pride in fine nibs and ink once cherished by figures like Satyajit Ray and Sailajananda has faded in the fast-paced modern world.\n4. Author's lament: Sripantha fears ink and pens will soon survive solely as museum exhibits.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. অবলুপ্তির পথে: ফাউন্টেন পেন, নিব-কলম, কালি, দোয়াত, কলমদানি ও ব্লটিং পেপার (১ নম্বর)।",
+        "২. সস্তা ও ঝামেলাহীন বলপেন/ডটপেনের বাজার দখল।",
+        "৩. অফিস-আদালত ও সর্বত্র কম্পিউটারের সর্বগ্রাসী প্রসার (লেখকের অফিসের উদাহরণ)।",
+        "৪. হস্তলিপি-শিল্পের প্রতি অনীহা ও লেখকের শঙ্কা (জাদুঘরের বস্তু হয়ে যাওয়া) (৪ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. List fountain pens, inks, inkpots, pen-stands, blotting paper (1 mark).",
+        "2. Rise of cheap, convenient ballpoint pens.",
+        "3. Computerization of offices and publishing (Sripantha's own office example).",
+        "4. Loss of calligraphic craft and fear of pens becoming museum relics (4 marks)."
+      ],
+      "examinerTipBn": "২০২২-এর ৬.১ প্রশ্নের পুনরাবৃত্তি! বলপেনের প্রসার এবং লেখকের নিজের অফিসে একমাত্র কলম-ব্যবহারকারী হয়ে থাকার প্রসঙ্গটি অবশ্যই লিখবে।",
+      "examinerTipEn": "Direct repeat from 2022 Q6.1! Include ballpoint pens and Sripantha being the sole pen-user left in his computerized office.",
+      "repeatedYears": [
+        2022,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-6.2",
+      "qNo": "6.2",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "প্রবন্ধ: বাংলা ভাষায় বিজ্ঞান (রাজশেখর বসু)",
+      "topicEn": "Essay: Bangla Bhashay Bigyan (Rajsekhar Basu)",
+      "questionBn": "“আমাদের আলংকারিকগণ শব্দের ত্রিবিধ কথা বলেছেন।” — ‘ত্রিবিধ’ কথা কী কী? তাদের প্রয়োগমূলক দিকগুলি সম্পর্কে আলোচনা করো। (১+৪)",
+      "questionEn": "'Our rhetoricians have spoken of a threefold power of words.' — What are these three powers, and discuss their practical application in writing. (1+4)",
+      "answerBn": "উৎস ও ‘ত্রিবিধ’ কথা (১ নম্বর): প্রাবন্ধিক রাজশেখর বসু রচিত ‘বাংলা ভাষায় বিজ্ঞান’ প্রবন্ধ অনুসারে প্রাচীন ভারতীয় আলংকারিকগণ শব্দের যে ত্রিবিধ বৃত্তি বা শক্তির কথা বলেছেন, তা হল— ১. অভিধা, ২. লক্ষণা এবং ৩. ব্যঞ্জনা।\n\nতিনটি শব্দশক্তির স্বরূপ ও প্রয়োগমূলক দিক (৪ নম্বর):\n১. অভিধা: শব্দের যে শক্তি তার মুখ্য, আভিধানিক ও সরাসরি অর্থ প্রকাশ করে, তাকে ‘অভিধা’ বলে। যেমন—‘পঙ্কজ’ শব্দের অভিধার্থ হল পদ্মফুল, কিংবা ‘জল’ বলতে প্রাণদায়ী তরল পদার্থকে বোঝায়। প্রয়োগমূলক দিক: রাজশেখর বসুর মতে, বিজ্ঞানবিষয়ক সাহিত্যে কেবলমাত্র এই ‘অভিধা’ শক্তিরই প্রাধান্য থাকা আবশ্যক—কারণ বিজ্ঞানের মূল লক্ষ্য হল তথ্য ও তত্ত্বকে দ্ব্যর্থহীন, স্পষ্ট, যুক্তিনিষ্ঠ ও নির্ভুলভাবে পাঠকের সামনে তুলে ধরা।\n২. লক্ষণা: যখন শব্দের মুখ্য অর্থ বাধাপ্রাপ্ত হয়ে তার সঙ্গে সম্পর্কযুক্ত কোনো গৌণ বা পরোক্ষ অর্থ প্রকাশ পায়, তখন তাকে ‘লক্ষণা’ বলে। যেমন—‘বাংলার মুখ আমি দেখিয়াছি’ বা ‘কলিঙ্গ সাহসী’ (এখানে দেশ নয়, দেশবাসী)। প্রয়োগমূলক দিক: কাব্য, সাহিত্য ও দৈনন্দিন কথাবার্তায় লক্ষণা রস ও সৌন্দর্য সৃষ্টি করলেও বিজ্ঞানরচনায় এর অযথা প্রয়োগ বক্তব্যকে অস্পষ্ট ও বিভ্রান্তিকর করে তোলে।\n৩. ব্যঞ্জনা: অভিধা ও লক্ষণাকে অতিক্রম করে শব্দের যে সূক্ষ্ম শক্তি এক গভীরতর, অতিরিক্ত ও ইঙ্গিতময় ভাব বা রস জাগিয়ে তোলে, তাকে ‘ব্যঞ্জনা’ বলে। যেমন—কবিতায় ‘গোধূলি’ বা ‘সন্ধ্যা’ কেবল দিনের শেষ নয়, জীবনের অবসান বা বিষাদের ইঙ্গিতও বহন করে। প্রয়োগমূলক দিক: কাব্যসাহিত্যে ব্যঞ্জনার মহিমা অসীম, কিন্তু বৈজ্ঞানিক প্রবন্ধে ব্যঞ্জনা বা বহু-অর্থবোধকতা সম্পূর্ণ বর্জনীয়—কারণ এতে একেক পাঠক একেক অর্থ করলে বৈজ্ঞানিক সত্য ব্যাহত হয়।\n\nউপসংহার: তাই রাজশেখর বসুর স্পষ্ট নির্দেশ—বৈজ্ঞানিক সাহিত্যে উপমা ও রূপক সামান্য চললেও লক্ষণা ও ব্যঞ্জনার প্রয়োগ বর্জন করে একমাত্র ‘অভিধা’ শক্তির সরল, স্পষ্ট ও প্রত্যক্ষ প্রকাশভঙ্গিই অনুসরণ করা উচিত।",
+      "answerEn": "The threefold powers (1 mark): According to Indian rhetoricians cited in Rajsekhar Basu's 'Bangla Bhashay Bigyan', the three powers of words are: 1. Abhidha (Denotation), 2. Lakshana (Indication/Secondary sense), and 3. Byanjana (Suggestion/Connotation).\n\nNature & practical application (4 marks):\n1. Abhidha: Conveys the primary, literal, unambiguous dictionary meaning. Application: Essential for scientific literature, where clarity, precision, and freedom from ambiguity are paramount.\n2. Lakshana: Sets aside the literal sense to convey a closely linked figurative/secondary meaning (e.g., calling a nation 'brave' to mean its people). Application: Enriches poetry and conversation, but clouds scientific accuracy.\n3. Byanjana: Evokes deep, layered, implied emotional/aesthetic suggestions beyond literal and secondary meanings. Application: Vital in poetry, yet unsuitable for science where multiple interpretations cause confusion.\n\nConclusion: Basu concludes that scientific writing must rely strictly on Abhidha, avoiding Lakshana and Byanjana (allowing only minimal simile/metaphor).",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. ত্রিবিধ কথা: অভিধা, লক্ষণা ও ব্যঞ্জনা (১ নম্বর)।",
+        "২. অভিধা = মুখ্য/সরাসরি অর্থ -> বিজ্ঞানরচনায় একমাত্র অভিধাই কাম্য।",
+        "৩. লক্ষণা = গৌণ/পরোক্ষ অর্থ -> সাহিত্য-কথ্যভাষায় উপযোগী, বিজ্ঞানে নয়।",
+        "৪. ব্যঞ্জনা = গূঢ়/ইঙ্গিতময় ভাব -> কাব্যে শ্রেষ্ঠ, কিন্তু বিজ্ঞানসাহিত্যে বর্জনীয় (৪ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Name Abhidha, Lakshana, Byanjana (1 mark).",
+        "2. Abhidha (literal): ideal for unambiguous science writing.",
+        "3. Lakshana (secondary/figurative): literary, unsuitable for science.",
+        "4. Byanjana (suggestive): poetic resonance, avoided in science (4 marks)."
+      ],
+      "examinerTipBn": "প্রতিটি শব্দশক্তির সংজ্ঞা, একটি সংক্ষিপ্ত উদাহরণ এবং বিজ্ঞানসাহিত্যে তার উপযোগিতা/অনুপযোগিতা—এই তিনটি দিক লিখলেই ৫-এ ৫ নিশ্চিত!",
+      "examinerTipEn": "For each of the three powers, give definition + brief example + suitability for scientific vs poetic writing.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-7.1",
+      "qNo": "7.1",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "নাট্যাংশ: সিরাজদ্দৌলা (শচীন্দ্রনাথ সেনগুপ্ত)",
+      "topicEn": "Drama: Siraj-ud-Daulah (Sachindranath Sengupta)",
+      "questionBn": "“তোমাকে আমরা তোপের মুখে উড়িয়ে দিতে পারি” — কাকে উদ্দেশ করে বলা? বক্তার এমন বলার কারণ কী? (১+৩)",
+      "questionEn": "'We can blow you away from the mouth of a cannon.' — To whom is this addressed, and why did the speaker say this? (1+3)",
+      "answerBn": "উদ্দিষ্ট ব্যক্তি (১ নম্বর): শচীন্দ্রনাথ সেনগুপ্ত রচিত ‘সিরাজদ্দৌলা’ নাট্যাংশে বক্তা বাংলার নবাব সিরাজদ্দৌলা তাঁর রাজদরবারে উপস্থিত ইংরেজ ইস্ট ইন্ডিয়া কোম্পানির প্রতিনিধি উইলিয়াম ওয়াটসকে উদ্দেশ করে এই কঠোর সতর্কবাণী উচ্চারণ করেছেন।\n\nএমন বলার কারণ (৩ নম্বর):\n১. সন্ধির শর্ত লঙ্ঘন ও রাজদ্রোহমূলক ষড়যন্ত্র: আলিনগরের সন্ধির পর শান্তি ও সম্প্রীতি বজায় রাখার দূত হিসেবে ওয়াটস মুর্শিদাবাদের দরবারে নিযুক্ত হয়েছিলেন। কিন্তু তিনি সেই মর্যাদার অপব্যবহার করে নবাবের সভাসদদের তাঁর বিরুদ্ধে উত্তেজিত করেন এবং কলকাতায় ইংরেজদের নবাবের আদেশ অমান্য করতে প্ররোচিত করেন।\n২. ক্লাইভকে লেখা গোপন চিঠি উদ্ধার: নবাবের গুপ্তচরেরা ওয়াটসের নিজ হাতে লেখা গোপন পত্র উদ্ধার করে, যেখানে ওয়াটস ইংরেজ সেনাপতি ক্লাইভকে জানিয়েছিলেন যে নবাবের ওপর নির্ভর করা অসম্ভব এবং চন্দননগর আক্রমণ করাই বুদ্ধিমানের কাজ। মুন্সিজির পাঠ করা সেই পত্রের মাধ্যমে প্রকাশ্য দরবারে ওয়াটসের বিশ্বাসঘাতকতা ও রাজদ্রোহ হাতেনাতে প্রমাণিত হয়।\n৩. ওয়াটসের স্পর্ধা ও নবাবের ক্ষোভ-সংযম: চরম অপরাধ ধরা পড়ার পরও ওয়াটস অনুতপ্ত না হয়ে নির্বিকার ঔদ্ধত্যে বলেন—“Punish me” এবং “I can only say that I have done my duty.” এই চরম স্পর্ধায় ক্ষুব্ধ হয়েই নবাব স্মরণ করিয়ে দেন যে, রাজদ্রোহের শাস্তি হিসেবে তিনি ওয়াটসকে তোপের মুখে উড়িয়ে দিতে পারেন; তবুও ইংরেজ দূতের প্রতি রাজকীয় ঔদার্য দেখিয়ে তিনি মৃত্যুদণ্ড না দিয়ে তাঁকে তৎক্ষণাৎ দরবার ত্যাগের নির্দেশ দেন।",
+      "answerEn": "Addressee (1 mark): William Watts, the East India Company representative at Murshidabad court, addressed by Nawab Siraj-ud-Daulah.\n\nReasons (3 marks):\n1. Treasonous conspiracy: Appointed under the Treaty of Alinagar to preserve harmony, Watts instead fomented rebellion among Siraj's courtiers and encouraged British defiance.\n2. Incriminating letter exposed: Intercepted correspondence read by Munsiji proved Watts urged Clive to distrust the Nawab and attack Chandernagore.\n3. Arrogant defiance vs royal restraint: Unrepentant, Watts arrogantly replied 'Punish me' and 'I have done my duty.' Furious at this treason and insolence, Siraj asserted his sovereign right to execute him by cannon—yet showed magnanimity by merely banishing him from court.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. বক্তা সিরাজদ্দৌলা, উদ্দিষ্ট ব্যক্তি ইংরেজ প্রতিনিধি ওয়াটস (১ নম্বর)।",
+        "২. আলিনগরের সন্ধি ভঙ্গ ও দরবারে বসে নবাব-বিরোধী চক্রান্ত।",
+        "৩. ক্লাইভকে লেখা গোপন চিঠিতে (চন্দননগর আক্রমণ) রাজদ্রোহের প্রমাণ।",
+        "৪. ওয়াটসের ঔদ্ধত্যে ক্ষুব্ধ নবাবের মৃত্যুদণ্ডের অধিকার স্মরণ করিয়েও দরবার থেকে বহিষ্কার (৩ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Siraj and William Watts (1 mark).",
+        "2. Breach of Alinagar Treaty and court intrigue.",
+        "3. Exposed letter urging an attack on Chandernagore.",
+        "4. Watts's insolence provoking Siraj's threat before mercifully expelling him (3 marks)."
+      ],
+      "examinerTipBn": "‘তোপের মুখে উড়িয়ে দেওয়ার ক্ষমতা থাকা সত্ত্বেও নবাবের রাজকীয় সংযম ও দরবার থেকে বহিষ্কার’—এই শেষ দিকটি উল্লেখ করলে উত্তর পরিপূর্ণ হয়।",
+      "examinerTipEn": "Mentioning Siraj's royal restraint—reminding Watts of his power to execute yet only expelling him—clinches full 4/4.",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-7.2",
+      "qNo": "7.2",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "নাট্যাংশ: সিরাজদ্দৌলা (শচীন্দ্রনাথ সেনগুপ্ত)",
+      "topicEn": "Drama: Siraj-ud-Daulah (Sachindranath Sengupta)",
+      "questionBn": "“জাতির সৌভাগ্য সূর্য আজ অস্তাচলগামী,” — বক্তা কে? উক্তিটির তাৎপর্য বিশ্লেষণ করো। (১+৩)",
+      "questionEn": "'The sun of the nation's good fortune is setting today.' — Who is the speaker? Analyze the significance of this remark. (1+3)",
+      "answerBn": "বক্তা (১ নম্বর): নাট্যকার শচীন্দ্রনাথ সেনগুপ্ত রচিত ‘সিরাজদ্দৌলা’ নাট্যাংশে প্রশ্নোদ্ধৃত মর্মস্পর্শী উক্তিটির বক্তা হলেন বাংলার শেষ স্বাধীন নবাব সিরাজদ্দৌলা।\n\nউক্তিটির তাৎপর্য (৩ নম্বর):\n১. ইংরেজ কোম্পানির আগ্রাসন ও সার্বভৌমত্বের সংকট: আলিবর্দি খানের মৃত্যুর পর বাংলার মসনদে বসেই তরুণ সিরাজ দেখতে পেলেন বণিক ইংরেজরা বিনাশুল্কে বাণিজ্যের অপব্যবহার করছে, নবাবের নিষেধ অমান্য করে কলকাতায় দুর্গনির্মাণ করছে এবং চন্দননগর দখল করে নিয়ে বাংলার স্বাধীনতা হরণের চূড়ান্ত ষড়যন্ত্রে নেমেছে।\n২. স্বজন ও সভাসদদের ঘৃণ্য বিশ্বাসঘাতকতা: বাইরের শত্রুর চেয়েও ভয়ংকর ছিল ঘরের শত্রু। নিজের মাসি ঘসেটি বেগমের প্রতিহিংসা এবং সিপাহসালার মীরজাফর, রাজবল্লভ, রায়দুর্লভ ও জগৎশেঠের মতো প্রভাবশালী সভাসদদের ইংরেজদের সঙ্গে গোপন আঁতাত নবাবকে চারদিক থেকে নিঃসঙ্গ ও অসহায় করে তুলেছিল।\n৩. আসন্ন পরাধীনতার করুণ পূর্বাভাস ও দেশপ্রেম: সিরাজ স্পষ্ট উপলব্ধি করেছিলেন, ঘরের বিভেদ ও বিদেশি চক্রান্তের ফলে পলাশির আসন্ন যুদ্ধে বাংলার দীর্ঘদিনের স্বাধীনতার গৌরবময় সূর্য চিরতরে অস্তমিত হতে চলেছে, আর জাতির ভাগ্যাকাশে নেমে আসছে দীর্ঘ পরাধীনতার অন্ধকার। এই উক্তিতে কেবল একজন সিংহাসনচ্যুত শাসকের নয়, বরং মাতৃভূমির আসন্ন দুর্দিনে ব্যথিত এক অকৃত্রিম দেশপ্রেমিকের গভীর আর্তনাদ ও দূরদৃষ্টিই প্রতিফলিত হয়েছে।",
+      "answerEn": "Speaker (1 mark): Bengal's last independent Nawab, Siraj-ud-Daulah, in Sachindranath Sengupta's drama.\n\nSignificance (3 marks):\n1. Colonial encroachment: British abuse of trade privileges, unauthorized fortification of Calcutta, and seizure of Chandernagore gravely threatened Bengal's sovereignty.\n2. Treachery within: Worse than external foes was internal betrayal by his aunt Ghaseti Begum and key courtiers—Mir Jafar, Rajballabh, Raidurlabh, and Jagat Seth—leaving him isolated.\n3. Tragic foresight & patriotism: Siraj foresaw that internal treachery and British aggression were about to extinguish Bengal's sun of independence, plunging the nation into centuries of colonial night. The line captures his agonizing love for his homeland.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. বক্তা: বাংলার শেষ স্বাধীন নবাব সিরাজদ্দৌলা (১ নম্বর)।",
+        "২. ইংরেজদের আগ্রাসন (কলকাতায় দুর্গনির্মাণ, চন্দননগর দখল)।",
+        "৩. ঘরের শত্রু (ঘসেটি বেগম, মীরজাফর, রাজবল্লভ, জগৎশেঠ)-এর বিশ্বাসঘাতকতা।",
+        "৪. বাংলার আসন্ন পরাধীনতার পূর্বাভাস ও সিরাজের অকৃত্রিম দেশপ্রেমের করুণ প্রকাশ (৩ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Nawab Siraj-ud-Daulah (1 mark).",
+        "2. British aggression (fortification, Chandernagore).",
+        "3. Internal betrayal (Ghaseti Begum, Mir Jafar, Rajballabh, Jagat Seth).",
+        "4. Tragic premonition of colonial servitude and deep patriotism (3 marks)."
+      ],
+      "examinerTipBn": "‘বাইরের শত্রু (ইংরেজ আগ্রাসন)’ এবং ‘ঘরের শত্রু (মীরজাফর-ঘসেটিদের ষড়যন্ত্র)’—এই দুই দিকের চাপে ‘সৌভাগ্য সূর্য অস্তাচলগামী’ হওয়ার তাৎপর্য স্পষ্টভাবে ফুটিয়ে তুলবে।",
+      "examinerTipEn": "Frame the analysis around the dual pincer of external British aggression and internal court betrayal.",
+      "repeatedYears": [
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-8.1",
+      "qNo": "8.1",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "সহায়ক পাঠ: কোনি (মতি নন্দী)",
+      "topicEn": "Rapid Reader: Koni (Moti Nandi)",
+      "questionBn": "“এটা বুকের মধ্যে পুষে রাখুক।” — ‘এটা’ কী? কীভাবে, কার মধ্যে এটা তৈরি হয়েছিল? (১+৪)",
+      "questionEn": "'Let her keep this burning inside her chest.' — What is 'this' (eta)? How and in whom was it created? (1+4)",
+      "answerBn": "উৎস ও ‘এটা’-র পরিচয় (১ নম্বর): মতি নন্দী রচিত ‘কোনি’ উপন্যাসে সাঁতার-প্রশিক্ষক ক্ষিতীশ সিংহ এই উক্তিটি করেছেন। এখানে ‘এটা’ বলতে কোনির মনে জন্ম নেওয়া তীব্র অপমানবোধ, হিংস্র আক্রোশ ও প্রতিদ্বন্দ্বিতার আগুনকে বোঝানো হয়েছে।\n\nকার মধ্যে এবং কীভাবে এটা তৈরি হয়েছিল (৪ নম্বর):\n১. চিড়িয়াখানায় বেড়াতে যাওয়া ও জলতেষ্টা: কোনিকে মানসিক আনন্দ ও উদ্দীপনা দেওয়ার জন্য একদিন ক্ষিতীশ সিংহ তাকে কলকাতার আলিপুর চিড়িয়াখানায় কুমির ও নানা পশুপাখি দেখাতে নিয়ে গিয়েছিলেন। রোদের মধ্যে ঘুরতে ঘুরতে কোনির প্রচণ্ড জলতেষ্টা পায়।\n২. স্কুলশিক্ষিকার নির্মম অপমান: কাছেই একদল নামী স্কুলের ছাত্রী (যাদের মধ্যে ছিল বালিগঞ্জ সুইমিং ক্লাবের সাঁতারু হিয়া মিত্র) বেড়াতে এসেছিল এবং তাদের কাছে ঠান্ডা জল ছিল। কোনি তাদের কাছে একটু জল চাইতে গেলে তাদের শিক্ষিকা কোনির দরিদ্র, মলিন চেহারা দেখে তাচ্ছিল্যের সঙ্গে তাকে ফিরিয়ে দেন ও অপমান করেন। এর ফলে কোনি তীব্র অপমানবোধে জ্বলে ওঠে।\n৩. হিয়া মিত্রের প্রতি কোনির ক্ষোভ ও জলের গ্লাস ফেলে দেওয়া: একটু পরেই ছাত্রীদের একজন—হিয়া মিত্র—একটি প্লাস্টিকের গ্লাসে করে জল নিয়ে কোনির কাছে এসে বিনয়ের সঙ্গে ক্ষমা চেয়ে জল খেতে অনুরোধ করে। কিন্তু অপমানিত, জেদি ও ক্রুদ্ধ কোনি হিয়ার হাতের গ্লাসে সজোরে ধাক্কা মেরে জল মাটিতে ফেলে দেয় এবং দৃঢ়ভাবে বলে ওঠে—“তুই আমার বন্ধু নোস!”\n৪. ক্ষিতীশের মনস্তাত্ত্বিক দূরদর্শিতা: ক্ষিতীশ সিংহ এই ঘটনা দেখে প্রথমে কিছুটা বিব্রত হলেও তিনি চিনতে পারেন যে হিয়া মিত্রই ভবিষ্যতে সাঁতারের পুলে কোনির প্রধান প্রতিদ্বন্দ্বী হতে চলেছে। তাই ক্ষিতীশ কোনিকে বকাবকি না করে মনে মনে ভাবেন—হিয়ার প্রতি এই হিংস্র আক্রোশ ও অপমানের আগুনটা ‘বুকের মধ্যে পুষে রাখুক’ কোনি, কারণ এই জেদই তাকে কঠোর অনুশীলনে এবং চ্যাম্পিয়ন হওয়ার লড়াইয়ে অপ্রতিরোধ্য শক্তি জোগাবে।",
+      "answerEn": "What 'this' ('eta') is (1 mark): Spoken by coach Kshitish Singha in Moti Nandi's 'Koni', 'this' refers to the fierce sense of humiliation, resentment, and competitive fire ignited within Koni.\n\nIn whom & how it was created (4 marks):\n1. Visit to the Zoo: Kshitish took Koni to Alipore Zoo to cheer her up, where she grew intensely thirsty in the sun.\n2. Humiliation by a schoolteacher: When Koni asked a group of affluent schoolgirls nearby for water, their teacher scornfully shooed the impoverished girl away.\n3. Clash with Hiya Mitra: Feeling sorry, one of the girls—Hiya Mitra (Ballygunge Club's rising swimmer)—brought Koni water in a plastic cup and apologized. Burning with injured pride, Koni struck the cup out of Hiya's hand, spilling the water and rejecting her friendship.\n4. Kshitish's insight: Recognizing Hiya as Koni's future chief rival, Kshitish chose not to scold Koni, thinking instead that nursing this fierce resentment in her heart would fuel her relentless drive to become a champion.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. বক্তা ক্ষিতীশ সিংহ; ‘এটা’ = কোনির মনে জন্ম নেওয়া হিংস্র আক্রোশ ও অপমানবোধ (১ নম্বর)।",
+        "২. আলিপুর চিড়িয়াখানায় বেড়াতে যাওয়া ও কোনির জলতেষ্টা।",
+        "৩. শিক্ষিকার তাচ্ছিল্যে অপমান এবং হিয়া মিত্র জল নিয়ে এলে গ্লাসে ধাক্কা মেরে জল ফেলে দেওয়া।",
+        "৪. ভবিষ্যতের প্রধান প্রতিদ্বন্দ্বী হিয়ার বিরুদ্ধে এই আক্রোশকেই জয়ের জ্বালানি হিসেবে দেখার ক্ষিতীশের দূরদর্শিতা (৪ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Kshitish and 'eta' as Koni's fierce resentment/competitive fire (1 mark).",
+        "2. Zoo trip and Koni's thirst.",
+        "3. Teacher's scornful dismissal and Koni knocking away Hiya Mitra's offered cup of water.",
+        "4. Kshitish's realization that this fire against future rival Hiya will drive Koni to greatness (4 marks)."
+      ],
+      "examinerTipBn": "২০১৯ সালের মাধ্যমিকে ৮.২ দাগে হুবহু এই প্রশ্ন এসেছিল! ‘চিড়িয়াখানা’, ‘শিক্ষিকার অপমান’, ‘হিয়া মিত্রের জলের গ্লাস ফেলে দেওয়া’ ও ‘ক্ষিতীশের দূরদর্শিতা’ অবশ্যই লিখবে।",
+      "examinerTipEn": "Direct repeat from 2019 Q8.2! Include the zoo setting, teacher's insult, spilling Hiya's cup, and Kshitish's coaching psychology.",
+      "repeatedYears": [
+        2019,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-8.2",
+      "qNo": "8.2",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "সহায়ক পাঠ: কোনি (মতি নন্দী)",
+      "topicEn": "Rapid Reader: Koni (Moti Nandi)",
+      "questionBn": "“তবে আপনার হার্টটা বোধ হয় বেশিদিন এই গন্ধমাদন টানতে পারবে না।” — কে, কাকে একথা বলেছিল? বক্তার একথা বলার কারণ কী? (২+৩)",
+      "questionEn": "'However, your heart probably won't be able to haul this Gandhamadan mountain for much longer.' — Who said this to whom, and why? (2+3)",
+      "answerBn": "বক্তা ও উদ্দিষ্ট ব্যক্তি (২ নম্বর): মতি নন্দী রচিত ‘কোনি’ উপন্যাসের প্রথম পরিচ্ছেদে উদ্ধৃত ব্যঙ্গাত্মক ও সতর্কতামূলক উক্তিটি সাঁতার-প্রশিক্ষক ক্ষিতীশ সিংহ (বক্তা) গঙ্গার ঘাটে মালিশরত বিপুলবপু ধনী ব্যবসায়ী বিষ্টুচরণ ধরকে (উদ্দিষ্ট ব্যক্তি) বলেছিলেন।\n\nবক্তার একথা বলার কারণ (৩ নম্বর):\n১. বিষ্টুচরণ ধরের অতিকায় ও স্থূলকায় দেহ: বড়োবাজারের ঝাড়ন মশলার ব্যবসায়ী বিষ্টুচরণ ধরের বয়স মাত্র চল্লিশ, অথচ তাঁর শরীরের ওজন সাড়ে তিন মণ (প্রায় ১৪০ কেজি)! তাঁর স্থূল, মেদবহুল বিশালাকার দেহ দেখে কৌতুকপ্রিয় ও স্বাস্থ্যসচেতন ক্ষিতীশ সিংহ তাঁকে মনে মনে ‘হিপো’ এবং পুরাণের বিশাল ‘গন্ধমাদন’ পর্বতের সঙ্গে তুলনা করেন।\n২. হাঁপানি, শ্বাসকষ্ট ও অলস জীবনযাত্রা: বারুণীর দিনে গঙ্গার ঘাটে ছেঁড়া মাদুরে শুয়ে বিষ্টু ধর মালিশওয়ালাকে দিয়ে ‘তানপুরা-তবলা’ ঢঙে মালিশ করাচ্ছিলেন। নিজের দেহের ভারে তিনি নিজে এপাশ থেকে ওপাশ ফিরতেও পারছিলেন না—মালিশওয়ালার সাহায্য নিতে হচ্ছিল। উপরন্তু তাঁর শ্বাসপ্রশ্বাসের কষ্ট ও চর্বির পাহাড় দেখে নিয়মিত শরীরচর্চাকারী ক্ষিতীশ বুঝে যান তাঁর স্বাস্থ্য চরম বিপদের মুখে।\n৩. ‘কেচ্ছা সাধন’ তথা অতিরিক্ত খাওয়ার ভণ্ডামি: বিষ্টু ধর যখন গর্ব করে নিজের ‘ডায়েটিং’-এর (১৫টি লুচি, ৩০০ গ্রাম ক্ষীর, ২৫০ গ্রাম চালের ভাত, ১২টি রুটি) ফিরিস্তি দিচ্ছিলেন, তখন ক্ষিতীশ তীব্র শ্লেষ ও সতর্কতার সুরে তাঁকে মনে করিয়ে দেন—অর্থের জোরে সব কেনা গেলেও অনিয়ন্ত্রিত ভোজনবিলাস ও ব্যায়ামহীনতায় জমা ‘গন্ধমাদন’-সম এই বিশাল শরীরের বোঝা তাঁর দুর্বল হৃদ্‌যন্ত্র আর বেশিদিন বইতে পারবে না।",
+      "answerEn": "Speaker & Addressee (2 marks): In Chapter 1 of Moti Nandi's 'Koni', swimming coach Kshitish Singha (speaker) says this to obese wealthy merchant Bishtucharan Dhar (addressee) at the Ganges ghat.\n\nReasons for the remark (3 marks):\n1. Gargantuan physique: Aged only forty yet weighing nearly 140 kg (3.5 maunds), Bishtu Dhar's mountainous body prompts fitness-conscious Kshitish to liken him to a 'hippo' and the mythological Mount Gandhamadan.\n2. Breathlessness & immobility: Lying on a mat getting massaged, Bishtu could not even roll over without the masseur's help, clearly straining his heart.\n3. Absurd 'dieting' hypocrisy: Hearing Bishtu boast of eating 15 luchis, 300g kheer, 250g rice, and 12 rotis as 'austerity', Kshitish sarcastically warns that his overworked heart cannot drag that 'Gandhamadan' of fat much longer.",
+      "importanceScore": 91,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. বক্তা: ক্ষিতীশ সিংহ; উদ্দিষ্ট ব্যক্তি: বিষ্টুচরণ ধর (২ নম্বর)।",
+        "২. চল্লিশ বছর বয়সে সাড়ে তিন মণ ওজন—তাই ‘গন্ধমাদন’ পর্বতের সঙ্গে তুলনা।",
+        "৩. নিজে পাশ ফিরতে অক্ষমতা, অলসতা ও অনিয়ন্ত্রিত ভোজনবিলাস (ডায়েটিং-এর ভণ্ডামি)।",
+        "৪. স্বাস্থ্যসচেতন ক্ষিতীশের ব্যঙ্গ ও হৃদ্‌যন্ত্রের বিপদ সম্পর্কে সতর্কবাণী (৩ নম্বর)।"
+      ],
+      "stepsEn": [
+        "1. Identify Kshitish Singha (speaker) and Bishtucharan Dhar (addressee) (2 marks).",
+        "2. Explain the 'Gandhamadan' comparison (140 kg at age 40).",
+        "3. Note his immobility during massage and absurd 'diet' boast.",
+        "4. Explain Kshitish's sarcastic health warning about heart strain (3 marks)."
+      ],
+      "examinerTipBn": "‘বক্তা = ক্ষিতীশ সিংহ’ ও ‘উদ্দিষ্ট = বিষ্টুচরণ ধর’ (১+১ = ২ নম্বর) প্রথমেই স্পষ্টভাবে লিখে তারপর ‘সাড়ে তিন মণ ওজন’ ও ‘গন্ধমাদন’ উপমার কারণ (৩ নম্বর) ব্যাখ্যা করবে।",
+      "examinerTipEn": "Clearly score the initial 2 marks by naming both speaker and addressee right away, then explain the 3-mark 'Gandhamadan' imagery.",
+      "repeatedYears": [
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-8.3",
+      "qNo": "8.3",
+      "group": "5",
+      "groupTitleBn": "বিভাগ ৫ — প্রবন্ধ, নাট্যাংশ (সিরাজদ্দৌলা) ও সহায়ক পাঠ (কোনি)",
+      "groupTitleEn": "Section 5 — Essay, Drama (Siraj-ud-Daulah) & Rapid Reader (Koni)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "সহায়ক পাঠ: কোনি (মতি নন্দী)",
+      "topicEn": "Rapid Reader: Koni (Moti Nandi)",
+      "questionBn": "“ফাইট, কোনি ফাইট” — সাধারণ মেয়ে থেকে চ্যাম্পিয়ন হয়ে উঠতে গিয়ে কোনিকে কী ধরনের ‘ফাইট’ করতে হয়েছিল সংক্ষেপে তার পরিচয় দাও। (৫)",
+      "questionEn": "'Fight, Koni, fight!' — Briefly describe the various kinds of 'fights' Koni had to wage in rising from an ordinary slum girl to a National Champion. (5)",
+      "answerBn": "ভূমিকা: মতি নন্দী রচিত ‘কোনি’ উপন্যাসের প্রাণমন্ত্র হল—“ফাইট, কোনি ফাইট!” শ্যামপুকুর বস্তির এক দরিদ্র, অশিক্ষিত ও উপেক্ষিত কিশোরী থেকে ভারতসেরা সাঁতার চ্যাম্পিয়ন হয়ে ওঠার পথটি কোনির কাছে ছিল বহুমুখী সংগ্রাম বা ‘ফাইট’-এর এক অনুপম মহাকাব্য।\n\nকোনির বহুমুখী ‘ফাইট’-এর পরিচয়:\n১. চরম দারিদ্র্যের বিরুদ্ধে ফাইট: সাত ভাইবোন ও বিধবা মায়ের অভাবী সংসারে একমাত্র রোজগেরে দাদা কমল যক্ষ্মায় মারা গেলে কোনিদের পরিবার তীব্র অনাহারের মুখে পড়ে। পেটে খিদে নিয়ে, একটা সাঁতারের কস্ট্যুম কেনার সামর্থ্যহীন অবস্থা থেকে ক্ষিদ্দার ‘প্রজাপতি’ দোকানে কাজ করে ও পুষ্টির অভাব কাটিয়ে তাকে লড়তে হয়েছে।\n২. শারীরিক ক্লান্তি ও নিজের সঙ্গে ফাইট: সাঁতারের কৌশল রপ্ত করতে গিয়ে ক্ষিতীশ সিংহের কঠোর অনুশাসনে তাকে ঘণ্টার পর ঘণ্টা জলে ভেসে থাকতে হয়েছে, ক্লান্তি ও চোখের জলকে জয় করে নিজের সীমাবদ্ধতার বিরুদ্ধে প্রতিদিন কঠিন ‘ফাইট’ করতে হয়েছে।\n৩. সামাজিক অবজ্ঞা ও অপমানের বিরুদ্ধে ফাইট: গরিব, কালো ও অশিক্ষিত মেয়ে হওয়ায় চিড়িয়াখানায় শিক্ষিকার অপমান, সাঁতারের ক্লাবে অমিয়া-বেলাদের ‘ঝি’ বলে তাচ্ছিল্য এবং মাদ্রাজে মিথ্যা চোর-অপবাদ ও চড় খাওয়ার যন্ত্রণা সহ্য করে সেই অপমানকে জয়ের জেদে রূপান্তরিত করতে হয়েছে।\n৪. ক্রীড়া-রাজনীতি ও বঞ্চনার বিরুদ্ধে ফাইট: ক্ষিদ্দার শিষ্যা হওয়ায় জুপিটার ক্লাবের হরিচরণ ও ধীরেন ঘোষরা তাকে ক্লাবে ঢুকতে দেয়নি, প্রথম হয়েও তাকে দ্বিতীয় ঘোষণা করেছে, বাংলা দল থেকে বাদ দিতে চেয়েছে এবং মাদ্রাজে একের পর এক ইভেন্টে তাকে গ্যালারিতে বসিয়ে রেখেছে।\n৫. চূড়ান্ত লক্ষ্যের ফাইট: সমস্ত বঞ্চনা ও অভিমান জয় করে রিলে রেসে রমা যোশির তিন সেকেন্ড পরে জলে ঝাঁপিয়ে পড়ে ক্ষিদ্দার সেই মন্ত্র—‘ফাইট, কোনি ফাইট!’—বুকে নিয়ে রমা যোশিকে পরাজিত করে কোনি বাংলার জন্য স্বর্ণপদক ছিনিয়ে আনে।\n\nউপসংহার: এভাবেই দারিদ্র্য, অবজ্ঞা, ষড়যন্ত্র ও নিজের ক্লান্তির বিরুদ্ধে অদম্য ‘ফাইট’ করেই সাধারণ কোনি হয়ে উঠেছিল বঙ্গবাসীর গর্ব—এক অসাধারণ চ্যাম্পিয়ন।",
+      "answerEn": "Introduction: 'Fight, Koni, fight!' is the beating heart of Moti Nandi's 'Koni', chronicling Kanakchampa Pal's multi-front battle from Shyampukur slum to National swimming glory.\n\nKoni's multi-front 'fights':\n1. Fight against crushing poverty: Facing starvation after elder brother Kamal's death from TB, working at Khidda's shop 'Prajapati' while training without even affording a swimsuit.\n2. Fight against physical fatigue & self: Enduring Khidda's gruelling hour-long drills, tears, and exhaustion to push past her physical limits.\n3. Fight against social humiliation: Overcoming class prejudice—the zoo insult, Amiya calling her a 'maidservant' ('jhi'), and a false theft charge and slap at Madras.\n4. Fight against sports politics & exclusion: Surviving Jupiter Club's boycott, rigged results, selection sabotage, and being benched at Madras.\n5. Final fight in the pool: Diving 3 seconds behind Maharashtra's Rama Joshi in the relay and overtaking her under Khidda's battle cry to win National gold.",
+      "importanceScore": 97,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. দারিদ্র্যের বিরুদ্ধে ফাইট (শ্যামপুকুর বস্তি ও দাদা কমলের মৃত্যু)।",
+        "২. শারীরিক ক্লান্তি ও নিজের সীমাবদ্ধতার বিরুদ্ধে ফাইট।",
+        "৩. সামাজিক অপমানের বিরুদ্ধে ফাইট (চিড়িয়াখানা, ‘ঝি’ কটাক্ষ, চোর বদনাম)।",
+        "৪. ক্রীড়া-রাজনীতি ও বঞ্চনার বিরুদ্ধে ফাইট (জুপিটার ক্লাব ও মাদ্রাজে বসিয়ে রাখা)।",
+        "৫. রমা যোশিকে হারিয়ে চ্যাম্পিয়ন হওয়ার চূড়ান্ত ফাইট।"
+      ],
+      "stepsEn": [
+        "1. Fight against poverty.",
+        "2. Fight against fatigue and self-doubt.",
+        "3. Fight against social humiliation.",
+        "4. Fight against club politics and benching.",
+        "5. Final victorious fight against Rama Joshi."
+      ],
+      "examinerTipBn": "২০২০ সালের ৮.১ প্রশ্নের হুবহু পুনরাবৃত্তি! পাঁচটি আলাদা পয়েন্টে কোনির পাঁচ ধরনের ‘ফাইট’ সাজিয়ে লিখলে পূর্ণ ৫ নম্বর নিশ্চিত।",
+      "examinerTipEn": "Verbatim repeat from 2020 Q8.1! Structuring the 5 dimensions of Koni's 'fight' as crisp bullet headings guarantees 5/5.",
+      "repeatedYears": [
+        2020,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-9",
+      "qNo": "9",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 4,
+      "type": "writing",
+      "topicBn": "বঙ্গানুবাদ (চলিত গদ্যে)",
+      "topicEn": "Translation (English to Bengali)",
+      "questionBn": "নিম্নলিখিত ইংরেজি অনুচ্ছেদটির চলিত বাংলা গদ্যে বঙ্গানুবাদ করো। (৪)",
+      "questionEn": "Translate the given English passage into fluent standard colloquial Bengali (Chalit Gadya). (4)",
+      "answerBn": "আমরা বিজ্ঞানের যুগে বাস করছি। বিজ্ঞান অনেক কিছু আবিষ্কার ও উদ্ভাবন করেছে। বিদ্যুৎ হল মানুষের প্রতি বিজ্ঞানের অন্যতম শ্রেষ্ঠ উপহার। বিদ্যুৎ আমাদের জীবনযাত্রার ধারাকে প্রায় সম্পূর্ণ বদলে দিয়েছে।",
+      "answerEn": "Standard Bengali translation: 'Amra bigyaner juge bas karchhi. Bigyan anek kichhu abishkar o udbhaban karechhe. Bidyut holo manusher prati bigyaner anyatama shreshtha upahar. Bidyut amader jibanjatrar dharake pray sampurna badle diyechhe.'",
+      "importanceScore": 90,
+      "importanceTier": "High Priority",
+      "passage": "We are living in an age of Science. Science has discovered and invented many things. Electricity is one of the greatest gifts of Science to man. Electricity has almost changed the mode of our life.",
+      "stepsBn": [
+        "বাক্য ১: We are living in an age of Science. -> আমরা বিজ্ঞানের যুগে বাস করছি।",
+        "বাক্য ২: Science has discovered and invented many things. -> বিজ্ঞান অনেক কিছু আবিষ্কার ও উদ্ভাবন করেছে।",
+        "বাক্য ৩: Electricity is one of the greatest gifts of Science to man. -> বিদ্যুৎ হল মানুষের প্রতি বিজ্ঞানের অন্যতম শ্রেষ্ঠ উপহার।",
+        "বাক্য ৪: Electricity has almost changed the mode of our life. -> বিদ্যুৎ আমাদের জীবনযাত্রার ধারাকে প্রায় সম্পূর্ণ বদলে দিয়েছে।"
+      ],
+      "stepsEn": [
+        "Sentence 1: 'age of Science' -> বিজ্ঞানের যুগ.",
+        "Sentence 2: Distinguish 'discovered' (আবিষ্কার) and 'invented' (উদ্ভাবন).",
+        "Sentence 3: 'one of the greatest gifts' -> অন্যতম শ্রেষ্ঠ উপহার.",
+        "Sentence 4: 'mode of our life' -> আমাদের জীবনযাত্রার ধারা/প্রণালী."
+      ],
+      "examinerTipBn": "‘discovered’ = আবিষ্কার এবং ‘invented’ = উদ্ভাবন—এই সূক্ষ্ম পার্থক্য বজায় রাখলে পরীক্ষক বিশেষ সন্তুষ্ট হয়ে ৪-এ ৪ দেবেন।",
+      "examinerTipEn": "Preserving the distinction between 'discovered' (abishkar) and 'invented' (udbhaban) earns effortless 4/4.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-10.1",
+      "qNo": "10.1",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 5,
+      "type": "writing",
+      "topicBn": "কাল্পনিক সংলাপ রচনা",
+      "topicEn": "Imaginary Dialogue Writing",
+      "questionBn": "‘সাবধানে চালাও, জীবন বাঁচাও’ — এই বিষয়ে দুই বন্ধুর মধ্যে একটি কাল্পনিক সংলাপ রচনা করো। (কম-বেশি ১৫০ শব্দে) (৫)",
+      "questionEn": "Write an imaginary dialogue (~150 words) between two friends on 'Safe Drive, Save Life' (Sabdhane Chalao, Jiban Banchao). (5)",
+      "answerBn": "শিরোনাম: ‘সাবধানে চালাও, জীবন বাঁচাও’ — পথসুরক্ষা নিয়ে দুই বন্ধুর সংলাপ\n\nঅরুণ: আরে বিকাশ, দাঁড়া দাঁড়া! দেখছি তুই হেলমেট না পরেই দারুণ গতিতে বাইক চালিয়ে কোচিংয়ে এলি!\nবিকাশ: কী করব বল, আজ ঘুম থেকে উঠতে দেরি হয়ে গিয়েছিল—তাই একটু তাড়াহুড়ো করে এলাম।\nঅরুণ: মাত্র পাঁচ মিনিট বাঁচাতে গিয়ে তুই যে নিজের অমূল্য জীবনটাকেই বাজি রাখছিস, সেটা খেয়াল আছে? আমাদের রাজ্যের ‘সেফ ড্রাইভ, সেভ লাইফ’ অর্থাৎ ‘সাবধানে চালাও, জীবন বাঁচাও’ প্রচারটা তো আর এমনি এমনি নয়!\nবিকাশ: ঠিকই বলেছিস রে। আজকাল খবরের কাগজ খুললেই শুধু বেপরোয়া গতির পথদুর্ঘটনার খবর চোখে পড়ে।\nঅরুণ: হ্যাঁ, বিশেষজ্ঞরা বলছেন বেশিরভাগ প্রাণঘাতী দুর্ঘটনার মূল কারণ হল অতিরিক্ত গতি, হেলমেট বা সিটবেল্ট না পরা, ট্র্যাফিক সিগন্যাল অমান্য করা এবং গাড়ি চালানোর সময় মোবাইল ফোনে কথা বলা।\nবিকাশ: আর শুধু চালক নয়, পথচারীদের অসাবধানতা ও ফুটপাত ছেড়ে রাস্তায় হাঁটাও অনেক দুর্ঘটনা ঘটায়।\nঅরুণ: একদম ঠিক! মনে রাখতে হবে, রাস্তায় একটু অসাবধান হলে শুধু নিজের নয়, অন্য নিরপরাধ পথচারীরও জীবন বিপন্ন হয়—আর বাড়িতে অপেক্ষারত পরিবারের স্বপ্ন ভেঙে চুরমার হয়ে যায়।\nবিকাশ: তোর কথাগুলো আমার চোখ খুলে দিল অরুণ। আজ থেকে আমি সবসময় হেলমেট পরব, নিয়ন্ত্রিত গতিতে গাড়ি চালাব এবং ট্র্যাফিকের প্রতিটি নিয়ম মেনে চলব।\nঅরুণ: বাহ্! নিজের নিরাপত্তা নিজের হাতেই। আমরা সবাই সচেতন হলেই পথ হয়ে উঠবে নিরাপদ।",
+      "answerEn": "Title: 'Safe Drive, Save Life' — Dialogue on Road Safety\nArun stops Bikash for speeding to coaching without a helmet. Bikash blames waking up late, but Arun warns against risking a priceless life to save five minutes, citing the 'Safe Drive, Save Life' campaign. They discuss major causes of fatal road accidents—overspeeding, skipping helmets/seatbelts, jumping traffic signals, using mobile phones while driving, and pedestrian carelessness—and remember how one reckless second devastates waiting families. Convinced, Bikash vows always to wear a helmet, obey traffic laws, and drive safely.",
+      "importanceScore": 91,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. উপযুক্ত শিরোনাম দাও।",
+        "২. ‘সেফ ড্রাইভ, সেভ লাইফ’ প্রচার ও পথদুর্ঘটনার প্রধান কারণ (অতিরিক্ত গতি, হেলমেট না পরা, সিগন্যাল অমান্য, মোবাইল ব্যবহার)।",
+        "৩. চালক ও পথচারী—উভয়ের দায়িত্ব এবং পরিবারের উদ্বেগের কথা।",
+        "৪. ট্র্যাফিক নিয়ম মানার দৃঢ় শপথ নিয়ে উপসংহার।"
+      ],
+      "stepsEn": [
+        "1. Apt title.",
+        "2. Mention 'Safe Drive, Save Life' and key causes of accidents (overspeeding, no helmet, mobile use, jumping signals).",
+        "3. Include both driver and pedestrian duties.",
+        "4. End with a sincere commitment to road safety."
+      ],
+      "examinerTipBn": "‘সেফ ড্রাইভ, সেভ লাইফ’, হেলমেট-সিটবেল্ট, সিগন্যাল ও মোবাইল-বর্জন—এই বাস্তব প্রসঙ্গগুলি সংলাপে রাখলে পুরো ৫ নম্বর পাওয়ার সম্ভাবনা খুব বেশি।",
+      "examinerTipEn": "Mentioning helmets, seatbelts, traffic signals, no phone while driving, and pedestrian safety makes the dialogue thorough.",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-10.2",
+      "qNo": "10.2",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 5,
+      "type": "writing",
+      "topicBn": "প্রতিবেদন রচনা",
+      "topicEn": "Newspaper Report Writing",
+      "questionBn": "‘রক্তদান জীবনদান’ — এ বিষয়ে একটি প্রতিবেদন রচনা করো। (কম-বেশি ১৫০ শব্দে) (৫)",
+      "questionEn": "Write a newspaper report (~150 words) on 'Blood Donation Is Gift of Life' (Raktadan Jibandan). (5)",
+      "answerBn": "‘রক্তদান জীবনদান’: যুবসংগঠনের উদ্যোগে সাড়ম্বরে পালিত হল স্বেচ্ছা রক্তদান শিবির\n\nনিজস্ব সংবাদদাতা, কলকাতা, ৩ ফেব্রুয়ারি ২০২৬: “রক্তদান জীবনদান”—এই মহৎ মানবিক বার্তাকে সামনে রেখে গতকাল উত্তর কলকাতার নবজাগরণ যুবসঙ্ঘের উদ্যোগে স্থানীয় কমিউনিটি হলে আয়োজিত হল এক বিশাল স্বেচ্ছা রক্তদান শিবির। গ্রীষ্মের আসন্ন রক্তসংকট মোকাবিলা এবং থ্যালাসেমিয়া ও দুস্থ রোগীদের প্রাণরক্ষার উদ্দেশ্যেই এই শিবিরের আয়োজন করা হয়।\n\nসকাল ৯টায় প্রদীপ প্রজ্বালনের মাধ্যমে শিবিরের উদ্বোধন করেন বিশিষ্ট চিকিৎসক ড. সুবীর রায়। কলকাতা মেডিকেল কলেজ ব্লাড ব্যাংকের অভিজ্ঞ চিকিৎসক ও প্রশিক্ষিত স্বাস্থ্যকর্মীদের তত্ত্বাবধানে সম্পূর্ণ নিরাপদ ও জীবাণুমুক্ত পরিবেশে রক্ত সংগ্রহের কাজ চলে বিকেল ৪টে পর্যন্ত। এদিন পাড়ার তরুণ-তরুণী, কলেজের ছাত্রছাত্রী ও স্থানীয় বাসিন্দা মিলিয়ে মোট ১২৫ জন স্বেচ্ছায় রক্তদান করেন—যাঁদের মধ্যে ৩৮ জন ছিলেন মহিলা। রক্তদানের আগে প্রত্যেক দাতার রক্তচাপ, হিমোগ্লোবিন ও সাধারণ স্বাস্থ্য পরীক্ষা করা হয় এবং রক্তদানের পর তাঁদের বিশ্রাম, পুষ্টিকর জলখাবার ও শংসাপত্র প্রদান করা হয়।\n\nউদ্বোধনী ভাষণে চিকিৎসক জানান, ১৮ থেকে ৬০ বছর বয়সী যেকোনো সুস্থ মানুষ প্রতি তিন-চার মাস অন্তর রক্তদান করতে পারেন—এতে শরীরের কোনো ক্ষতি হয় না, বরং এক ইউনিট রক্ত মুমূর্ষু রোগীর জীবন বাঁচাতে পারে। এলাকার মানুষ এই মানবিক উদ্যোগের ভূয়সী প্রশংসা করেছেন।",
+      "answerEn": "Headline: 'Blood Donation Is Gift of Life': Voluntary Blood Donation Camp Held with Great Enthusiasm\nBy Staff Reporter, Kolkata, Feb 3, 2026: Carrying the noble motto 'Blood Donation Is Gift of Life', Nabajagaran Youth Club organized a voluntary blood donation camp yesterday at the local community hall to support thalassemia and needy patients. Inaugurated at 9 AM by Dr. Subir Ray and supervised by Kolkata Medical College Blood Bank doctors, the camp ran till 4 PM with 125 voluntary donors (including 38 women). Donors underwent thorough pre-screening and received refreshments and certificates. Doctors dispelled myths, stressing that healthy adults aged 18–60 can safely donate every 3–4 months to save critical lives.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. আকর্ষণীয় শিরোনাম ও ‘নিজস্ব সংবাদদাতা, স্থান, তারিখ:’।",
+        "২. আয়োজক সংস্থা, সময়, ব্লাড ব্যাংকের নাম ও মোট রক্তদাতার সংখ্যা।",
+        "৩. স্বাস্থ্যপরীক্ষা, নিরাপদ রক্তসংগ্রহ, জলখাবার ও শংসাপত্র প্রদান।",
+        "৪. চিকিৎসকের বার্তা (রক্তদানে শরীরের ক্ষতি হয় না, মুমূর্ষু প্রাণ বাঁচে) দিয়ে উপসংহার।"
+      ],
+      "stepsEn": [
+        "1. Headline + Dateline.",
+        "2. Organizer, venue, supervising blood bank, and donor turnout.",
+        "3. Medical screening, safe collection, refreshments, and certificates.",
+        "4. Doctor's awareness message on safety and saving lives."
+      ],
+      "examinerTipBn": "২০২২ সালের পর ২০২৬-এ পুনরাবৃত্ত প্রতিবেদন! ব্লাড ব্যাংকের নাম, দাতার সংখ্যা, স্বাস্থ্যপরীক্ষা ও চিকিৎসকের বার্তা দিলে ৫-এ ৫ নিশ্চিত।",
+      "examinerTipEn": "Repeated from 2022! Including the supervising blood bank, donor count, health screening, and doctor's myth-busting message yields top marks.",
+      "repeatedYears": [
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-11.1",
+      "qNo": "11.1",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "প্রবন্ধ রচনা: বিজ্ঞান ও সমাজ",
+      "topicEn": "Essay Composition: Scientific Temper and Superstition",
+      "questionBn": "কম-বেশি ৪০০ শব্দে প্রবন্ধ রচনা করো: বিজ্ঞানমনস্কতা ও কুসংস্কার। (১০)",
+      "questionEn": "Write a Bengali essay (~400 words) on: 'Bigyanmanaskata o Kusanskar' (Scientific Temper and Superstition). (10)",
+      "answerBn": "বিজ্ঞানমনস্কতা ও কুসংস্কার\n\nভূমিকা: মানবসভ্যতার সমস্ত অগ্রগতির মূল চালিকাশক্তি হল যুক্তিবাদী চিন্তা ও অনুসন্ধিৎসা—যার অপর নাম ‘বিজ্ঞানমনস্কতা’। অন্যদিকে অজ্ঞতা, ভয় ও বিচারহীন অন্ধবিশ্বাসের নাম ‘কুসংস্কার’। আলো ও অন্ধকারের মতোই বিজ্ঞানমনস্কতা ও কুসংস্কার পরস্পরবিরোধী। ভারতের সংবিধানের ৫১ক(জ) অনুচ্ছেদেও প্রতিটি নাগরিকের মধ্যে ‘বৈজ্ঞানিক মানসিকতা ও অনুসন্ধিৎসা’ গড়ে তোলার কর্তব্যের কথা বলা হয়েছে।\n\nবিজ্ঞানমনস্কতার স্বরূপ: কেবল বিজ্ঞানের ছাত্র হওয়া বা স্মার্টফোন-কম্পিউটার ব্যবহার করাই বিজ্ঞানমনস্কতা নয়। প্রতিটি ঘটনাকে ‘কেন?’ ও ‘কীভাবে?’ প্রশ্নের কষ্টিপাথরে যাচাই করে, কার্যকারণ সম্পর্ক বুঝে, প্রত্যক্ষ প্রমাণ ও যুক্তির ভিত্তিতে সত্যকে গ্রহণ করার মানসিকতাই হল প্রকৃত বিজ্ঞানমনস্কতা। গ্যালিলিও, নিউটন, আইনস্টাইন থেকে শুরু করে জগদীশচন্দ্র বসু ও সত্যেন্দ্রনাথ বসু এই যুক্তিবাদী চেতনারই উজ্জ্বল প্রতীক।\n\nকুসংস্কারের উৎপত্তি ও ক্ষতিকর প্রভাব: আদিমকালে মানুষ যখন বজ্রপাত, গ্রহণ, মহামারি বা প্রাকৃতিক দুর্যোগের কারণ জানত না, তখন অজানা ভয় থেকে নানা অন্ধবিশ্বাসের জন্ম হয়েছিল। দুঃখের বিষয়, আজকের মহাকাশ-বিজয়ের যুগেও সেই কুসংস্কারের শিকড় সমাজে গভীরভাবে রয়ে গেছে। সাপে কাটা রোগীকে হাসপাতালে না নিয়ে ওঝা-গুণিনের ঝাড়ফুঁকে প্রাণহানি, ডাইনি সন্দেহে অসহায় নারীনিগ্রহ, তাবিজ-কবচে রোগমুক্তির চেষ্টা, কন্যাসন্তান-বিদ্বেষ, পণপ্রথা এবং শুভ-অশুভ বার-বেলা মেনে চলা আজও আমাদের সমাজকে পঙ্গু করে রেখেছে। কুসংস্কার মানুষের আত্মবিশ্বাস নষ্ট করে এবং সমাজকে পিছিয়ে দেয়।\n\nবিজ্ঞানমনস্কতা ও কুসংস্কারের সংঘাত: বিজ্ঞানমনস্কতা প্রশ্ন করতে শেখায়, আর কুসংস্কার অন্ধ আনুগত্য দাবি করে। ইতিহাসে দেখা গেছে, যখনই যুক্তিবাদীরা সত্যের আলো জ্বালিয়েছেন, তখনই রক্ষণশীল কুসংস্কার বাধা দিয়েছে। বাংলায় রাজা রামমোহন রায় সতীদাহ প্রথা রোধ করে এবং ঈশ্বরচন্দ্র বিদ্যাসাগর বিধবাবিবাহ ও নারীশিক্ষা প্রচলন করে কুসংস্কারের দুর্গে প্রবল আঘাত হেনেছিলেন।\n\nকুসংস্কার দূর করে বিজ্ঞানমনস্কতা প্রসারের উপায়: প্রথমত, প্রাথমিক স্তর থেকেই মুখস্থবিদ্যার বদলে পরীক্ষা-নিরীক্ষা ও যুক্তিনির্ভর শিক্ষাব্যবস্থা চালু করতে হবে। দ্বিতীয়ত, গ্রামাঞ্চলে স্বাস্থ্যসচেতনতা বৃদ্ধি করে ওঝা-তান্ত্রিকদের দৌরাত্ম্য রুখতে কঠোর আইন প্রয়োগ করতে হবে। তৃতীয়ত, বিজ্ঞান মঞ্চ, যুক্তিবাদী সংগঠন, সংবাদমাধ্যম ও ছাত্রসমাজকে হাতে হাত মিলিয়ে অপবিজ্ঞান ও গুজবের বিরুদ্ধে ধারাবাহিক প্রচার চালাতে হবে।\n\nউপসংহার: বিজ্ঞানমনস্কতা ছাড়া কোনো জাতি প্রকৃত অর্থে আধুনিক ও সমৃদ্ধ হতে পারে না। কুসংস্কারের অন্ধকার দূর করে যুক্তি, মানবিকতা ও বৈজ্ঞানিক চেতনার আলোয় আলোকিত এক প্রগতিশীল সমাজ গড়ে তোলাই আমাদের আজকের প্রধান অঙ্গীকার।",
+      "answerEn": "Structured Essay Outline (~400 words in Bengali):\n1. Introduction: Contrast between scientific temper (light) and superstition (darkness); mention Article 51A(h) of the Indian Constitution.\n2. Nature of Scientific Temper: Not merely owning gadgets or studying science—it means questioning ('why/how'), testing cause-and-effect, and accepting truth through evidence.\n3. Origins & Harms of Superstition: Born from ancient fear of the unknown, yet still claiming lives via snakebite faith-healers (ojhas), witch-hunting, talismans, dowry, and omens.\n4. Historical Conflict: Reason vs blind obedience; reformers like Rammohan Roy and Vidyasagar breaking regressive customs.\n5. Path Forward: Inquiry-based schooling, rural health awareness, strict action against charlatans, science forums, and youth activism.\n6. Conclusion: Only rational, scientific thinking can build a humane and progressive nation.",
+      "importanceScore": 97,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. ভূমিকা (ভারতীয় সংবিধানের ৫১ক(জ) অনুচ্ছেদের প্রসঙ্গ সহ)",
+        "২. বিজ্ঞানমনস্কতার প্রকৃত স্বরূপ",
+        "৩. কুসংস্কারের উৎপত্তি ও সমাজে ক্ষতিকর প্রভাব",
+        "৪. বিজ্ঞানমনস্কতা ও কুসংস্কারের সংঘাত (রামমোহন-বিদ্যাসাগরের ভূমিকা)",
+        "৫. প্রতিকার ও ছাত্রসমাজের দায়িত্ব",
+        "৬. উপসংহার"
+      ],
+      "stepsEn": [
+        "1. Introduction (citing Constitutional duty Art. 51A(h))",
+        "2. True meaning of scientific temper",
+        "3. Origins & social harms of superstition",
+        "4. Historical struggle (Rammohan, Vidyasagar)",
+        "5. Remedies & youth role",
+        "6. Conclusion"
+      ],
+      "examinerTipBn": "সংবিধানের ৫১ক(জ) অনুচ্ছেদে উল্লিখিত ‘বৈজ্ঞানিক মানসিকতা’ (Scientific Temper)-র প্রসঙ্গ ও রামমোহন-বিদ্যাসাগরের উদাহরণ এই প্রবন্ধে পরীক্ষকের বিশেষ প্রশংসা কুড়োয়।",
+      "examinerTipEn": "Citing Article 51A(h) on Scientific Temper alongside Rammohan Roy and Vidyasagar elevates this recurring topic to 9–10/10.",
+      "repeatedYears": [
+        2019,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-11.2",
+      "qNo": "11.2",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "প্রবন্ধ রচনা: সংস্কৃতি ও ঐতিহ্য",
+      "topicEn": "Essay Composition: Festivals of Bengal",
+      "questionBn": "কম-বেশি ৪০০ শব্দে প্রবন্ধ রচনা করো: বাংলার উৎসব। (১০)",
+      "questionEn": "Write a Bengali essay (~400 words) on: 'Banglar Utsab' (Festivals of Bengal). (10)",
+      "answerBn": "বাংলার উৎসব\n\nভূমিকা: প্রবাদে আছে—“বাঙালির বারো মাসে তেরো পার্বণ।” সুজলা, সুফলা, শস্যশ্যামলা বাংলার জনজীবন, প্রকৃতি ও সংস্কৃতির সঙ্গে উৎসব অঙ্গাঙ্গিভাবে মিশে আছে। রবীন্দ্রনাথ ঠাকুর বলেছেন—“উৎসবের দিন মানুষের মিলনের দিন।” প্রাত্যহিক জীবনের একঘেয়েমি ও ক্লান্তি মুছে দিয়ে বাংলার উৎসবগুলি মানুষের হৃদয়ে আনন্দ, সম্প্রীতি ও ভ্রাতৃত্ববোধের সেতু রচনা করে।\n\nবাংলার উৎসবের শ্রেণিবিভাগ: বৈচিত্র্যের বিচারে বাংলার উৎসবগুলিকে প্রধানত চারটি ভাগে ভাগ করা যায়—ধর্মীয় উৎসব, ঋতুভিত্তিক ও কৃষি-উৎসব, সামাজিক-সাংস্কৃতিক উৎসব এবং জাতীয় উৎসব।\n\nধর্মীয় ও সর্বজনীন উৎসব: বাংলার বৃহত্তম ও প্রাণপ্রিয় উৎসব হল শারদীয়া দুর্গাপুজো। শরতের কাশফুল, ঢাকের বাদ্যি, শিল্পসম্মত প্রতিমা ও মণ্ডপসজ্জায় গোটা বাংলা যেন আলোর ভুবনে পরিণত হয়—জাতি-ধর্ম নির্বিশেষে এ উৎসব হয়ে ওঠে সর্বজনীন। এরপর লক্ষ্মীপুজো, আলোর উৎসব কালীপুজো ও ভাইফোঁটা, জগদ্ধাত্রী পুজো এবং বিদ্যার দেবী সরস্বতী পুজো বাঙালির ঘরে ঘরে আনন্দের জোয়ার আনে। পাশাপাশি মুসলিম সম্প্রদায়ের পবিত্র ঈদ-উল-ফিতর, ঈদ-উল-আযহা ও মহরম সম্প্রীতি ও ভ্রাতৃত্বের বার্তা বয়ে আনে। খ্রিস্টানদের বড়দিন (২৫ ডিসেম্বর), বৌদ্ধদের বুদ্ধপূর্ণিমা ও শিখদের গুরু নানক জয়ন্তীও বাংলায় সমান উদ্দীপনায় পালিত হয়।\n\nঋতুভিত্তিক ও লোক-উৎসব: বাংলার ষড়্‌ঋতুকে ঘিরে গড়ে উঠেছে অসংখ্য প্রাণবন্ত উৎসব। বৈশাখের প্রথম দিনে ‘পয়লা বৈশাখ’ বা বাংলা নববর্ষ বাঙালির অসাম্প্রদায়িক প্রাণের উৎসব। হেমন্তে নতুন ধান ওঠার আনন্দে পালিত হয় ‘নবান্ন’, পৌষ সংক্রান্তিতে ঘরে ঘরে জমে ওঠে পিঠেপুলি ও গঙ্গাসাগর মেলা। বসন্তে আবিরের রঙে রাঙা ‘দোলযাত্রা’ ও শান্তিনিকেতনের ‘বসন্তোৎসব’, এবং চৈত্রের চড়ক-গাজন বাংলার সুপ্রাচীন লোকসংস্কৃতির ধারক।\n\nসাংস্কৃতিক ও জাতীয় উৎসব: বাঙালির মননশীলতার পরিচয় মেলে রবীন্দ্রজয়ন্তী, নজরুলজয়ন্তী, আন্তর্জাতিক কলকাতা বইমেলা এবং বিভিন্ন নাট্য ও সংগীত উৎসবে। এছাড়া ১৫ই আগস্ট স্বাধীনতা দিবস, ২৬শে জানুয়ারি প্রজাতন্ত্র দিবস এবং ২৩শে জানুয়ারি নেতাজি জয়ন্তী সশ্রদ্ধ আবেগে উদযাপিত হয়।\n\nসামাজিক ও অর্থনৈতিক তাৎপর্য: বাংলার উৎসব কেবল আনন্দ-বিনোদন নয়—এর অর্থনৈতিক গুরুত্বও অপরিসীম। পুজো ও ঈদকে কেন্দ্র করে মৃৎশিল্পী, ঢাকি, তাঁতি, আলোকশিল্পী ও ক্ষুদ্র ব্যবসায়ীদের জীবিকা নির্বাহ হয়। তবে উৎসবের আনন্দে যাতে শব্দদূষণ বা পরিবেশদূষণ না ঘটে এবং সাম্প্রদায়িক সম্প্রীতি অটুট থাকে, সেদিকেও আমাদের সজাগ থাকতে হবে।\n\nউপসংহার: ধর্ম-বর্ণ-সম্প্রদায়ের গণ্ডি পেরিয়ে বাংলার উৎসব চিরকালই মানবমিলনের মহামন্ত্র উচ্চারণ করে এসেছে। এই মিলনধর্মী ঐতিহ্যই বাংলার প্রকৃত পরিচয় ও চিরন্তন গৌরব।",
+      "answerEn": "Structured Essay Outline (~400 words in Bengali):\n1. Introduction: Proverb 'Thirteen festivals in twelve months' and Tagore's view of festivals as days of human union.\n2. Classification: Religious, seasonal/agrarian, cultural, and national festivals.\n3. Religious & Inclusive Festivals: Durga Puja (universal art & joy), Kali Puja, Bhai Phonta, Saraswati Puja; Eid-ul-Fitr & Eid-ul-Adha; Christmas, Buddha Purnima, Guru Nanak Jayanti.\n4. Seasonal & Folk Festivals: Poila Boishakh (secular Bengali New Year), Nabanna, Poush Parban/Gangasagar Mela, Dol Jatra/Santiniketan Basanta Utsav, Charak-Gajan.\n5. Cultural & National: Rabindra-Nazrul Jayanti, Kolkata Book Fair, Independence Day, Republic Day, Netaji Jayanti.\n6. Socio-economic impact & responsibility: Livelihoods for potters, weavers, drummers, artisans; celebrating eco-friendly, noise-free harmony.\n7. Conclusion: Festivals embody Bengal's timeless spirit of unity and joy.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. ভূমিকা (‘বারো মাসে তেরো পার্বণ’ ও রবীন্দ্র-উদ্ধৃতি)",
+        "২. উৎসবের শ্রেণিবিভাগ",
+        "৩. ধর্মীয় ও সর্বজনীন উৎসব (দুর্গাপুজো, ঈদ, বড়দিন, বুদ্ধপূর্ণিমা)",
+        "৪. ঋতুভিত্তিক ও লোক-উৎসব (পয়লা বৈশাখ, নবান্ন, পৌষপার্বণ, দোল)",
+        "৫. সাংস্কৃতিক ও জাতীয় উৎসব (বইমেলা, রবীন্দ্রজয়ন্তী)",
+        "৬. সামাজিক-অর্থনৈতিক গুরুত্ব ও পরিবেশসচেতনতা",
+        "৭. উপসংহার"
+      ],
+      "stepsEn": [
+        "1. Introduction",
+        "2. Classification",
+        "3. Inclusive Religious Festivals",
+        "4. Seasonal & Agrarian Folk Festivals",
+        "5. Cultural & National Festivals",
+        "6. Economic Impact & Eco-responsibility",
+        "7. Conclusion"
+      ],
+      "examinerTipBn": "২০১৮ ও ২০২৬-এ পুনরাবৃত্ত জনপ্রিয় প্রবন্ধ! দুর্গাপুজো, ঈদ, বড়দিন, পয়লা বৈশাখ ও বইমেলা—সব সম্প্রদায় ও ধারার উৎসবকে সমান মর্যাদায় তুলে ধরবে।",
+      "examinerTipEn": "Repeated from 2018! Show Bengal's pluralistic heritage by covering Durga Puja, Eid, Christmas, Poila Boishakh, Nabanna, and the Book Fair.",
+      "repeatedYears": [
+        2018,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-11.3",
+      "qNo": "11.3",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "প্রবন্ধ রচনা: ব্যক্তিগত অভিজ্ঞতা",
+      "topicEn": "Essay Composition: A Memorable Experience of Your Life",
+      "questionBn": "কম-বেশি ৪০০ শব্দে প্রবন্ধ রচনা করো: তোমার জীবনের একটি স্মরণীয় অভিজ্ঞতা। (১০)",
+      "questionEn": "Write a Bengali essay (~400 words) on: 'Tomar Jibaner Ekti Smaraniya Abhigyata' (A Memorable Experience of Your Life). (10)",
+      "answerBn": "আমার জীবনের একটি স্মরণীয় অভিজ্ঞতা\n\nভূমিকা: মানুষের জীবন বহমান নদীর মতোই এগিয়ে চলে। চলার পথে অসংখ্য দিনরাত্রি কালের স্রোতে হারিয়ে যায়, কিন্তু কিছু কিছু বিশেষ অভিজ্ঞতা হৃদয়ের মণিকোঠায় চিরদিনের জন্য উজ্জ্বল হয়ে থাকে। আমার কৈশোরের স্মৃতির ঝাঁপিতেও এমন অনেক ঘটনা সঞ্চিত আছে—তার মধ্যে সবচেয়ে স্মরণীয় ও হৃদয়স্পর্শী অভিজ্ঞতা হল গত বছর দার্জিলিং ভ্রমণে গিয়ে প্রথমবার কাঞ্চনজঙ্ঘার সূর্যোদয় দর্শন (অথবা, বন্যাত্রাণে স্বেচ্ছাসেবক হিসেবে অংশ নেওয়ার অভিজ্ঞতা; এখানে প্রথম হিমালয় ও সূর্যোদয় দর্শনের অভিজ্ঞতা বিবৃত হল)।\n\nযাত্রার প্রস্তুতি ও রোমাঞ্চ: ছোটোবেলা থেকেই বইয়ের পাতায় ও ছবিতে তুষারাবৃত হিমালয়ের কথা পড়েছি, কিন্তু চাক্ষুষ দেখার সৌভাগ্য হয়নি। গত বছর পুজোর ছুটিতে বাবা-মায়ের সঙ্গে যখন দার্জিলিং যাওয়ার ট্রেনের টিকিট কাটা হল, তখন আনন্দে আমার রাতে ঘুম আসছিল না। শিয়ালদহ থেকে দার্জিলিং মেলে নিউ জলপাইগুড়ি পৌঁছিয়ে সেখান থেকে আঁকাবাঁকা পাহাড়ি পথে গাড়িতে চড়ে যখন শৈলশহর দার্জিলিংয়ে পৌঁছোলাম, তখন কুয়াশা ও কনকনে ঠান্ডা হাওয়া আমাদের স্বাগত জানাল।\n\nটাইগার হিলের উদ্দেশ্যে ভোরের যাত্রা: ভ্রমণের দ্বিতীয় দিন ভোর সাড়ে তিনটের সময় হাড়কাঁপানো ঠান্ডার মধ্যে মোটা সোয়েটার, টুপি ও মাফলার পরে আমরা রওনা হলাম বিখ্যাত ‘টাইগার হিল’-এর উদ্দেশ্যে। আঁধার-ঘেরা পাহাড়ি রাস্তায় সারি সারি গাড়ির হেডলাইট দেখে মনে হচ্ছিল যেন জোনাকির মিছিল চলেছে! টাইগার হিলে পৌঁছে দেখলাম শত শত পর্যটক নিস্তব্ধ উৎকণ্ঠায় পূর্ব আকাশের দিকে তাকিয়ে আছে। আকাশে তখনো হালকা মেঘের আনাগোনা থাকায় মনটা একটু দুরুদুরু করছিল—আজ কি কাঞ্চনজঙ্ঘার দেখা মিলবে?\n\nসেই অবিস্মরণীয় স্বর্গীয় মুহূর্ত: ঠিক ভোর পাঁচটা বেজে কুড়ি মিনিটে হঠাৎ যেন কোনো অদৃশ্য জাদুকরের ইশারায় মেঘের পর্দা সরে গেল! পূর্ব দিগন্তে লালচে আভা ফুটে উঠতেই তার প্রথম সোনালি কিরণ গিয়ে পড়ল সামনে দাঁড়িয়ে থাকা বিশাল, তুষারধবল কাঞ্চনজঙ্ঘার শিখরে। মুহূর্তের মধ্যে শ্বেতশুভ্র চূড়াটি হয়ে উঠল গলানো সোনার মতো ঝলমলে, তারপর ক্রমে গোলাপি, কমলা এবং সবশেষে উজ্জ্বল রুপোলি রঙের ছটায় জ্বলে উঠল! সেই অপার্থিব সৌন্দর্য দেখে আমার চোখে আনন্দের জল এসে গেল; চারদিকে পর্যটকদের উচ্ছ্বসিত হর্ষধ্বনি উঠলেও আমি যেন বাকরুদ্ধ হয়ে প্রকৃতির সেই মহিমা অনুভব করছিলাম। মনে হচ্ছিল কবিগুরুর সেই গান—“আকাশভরা সূর্য-তারা, বিশ্বভরা প্রাণ!”\n\nঅভিজ্ঞতার স্থায়ী প্রভাব: সেই ভোরের দশ-পনেরো মিনিটের দৃশ্য আমার চিন্তাজগৎকে গভীরভাবে নাড়া দিয়েছিল। বিশাল হিমালয়ের সামনে মানুষের ক্ষুদ্রতা ও প্রকৃতির অসীম সৌন্দর্য আমাকে বিনম্র ও প্রকৃতিপ্রেমী করে তুলেছে। পাহাড়ে প্লাস্টিক না ফেলার ও প্রকৃতিকে রক্ষা করার শপথ সেদিনই মনে মনে নিয়েছিলাম।\n\nউপসংহার: তারপর আরও অনেক সুন্দর জায়গায় গেছি, কিন্তু টাইগার হিলের সেই হিমেল ভোরে কাঞ্চনজঙ্ঘার বুকে প্রথম সূর্যোদয়ের আলোক-উৎসব আমার জীবনের শ্রেষ্ঠ ও চিরস্মরণীয় অভিজ্ঞতা হয়ে আজও মনের গভীরে অমলিন রয়েছে।",
+      "answerEn": "Structured Essay Outline (~400 words in Bengali, personal narrative):\n1. Introduction: Among life's fleeting moments, certain experiences shine forever—here, witnessing sunrise over Kanchenjunga from Tiger Hill, Darjeeling.\n2. Preparation & Journey: Excitement during Puja holidays, overnight Darjeeling Mail to NJP, winding misty mountain ascent.\n3. Pre-dawn drive to Tiger Hill: Setting out at 3:30 AM in biting cold, headlights glowing like fireflies, anxious anticipation amidst drifting clouds.\n4. The Unforgettable Sunrise: Clouds parting at dawn; first golden rays turning snow-clad Kanchenjunga from molten gold to pink, orange, and dazzling silver; overwhelming awe echoing Tagore's 'Akashbhara surya-tara'.\n5. Lasting Impact: Humility before nature's grandeur and a personal vow toward environmental preservation.\n6. Conclusion: An indelible memory that continues to inspire wonder.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. ভূমিকা (স্মৃতির গুরুত্ব ও অভিজ্ঞতাটির নির্বাচন)",
+        "২. প্রেক্ষাপট ও যাত্রার রোমাঞ্চ",
+        "৩. ভোরবেলা টাইগার হিলে পৌঁছোনো ও প্রতীক্ষা",
+        "৪. সূর্যোদয় ও কাঞ্চনজঙ্ঘার বর্ণবদল—কেন্দ্রীয় স্মরণীয় মুহূর্তের জীবন্ত বর্ণনা",
+        "৫. ব্যক্তিগত জীবনে ওই অভিজ্ঞতার গভীর প্রভাব",
+        "৬. উপসংহার"
+      ],
+      "stepsEn": [
+        "1. Introduction",
+        "2. Context & journey",
+        "3. Pre-dawn arrival & anticipation",
+        "4. Vivid centerpiece description of the sunrise over Kanchenjunga",
+        "5. Emotional & moral impact",
+        "6. Conclusion"
+      ],
+      "examinerTipBn": "‘তোমার জীবনের একটি স্মরণীয় অভিজ্ঞতা’ প্রবন্ধে শিরোনাম বদলে ‘আমার জীবনের একটি স্মরণীয় অভিজ্ঞতা’ লিখবে এবং সম্পূর্ণ প্রবন্ধ উত্তম পুরুষে (‘আমি’) প্রাণবন্ত বিবরণে লিখবে।",
+      "examinerTipEn": "Change the title pronoun from 'Your' to 'My' ('Amar Jibaner...') and write vividly in first person.",
+      "repeatedYears": [
+        2018,
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ben-2026-11.4",
+      "qNo": "11.4",
+      "group": "6",
+      "groupTitleBn": "বিভাগ ৬ — বঙ্গানুবাদ, সংলাপ/প্রতিবেদন ও প্রবন্ধ রচনা",
+      "groupTitleEn": "Section 6 — Translation, Dialogue/Report & Composition",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "প্রবন্ধ রচনা: আত্মকথা",
+      "topicEn": "Essay Composition: Autobiography of a School",
+      "questionBn": "কম-বেশি ৪০০ শব্দে প্রবন্ধ রচনা করো: একটি বিদ্যালয়ের আত্মকথা। (১০)",
+      "questionEn": "Write a Bengali essay (~400 words) on: 'Ekti Bidyalayer Atmakatha' (Autobiography of a School). (10)",
+      "answerBn": "একটি বিদ্যালয়ের আত্মকথা\n\nভূমিকা: আমি এক শতাব্দীপ্রাচীন বিদ্যালয়। সাধারণ মানুষের চোখে আমি হয়তো কেবল ইট, কাঠ, চুন-সুরকি আর সিমেন্টে গাঁথা একটি বৃহৎ অট্টালিকা; কিন্তু আমার বুকের ভেতর স্পন্দিত হয় হাজার হাজার শিক্ষার্থীর স্বপ্ন, শিক্ষক-শিক্ষিকাদের নিঃস্বার্থ ত্যাগ আর প্রজন্মের পর প্রজন্ম মানুষ গড়ার ইতিহাস। আজ নিরিবিলি ছুটির বিকেলে বসে তোমাদের শোনাব আমারই জীবনের গল্প।\n\nআমার জন্ম ও শৈশব: আমার জন্ম হয়েছিল আজ থেকে প্রায় আশি বছর আগে, পরাধীন ভারতের এক প্রত্যন্ত জনপদে। এলাকার কয়েকজন বিদ্যোৎসাহী ও দূরদর্শী মানুষ উপলব্ধি করেছিলেন, অশিক্ষার অন্ধকার দূর করতে না পারলে সমাজের মুক্তি নেই। তাঁদেরই দান করা জমিতে খড়ের চাল ও মাটির দেওয়ালের ছোট্ট তিনটি ঘর নিয়ে আমার পথচলা শুরু হয়। শুরুতে ছিল মাত্র পঁচিশজন ছাত্র ও তিনজন নিবেদিতপ্রাণ শিক্ষক। তখন আমার সামনে ছিল বিশাল বকুলগাছ আর সবুজ খেলার মাঠ।\n\nধীরে ধীরে বিকাশ ও প্রসার: সময়ের সঙ্গে সঙ্গে আমার সুনাম চারদিকে ছড়িয়ে পড়ল। স্থানীয় মানুষের ভালোবাসা ও সরকারি সহায়তায় খড়ের চাল বদলে হল টালির ছাদ, আর পরে দোতলা-তিনতলা পাকা ভবন। আমার শরীরে একে একে যুক্ত হল সমৃদ্ধ পাঠাগার, আধুনিক বিজ্ঞান পরীক্ষাগার, কম্পিউটার কক্ষ এবং বিস্তৃত প্রার্থনাকক্ষ। পঞ্চম থেকে দ্বাদশ শ্রেণি পর্যন্ত শত শত কচি মুখের কলতানে আমি হয়ে উঠলাম প্রাণচঞ্চল।\n\nআমার দৈনন্দিন প্রাণস্পন্দন: সকাল সাড়ে দশটায় প্রার্থনা-সংগীতের সুরে আমার ঘুম ভাঙে। তারপর ঘণ্টার পর ঘণ্টা শ্রেণিকক্ষে চলে জ্ঞানচর্চা, ব্ল্যাকবোর্ডে চকের খসখস শব্দ, শিক্ষকদের স্নেহভরা শাসন আর টিফিনের ঘণ্টায় মাঠে শিশুদের দুরন্ত ছুটে চলা। প্রতিবছর সরস্বতী পুজো, স্বাধীনতা দিবস, রবীন্দ্রজয়ন্তী, বার্ষিক ক্রীড়া প্রতিযোগিতা ও সাংস্কৃতিক অনুষ্ঠানে আমার অঙ্গন আনন্দে ঝলমল করে ওঠে।\n\nআমার গর্ব ও বেদনা: আমার সবচেয়ে বড়ো গর্ব হল আমার সন্তানেরা—অর্থাৎ আমার প্রাক্তন ছাত্রছাত্রীরা। আমার কোল থেকে শিক্ষার আলো নিয়ে কত ছাত্র আজ খ্যাতনামা চিকিৎসক, বিজ্ঞানী, অধ্যাপক, প্রকৌশলী ও আদর্শ নাগরিক হয়ে দেশের সেবা করছে! মাঝে মাঝে তারা যখন বৃদ্ধ বয়সে এসে আমার বারান্দায় হাত বুলিয়ে পুরোনো বেঞ্চ খোঁজে, তখন আমার বুক গর্বে ও স্নেহে ভরে ওঠে। আবার কোনো কোনো দিন ছাত্রদের উচ্ছৃঙ্খলতা, দেওয়ালে আঁকিবুঁকি কিংবা গ্রন্থাগারের প্রতি অনীহা দেখলে আমার নীরব মনটা ভারী হয়ে ওঠে।\n\nআগামীর স্বপ্ন ও উপসংহার: যুগ বদলেছে; আজ আমার শ্রেণিকক্ষে এসেছে স্মার্টবোর্ড ও ডিজিটাল শিক্ষার আলো। তবু আমার চিরন্তন আদর্শ বদলায়নি—আমি চাই না আমার শিক্ষার্থীরা শুধু পরীক্ষার নম্বরের যন্ত্র হয়ে উঠুক; আমি চাই তারা সৎ, মানবিক, যুক্তিবাদী ও দেশপ্রেমিক মানুষ হয়ে উঠুক। যতদিন আমার ইট-পাথর টিকে থাকবে, ততদিন জ্ঞান ও আলোর প্রদীপ জ্বেলে আগামী প্রজন্মকে পথ দেখিয়ে চলাই হবে আমার জীবনের পরম সার্থকতা।",
+      "answerEn": "Structured Essay Outline (~400 words in Bengali, first-person narrative):\n1. Introduction: The school introduces itself—not mere brick and mortar, but a living temple of dreams and character-building.\n2. Birth & Humble Beginnings: Founded ~80 years ago in pre-independence days with three mud-and-thatch rooms, 25 pupils, and 3 devoted teachers.\n3. Growth & Modernization: Evolution into a multi-storey building with library, science labs, computer room, and playground.\n4. Daily Rhythm & Festivals: Morning assembly, chalk on blackboards, recess laughter, Saraswati Puja, Independence Day, annual sports.\n5. Pride & Sorrow: Joy when alumni return as doctors, teachers, scientists, and honest citizens; sadness when walls are defaced or books neglected.\n6. Vision & Conclusion: Embracing digital learning while holding fast to its timeless mission—shaping humane, rational, patriotic citizens.",
+      "importanceScore": 91,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "১. ভূমিকা (উত্তম পুরুষে আত্মপরিচয়)",
+        "২. জন্ম ও ক্ষুদ্র পরিসরের সূচনা",
+        "৩. ক্রমবিকাশ (পাকা ভবন, পাঠাগার, ল্যাব, কম্পিউটার কক্ষ)",
+        "৪. দৈনন্দিন কার্যক্রম ও উৎসবের দিন",
+        "৫. প্রাক্তনীদের সাফল্যে গর্ব ও বর্তমানের কিছু বেদনা",
+        "৬. আগামীর স্বপ্ন ও উপসংহার"
+      ],
+      "stepsEn": [
+        "1. First-person introduction",
+        "2. Humble origins",
+        "3. Growth & infrastructure",
+        "4. Daily rhythm & annual celebrations",
+        "5. Pride in alumni & moments of sorrow",
+        "6. Vision & conclusion"
+      ],
+      "examinerTipBn": "জন্ম-বিকাশ-দৈনন্দিন জীবন-গর্ব-আক্ষেপ-উপসংহার—এই ধারাবাহিক বিন্যাসে উত্তম পুরুষে (‘আমি’) লিখলে আত্মকথামূলক প্রবন্ধে ৯–১০ নম্বর অনায়াসে পাওয়া যায়।",
+      "examinerTipEn": "Follow the natural autobiographical arc (birth -> growth -> daily life -> pride & sorrow -> future dream) strictly in first person.",
+      "repeatedYears": [
+        2022,
+        2023,
+        2024,
+        2026
+      ]
+    }
+  ]
+}

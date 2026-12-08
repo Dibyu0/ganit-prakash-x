@@ -230,13 +230,99 @@ export interface ChartDiagramSpec {
   meta?: Record<string, string>;
 }
 
+export interface MapPointMarker {
+  id: string;
+  /** Real longitude in degrees East (India: ~68 to 97.5) */
+  lon: number;
+  /** Real latitude in degrees North (India: ~6.5 to 37.5) */
+  lat: number;
+  labelBn: string;
+  labelEn: string;
+  kind?: 'peak' | 'city' | 'port' | 'industry' | 'revolt' | 'site' | 'pass' | 'lake';
+  color?: string;
+  dx?: number;
+  dy?: number;
+}
+
+export interface MapPathFeature {
+  id: string;
+  /** Array of [lon, lat] coordinates */
+  coords: [number, number][];
+  labelBn: string;
+  labelEn: string;
+  kind?: 'river' | 'range' | 'coast' | 'tropic' | 'boundary';
+  color?: string;
+}
+
+export interface MapRegionFeature {
+  id: string;
+  /** Polygon vertices as [lon, lat] */
+  coords: [number, number][];
+  labelBn: string;
+  labelEn: string;
+  fill?: string;
+  color?: string;
+}
+
+export interface MapPointingDiagramSpec {
+  type: 'map-india';
+  title: string;
+  caption?: string;
+  /** Optional focus zoom region */
+  focus?: 'india' | 'bengal';
+  points?: MapPointMarker[];
+  paths?: MapPathFeature[];
+  regions?: MapRegionFeature[];
+  /** When true (set by concealDiagram in Quiz Mode), hides plotted solutions */
+  concealed?: boolean;
+}
+
+export type ScienceDiagramScene =
+  | 'human-eye'
+  | 'reflex-arc'
+  | 'neuron'
+  | 'mitosis-metaphase'
+  | 'mitosis-anaphase'
+  | 'chromosome'
+  | 'fern-lifecycle'
+  | 'flower-fertilization'
+  | 'concave-mirror-ray'
+  | 'convex-lens-ray'
+  | 'prism-dispersion'
+  | 'ohm-circuit'
+  | 'gas-law-graph'
+  | 'electrolysis'
+  | 'lewis-dot';
+
+export interface ScienceDiagramLabel {
+  id: string;
+  bn: string;
+  en: string;
+  note?: string;
+}
+
+export interface ScienceDiagramSpec {
+  type: 'science';
+  title: string;
+  caption?: string;
+  scene: ScienceDiagramScene;
+  /** Optional variant (e.g., 'boyle-pv', 'charles-vt', 'object-between-f-2f', 'series', 'parallel', 'nacl', 'h2o', etc.) */
+  variant?: string;
+  /** Numbered/keyed board labels to highlight (e.g., the 4 required labels in Life Science Q4.1) */
+  labels?: ScienceDiagramLabel[];
+  /** When true (Quiz Mode), masks label texts with "?" */
+  concealed?: boolean;
+}
+
 export type DiagramSpec =
   | GeometryDiagramSpec
   | Solid3DDiagramSpec
   | HeightsDiagramSpec
   | StatisticsDiagramSpec
   | ParabolaDiagramSpec
-  | ChartDiagramSpec;
+  | ChartDiagramSpec
+  | MapPointingDiagramSpec
+  | ScienceDiagramSpec;
 
 export interface TableData {
   headers: string[];

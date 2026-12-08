@@ -1,11 +1,13 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { RotateCcw, Star, StickyNote, CheckCircle2, PlayCircle, AlertTriangle, ChevronRight } from 'lucide-react';
 import { useBook, blueprintBranch } from '../lib/book';
+import { usePyq } from '../lib/pyq';
 import { useProgress, type QProgress } from '../lib/progress';
 import { useSettings } from '../lib/settings';
 import { dayNumber } from '../lib/storage';
 import type { Nav } from '../lib/nav';
 import { BRANCH_LABELS, fmtNum, UI_TEXT } from '../data/i18n';
+import { SUBJECT_MAP } from '../data/subjects';
 import type { MathBranch } from '../types/book';
 import { MathText } from './MathText';
 
@@ -13,7 +15,14 @@ type Tab = 'due' | 'learning' | 'starred' | 'notes' | 'mastered';
 
 export const RevisionView: React.FC<{ nav: Nav }> = ({ nav }) => {
   const { qIndex, thIndex, allQ } = useBook();
+  const { indexMap: pyqIndex, ensureIndex } = usePyq();
   const { state, dueIds } = useProgress();
+
+  useEffect(() => {
+    if (Object.keys(state.q).some((id) => id.startsWith('pyq-'))) {
+      ensureIndex();
+    }
+  }, [state.q, ensureIndex]);
   const { settings, tr } = useSettings();
   const lang = settings.lang;
   const n = (v: number | string) => fmtNum(v, lang);
@@ -47,11 +56,12 @@ export const RevisionView: React.FC<{ nav: Nav }> = ({ nav }) => {
   }, [allQ, state.q]);
 
   const counts = {
-    mastered: lists.mastered.filter((id) => !id.startsWith('th-')).length,
-    learning: lists.learning.filter((id) => !id.startsWith('th-')).length,
+    mastered: lists.mastered.filter((id) => qIndex.has(id)).length,
+    learning: lists.learning.filter((id) => qIndex.has(id)).length,
   };
+  const mathDueIds = dueIds.filter((id) => qIndex.has(id) || id.startsWith('th-'));
   const total = allQ.length;
-  const fresh = total - counts.mastered - counts.learning;
+  const fresh = Math.max(0, total - counts.mastered - counts.learning);
 
   const tabs: { id: Tab; label: string; icon: React.ReactNode }[] = [
     { id: 'due', label: tr('আজ রিভিশন', 'Due today'), icon: <RotateCcw className="w-4 h-4" /> },
@@ -85,14 +95,14 @@ export const RevisionView: React.FC<{ nav: Nav }> = ({ nav }) => {
               )}
             </p>
           </div>
-          {dueIds.length > 0 && (
+          {mathDueIds.length > 0 && (
             <button
               type="button"
-              onClick={() => nav.startPractice({ title: tr('আজকের রিভিশন', "Today's revision"), ids: dueIds })}
+              onClick={() => nav.startPractice({ title: tr('আজকের রিভিশন', "Today's revision"), ids: mathDueIds })}
               className="h-12 px-5 rounded-xl bg-[var(--accent-indigo)] text-white font-semibold flex items-center gap-2 cursor-pointer"
             >
               <PlayCircle className="w-5 h-5" />
-              {tr(`${n(dueIds.length)}টি রিভিশন শুরু করো`, `Review ${dueIds.length} now`)}
+              {tr(`${n(mathDueIds.length)}টি গণিত রিভিশন`, `Review ${mathDueIds.length} Maths`)}
             </button>
           )}
         </div>
@@ -157,14 +167,19 @@ export const RevisionView: React.FC<{ nav: Nav }> = ({ nav }) => {
         ))}
       </div>
 
-      {list.length > 0 && tab !== 'due' && (
+      {list.filter((id) => qIndex.has(id) || id.startsWith('th-')).length > 0 && tab !== 'due' && (
         <button
           type="button"
-          onClick={() => nav.startPractice({ title: tabs.find((x) => x.id === tab)!.label, ids: list })}
+          onClick={() =>
+            nav.startPractice({
+              title: tabs.find((x) => x.id === tab)!.label,
+              ids: list.filter((id) => qIndex.has(id) || id.startsWith('th-')),
+            })
+          }
           className="h-11 px-4 rounded-xl border border-[var(--accent-teal)] text-[var(--accent-teal)] text-sm font-semibold flex items-center gap-2 cursor-pointer"
         >
           <PlayCircle className="w-4 h-4" />
-          {tr('এই তালিকা দিয়ে অনুশীলন', 'Practise this list')}
+          {tr('গণিত ফ্ল্যাশকার্ডে অনুশীলন', 'Practise Maths cards')}
         </button>
       )}
 
@@ -178,6 +193,45 @@ export const RevisionView: React.FC<{ nav: Nav }> = ({ nav }) => {
         )}
         {list.slice(0, 200).map((id) => {
           const p = state.q[id];
+          if (id.startsWith('pyq-')) {
+            const pm = pyqIndex.get(id);
+            if (!pm) return null;
+            const subj = SUBJECT_MAP[pm.subjectId];
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => nav.openPyq(pm.subjectId, pm.year, id)}
+                className="w-full text-left rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-center gap-3 cursor-pointer hover:border-[var(--accent-teal)]"
+              >
+                <div className="min-w-0 flex-1 space-y-1">
+                  <div className="flex flex-wrap items-center gap-2 text-xs">
+                    <span className="px-2 py-0.5 rounded-md font-bold text-white" style={{ backgroundColor: subj.accentColor }}>
+                      {lang === 'bn' ? subj.shortBn : subj.shortEn} · {n(pm.year)}
+                    </span>
+                    <span className="font-bold text-[var(--ink-secondary)]">
+                      {t.qPrefix}
+                      {n(pm.qNo)}
+                    </span>
+                    {p?.s === 'learning' && (
+                      <span className="px-1.5 py-0.5 rounded bg-[var(--accent-gold)]/15 text-[var(--accent-gold)] font-semibold">{dueLabel(p)}</span>
+                    )}
+                    {p?.star && <Star className="w-3.5 h-3.5 text-[var(--accent-gold)]" fill="currentColor" />}
+                  </div>
+                  <div className="text-sm text-[var(--ink-primary)] line-clamp-2">
+                    <MathText text={lang === 'bn' ? pm.qSnippetBn : pm.qSnippetEn} />
+                  </div>
+                  {p?.note && (
+                    <div className="text-xs text-[var(--accent-gold)] line-clamp-2 flex items-start gap-1">
+                      <StickyNote className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+                      {p.note}
+                    </div>
+                  )}
+                </div>
+                <ChevronRight className="w-4 h-4 text-[var(--ink-muted)] shrink-0" />
+              </button>
+            );
+          }
           if (id.startsWith('th-')) {
             const th = thIndex.get(Number(id.slice(3)));
             if (!th) return null;

@@ -373,22 +373,24 @@ export const PracticeView: React.FC<Props> = ({ nav, deck, onDeckConsumed }) => 
   }
 
   // ─────────────── Deck builder ───────────────
+  const isBookId = (id: string) => qIndex.has(id) || id.startsWith('th-');
+  const mathDueIds = dueIds.filter(isBookId);
   const mustDoIds = allQ.filter((r) => r.q.importance.tier === 'Must-Do Board Classic' && state.q[r.q.id]?.s !== 'mastered').map((r) => r.q.id);
   const starredIds = Object.entries(state.q)
-    .filter(([, p]) => p.star)
+    .filter(([id, p]) => p.star && isBookId(id))
     .map(([id]) => id);
   const weakIds = Object.entries(state.q)
-    .filter(([, p]) => p.s === 'learning')
+    .filter(([id, p]) => p.s === 'learning' && isBookId(id))
     .map(([id]) => id);
 
   const quick: { title: string; sub: string; icon: React.ReactNode; color: string; onClick: () => void; disabled?: boolean }[] = [
     {
       title: tr('আজকের রিভিশন', "Today's revision"),
-      sub: tr(`${n(dueIds.length)}টি বাকি`, `${dueIds.length} due`),
+      sub: tr(`${n(mathDueIds.length)}টি বাকি`, `${mathDueIds.length} due`),
       icon: <RotateCcw className="w-6 h-6" />,
       color: 'var(--accent-indigo)',
-      onClick: () => start(tr('আজকের রিভিশন', "Today's revision"), toCards(dueIds)),
-      disabled: dueIds.length === 0,
+      onClick: () => start(tr('আজকের রিভিশন', "Today's revision"), toCards(mathDueIds)),
+      disabled: mathDueIds.length === 0,
     },
     {
       title: tr('অবশ্যপাঠ্য মিক্স', 'Must-Do mix'),

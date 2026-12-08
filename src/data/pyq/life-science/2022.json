@@ -1,0 +1,2554 @@
+{
+  "subjectId": "life-science",
+  "year": 2022,
+  "titleBn": "মাধ্যমিক ২০২২ — জীবনবিজ্ঞান ও পরিবেশ প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2022 — Life Science Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত ২০২২ সালের প্রকৃত মাধ্যমিক জীবনবিজ্ঞান প্রশ্নপত্রের (হ্রাসকৃত পাঠ্যক্রম: অধ্যায় ১–৩; বিভাগ 'ক' থেকে বিভাগ 'ঘ' — সকল 'অথবা' ও চিত্রাঙ্কনসহ) সম্পূর্ণ ও যাচাইকৃত সমাধান।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik 2022 Life Science question paper (reduced syllabus Ch. 1–3; Groups A to D, including all OR alternatives and scientific diagrams).",
+  "sections": [
+    {
+      "id": "A",
+      "titleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "titleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "instructionBn": "প্রতিটি প্রশ্নের সঠিক উত্তরটি নির্বাচন করে তার ক্রমিক সংখ্যাসহ লেখো। (সমস্ত প্রশ্ন আবশ্যিক)",
+      "instructionEn": "Choose the correct alternative and write it with its serial number. (All questions compulsory)",
+      "marksInfoBn": "১ × ১৫ = ১৫",
+      "marksInfoEn": "1 × 15 = 15"
+    },
+    {
+      "id": "B",
+      "titleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "titleEn": "Group B — Very Short Answer Questions (VSA)",
+      "instructionBn": "২৬টি প্রশ্ন থেকে নির্দেশ অনুসারে যে কোনো ২১টি প্রশ্নের উত্তর লেখো (শূন্যস্থান ৫টি, সত্য/মিথ্যা ৫টি, স্তম্ভ মেলানো ৫টি, এক কথায় ৬টি)।",
+      "instructionEn": "Answer any 21 questions out of 26 as instructed (5 Fill-in-blanks, 5 True/False, 5 Match Columns, 6 One-word/sentence).",
+      "marksInfoBn": "১ × ২১ = ২১",
+      "marksInfoEn": "1 × 21 = 21"
+    },
+    {
+      "id": "C",
+      "titleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "titleEn": "Group C — Short Answer Questions (SA)",
+      "instructionBn": "নীচের ১৭টি প্রশ্ন থেকে যে কোনো ১২টি প্রশ্নের উত্তর দুই-তিনটি বাক্যে লেখো।",
+      "instructionEn": "Answer any 12 questions out of 17 in two to three sentences.",
+      "marksInfoBn": "২ × ১২ = ২৪",
+      "marksInfoEn": "2 × 12 = 24"
+    },
+    {
+      "id": "D",
+      "titleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "titleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "instructionBn": "নীচের ৬টি প্রশ্ন বা তার বিকল্প ('অথবা') প্রশ্নের উত্তর লেখো। প্রতিটি প্রশ্নের মান ৫।",
+      "instructionEn": "Answer the following 6 questions or their OR alternatives. Each question carries 5 marks.",
+      "marksInfoBn": "৫ × ৬ = ৩০",
+      "marksInfoEn": "5 × 6 = 30"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-ls-2022-1.1",
+      "qNo": "1.1",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "সঠিক জোড়টি নির্বাচন করো —",
+      "questionEn": "Select the correct pair —",
+      "answerBn": "(গ) লেন্স — আলোকের প্রতিসরণ ঘটায় ও উপযোজন সম্পন্ন করে",
+      "answerEn": "(c) Lens — Causes refraction of light and accomplishes accommodation",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "স্ক্লেরা — অক্ষিগোলকের ওপর অবস্থিত স্বচ্ছ পর্দা",
+        "কোরয়েড — অক্ষিগোলকের নির্দিষ্ট আকার দেয়",
+        "লেন্স — আলোকের প্রতিসরণ ঘটায় ও উপযোজন সম্পন্ন করে",
+        "রেটিনা — লেন্সকে সাসপেনসরি লিগামেন্টের সাহায্যে ধরে রাখে"
+      ],
+      "optionsEn": [
+        "Sclera — Transparent membrane over the eyeball",
+        "Choroid — Gives definite shape to the eyeball",
+        "Lens — Causes refraction of light and accomplishes accommodation",
+        "Retina — Holds the lens via suspensory ligaments"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "চোখের দ্বি-উত্তল লেন্স আলোকরশ্মির প্রতিসরণ ঘটায় এবং সিলিয়ারি পেশির সাহায্যে বক্রতা বদলে উপযোজন সম্পন্ন করে।",
+        "অন্যদিকে স্ক্লেরা অক্ষিগোলককে নির্দিষ্ট আকার দেয়, সিলিয়ারি বডি লিগামেন্টের সাহায্যে লেন্সকে ধরে রাখে এবং রেটিনায় প্রতিবিম্ব গঠিত হয়।"
+      ],
+      "stepsEn": [
+        "The biconvex eye lens refracts incoming light and adjusts its curvature via ciliary muscles to accomplish accommodation.",
+        "Sclera maintains shape, ciliary body holds suspensory ligaments, and retina forms the image."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.2",
+      "qNo": "1.2",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "অ্যাড্রিনালিন সম্পর্কিত নীচের কোন বক্তব্যটি সঠিক নয় তা শনাক্ত করো —",
+      "questionEn": "Identify which of the following statements regarding adrenaline is NOT correct —",
+      "answerBn": "(খ) বয়ঃসন্ধিকালে শুক্রাণু উৎপাদনে সাহায্য করে",
+      "answerEn": "(b) Helps in sperm production during adolescence",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "হৃৎস্পন্দনের হার বৃদ্ধি করে",
+        "বয়ঃসন্ধিকালে শুক্রাণু উৎপাদনে সাহায্য করে",
+        "হার্দ উৎপাদ বৃদ্ধি করে",
+        "সিস্টোলিক রক্তচাপ বৃদ্ধি করে"
+      ],
+      "optionsEn": [
+        "Increases the rate of heartbeat",
+        "Helps in sperm production during adolescence",
+        "Increases cardiac output",
+        "Increases systolic blood pressure"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "বয়ঃসন্ধিকালে শুক্রাণু উৎপাদন (স্পার্মাটোজেনেসিস) টেস্টোস্টেরন ও FSH হরমোন নিয়ন্ত্রণ করে, অ্যাড্রিনালিন নয়।",
+        "অ্যাড্রিনালিন জরুরিকালীন হরমোন হিসেবে হৃৎস্পন্দনের হার, হার্দ উৎপাদ ও সিস্টোলিক রক্তচাপ বৃদ্ধি করে।"
+      ],
+      "stepsEn": [
+        "Sperm production (spermatogenesis) during adolescence is regulated by testosterone and FSH, not adrenaline.",
+        "Adrenaline increases heart rate, cardiac output, and systolic blood pressure during emergencies."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.3",
+      "qNo": "1.3",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নিম্নলিখিত কোনটি ট্রপিক চলনের বৈশিষ্ট্য তা নির্বাচন করো —",
+      "questionEn": "Select which of the following is a characteristic of tropic movement —",
+      "answerBn": "(ক) উদ্দীপকের গতিপথ দ্বারা নিয়ন্ত্রিত নির্দিষ্ট উদ্ভিদ অঙ্গের আবিষ্ট বক্রচলন",
+      "answerEn": "(a) Induced curvature movement of specific plant organs controlled by the direction of the stimulus",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "উদ্দীপকের গতিপথ দ্বারা নিয়ন্ত্রিত নির্দিষ্ট উদ্ভিদ অঙ্গের আবিষ্ট বক্রচলন",
+        "এটি এক ধরনের রসস্ফীতিজনিত চলন",
+        "উদ্দীপকের তীব্রতা দ্বারা নিয়ন্ত্রিত উদ্ভিদ অঙ্গের আবিষ্ট বক্রচলন",
+        "অক্সিনের প্রভাবে ঘটে না"
+      ],
+      "optionsEn": [
+        "Induced curvature movement of specific plant organs controlled by the direction of the stimulus",
+        "It is a type of turgor movement",
+        "Induced curvature movement controlled by stimulus intensity",
+        "Does not occur under the influence of auxin"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "ট্রপিক চলন উদ্দীপকের গতিপথ দ্বারা নিয়ন্ত্রিত এবং অক্সিন হরমোনের অসম বণ্টনজনিত স্থায়ী বৃদ্ধিজনিত বক্রচলন।"
+      ],
+      "stepsEn": [
+        "Tropic movement is an auxin-regulated, directional growth-mediated curvature movement."
+      ],
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.4",
+      "qNo": "1.4",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "'ক' স্তম্ভে দেওয়া শব্দের সঙ্গে 'খ' স্তম্ভে দেওয়া শব্দের মধ্যে সমতা বিধান করে নীচের উত্তরগুলোর মধ্যে কোনটি সঠিক তা নির্বাচন করো —",
+      "questionEn": "Match Column A with Column B and select the correct option below —",
+      "answerBn": "(খ) A-(iii), B-(i), C-(ii)",
+      "answerEn": "(b) A-(iii), B-(i), C-(ii)",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "A-(ii), B-(iii), C-(i)",
+        "A-(iii), B-(i), C-(ii)",
+        "A-(i), B-(ii), C-(iii)",
+        "A-(i), B-(iii), C-(ii)"
+      ],
+      "optionsEn": [
+        "A-(ii), B-(iii), C-(i)",
+        "A-(iii), B-(i), C-(ii)",
+        "A-(i), B-(ii), C-(iii)",
+        "A-(i), B-(iii), C-(ii)"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "A. CSF — (iii) অভিঘাত শোষকরূপে (shock absorber) কাজ করে।",
+        "B. মেনিনজেস — (i) কেন্দ্রীয় স্নায়ুতন্ত্রকে যান্ত্রিক আঘাত থেকে রক্ষা করে।",
+        "C. নিউরোগ্লিয়া (যেমন অলিগোডেনড্রোসাইট/সোয়ান কোশ) — (ii) মায়েলিন আবরণী গঠনে সাহায্য করে।"
+      ],
+      "stepsEn": [
+        "A. CSF — (iii) Acts as a shock absorber.",
+        "B. Meninges — (i) Protects the central nervous system from mechanical injury.",
+        "C. Neuroglia — (ii) Assists in forming the myelin sheath."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "'ক' স্তম্ভ (Column A)",
+          "'খ' স্তম্ভ (Column B)"
+        ],
+        "rows": [
+          [
+            "A. CSF",
+            "(i) কেন্দ্রীয় স্নায়ুতন্ত্রকে যান্ত্রিক আঘাত থেকে রক্ষা করে (Protects CNS from mechanical injury)"
+          ],
+          [
+            "B. মেনিনজেস (Meninges)",
+            "(ii) মায়েলিন আবরণী গঠনে সাহায্য করে (Helps form myelin sheath)"
+          ],
+          [
+            "C. নিউরোগ্লিয়া (Neuroglia)",
+            "(iii) অভিঘাত শোষকরূপে কাজ করে (Acts as shock absorber)"
+          ]
+        ],
+        "caption": "স্নায়ুতন্ত্রের সহায়ক অংশ ও তাদের কাজ"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-1.5",
+      "qNo": "1.5",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের সঠিক ক্রমটি স্থির করো —",
+      "questionEn": "Determine the correct sequence from the following —",
+      "answerBn": "(গ) গ্রাহক → সংজ্ঞাবহ স্নায়ু → স্নায়ুকেন্দ্র → আজ্ঞাবহ স্নায়ু → কারক",
+      "answerEn": "(c) Receptor → Sensory nerve → Nerve centre → Motor nerve → Effector",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "গ্রাহক → কারক → সংজ্ঞাবহ স্নায়ু → আজ্ঞাবহ স্নায়ু → স্নায়ুকেন্দ্র",
+        "গ্রাহক → স্নায়ুকেন্দ্র → আজ্ঞাবহ স্নায়ু → সংজ্ঞাবহ স্নায়ু → কারক",
+        "গ্রাহক → সংজ্ঞাবহ স্নায়ু → স্নায়ুকেন্দ্র → আজ্ঞাবহ স্নায়ু → কারক",
+        "গ্রাহক → আজ্ঞাবহ স্নায়ু → কারক → সংজ্ঞাবহ স্নায়ু → স্নায়ুকেন্দ্র"
+      ],
+      "optionsEn": [
+        "Receptor → Effector → Sensory nerve → Motor nerve → Nerve centre",
+        "Receptor → Nerve centre → Motor nerve → Sensory nerve → Effector",
+        "Receptor → Sensory nerve → Nerve centre → Motor nerve → Effector",
+        "Receptor → Motor nerve → Effector → Sensory nerve → Nerve centre"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "প্রতিবর্ত পথের সঠিক ক্রম হলো: গ্রাহক (Receptor) → সংজ্ঞাবহ স্নায়ু (Sensory nerve) → স্নায়ুকেন্দ্র (Nerve centre) → আজ্ঞাবহ স্নায়ু (Motor nerve) → কারক (Effector)।"
+      ],
+      "stepsEn": [
+        "The reflex arc pathway flows strictly as: Receptor → Sensory nerve → Nerve centre → Motor nerve → Effector."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.6",
+      "qNo": "1.6",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "সঠিক জোড়টি নির্বাচন করো —",
+      "questionEn": "Select the correct pair —",
+      "answerBn": "(ঘ) টেলোফেজ — নিউক্লিয় পর্দা ও নিউক্লিওলাসের পুনরাবির্ভাব",
+      "answerEn": "(d) Telophase — Reappearance of nuclear membrane and nucleolus",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "টেলোফেজ — অপত্য ক্রোমোজোমের মেরু অভিমুখে গমন",
+        "টেলোফেজ — নিউক্লিয় পর্দা ও নিউক্লিওলাসের বিলুপ্তি",
+        "টেলোফেজ — বেমতন্তু গঠন",
+        "টেলোফেজ — নিউক্লিয় পর্দা ও নিউক্লিওলাসের পুনরাবির্ভাব"
+      ],
+      "optionsEn": [
+        "Telophase — Movement of daughter chromosomes toward poles",
+        "Telophase — Disappearance of nuclear membrane and nucleolus",
+        "Telophase — Formation of spindle fibres",
+        "Telophase — Reappearance of nuclear membrane and nucleolus"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "মাইটোসিসের শেষ দশা টেলোফেজে দুই মেরুতে অপত্য ক্রোমোজোমকে ঘিরে নিউক্লিয় পর্দা ও নিউক্লিওলাসের পুনরাবির্ভাব ঘটে।"
+      ],
+      "stepsEn": [
+        "During telophase (the final stage of karyokinesis), the nuclear membrane and nucleolus reform around each daughter chromosome set."
+      ],
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.7",
+      "qNo": "1.7",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ক্রোমোজোমের প্রান্তদ্বয়ের নাম হলো —",
+      "questionEn": "The two terminal ends of a chromosome are called —",
+      "answerBn": "(খ) টেলোমিয়ার",
+      "answerEn": "(b) Telomere",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "সেন্ট্রোমিয়ার",
+        "টেলোমিয়ার",
+        "নিউক্লিওলার অর্গানাইজার",
+        "স্যাটেলাইট"
+      ],
+      "optionsEn": [
+        "Centromere",
+        "Telomere",
+        "Nucleolar organiser",
+        "Satellite"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "ইউক্যারিওটিক ক্রোমোজোমের দুই প্রান্তের বিশেষ অংশকে টেলোমিয়ার (Telomere) বলে, যা ক্রোমোজোমের প্রান্তকে ক্ষয় ও অন্য ক্রোমোজোমের সঙ্গে জুড়ে যাওয়া থেকে রক্ষা করে।"
+      ],
+      "stepsEn": [
+        "Telomeres are the specialized terminal ends of eukaryotic chromosomes that prevent end-to-end fusion and degradation."
+      ],
+      "repeatedYears": [
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.8",
+      "qNo": "1.8",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ইতর পরাগযোগ সম্পর্কিত নীচের কোন বক্তব্যটি সঠিক নয় তা শনাক্ত করো —",
+      "questionEn": "Identify which of the following statements about cross-pollination is NOT correct —",
+      "answerBn": "(গ) প্রজাতির বিশুদ্ধতা বজায় থাকে",
+      "answerEn": "(c) Purity of species is maintained",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "বাহকের প্রয়োজন হয়",
+        "বংশধারায় নতুন বৈশিষ্ট্যের উদ্ভব হয়",
+        "প্রজাতির বিশুদ্ধতা বজায় থাকে",
+        "বীজের অঙ্কুরণ হার বেশি হয়"
+      ],
+      "optionsEn": [
+        "Requires pollinating agents",
+        "New characters arise in the lineage",
+        "Purity of species is maintained",
+        "Germination rate of seeds is higher"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "ইতর পরাগযোগে দুটি ভিন্ন উদ্ভিদের মধ্যে জিনগত মিশ্রণ ঘটায় প্রজাতির বিশুদ্ধতা নষ্ট হয় এবং নতুন প্রকরণের উদ্ভব হয়। প্রজাতির বিশুদ্ধতা বজায় থাকে স্ব-পরাগযোগে।"
+      ],
+      "stepsEn": [
+        "Cross-pollination mixes genes from two different plants, introducing variations and reducing genetic purity; species purity is maintained by self-pollination."
+      ],
+      "repeatedYears": [
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.9",
+      "qNo": "1.9",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "অযৌন ও যৌন জননের মধ্যে নীচের পার্থক্যগুলো বিবেচনা করো এবং কোনগুলো সঠিক তা বেছে নাও —",
+      "questionEn": "Consider the following differences between asexual and sexual reproduction and select the correct ones —",
+      "answerBn": "(খ) 2, 3",
+      "answerEn": "(b) 2, 3",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "1, 4",
+        "2, 3",
+        "3, 4",
+        "1, 2"
+      ],
+      "optionsEn": [
+        "1, 4",
+        "2, 3",
+        "3, 4",
+        "1, 2"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "বিবৃতি 2 ও 3 সঠিক: অযৌন জনন কোশবিভাজন/রেণুর মাধ্যমে অ্যামাইটোসিস ও মাইটোসিস নির্ভর; যৌন জনন গ্যামেট উৎপাদন ও মিলনের মাধ্যমে মিয়োসিস নির্ভর।",
+        "বিবৃতি 1 ও 4 বিপরীতভাবে দেওয়া থাকায় ভুল।"
+      ],
+      "stepsEn": [
+        "Statements 2 and 3 are correct; statements 1 and 4 are reversed and hence incorrect."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "নং",
+          "অযৌন জনন (Asexual Reproduction)",
+          "যৌন জনন (Sexual Reproduction)"
+        ],
+        "rows": [
+          [
+            "1",
+            "একই প্রজাতির বিপরীত লিঙ্গের দুটি জনিতৃ জীবের প্রয়োজন।",
+            "একটি জনিতৃ জীব থেকেই অপত্য জীব সৃষ্টি হতে পারে।"
+          ],
+          [
+            "2",
+            "কোশবিভাজন বা রেণু উৎপাদনের মাধ্যমে এই ধরনের জনন সম্পন্ন হয়।",
+            "গ্যামেট উৎপাদন ও মিলনের মাধ্যমে এই ধরনের জনন সম্পন্ন হয়।"
+          ],
+          [
+            "3",
+            "অ্যামাইটোসিস ও মাইটোসিস নির্ভর।",
+            "মিয়োসিস নির্ভর।"
+          ],
+          [
+            "4",
+            "অপত্য জীবের মধ্যে প্রকরণ দেখা যায়।",
+            "অপত্য জীব হুবহু জনিতৃ জীবের মতো দেখতে হয়।"
+          ]
+        ],
+        "caption": "অযৌন ও যৌন জননের বিবৃতিসমূহ যাচাইকরণ"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-1.10",
+      "qNo": "1.10",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "মানুষের ক্ষেত্রে সঠিক জোড়টি নির্বাচন করো —",
+      "questionEn": "Select the correct pair for humans —",
+      "answerBn": "(গ) ডিম্বাণুর স্বাভাবিক ক্রোমোজোম বিন্যাস — $22A + X$",
+      "answerEn": "(c) Normal chromosome complement of ovum — $22A + X$",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "ডিম্বাণুর স্বাভাবিক ক্রোমোজোম বিন্যাস — $22A + XX$",
+        "ডিম্বাণুর স্বাভাবিক ক্রোমোজোম বিন্যাস — $22A + Y$",
+        "ডিম্বাণুর স্বাভাবিক ক্রোমোজোম বিন্যাস — $22A + X$",
+        "ডিম্বাণুর স্বাভাবিক ক্রোমোজোম বিন্যাস — $22A + XY$"
+      ],
+      "optionsEn": [
+        "Normal chromosome complement of ovum — $22A + XX$",
+        "Normal chromosome complement of ovum — $22A + Y$",
+        "Normal chromosome complement of ovum — $22A + X$",
+        "Normal chromosome complement of ovum — $22A + XY$"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "স্ত্রীদেহের ডিপ্লয়েড জনন মাতৃকোশ ($44A + XX$) মিয়োসিস দ্বারা বিভক্ত হয়ে হ্যাপ্লয়েড ডিম্বাণু সৃষ্টি করে, যার ক্রোমোজোম বিন্যাস হলো $22A + X$।"
+      ],
+      "stepsEn": [
+        "Meiosis in human diploid oogonia ($44A + XX$) produces haploid ova with chromosome complement $22A + X$."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.11",
+      "qNo": "1.11",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "কোন জিনোটাইপটি উভয় লোকাসের জন্য হোমোজাইগাস তা স্থির করো —",
+      "questionEn": "Determine which genotype is homozygous for both loci —",
+      "answerBn": "(ঘ) $bbrr$",
+      "answerEn": "(d) $bbrr$",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$BbRr$",
+        "$BBRr$",
+        "$BbRR$",
+        "$bbrr$"
+      ],
+      "optionsEn": [
+        "$BbRr$",
+        "$BBRr$",
+        "$BbRR$",
+        "$bbrr$"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "$bbrr$ জিনোটাইপে প্রথম লোকাস ($bb$) ও দ্বিতীয় লোকাস ($rr$) — উভয়ই সমজিনীয় (হোমোজাইগাস)। বাকি তিনটিতে অন্তত একটি হেটেরোজাইগাস জোড়া আছে।"
+      ],
+      "stepsEn": [
+        "In $bbrr$, both gene pairs ($bb$ and $rr$) consist of identical alleles (double homozygous recessive); the other three contain at least one heterozygous pair."
+      ],
+      "repeatedYears": [
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.12",
+      "qNo": "1.12",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সাদা বর্ণ ও অমসৃণ লোমযুক্ত গিনিপিগের জিনোটাইপ শনাক্ত করো —",
+      "questionEn": "Identify the genotypes of a white-coloured and rough-haired guinea pig —",
+      "answerBn": "(গ) $bbRR$, $bbRr$",
+      "answerEn": "(c) $bbRR$, $bbRr$",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$bbRR$, $bbrr$",
+        "$BBRR$, $bbrr$",
+        "$bbRR$, $bbRr$",
+        "$BbRr$, $BbRR$"
+      ],
+      "optionsEn": [
+        "$bbRR$, $bbrr$",
+        "$BBRR$, $bbrr$",
+        "$bbRR$, $bbRr$",
+        "$BbRr$, $BbRR$"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "সাদা বর্ণ (প্রচ্ছন্ন) প্রকাশের জন্য $bb$ এবং অমসৃণ লোম (প্রকট) প্রকাশের জন্য $RR$ বা $Rr$ প্রয়োজন — তাই সঠিক উত্তর $bbRR$ ও $bbRr$।"
+      ],
+      "stepsEn": [
+        "White coat (recessive) requires $bb$ and rough hair (dominant) requires $RR$ or $Rr$, giving $bbRR$ and $bbRr$."
+      ],
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.13",
+      "qNo": "1.13",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "কোন দুটিকে মেন্ডেল প্রকট বৈশিষ্ট্য হিসেবে নির্বাচন করেছিলেন তা নির্বাচন করো —",
+      "questionEn": "Select which two traits were chosen by Mendel as dominant characters —",
+      "answerBn": "(ক) কাণ্ডের দৈর্ঘ্য — লম্বা, বীজের আকার — গোল",
+      "answerEn": "(a) Stem height — Tall, Seed shape — Round",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "কাণ্ডের দৈর্ঘ্য — লম্বা, বীজের আকার — গোল",
+        "ফুলের অবস্থান — শীর্ষস্থ, ফুলের বর্ণ — সাদা",
+        "বীজপত্রের বর্ণ — সবুজ, বীজের আকার — কুঞ্চিত",
+        "কাণ্ডের দৈর্ঘ্য — খর্ব, বীজের আকার — কুঞ্চিত"
+      ],
+      "optionsEn": [
+        "Stem height — Tall, Seed shape — Round",
+        "Flower position — Terminal, Flower colour — White",
+        "Cotyledon colour — Green, Seed shape — Wrinkled",
+        "Stem height — Dwarf, Seed shape — Wrinkled"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "মটরগাছে লম্বা কাণ্ড ও গোলাকার বীজ — উভয়ই প্রকট বৈশিষ্ট্য। অন্য তিনটি বিকল্পের সমস্ত বৈশিষ্ট্যই প্রচ্ছন্ন।"
+      ],
+      "stepsEn": [
+        "Tall stem and round seed are both dominant traits in pea plants; all traits in the remaining options are recessive."
+      ],
+      "repeatedYears": [
+        2017,
+        2019,
+        2020,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.14",
+      "qNo": "1.14",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "একটি সংকর দীর্ঘ ($Tt$) এবং একটি বিশুদ্ধ খর্ব ($tt$) মটরগাছের পরাগমিলনে যে বীজ পাওয়া যায়, তা থেকে উৎপন্ন মটরগাছগুলোর প্রকৃতি নির্ণয় করো —",
+      "questionEn": "Determine the nature of pea plants grown from seeds obtained by crossing a hybrid tall ($Tt$) and a pure dwarf ($tt$) pea plant —",
+      "answerBn": "(খ) 50% দীর্ঘ, 50% খর্ব",
+      "answerEn": "(b) 50% tall, 50% dwarf",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "100% দীর্ঘ",
+        "50% দীর্ঘ, 50% খর্ব",
+        "100% খর্ব",
+        "75% দীর্ঘ, 25% খর্ব"
+      ],
+      "optionsEn": [
+        "100% tall",
+        "50% tall, 50% dwarf",
+        "100% dwarf",
+        "75% tall, 25% dwarf"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "টেস্ট ক্রস $Tt \\times tt$: গ্যামেট $T, t$ এবং $t$ → অপত্য $Tt$ (৫০% সংকর দীর্ঘ) ও $tt$ (৫০% বিশুদ্ধ খর্ব), অর্থাৎ অনুপাত $1 : 1$।"
+      ],
+      "stepsEn": [
+        "Test cross $Tt \\times tt$ yields equal proportions ($1 : 1$) of $Tt$ (50% tall) and $tt$ (50% dwarf)."
+      ],
+      "repeatedYears": [
+        2017,
+        2022,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-1.15",
+      "qNo": "1.15",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বিবাহের পূর্বে জিনগত পরামর্শ গ্রহণ করে কোন রোগটি প্রতিরোধ করা যেতে পারে তা স্থির করো —",
+      "questionEn": "Determine which disease can be prevented by seeking genetic counselling before marriage —",
+      "answerBn": "(গ) থ্যালাসেমিয়া",
+      "answerEn": "(c) Thalassaemia",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "গয়টার",
+        "ম্যালেরিয়া",
+        "থ্যালাসেমিয়া",
+        "যক্ষ্মা"
+      ],
+      "optionsEn": [
+        "Goitre",
+        "Malaria",
+        "Thalassaemia",
+        "Tuberculosis"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "থ্যালাসেমিয়া একটি বংশগত জিনঘটিত রোগ; বিবাহের পূর্বে রক্ত পরীক্ষা ও জেনেটিক কাউন্সেলিংয়ের মাধ্যমে দুজন বাহকের বিবাহ প্রতিরোধ করে সমাজে এই রোগের বিস্তার রোধ করা যায়।"
+      ],
+      "stepsEn": [
+        "Thalassaemia is an inherited genetic disorder preventable through premarital carrier screening and genetic counselling."
+      ],
+      "repeatedYears": [
+        2018,
+        2019,
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.1",
+      "qNo": "2.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "শূন্যস্থান পূরণ করো: ______ হরমোন পরিপক্ব বীজে খুব বেশি পরিমাণে পাওয়া যায়।",
+      "questionEn": "Fill in the blank: ______ hormone is found in abundance in mature seeds.",
+      "answerBn": "জিব্বেরেলিন",
+      "answerEn": "Gibberellin",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "পরিপক্ব বীজ, অঙ্কুরিত চারা ও বর্ধনশীল পাতায় প্রচুর জিব্বেরেলিন হরমোন পাওয়া যায়, যা বীজের সুপ্তাবস্থা ভঙ্গ করে অঙ্কুরোদ্‌গম ঘটায়।"
+      ],
+      "stepsEn": [
+        "Gibberellin is abundant in mature seeds and young shoots, breaking dormancy to trigger germination."
+      ],
+      "repeatedYears": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.2",
+      "qNo": "2.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "শূন্যস্থান পূরণ করো: প্রতিবর্ত ক্রিয়া দ্রুত, স্বতঃস্ফূর্ত এবং ______।",
+      "questionEn": "Fill in the blank: Reflex action is rapid, spontaneous, and ______.",
+      "answerBn": "অনৈচ্ছিক",
+      "answerEn": "involuntary",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.3",
+      "qNo": "2.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "শূন্যস্থান পূরণ করো: ______ কোশবিভাজনে বেমতন্তু গঠিত হয় না।",
+      "questionEn": "Fill in the blank: Spindle fibres are not formed during ______ cell division.",
+      "answerBn": "অ্যামাইটোসিস",
+      "answerEn": "amitosis",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.4",
+      "qNo": "2.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "শূন্যস্থান পূরণ করো: ______ একটি পতঙ্গপরাগী পুষ্প।",
+      "questionEn": "Fill in the blank: ______ is an insect-pollinated (entomophilous) flower.",
+      "answerBn": "আম (অথবা সূর্যমুখী / জবা / সরিষা)",
+      "answerEn": "Mango (or Sunflower / Hibiscus / Mustard)",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.5",
+      "qNo": "2.5",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "শূন্যস্থান পূরণ করো: রোলার জিভ মোড়ার ক্ষমতাসম্পন্ন জিনটি ______।",
+      "questionEn": "Fill in the blank: The gene responsible for tongue-rolling ability is ______.",
+      "answerBn": "প্রকট",
+      "answerEn": "dominant",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.6",
+      "qNo": "2.6",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "শূন্যস্থান পূরণ করো: হিমোফিলিয়ার জন্য দায়ী জিনটি প্রচ্ছন্ন হওয়ায় একমাত্র ______ অবস্থায় (স্ত্রীদেহে) এই রোগের লক্ষণগুলো প্রকাশ পায়।",
+      "questionEn": "Fill in the blank: Because the gene responsible for haemophilia is recessive, its symptoms are expressed in females only in the ______ condition.",
+      "answerBn": "হোমোজাইগাস",
+      "answerEn": "homozygous",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "হিমোফিলিয়ার জিনটি X-ক্রোমোজোমবাহিত প্রচ্ছন্ন হওয়ায় স্ত্রীদেহে কেবল হোমোজাইগাস ($X^hX^h$) অবস্থায় প্রকাশিত হয় (পুরুষদেহে একটি X থাকায় হেমিজাইগাস $X^hY$ অবস্থায় প্রকাশিত হয়)।"
+      ],
+      "stepsEn": [
+        "Being X-linked recessive, haemophilia manifests in females only when homozygous ($X^hX^h$), whereas males express it hemizygously ($X^hY$)."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.7",
+      "qNo": "2.7",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: দূরের বস্তু দেখার ক্ষেত্রে লেন্সের ফোকাস দৈর্ঘ্যের বৃদ্ধি ঘটে।",
+      "questionEn": "State True or False: The focal length of the eye lens increases when viewing distant objects.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "দূরের বস্তু দেখার সময় সিলিয়ারি পেশি শিথিল হয়ে সাসপেনসরি লিগামেন্ট টানটান হয়, ফলে লেন্স পাতলা ও চ্যাপ্টা হয়ে তার ফোকাস দৈর্ঘ্য বৃদ্ধি পায়।"
+      ],
+      "stepsEn": [
+        "When viewing distant objects, ciliary muscles relax and suspensory ligaments tighten, flattening the lens and increasing its focal length."
+      ],
+      "repeatedYears": [
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.8",
+      "qNo": "2.8",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: প্রতিটি নিউক্লিওসাইডে নাইট্রোজেনযুক্ত ক্ষারক ও ফসফরিক অ্যাসিড থাকে।",
+      "questionEn": "State True or False: Every nucleoside consists of a nitrogenous base and phosphoric acid.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সঠিক তথ্য: নিউক্লিওসাইড = ৫-কার্বন পেন্টোজ শর্করা + নাইট্রোজেনযুক্ত ক্ষারক (ফসফরিক অ্যাসিড থাকে না; ফসফরিক অ্যাসিড যুক্ত হলে তাকে নিউক্লিওটাইড বলে)।"
+      ],
+      "stepsEn": [
+        "Correction: A nucleoside = pentose sugar + nitrogenous base (no phosphoric acid; adding phosphoric acid forms a nucleotide)."
+      ],
+      "repeatedYears": [
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.9",
+      "qNo": "2.9",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: মানুষের লিঙ্গ নির্ধারণে স্ত্রীর কোনো ভূমিকাই নেই।",
+      "questionEn": "State True or False: The female plays no role in determining the sex of a human child.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "মাতা হোমোগ্যামেটিক হওয়ায় কেবল এক প্রকার $X$-যুক্ত ডিম্বাণু ($22A+X$) তৈরি করেন; পিতার $X$ বা $Y$ যুক্ত শুক্রাণুই সন্তানের লিঙ্গ নির্ধারণ করে।"
+      ],
+      "stepsEn": [
+        "Mother produces only $X$-bearing ova ($22A+X$); the father's $X$- or $Y$-bearing sperm solely determines the child's sex."
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.10",
+      "qNo": "2.10",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: যদি কোনো মটরগাছে $TT$ বা $tt$ বৈশিষ্ট্য থাকে, তবে এই অ্যালিলের সাপেক্ষে মটরগাছটি হেটেরোজাইগাস হয়।",
+      "questionEn": "State True or False: If a pea plant has $TT$ or $tt$ alleles, it is heterozygous for that trait.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "সঠিক তথ্য: $TT$ ও $tt$ উভয় ক্ষেত্রেই অ্যালিল দুটি অভিন্ন হওয়ায় এরা হোমোজাইগাস (বিশুদ্ধ); $Tt$ হলো হেটেরোজাইগাস (সংকর)।"
+      ],
+      "stepsEn": [
+        "Correction: $TT$ and $tt$ carry identical alleles and are therefore homozygous; $Tt$ is heterozygous."
+      ],
+      "repeatedYears": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.11",
+      "qNo": "2.11",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: মটর ফুল একলিঙ্গ হওয়ায় মটরগাছে স্ব-পরাগযোগ এবং প্রয়োজনে ইতর পরাগযোগ ঘটানো যায়।",
+      "questionEn": "State True or False: Because pea flowers are unisexual, self-pollination and, when needed, cross-pollination can be carried out.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "সঠিক তথ্য: মটর ফুল একলিঙ্গ নয়, এটি উভলিঙ্গ (Bisexual) ফুল; তাই এতে স্বাভাবিক স্ব-পরাগযোগ ও ইমাস্কুলেশন পদ্ধতিতে ইতর পরাগযোগ ঘটানো যায়।"
+      ],
+      "stepsEn": [
+        "Correction: Pea flowers are bisexual (not unisexual), enabling natural self-pollination and artificial cross-pollination."
+      ],
+      "repeatedYears": [
+        2017,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.12",
+      "qNo": "2.12",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: কোশীয় বিভেদন দশায় অপত্য কোশগুলো নানাভাবে পরিবর্তিত ও রূপান্তরিত হয়ে কলা, অঙ্গ ও তন্ত্র গঠন করে।",
+      "questionEn": "State True or False: During the phase of cellular differentiation, daughter cells modify and transform to form tissues, organs, and organ systems.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.13-18",
+      "qNo": "2.13–2.18",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 5,
+      "type": "match",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "'A'-স্তম্ভে দেওয়া শব্দের সঙ্গে 'B'-স্তম্ভে দেওয়া সর্বাপেক্ষা উপযুক্ত শব্দটির সমতা বিধান করে উভয় স্তম্ভের ক্রমিক নং উল্লেখসহ সঠিক জোড়টি পুনরায় লেখো (যে কোনো পাঁচটি, ১ × ৫ = ৫):",
+      "questionEn": "Match the words in Column A with the most appropriate ones in Column B and rewrite the correct pairs with serial numbers (any five, 1 × 5 = 5):",
+      "answerBn": "২.১৩ — (ঘ) | ২.১৪ — (গ) | ২.১৫ — (ঙ) | ২.১৬ — (খ) | ২.১৭ — (চ) | ২.১৮ — (ক)",
+      "answerEn": "2.13 — (d) | 2.14 — (c) | 2.15 — (e) | 2.16 — (b) | 2.17 — (f) | 2.18 — (a)",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "২.১৩ বহুমূত্র — (ঘ) ADH-এর কম ক্ষরণ।",
+        "২.১৪ সোয়ান কোশ — (গ) অ্যাক্সনের নিউরিলেমা ও মায়েলিন আবরণীর মাঝে থাকে।",
+        "২.১৫ মিয়োসিস — (ঙ) রেণুমাতৃকোশ ও জনন মাতৃকোশ।",
+        "২.১৬ বার্ধক্য দশা — (খ) অস্থির ভঙ্গুরতা।",
+        "২.১৭ জিনগত রোগ — (চ) বর্ণান্ধতা।",
+        "২.১৮ মেন্ডেলের দ্বিতীয় সূত্র — (ক) স্বাধীন বণ্টন সূত্র।"
+      ],
+      "stepsEn": [
+        "2.13 Diabetes insipidus — (d) Hyposecretion of ADH.",
+        "2.14 Schwann cell — (c) Located between neurilemma and myelin sheath of axon.",
+        "2.15 Meiosis — (e) Spore mother cell & germ mother cell.",
+        "2.16 Senescence phase — (b) Brittleness of bones.",
+        "2.17 Genetic disease — (f) Colour blindness.",
+        "2.18 Mendel's Second Law — (a) Law of Independent Assortment."
+      ],
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "'A'-স্তম্ভ (Column A)",
+          "'B'-স্তম্ভ (Column B)"
+        ],
+        "rows": [
+          [
+            "২.১৩ বহুমূত্র (Diabetes insipidus)",
+            "(ক) স্বাধীন বণ্টন সূত্র (Law of Independent Assortment)"
+          ],
+          [
+            "২.১৪ সোয়ান কোশ (Schwann cell)",
+            "(খ) অস্থির ভঙ্গুরতা (Brittleness of bones)"
+          ],
+          [
+            "২.১৫ মিয়োসিস (Meiosis)",
+            "(গ) অ্যাক্সনের নিউরিলেমা ও মায়েলিন আবরণীর মাঝে থাকে (Located between neurilemma and myelin sheath of axon)"
+          ],
+          [
+            "২.১৬ বার্ধক্য দশা (Senescence phase)",
+            "(ঘ) ADH-এর কম ক্ষরণ (Hyposecretion of ADH)"
+          ],
+          [
+            "২.১৭ জিনগত রোগ (Genetic disease)",
+            "(ঙ) রেণুমাতৃকোশ ও জনন মাতৃকোশ (Spore mother cell & germ mother cell)"
+          ],
+          [
+            "২.১৮ মেন্ডেলের দ্বিতীয় সূত্র (Mendel's Second Law)",
+            "(চ) বর্ণান্ধতা (Colour blindness)"
+          ],
+          [
+            "—",
+            "(ছ) পৃথকীভবনের সূত্র (Law of Segregation)"
+          ]
+        ],
+        "caption": "অতিরিক্ত বিকল্প (ছ) পৃথকীভবনের সূত্র অব্যবহৃত থাকবে। (Extra distractor: (g) Law of Segregation)"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-2.19",
+      "qNo": "2.19",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "বিসদৃশ শব্দটি বেছে লেখো: অলফ্যাক্টরি স্নায়ু, ভেগাস স্নায়ু, অপটিক স্নায়ু, অডিটরি স্নায়ু।",
+      "questionEn": "Choose the odd one out: Olfactory nerve, Vagus nerve, Optic nerve, Auditory nerve.",
+      "answerBn": "ভেগাস স্নায়ু",
+      "answerEn": "Vagus nerve",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "অলফ্যাক্টরি (১ম), অপটিক (২য়) ও অডিটরি (৮ম) হলো সম্পূর্ণ সংজ্ঞাবহ (সংবেদী) করোটিক স্নায়ু; ভেগাস (১০ম) হলো মিশ্র করোটিক স্নায়ু।"
+      ],
+      "stepsEn": [
+        "Olfactory (I), Optic (II), and Auditory (VIII) are purely sensory cranial nerves; Vagus (X) is a mixed cranial nerve."
+      ],
+      "repeatedYears": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.20",
+      "qNo": "2.20",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "প্রাণীদেহে কাজ শেষ হওয়ার পর হরমোনের পরিণতি কী?",
+      "questionEn": "What is the fate of hormones after completing their action in the animal body?",
+      "answerBn": "কাজ শেষ হওয়ার পর হরমোন ধ্বংসপ্রাপ্ত (বিনষ্ট) হয় এবং রেচন পদার্থরূপে দেহ থেকে নির্গত হয়ে যায়।",
+      "answerEn": "After completing their action, hormones are destroyed (metabolized) and excreted from the body.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.21",
+      "qNo": "2.21",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "নীচের সম্পর্কযুক্ত একটি শব্দজোড় দেওয়া আছে। প্রথম জোড়টির সম্পর্ক বুঝে দ্বিতীয় জোড়টির শূন্যস্থানে উপযুক্ত শব্দ বসাও:\nপিউরিন : অ্যাডেনিন :: পিরিমিডিন : ______",
+      "questionEn": "Observe the relationship in the first pair and fill in the blank in the second pair:\nPurine : Adenine :: Pyrimidine : ______",
+      "answerBn": "থাইমিন (অথবা সাইটোসিন / ইউরাসিল)",
+      "answerEn": "Thymine (or Cytosine / Uracil)",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2020,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.22",
+      "qNo": "2.22",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "কোশচক্রের চেকপয়েন্টের কাজ বিঘ্নিত হলে কী ঘটবে?",
+      "questionEn": "What happens if the functioning of cell-cycle checkpoints is disrupted?",
+      "answerBn": "কোশবিভাজন অনিয়ন্ত্রিত হয়ে পড়বে, ফলে টিউমার ও ম্যালিগন্যান্ট ক্যানসার সৃষ্টি হবে।",
+      "answerEn": "Cell division becomes uncontrolled, leading to tumour formation and malignant cancer.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.23",
+      "qNo": "2.23",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সংকরায়ণ কী?",
+      "questionEn": "What is hybridization?",
+      "answerBn": "একই প্রজাতির বিপরীতধর্মী বৈশিষ্ট্যযুক্ত বা জিনগতভাবে ভিন্ন দুটি জীবের মধ্যে যৌন জননের মাধ্যমে নতুন অপত্য সৃষ্টির পদ্ধতিকে সংকরায়ণ বলে।",
+      "answerEn": "Hybridization is the process of crossing two genetically dissimilar individuals of the same species with contrasting characters to produce hybrid offspring.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.24",
+      "qNo": "2.24",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "প্রকট বৈশিষ্ট্য কী?",
+      "questionEn": "What is a dominant character?",
+      "answerBn": "একজোড়া বিপরীতধর্মী বিশুদ্ধ বৈশিষ্ট্যসম্পন্ন জীবের সংকরায়ণে $F_1$ জনুতে যে বৈশিষ্ট্যটি অপরটিকে সুপ্ত রেখে প্রকাশিত হয়, তাকে প্রকট বৈশিষ্ট্য বলে।",
+      "answerEn": "The contrasting trait that expresses itself in the $F_1$ hybrid by masking the expression of its alternative allele is called a dominant character.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.25",
+      "qNo": "2.25",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের চারটি বিষয়ের মধ্যে তিনটি একটি বিষয়ের অন্তর্গত। সেই বিষয়টি খুঁজে বার করো এবং লেখো:\nমৌল বিপাকীয় হার বৃদ্ধি, থাইরক্সিন, লোহিত রক্তকণিকার ক্রমপরিণতি, এক্সঅপথ্যালমিক গয়টার।",
+      "questionEn": "Among the following four terms, one includes the other three. Find it out and write it:\nIncrease in basal metabolic rate (BMR), Thyroxine, Maturation of RBC, Exophthalmic goitre.",
+      "answerBn": "থাইরক্সিন",
+      "answerEn": "Thyroxine",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "থাইরক্সিন BMR বৃদ্ধি করে ও RBC-এর ক্রমপরিণতি ঘটায় এবং এর অতি-ক্ষরণে এক্সঅপথ্যালমিক গয়টার হয়।"
+      ],
+      "stepsEn": [
+        "Thyroxine raises BMR, promotes RBC maturation, and its hypersecretion causes exophthalmic goitre."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-2.26",
+      "qNo": "2.26",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ইন্টারফেজের কোন দশায় বেমতন্তু গঠনের জন্য প্রয়োজনীয় প্রোটিন সংশ্লেষিত হয়?",
+      "questionEn": "In which phase of interphase are the proteins required for spindle fibre formation synthesized?",
+      "answerBn": "$G_2$ দশায় (সংশ্লেষ-পরবর্তী দশা)।",
+      "answerEn": "$G_2$ phase (Post-synthetic gap phase).",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ইন্টারফেজের $G_2$ দশায় মাইটোসিসের বেমতন্তু গঠনের জন্য প্রয়োজনীয় টিউবিউলিন (Tubulin) প্রোটিন ও শক্তি (ATP) সংশ্লেষিত হয়।",
+        "(মনে রেখো: $G_1$ দশায় DNA প্রতিলিপিকরণের উৎসেচক এবং $S$ দশায় DNA ও হিস্টোন প্রোটিন সংশ্লেষিত হয়।)"
+      ],
+      "stepsEn": [
+        "Tubulin proteins required to assemble mitotic spindle fibres are synthesized during the $G_2$ phase of interphase.",
+        "(Recall: $G_1$ synthesizes DNA-replication enzymes and $S$ synthesizes DNA and histone proteins.)"
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.1",
+      "qNo": "3.1",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের কাজগুলো কোন কোন হরমোন দ্বারা নিয়ন্ত্রিত হয় তার একটি তালিকা তৈরি করো:\n(i) দীর্ঘ অস্থির প্রান্তস্থিত তরুণাস্থি ধাত্রের খনিজীভবন ঘটিয়ে অস্থির দৈর্ঘ্য বৃদ্ধি ঘটায়।\n(ii) বিদীর্ণ ডিম্বথলিকে পীতগ্রন্থি নামক অস্থায়ী অন্তঃক্ষরা গ্রন্থিতে পরিণত করে এবং ওই গ্রন্থি থেকে প্রোজেস্টেরন হরমোন ক্ষরণে প্রয়োজনীয় উদ্দীপনা জোগায়।\n(iii) যকৃতে প্রোটিন ও লিপিড থেকে গ্লুকোজ উৎপাদনে প্রতিবন্ধকতা সৃষ্টি করে।\n(iv) প্রসবকালে জরায়ুগাত্রের পেশির সংকোচন ঘটায়।",
+      "questionEn": "List the hormones controlling each of the following functions:\n(i) Elongation of long bones via mineralization of epiphyseal cartilage.\n(ii) Converting ruptured follicle into corpus luteum and stimulating progesterone secretion.\n(iii) Inhibiting glucose production from protein and lipid in the liver.\n(iv) Causing contraction of uterine wall muscles during childbirth.",
+      "answerBn": "(i) STH / GH (সোমাটোট্রপিক হরমোন); (ii) LH (লিউটিনাইজিং হরমোন); (iii) ইনসুলিন; (iv) অক্সিটোসিন।",
+      "answerEn": "(i) STH / GH (Growth hormone); (ii) LH (Luteinizing hormone); (iii) Insulin; (iv) Oxytocin.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "examinerTipBn": "সতর্ক থেকো! (iv) প্রসবকালে জরায়ুপেশির সংকোচন ঘটায় 'অক্সিটোসিন' (পশ্চাৎ পিটুইটারি) — প্রোজেস্টেরন নয়!",
+      "examinerTipEn": "Watch out! Uterine contraction during parturition is induced by Oxytocin (posterior pituitary), NOT progesterone!",
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "শারীরবৃত্তীয় কাজ (Physiological Action)",
+          "নিয়ন্ত্রণকারী হরমোন (Controlling Hormone)"
+        ],
+        "rows": [
+          [
+            "(i) দীর্ঘ অস্থির দৈর্ঘ্য বৃদ্ধি",
+            "STH / GH (সোমাটোট্রপিক হরমোন)"
+          ],
+          [
+            "(ii) পীতগ্রন্থি গঠন ও প্রোজেস্টেরন ক্ষরণে উদ্দীপনা",
+            "LH (লিউটিনাইজিং হরমোন)"
+          ],
+          [
+            "(iii) যকৃতে প্রোটিন ও লিপিড থেকে গ্লুকোজ উৎপাদনে বাধা",
+            "ইনসুলিন (Insulin)"
+          ],
+          [
+            "(iv) প্রসবকালে জরায়ুগাত্রের পেশির সংকোচন",
+            "অক্সিটোসিন (Oxytocin)"
+          ]
+        ],
+        "caption": "শারীরবৃত্তীয় কাজ ও সংশ্লিষ্ট মানব হরমোন"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.2",
+      "qNo": "3.2",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "মায়োপিয়া ও হাইপারমেট্রোপিয়ার কারণ ব্যাখ্যা করো।",
+      "questionEn": "Explain the causes of myopia and hypermetropia.",
+      "answerBn": "মায়োপিয়া (হ্রস্বদৃষ্টি): অক্ষিগোলকের ব্যাস স্বাভাবিকের চেয়ে বড় হওয়ায় বা লেন্সের অভিসারী ক্ষমতা বাড়ায় দূরের বস্তুর প্রতিবিম্ব রেটিনার সামনে গঠিত হয়। হাইপারমেট্রোপিয়া (দীর্ঘদৃষ্টি): অক্ষিগোলকের ব্যাস ছোট হওয়ায় বা লেন্সের ফোকাস দৈর্ঘ্য বাড়ায় কাছের বস্তুর প্রতিবিম্ব রেটিনার পিছনে গঠিত হয়।",
+      "answerEn": "Myopia (short-sightedness): Elongated eyeball or overly curved lens focuses distant light in front of the retina. Hypermetropia (long-sightedness): Shortened eyeball or flattened lens focuses nearby light behind the retina.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "মায়োপিয়ার কারণ: অক্ষিগোলকের অক্ষীয় ব্যাস স্বাভাবিকের তুলনায় বেড়ে গেলে বা লেন্সের বক্রতা বেড়ে ফোকাস দৈর্ঘ্য কমে গেলে দূরের বস্তুর প্রতিবিম্ব রেটিনার সামনেই গঠিত হয়; ফলে দূরের বস্তু ঝাপসা দেখায়। (প্রতিকার: অবতল লেন্স।)",
+        "হাইপারমেট্রোপিয়ার কারণ: অক্ষিগোলকের ব্যাস স্বাভাবিকের তুলনায় ছোট হয়ে গেলে বা লেন্স পাতলা হয়ে ফোকাস দৈর্ঘ্য বেড়ে গেলে কাছের বস্তুর প্রতিবিম্ব রেটিনার পিছনে গঠিত হয়; ফলে কাছের বস্তু ঝাপসা দেখায়। (প্রতিকার: উত্তল লেন্স।)"
+      ],
+      "stepsEn": [
+        "Cause of myopia: Excessive elongation of the eyeball or high curvature (short focal length) of the eye lens causes parallel rays from distant objects to focus in front of the retina. (Remedy: concave lens.)",
+        "Cause of hypermetropia: Shortening of the eyeball or decreased curvature (long focal length) of the lens causes rays from near objects to focus behind the retina. (Remedy: convex lens.)"
+      ],
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.3",
+      "qNo": "3.3",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের পেশিগুলোর সংকোচনের ফলে কী কী ঘটনা ঘটে ব্যাখ্যা করো:\n(১) ফ্লেক্সর পেশি, (২) এক্সটেন্সর পেশি, (৩) অ্যাবডাক্টর পেশি, (৪) রোটেটর পেশি।",
+      "questionEn": "Explain the events resulting from the contraction of the following muscles:\n(1) Flexor muscle, (2) Extensor muscle, (3) Abductor muscle, (4) Rotator muscle.",
+      "answerBn": "ফ্লেক্সর দুটি অস্থিকে ভাঁজ করে কাছাকাছি আনে; এক্সটেন্সর ভাঁজ হওয়া অস্থিকে প্রসারিত করে দূরে সরায়; অ্যাবডাক্টর অঙ্গকে দেহের মধ্য অক্ষ থেকে দূরে সরিয়ে নেয়; রোটেটর অঙ্গকে নিজ অক্ষের চারপাশে ঘোরায়।",
+      "answerEn": "Flexor bends a joint bringing bones closer; extensor straightens a bent joint; abductor moves a limb away from the body's median axis; rotator turns a body part around its axis.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "পেশির ধরন (Muscle Type)",
+          "সংকোচনের ফলে ঘটিত ক্রিয়া (Action on Contraction)",
+          "উদাহরণ (Example)"
+        ],
+        "rows": [
+          [
+            "১. ফ্লেক্সর পেশি (Flexor)",
+            "সন্ধিস্থলে দুটি অস্থিকে ভাঁজ করে কাছাকাছি আনে। (Bends joint, bringing bones closer)",
+            "বাইসেপ্‌স পেশি (Biceps)"
+          ],
+          [
+            "২. এক্সটেন্সর পেশি (Extensor)",
+            "ভাঁজ হওয়া অস্থিদ্বয়কে প্রসারিত করে দূরে সরিয়ে সোজা করে। (Straightens bent joint)",
+            "ট্রাইসেপ্‌স পেশি (Triceps)"
+          ],
+          [
+            "৩. অ্যাবডাক্টর পেশি (Abductor)",
+            "কোনো অঙ্গকে দেহের মধ্য অক্ষ থেকে দূরে সরিয়ে নিয়ে যায়। (Moves limb away from midline)",
+            "ডেল্টয়েড পেশি (Deltoid)"
+          ],
+          [
+            "৪. রোটেটর পেশি (Rotator)",
+            "কোনো অঙ্গকে নিজ অক্ষের চারদিকে আবর্তন বা ঘোরাতে সাহায্য করে। (Rotates limb around axis)",
+            "পাইরিফরমিস পেশি (Piriformis)"
+          ]
+        ],
+        "caption": "চার প্রকার কঙ্কাল পেশির সংকোচনজনিত ক্রিয়া"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.4",
+      "qNo": "3.4",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "উদ্ভিদের বৃদ্ধি সংক্রান্ত কোন কোন কাজ অক্সিন দ্বারা নিয়ন্ত্রিত হয় তার একটি তালিকা তৈরি করো।",
+      "questionEn": "Prepare a list of plant growth-related functions controlled by auxin.",
+      "answerBn": "(১) অগ্রস্থ প্রকটতা (অগ্রমুকুলের বৃদ্ধি ঘটানো ও কাক্ষিক মুকুলের বৃদ্ধি রোধ), (২) কোশবিভাজন ও কোশের আয়তন বৃদ্ধি, (৩) মূলের সৃষ্টি ও বৃদ্ধি, (৪) ফলের বৃদ্ধি ও বীজবিহীন ফল (পার্থেনোকার্পি) গঠন এবং ট্রপিক চলন নিয়ন্ত্রণ।",
+      "answerEn": "(1) Apical dominance (promoting apical bud growth while suppressing lateral buds), (2) Cell division and cell elongation, (3) Root initiation and growth, (4) Fruit growth, parthenocarpy, and tropic movements.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.5",
+      "qNo": "3.5",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "নিম্নলিখিত বৈশিষ্ট্যের নিরিখে উদ্ভিদকোশের মাইটোসিস ও প্রাণীকোশের মাইটোসিসের মধ্যে পার্থক্য নিরূপণ করো:\n(১) বেমতন্তু গঠন, (২) সাইটোকাইনেসিস পদ্ধতি।",
+      "questionEn": "Distinguish between plant mitosis and animal mitosis based on:\n(1) Spindle fibre formation, (2) Method of cytokinesis.",
+      "answerBn": "উদ্ভিদকোশে মাইক্রোটিউবিউল থেকে অ্যানাস্ট্রাল বেম ও কোশপাত গঠনে সাইটোকাইনেসিস ঘটে; প্রাণীকোশে সেন্ট্রিওল থেকে অ্যাস্ট্রাল বেম ও ক্লিভেজ (খাঁজ গঠন) পদ্ধতিতে সাইটোকাইনেসিস ঘটে।",
+      "answerEn": "Plant cells form anastral spindles from microtubules and divide cytoplasm by cell plate; animal cells form astral spindles from centrioles and divide cytoplasm by cleavage furrow.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2022,
+        2024,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "পার্থক্যের বিষয় (Criterion)",
+          "উদ্ভিদকোশের মাইটোসিস (Plant Mitosis)",
+          "প্রাণীকোশের মাইটোসিস (Animal Mitosis)"
+        ],
+        "rows": [
+          [
+            "১. বেমতন্তু গঠন (Spindle formation)",
+            "সাইটোপ্লাজমীয় মাইক্রোটিউবিউল থেকে অ্যানাস্ট্রাল বেম গঠিত হয় (সেন্ট্রিওল থাকে না)।",
+            "সেন্ট্রিওল ও অ্যাস্ট্রাল রশ্মি থেকে অ্যাস্ট্রাল বেম গঠিত হয়।"
+          ],
+          [
+            "২. সাইটোকাইনেসিস পদ্ধতি (Cytokinesis)",
+            "ফ্র্যাগমোপ্লাস্ট ও গলগি ভেসিকলের সাহায্যে কোশপাত (Cell plate) গঠনের মাধ্যমে কেন্দ্র থেকে পরিধির দিকে ঘটে।",
+            "কোশপর্দায় ক্লিভেজ বা খাঁজ (Furrowing) সৃষ্টির মাধ্যমে পরিধি থেকে কেন্দ্রের দিকে ঘটে।"
+          ]
+        ],
+        "caption": "উদ্ভিদ ও প্রাণীকোশের মাইটোসিসের পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.6",
+      "qNo": "3.6",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "পাথরকুচি অস্থানিক মুকুলের সাহায্যে কীভাবে প্রাকৃতিক অঙ্গজ বংশবিস্তার করে তা ব্যাখ্যা করো।",
+      "questionEn": "Explain how Bryophyllum (Patharkuchi) undergoes natural vegetative propagation with the help of adventitious buds.",
+      "answerBn": "পাথরকুচির রসালো পাতার কিনারের খাঁজ থেকে অস্থানিক পত্রজ মুকুল ও তার নীচে গুচ্ছমূল জন্মায়; পাতা বিচ্ছিন্ন হয়ে আর্দ্র মাটির সংস্পর্শে এলে প্রতিটি মুকুল স্বতন্ত্র নতুন পাথরকুচি উদ্ভিদে পরিণত হয়।",
+      "answerEn": "Along the marginal notches of fleshy Bryophyllum leaves, adventitious foliar buds develop with small roots; when detached onto moist soil, each bud grows into an independent new plant.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.7",
+      "qNo": "3.7",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "নিউক্লিয়াস বিভাজনের অ্যানাফেজ দশায় ক্রোমোজোমের যে যে পরিবর্তন হয় তা লিপিবদ্ধ করো।",
+      "questionEn": "Record the chromosomal changes occurring during the anaphase stage of nuclear division.",
+      "answerBn": "(১) প্রতিটি ক্রোমোজোমের সেন্ট্রোমিয়ার সমান দুভাগে বিভক্ত হয়ে দুটি অপত্য ক্রোমোজোম (ক্রোমাটিড) তৈরি করে; (২) ক্রোমোজোমীয় তন্তুর সংকোচন ও ইন্টারজোনাল তন্তুর প্রসারণে অপত্য ক্রোমোজোমগুলি বিপরীত মেরুর দিকে যাত্রা করে (অ্যানাফেজীয় চলন); (৩) গমনকালে সেন্ট্রোমিয়ারের অবস্থান অনুযায়ী ক্রোমোজোমগুলি V, L, J বা I আকৃতি ধারণ করে।",
+      "answerEn": "(1) Centromeres split longitudinally separating sister chromatids into daughter chromosomes; (2) Contraction of chromosomal fibres and elongation of interzonal fibres pull daughter chromosomes to opposite poles (anaphasic movement); (3) Migrating chromosomes appear V-, L-, J-, or I-shaped depending on centromere position.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.8",
+      "qNo": "3.8",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ইস্টের কোরকোদ্‌গম প্রক্রিয়া কীভাবে সম্পন্ন হয় তা বর্ণনা করো।",
+      "questionEn": "Describe how the process of budding occurs in yeast.",
+      "answerBn": "অনুকূল পরিবেশে মাতৃ ইস্ট কোশের গায়ে একটি ক্ষুদ্র স্ফীত উপবৃদ্ধি বা কোরক (Bud) সৃষ্টি হয়; মাতৃকোশের নিউক্লিয়াস অ্যামাইটোসিস/মাইটোসিসে বিভাজিত হয়ে একটি অপত্য নিউক্লিয়াস কোরকে প্রবেশ করে এবং পরিণত কোরক মাতৃদেহ থেকে বিচ্ছিন্ন হয়ে নতুন অপত্য ইস্ট গঠন করে।",
+      "answerEn": "Under favourable conditions, a small outgrowth (bud) arises on the parent yeast cell; the parent nucleus divides and one daughter nucleus migrates into the bud, which enlarges and detaches to form a new independent yeast cell.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.9",
+      "qNo": "3.9",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "মানব বিকাশের বয়ঃসন্ধি দশায় যে যে পরিবর্তন ঘটে তার একটি তালিকা তৈরি করো।",
+      "questionEn": "Prepare a list of changes that occur during the adolescence phase of human development.",
+      "answerBn": "ছেলেদের দেহে: উচ্চতা ও পেশির বৃদ্ধি, গলার স্বর ভারী হওয়া, মুখে দাড়ি-গোঁফ ও লোম গজানো এবং শুক্রাণু উৎপাদন শুরু। মেয়েদের দেহে: স্তনগ্রন্থির বিকাশ, শ্রোণিদেশ চওড়া হওয়া, কণ্ঠস্বর সুমিষ্ট হওয়া এবং রজঃচক্র (ঋতুস্রাব) ও ডিম্বাণু নিঃসরণ শুরু।",
+      "answerEn": "In boys: rapid height/muscle growth, deepening of voice, facial/body hair growth, and onset of sperm production. In girls: breast development, widening of pelvis, softer voice, and onset of menstrual cycle and ovulation.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.10",
+      "qNo": "3.10",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "মিয়োসিস কোশবিভাজনের নীচের দুটি তাৎপর্য ব্যাখ্যা করো:\n(১) প্রজাতির ক্রোমোজোম সংখ্যা ধ্রুবক রাখা, (২) জীবের মধ্যে প্রকরণের উৎপত্তি।",
+      "questionEn": "Explain the following two significances of meiotic cell division:\n(1) Maintaining constant chromosome number of a species, (2) Origin of variation among organisms.",
+      "answerBn": "(১) ডিপ্লয়েড ($2n$) জনন মাতৃকোশ থেকে হ্যাপ্লয়েড ($n$) গ্যামেট সৃষ্টি করে, ফলে নিষেকের মাধ্যমে ডিপ্লয়েড ($2n$) অবস্থা পুনরুদ্ধার হয়ে প্রজাতির ক্রোমোজোম সংখ্যা বংশপরম্পরায় ধ্রুবক থাকে। (২) প্রোফেজ-I-এ ক্রসিং ওভারের ফলে সমসংস্থ ক্রোমোজোমের খণ্ডবিনিময় ও জিনের পুনর্বিন্যাস ঘটে নতুন প্রকরণ সৃষ্টি হয়।",
+      "answerEn": "(1) Produces haploid ($n$) gametes from diploid ($2n$) mother cells so fertilization restores the diploid ($2n$) count, keeping species chromosome number constant. (2) Crossing over during Prophase I exchanges segments between homologous chromatids, recombining genes to generate variations.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.11",
+      "qNo": "3.11",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বংশগতি সংক্রান্ত মেন্ডেলের দ্বিতীয় সূত্রটি বিবৃত করো।",
+      "questionEn": "State Mendel's second law of heredity.",
+      "answerBn": "স্বাধীন বিন্যাসের সূত্র: দুই বা ততোধিক যুগ্ম বিপরীতধর্মী বৈশিষ্ট্যসম্পন্ন জীবের মধ্যে সংকরায়ণ ঘটালে বৈশিষ্ট্যগুলির অ্যালিলসমূহ অপত্য জনুতে একত্রিত হলেও কখনোই মিশ্রিত হয় না; বরং গ্যামেট গঠনের সময় এরা পরস্পর থেকে পৃথক হয়ে সম্ভাব্য সকল প্রকার সমন্বয়ে স্বাধীনভাবে গ্যামেটে সঞ্চারিত হয়।",
+      "answerEn": "Law of Independent Assortment: When two or more pairs of contrasting traits are crossed, alleles of different pairs remain unblended in hybrids and segregate independently of each other during gamete formation, recombining in all possible combinations.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.12",
+      "qNo": "3.12",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "\"অসম্পূর্ণ প্রকটতার ক্ষেত্রে ফিনোটাইপিক ও জিনোটাইপিক অনুপাত অভিন্ন হয়\" — বক্তব্যটির যথার্থতা প্রমাণ করো।",
+      "questionEn": "'In incomplete dominance, the phenotypic and genotypic ratios are identical' — justify the statement.",
+      "answerBn": "সন্ধ্যামালতী উদ্ভিদে বিশুদ্ধ লাল ($RR$) × বিশুদ্ধ সাদা ($rr$) → $F_1$ সকল গোলাপি ($Rr$) → $F_2$ ($Rr \\times Rr$)-এ ১টি লাল ($RR$) : ২টি গোলাপি ($Rr$) : ১টি সাদা ($rr$) হয়; অর্থাৎ ফিনোটাইপ অনুপাত ও জিনোটাইপ অনুপাত উভয়ই $1 : 2 : 1$।",
+      "answerEn": "In Mirabilis jalapa, Pure Red ($RR$) × Pure White ($rr$) yields all Pink ($Rr$) in $F_1$; selfing $Rr \\times Rr$ gives $F_2$ of 1 Red ($RR$) : 2 Pink ($Rr$) : 1 White ($rr$). Hence both phenotypic and genotypic ratios equal $1 : 2 : 1$.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "$F_2$ চেকারবোর্ড (♀ \\ ♂)",
+          "$R$",
+          "$r$"
+        ],
+        "rows": [
+          [
+            "$R$",
+            "$RR$ (লাল)",
+            "$Rr$ (গোলাপি)"
+          ],
+          [
+            "$r$",
+            "$Rr$ (গোলাপি)",
+            "$rr$ (সাদা)"
+          ]
+        ],
+        "caption": "সন্ধ্যামালতীর অসম্পূর্ণ প্রকটতা ($Rr \\times Rr$) — ফিনোটাইপ = জিনোটাইপ = $1 : 2 : 1$"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.13",
+      "qNo": "3.13",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বংশগতি সংক্রান্ত পরীক্ষায় মেন্ডেলের সাফল্যলাভের দুটি কারণ লেখো।",
+      "questionEn": "Write two reasons for Mendel's success in his heredity experiments.",
+      "answerBn": "(১) একবর্ষজীবী, উভলিঙ্গ, স্ব-পরাগযোগী এবং ৭ জোড়া সুস্পষ্ট বিপরীতধর্মী বৈশিষ্ট্যসম্পন্ন মটরগাছ নির্বাচন; (২) এক সময়ে এক বা দুই জোড়া চরিত্র নিয়ে একাধিক প্রজন্ম পর্যন্ত পরীক্ষা ও গাণিতিক পরিসংখ্যানগত বিশ্লেষণ।",
+      "answerEn": "(1) Choice of the annual, bisexual, self-pollinating garden pea with 7 sharply contrasting pure traits; (2) Studying one or two traits at a time across generations with rigorous statistical record-keeping.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.14",
+      "qNo": "3.14",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "\"গমনের একটি চালিকাশক্তি হলো প্রাণীর বিস্তার\" — উপযুক্ত উদাহরণের সাহায্যে বক্তব্যটির যৌক্তিকতা বিচার করো।",
+      "questionEn": "'Dispersal of animals is one of the driving forces of locomotion' — justify the statement with suitable examples.",
+      "answerBn": "প্রাণীরা নতুন বাসস্থান, খাদ্য ও নিরাপদ প্রজননস্থলের খোঁজে দূরবর্তী অঞ্চলে গমন করে প্রজাতির বিস্তার ঘটায় এবং অতিরিক্ত ভিড় ও অন্তঃপ্রজাতি সংগ্রাম কমায়; যেমন স্যামন মাছ ও অলিভ রিডলি কচ্ছপ প্রজননের জন্য শত শত কিমি সাঁতার কেটে নির্দিষ্ট স্থানে পৌঁছায় এবং পরিযায়ী পাখিরা হাজার হাজার কিমি উড়ে যায়।",
+      "answerEn": "Animals move to new regions for breeding, food, and shelter to disperse their species and avoid overcrowding; e.g., salmon and Olive Ridley turtles swim hundreds of kilometres to spawning/nesting sites, and migratory birds fly thousands of kilometres seasonally.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-3.15",
+      "qNo": "3.15",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ক্রোমোজোমের রাসায়নিক উপাদান একটি সারণির সাহায্যে দেখাও।",
+      "questionEn": "Represent the chemical composition of a eukaryotic chromosome with the help of a table.",
+      "answerBn": "ইউক্যারিওটিক ক্রোমোজোম প্রধানত নিউক্লিক অ্যাসিড (DNA ~৪০%, RNA ~১.৫%), প্রোটিন (ক্ষারীয় হিস্টোন ~৫০%, আম্লিক নন-হিস্টোন ~৮.৫%) এবং সামান্য ধাতব আয়ন ($\\text{Ca}^{2+}, \\text{Mg}^{2+}$) নিয়ে গঠিত।",
+      "answerEn": "A eukaryotic chromosome consists primarily of nucleic acids (DNA ~40%, RNA ~1.5%), proteins (basic histones ~50%, acidic non-histones ~8.5%), and trace metal ions ($\\text{Ca}^{2+}, \\text{Mg}^{2+}$).",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "প্রধান রাসায়নিক উপাদান (Major Component)",
+          "উপ-বিভাগ (Sub-component)",
+          "আনুমানিক শতকরা পরিমাণ (%)"
+        ],
+        "rows": [
+          [
+            "১. নিউক্লিক অ্যাসিড (Nucleic acids — ~41.5%)",
+            "DNA (ডি-অক্সিরাইবোনিউক্লিক অ্যাসিড)",
+            "~40%"
+          ],
+          [
+            "১. নিউক্লিক অ্যাসিড (Nucleic acids)",
+            "RNA (রাইবোনিউক্লিক অ্যাসিড)",
+            "~1.5%"
+          ],
+          [
+            "২. প্রোটিন (Proteins — ~58.5%)",
+            "ক্ষারীয় হিস্টোন প্রোটিন (আর্জিনিন ও লাইসিন সমৃদ্ধ)",
+            "~50%"
+          ],
+          [
+            "২. প্রোটিন (Proteins)",
+            "আম্লিক নন-হিস্টোন প্রোটিন (ট্রিপটোফ্যান ও টাইরোসিন সমৃদ্ধ)",
+            "~8.5%"
+          ],
+          [
+            "৩. ধাতব আয়ন (Metal ions)",
+            "$\\text{Ca}^{2+}$, $\\text{Mg}^{2+}$, $\\text{Fe}^{2+}$",
+            "অতি সামান্য (Trace)"
+          ]
+        ],
+        "caption": "ইউক্যারিওটিক ক্রোমোজোমের রাসায়নিক উপাদান"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.16",
+      "qNo": "3.16",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "DNA ও RNA-এর মধ্যে নিম্নলিখিত বৈশিষ্ট্যের ভিত্তিতে তুলনা করো:\n(১) শর্করার প্রকৃতি, (২) পিরিমিডিন ক্ষারকের প্রকৃতি।",
+      "questionEn": "Compare DNA and RNA on the basis of:\n(1) Nature of sugar, (2) Nature of pyrimidine bases.",
+      "answerBn": "DNA-তে ডি-অক্সিরাইবোজ শর্করা এবং সাইটোসিন ও থাইমিন পিরিমিডিন ক্ষারক থাকে; RNA-তে রাইবোজ শর্করা এবং সাইটোসিন ও ইউরাসিল পিরিমিডিন ক্ষারক থাকে।",
+      "answerEn": "DNA has deoxyribose sugar with cytosine and thymine pyrimidines; RNA has ribose sugar with cytosine and uracil pyrimidines.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2022,
+        2024,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "বৈশিষ্ট্য (Feature)",
+          "DNA",
+          "RNA"
+        ],
+        "rows": [
+          [
+            "১. শর্করার প্রকৃতি (Nature of sugar)",
+            "৫-কার্বনযুক্ত ডি-অক্সিরাইবোজ শর্করা।",
+            "৫-কার্বনযুক্ত রাইবোজ শর্করা।"
+          ],
+          [
+            "২. পিরিমিডিন ক্ষারক (Pyrimidine bases)",
+            "থাইমিন (T) ও সাইটোসিন (C)।",
+            "ইউরাসিল (U) ও সাইটোসিন (C)।"
+          ]
+        ],
+        "caption": "DNA ও RNA-এর তুলনা"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-3.17",
+      "qNo": "3.17",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "\"কোনো কোনো ফিনোটাইপের একাধিক জিনোটাইপ এবং অপর কোনো কোনো ফিনোটাইপের একটিই জিনোটাইপ থাকতে পারে\" — মটরগাছের ক্ষেত্রে দ্বিসংকর জননের পরীক্ষালব্ধ ফলাফল থেকে বক্তব্যটির যথার্থতা প্রমাণ করো।",
+      "questionEn": "'Some phenotypes may have multiple genotypes whereas certain other phenotypes have only a single genotype' — prove this from the results of a dihybrid cross in pea plants.",
+      "answerBn": "মটরগাছের দ্বিসংকর জননে $F_2$ জনুতে 'হলুদ ও গোল বীজ' ফিনোটাইপের ৪টি জিনোটাইপ ($YYRR, YYRr, YyRR, YyRr$), 'হলুদ-কুঞ্চিত' ($YYrr, Yyrr$) ও 'সবুজ-গোল' ($yyRR, yyRr$)-এর ২টি করে জিনোটাইপ থাকে; কিন্তু প্রচ্ছন্ন 'সবুজ ও কুঞ্চিত বীজ' ফিনোটাইপের একটিমাত্র জিনোটাইপ ($yyrr$) থাকে।",
+      "answerEn": "In the $F_2$ generation of a pea dihybrid cross, 'Yellow-Round' has 4 genotypes ($YYRR, YYRr, YyRR, YyRr$), 'Yellow-Wrinkled' and 'Green-Round' have 2 each, whereas recessive 'Green-Wrinkled' has only 1 unique genotype ($yyrr$).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2022,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "ফিনোটাইপ (Phenotype)",
+          "সম্ভাব্য জিনোটাইপসমূহ (Genotypes)",
+          "জিনোটাইপের সংখ্যা",
+          "ফিনোটাইপ অনুপাত"
+        ],
+        "rows": [
+          [
+            "হলুদ ও গোল বীজ (Yellow & Round)",
+            "$YYRR$ (1), $YYRr$ (2), $YyRR$ (2), $YyRr$ (4)",
+            "৪টি (একাধিক)",
+            "9"
+          ],
+          [
+            "হলুদ ও কুঞ্চিত বীজ (Yellow & Wrinkled)",
+            "$YYrr$ (1), $Yyrr$ (2)",
+            "২টি (একাধিক)",
+            "3"
+          ],
+          [
+            "সবুজ ও গোল বীজ (Green & Round)",
+            "$yyRR$ (1), $yyRr$ (2)",
+            "২টি (একাধিক)",
+            "3"
+          ],
+          [
+            "সবুজ ও কুঞ্চিত বীজ (Green & Wrinkled)",
+            "$yyrr$ (1)",
+            "১টি (একক)",
+            "1"
+          ]
+        ],
+        "caption": "দ্বিসংকর জননে ফিনোটাইপ বনাম জিনোটাইপের সংখ্যা — বক্তব্যের প্রমাণ"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.1",
+      "qNo": "4.1",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "একটি নিউরোনের বিজ্ঞানসম্মত চিত্র অঙ্কন করো এবং নিম্নলিখিত অংশগুলো চিহ্নিত করো (৩ + ২ = ৫):\n(ক) অ্যাক্সন  (খ) র‍্যানভিয়ারের পর্ব  (গ) ডেনড্রন  (ঘ) সোয়ান কোশ",
+      "questionEn": "Draw a neat scientific diagram of a neuron and label the following parts (3 + 2 = 5):\n(a) Axon  (b) Node of Ranvier  (c) Dendron  (d) Schwann cell",
+      "answerBn": "একটি আদর্শ মেডুলেটেড নিউরোনের পরিচ্ছন্ন চিত্র অঙ্কন করে সমান্তরাল নির্দেশক রেখার সাহায্যে (ক) অ্যাক্সন, (খ) র‍্যানভিয়ারের পর্ব, (গ) ডেনড্রন এবং (ঘ) সোয়ান কোশ চিহ্নিত করতে হবে।",
+      "answerEn": "Draw a neat diagram of an ideal myelinated neuron with parallel pointer lines labelling (a) Axon, (b) Node of Ranvier, (c) Dendron, and (d) Schwann cell.",
+      "importanceScore": 98,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "কোশদেহ ও ডেনড্রন [গ]: তারকাকার কোশদেহ (সাইটন) এঁকে নিউক্লিয়াস ও নিজল দানা দেখাও এবং তার চারপাশের শাখান্বিত প্রবর্ধকগুলিকে (গ) ডেনড্রন চিহ্নিত করো।",
+        "অ্যাক্সন [ক]: কোশদেহের অ্যাক্সন হিলক থেকে উৎপন্ন দীর্ঘ নলাকার তন্তুটিকে (ক) অ্যাক্সন চিহ্নিত করো এবং শেষে প্রান্তবুরুশ আঁকো।",
+        "র‍্যানভিয়ারের পর্ব [খ] ও সোয়ান কোশ [ঘ]: অ্যাক্সনের ওপর খণ্ডিত মায়েলিন আবরণীর মধ্যবর্তী ফাঁকা খাঁজটিকে (খ) র‍্যানভিয়ারের পর্ব এবং মায়েলিন খণ্ডে অবস্থিত নিউক্লিয়াসযুক্ত কোশটিকে (ঘ) সোয়ান কোশ হিসেবে চিহ্নিত করো।"
+      ],
+      "stepsEn": [
+        "Cell body & Dendron [c]: Draw the stellate cyton with nucleus and Nissl granules, labelling the branched projections as (c) Dendron.",
+        "Axon [a]: Label the long cylindrical fibre extending from the cyton to the terminal arborization as (a) Axon.",
+        "Node of Ranvier [b] & Schwann cell [d]: Label the unmyelinated gaps between myelin segments as (b) Node of Ranvier and the nucleated myelin-forming cell as (d) Schwann cell."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2026
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "আদর্শ নিউরোন (Ideal Neuron — WBBSE 2022 Q4.1)",
+        "caption": "বোর্ড-নির্ধারিত ৪টি চিহ্নিত অংশ: [ক] অ্যাক্সন, [খ] র‍্যানভিয়ারের পর্ব, [গ] ডেনড্রন, [ঘ] সোয়ান কোশ",
+        "scene": "neuron",
+        "labels": [
+          {
+            "id": "axon",
+            "bn": "অ্যাক্সন [ক]",
+            "en": "Axon [a]"
+          },
+          {
+            "id": "ranvier",
+            "bn": "র‍্যানভিয়ারের পর্ব [খ]",
+            "en": "Node of Ranvier [b]"
+          },
+          {
+            "id": "dendron",
+            "bn": "ডেনড্রন [গ]",
+            "en": "Dendron [c]"
+          },
+          {
+            "id": "schwann",
+            "bn": "সোয়ান কোশ [ঘ]",
+            "en": "Schwann cell [d]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.1-or",
+      "qNo": "4.1 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "একটি ইউক্যারিওটিক ক্রোমোজোমের অঙ্গসংস্থানিক গঠনের বিজ্ঞানসম্মত চিত্র অঙ্কন করো এবং নিম্নলিখিত অংশগুলো চিহ্নিত করো (৩ + ২ = ৫):\n(ক) ক্রোমাটিড  (খ) টেলোমিয়ার  (গ) সেন্ট্রোমিয়ার  (ঘ) নিউক্লিওলার অরগ্যানাইজার",
+      "questionEn": "Draw a neat scientific diagram of the morphological structure of a eukaryotic chromosome and label the following parts (3 + 2 = 5):\n(a) Chromatid  (b) Telomere  (c) Centromere  (d) Nucleolar organiser",
+      "answerBn": "একটি আদর্শ ইউক্যারিওটিক ক্রোমোজোমের অঙ্গসংস্থানিক চিত্র অঙ্কন করে (ক) ক্রোমাটিড, (খ) টেলোমিয়ার, (গ) সেন্ট্রোমিয়ার এবং (ঘ) নিউক্লিওলার অরগ্যানাইজার (গৌণ খাঁজ) চিহ্নিত করতে হবে।",
+      "answerEn": "Draw a clean morphological diagram of a eukaryotic chromosome labelling (a) Chromatid, (b) Telomere, (c) Centromere, and (d) Nucleolar organiser.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ক্রোমাটিড [ক]: কুণ্ডলীকৃত ক্রোমোনিমাসমৃদ্ধ দুটি সমান্তরাল সিস্টার বাহু এঁকে (ক) ক্রোমাটিড চিহ্নিত করো।",
+        "টেলোমিয়ার [খ]: ক্রোমোজোমের সর্বপ্রান্তস্থ অংশকে (খ) টেলোমিয়ার চিহ্নিত করো।",
+        "সেন্ট্রোমিয়ার [গ]: মুখ্য খাঁজ অঞ্চলে দুটি ক্রোমাটিডের সংযোগস্থলকে (গ) সেন্ট্রোমিয়ার চিহ্নিত করো।",
+        "নিউক্লিওলার অরগ্যানাইজার [ঘ]: স্যাটেলাইটের ঠিক নীচে অবস্থিত গৌণ খাঁজটিকে (ঘ) নিউক্লিওলার অরগ্যানাইজার (NOR) চিহ্নিত করো।"
+      ],
+      "stepsEn": [
+        "Chromatid [a]: Draw two parallel sister strands with coiled chromonema and label (a) Chromatid.",
+        "Telomere [b]: Label the terminal cap of the chromosome as (b) Telomere.",
+        "Centromere [c]: Label the primary constriction joining the two chromatids as (c) Centromere.",
+        "Nucleolar organiser [d]: Label the secondary constriction below the satellite knob as (d) Nucleolar organiser."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2026
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "ইউক্যারিওটিক ক্রোমোজোম (Eukaryotic Chromosome — WBBSE 2022 Q4.1 OR)",
+        "caption": "বোর্ড-নির্ধারিত ৪টি চিহ্নিত অংশ: [ক] ক্রোমাটিড, [খ] টেলোমিয়ার, [গ] সেন্ট্রোমিয়ার, [ঘ] নিউক্লিওলার অরগ্যানাইজার",
+        "scene": "chromosome",
+        "labels": [
+          {
+            "id": "chromatid",
+            "bn": "ক্রোমাটিড [ক]",
+            "en": "Chromatid [a]"
+          },
+          {
+            "id": "telomere",
+            "bn": "টেলোমিয়ার [খ]",
+            "en": "Telomere [b]"
+          },
+          {
+            "id": "centromere",
+            "bn": "সেন্ট্রোমিয়ার [গ]",
+            "en": "Centromere [c]"
+          },
+          {
+            "id": "secondary",
+            "bn": "নিউক্লিওলার অরগ্যানাইজার [ঘ]",
+            "en": "Nucleolar organiser [d]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.2",
+      "qNo": "4.2",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "মানবদেহে বিপরীতধর্মী বা সমন্বিত কাজ করে এমন নিম্নলিখিত তিন জোড়া হরমোনের কাজের তুলনা করো — (১) ইনসুলিন ও গ্লুকাগন, (২) ইস্ট্রোজেন ও প্রোজেস্টেরন, (৩) FSH ও LH। পশ্চাৎ মস্তিষ্কের সঙ্গে শ্বাসক্রিয়া নিয়ন্ত্রণের কার্যের সম্পর্ক ব্যাখ্যা করো। (৩ + ২ = ৫)",
+      "questionEn": "Compare the functions of the following three pairs of human hormones — (1) Insulin & Glucagon, (2) Oestrogen & Progesterone, (3) FSH & LH. Explain the role of the hindbrain in regulating respiration. (3 + 2 = 5)",
+      "answerBn": "ইনসুলিন রক্তে শর্করা কমায়, গ্লুকাগন বাড়ায়; ইস্ট্রোজেন স্ত্রী-যৌন লক্ষণ ও ডিম্বথলির বিকাশ ঘটায়, প্রোজেস্টেরন গর্ভাবস্থা ও অমরা (প্লাসেন্টা) রক্ষা করে; FSH ডিম্বথলির বৃদ্ধি ও ইস্ট্রোজেন ক্ষরণ ঘটায়, LH ডিম্বাণু নিঃসরণ ও কর্পাস লুটিয়াম থেকে প্রোজেস্টেরন ক্ষরণ ঘটায়। পশ্চাৎ মস্তিষ্কের সুষুম্নাশীর্ষক ও পনসে অবস্থিত শ্বাসকেন্দ্র শ্বাসক্রিয়ার ছন্দ ও হার নিয়ন্ত্রণ করে।",
+      "answerEn": "Insulin lowers blood glucose while glucagon raises it; oestrogen develops female secondary sex traits while progesterone maintains pregnancy and placenta; FSH stimulates follicle growth/oestrogen while LH triggers ovulation and corpus luteum/progesterone. Respiratory centres in the hindbrain (pons and medulla oblongata) regulate breathing rhythm and rate.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "হরমোন জোড়ার তুলনা: উপরের সারণি অনুযায়ী তিনটি হরমোন জোড়ার পারস্পরিক বিপরীতধর্মী ও পরিপূরক ভূমিকা লেখো।",
+        "পশ্চাৎ মস্তিষ্ক ও শ্বাসক্রিয়া নিয়ন্ত্রণ — (১) সুষুম্নাশীর্ষক (Medulla oblongata): এতে অবস্থিত শ্বাসকেন্দ্র (প্রশ্বাস ও নিঃশ্বাস কেন্দ্র) রক্তে CO₂-এর ঘনত্ব অনুযায়ী মধ্যচ্ছদা ও পঞ্জরপেশিতে স্নায়ুস্পন্দন পাঠিয়ে শ্বাসকার্যের স্বাভাবিক ছন্দ নিয়ন্ত্রণ করে।",
+        "(২) পনস (Pons): পনসে অবস্থিত নিউমোট্যাক্সিক ও অ্যাপনিউস্টিক কেন্দ্র সুষুম্নাশীর্ষকের শ্বাসকেন্দ্রকে নিয়ন্ত্রণ করে প্রশ্বাস ও নিঃশ্বাসের গভীরতা ও সময়কাল সুসামঞ্জস্য রাখে।"
+      ],
+      "stepsEn": [
+        "Hormone pair comparisons: Present the three pairs concisely as shown in the table above.",
+        "Hindbrain & respiration — (1) Medulla oblongata: Houses the primary inspiratory/expiratory rhythm centres that respond to blood CO₂ levels and drive the diaphragm and intercostal muscles.",
+        "(2) Pons: Contains the pneumotaxic and apneustic centres that modulate medullary centres to regulate depth and smooth switching between inspiration and expiration."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "হরমোন জোড়া (Hormone Pair)",
+          "প্রথম হরমোনের কাজ (First Hormone)",
+          "দ্বিতীয় হরমোনের কাজ (Second Hormone)"
+        ],
+        "rows": [
+          [
+            "১. ইনসুলিন ও গ্লুকাগন",
+            "ইনসুলিন: গ্লাইকোজেনেসিস ও কোশীয় গ্লুকোজ শোষণ বাড়িয়ে রক্তে শর্করার মাত্রা কমায়।",
+            "গ্লুকাগন: গ্লাইকোজেনোলাইসিস ঘটিয়ে যকৃতের গ্লাইকোজেনকে গ্লুকোজে ভেঙে রক্তে শর্করার মাত্রা বাড়ায়।"
+          ],
+          [
+            "২. ইস্ট্রোজেন ও প্রোজেস্টেরন",
+            "ইস্ট্রোজেন: স্ত্রীদেহে গৌণ যৌন বৈশিষ্ট্য প্রকাশ, জরায়ুর প্রাথমিক বৃদ্ধি ও রজঃচক্রের প্রথম পর্ব নিয়ন্ত্রণ করে।",
+            "প্রোজেস্টেরন: জরায়ুর এন্ডোমেট্রিয়ামকে নিষিক্ত ডিম্বাণু রোপণের উপযোগী করে, প্লাসেন্টা গঠন ও গর্ভাবস্থা বজায় রাখে।"
+          ],
+          [
+            "৩. FSH ও LH",
+            "FSH: ডিম্বাশয়ের গ্রাফিয়ান ফলিকলের বৃদ্ধি ঘটায় এবং ইস্ট্রোজেন ক্ষরণে উদ্দীপনা জোগায়।",
+            "LH: পরিণত ফলিকল বিদীর্ণ করে ডিম্বাণু নিঃসরণ ঘটায় এবং কর্পাস লুটিয়াম থেকে প্রোজেস্টেরন ক্ষরণে উদ্দীপনা জোগায়।"
+          ]
+        ],
+        "caption": "তিন জোড়া মানব হরমোনের কাজের তুলনা"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.2-or",
+      "qNo": "4.2 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "কোনো দুর্ঘটনায় আক্রান্ত ব্যক্তির নিম্নলিখিত শারীরিক কাজগুলো ব্যাহত হলো। কাজগুলোর সঙ্গে সংশ্লিষ্ট মস্তিষ্কের অংশগুলোর নাম লেখো — (১) বাকশক্তি, (২) ক্ষুধা, তৃষ্ণা ও নিদ্রা, (৩) দেহভঙ্গি ও দেহের ভারসাম্য, (৪) জিহ্বা সঞ্চালন ও খাদ্য গলাধঃকরণ। হরমোনের কাজের ফিডব্যাক নিয়ন্ত্রণ পদ্ধতি একটি উপযুক্ত উদাহরণের সাহায্যে ব্যাখ্যা করো। (৩ + ২ = ৫)",
+      "questionEn": "An accident victim has impaired functions listed below. Name the brain parts associated with each — (1) Speech, (2) Hunger, thirst & sleep, (3) Posture & body balance, (4) Tongue movement & swallowing of food. Explain feedback regulation of hormone action with a suitable example. (3 + 2 = 5)",
+      "answerBn": "বাকশক্তি — গুরুমস্তিষ্ক; ক্ষুধা, তৃষ্ণা ও নিদ্রা — হাইপোথ্যালামাস; দেহভঙ্গি ও ভারসাম্য — লঘুমস্তিষ্ক; জিহ্বা সঞ্চালন ও গলাধঃকরণ — সুষুম্নাশীর্ষক। একটি অন্তঃক্ষরা গ্রন্থির হরমোন ক্ষরণ যখন অপর গ্রন্থির ক্ষরণকে নিয়ন্ত্রিত করে, তখন তাকে ফিডব্যাক নিয়ন্ত্রণ বলে (যেমন রক্তে থাইরক্সিন বাড়লে পিটুইটারি থেকে TSH ক্ষরণ কমে — ঋণাত্মক ফিডব্যাক)।",
+      "answerEn": "Speech — Cerebrum; Hunger, thirst & sleep — Hypothalamus; Posture & balance — Cerebellum; Tongue movement & swallowing — Medulla oblongata. Feedback regulation occurs when hormone levels from a target gland regulate the controlling gland (e.g., high blood thyroxine inhibits pituitary TSH secretion — negative feedback).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "মস্তিষ্কের অংশ শনাক্তকরণ: উপরের সারণি অনুযায়ী চারটি কাজের সংশ্লিষ্ট মস্তিষ্কের অংশ নির্ভুলভাবে লেখো।",
+        "ফিডব্যাক নিয়ন্ত্রণ সংজ্ঞা: কোনো একটি অন্তঃক্ষরা গ্রন্থির হরমোন ক্ষরণ যখন অপর কোনো অন্তঃক্ষরা গ্রন্থির হরমোন ক্ষরণের মাত্রা দ্বারা পরোক্ষভাবে নিয়ন্ত্রিত হয়, তখন তাকে হরমোনের ফিডব্যাক নিয়ন্ত্রণ বলে।",
+        "উদাহরণ (TSH ও থাইরক্সিনের ঋণাত্মক ফিডব্যাক): অগ্র পিটুইটারির TSH থাইরয়েড গ্রন্থিকে উদ্দীপিত করে থাইরক্সিন ক্ষরণ ঘটায়। রক্তে থাইরক্সিনের মাত্রা স্বাভাবিকের চেয়ে বেড়ে গেলে তা অগ্র পিটুইটারি ও হাইপোথ্যালামাসে বার্তা পাঠিয়ে TSH ক্ষরণ কমিয়ে দেয়; আবার থাইরক্সিন কমে গেলে TSH ক্ষরণ বেড়ে ভারসাম্য বজায় রাখে।"
+      ],
+      "stepsEn": [
+        "Brain regions: Match all four impaired functions accurately as shown in the table above.",
+        "Feedback control: A self-regulating endocrine mechanism in which the output hormone of a target gland regulates the secretion of its stimulating gland.",
+        "Example (Negative feedback between TSH & Thyroxine): Pituitary TSH stimulates the thyroid to secrete thyroxine. Elevated blood thyroxine inhibits further TSH release from the anterior pituitary, whereas low thyroxine triggers increased TSH secretion to restore homeostasis."
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "ব্যাহত শারীরবৃত্তীয় কাজ (Impaired Function)",
+          "সংশ্লিষ্ট মস্তিষ্কের অংশ (Associated Part of Brain)"
+        ],
+        "rows": [
+          [
+            "১. বাকশক্তি (Speech)",
+            "গুরুমস্তিষ্ক (Cerebrum — ফ্রন্টাল লোবের ব্রোকার অঞ্চল)"
+          ],
+          [
+            "২. ক্ষুধা, তৃষ্ণা ও নিদ্রা (Hunger, thirst & sleep)",
+            "হাইপোথ্যালামাস (Hypothalamus)"
+          ],
+          [
+            "৩. দেহভঙ্গি ও দেহের ভারসাম্য (Posture & body balance)",
+            "লঘুমস্তিষ্ক (Cerebellum)"
+          ],
+          [
+            "৪. জিহ্বা সঞ্চালন ও খাদ্য গলাধঃকরণ (Tongue movement & swallowing)",
+            "সুষুম্নাশীর্ষক (Medulla oblongata)"
+          ]
+        ],
+        "caption": "শারীরবৃত্তীয় কাজ ও মানব মস্তিষ্কের সংশ্লিষ্ট অংশ"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.3",
+      "qNo": "4.3",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "কৃষিকাজ ও উদ্যানবিদ্যায় কৃত্রিম উদ্ভিদ হরমোনের ভূমিকাগুলোর একটি তালিকা তৈরি করো। মানবদেহের গ্লুকোজ শোষণ ও বিপাকের ওপর ইনসুলিন হরমোনের প্রভাবগুলো কী কী? (২ + ৩ = ৫)",
+      "questionEn": "Prepare a list of roles of synthetic plant hormones in agriculture and horticulture. What are the effects of insulin hormone on glucose uptake and metabolism in the human body? (2 + 3 = 5)",
+      "answerBn": "কৃত্রিম উদ্ভিদ হরমোন শাখাকলমে নতুন মূল সৃষ্টি (IBA, NAA), বীজবিহীন ফল উৎপাদন (পার্থেনোকার্পি), অপরিণত ফলের মোচন রোধ ও দ্বিবীজপত্রী আগাছা নাশে (2,4-D) ব্যবহৃত হয়। ইনসুলিন কোশপর্দায় গ্লুকোজ শোষণ বাড়ায়, গ্লাইকোলাইসিস ও গ্লাইকোজেনেসিস ত্বরান্বিত করে এবং নিওগ্লুকোজেনেসিস ও কিটোন বডি গঠন রোধ করে রক্তে শর্করার মাত্রা স্বাভাবিক রাখে।",
+      "answerEn": "Synthetic plant hormones promote rooting in cuttings (IBA, NAA), seedless fruit production (parthenocarpy), preventing premature fruit drop, and selective weed control (2,4-D). Insulin promotes cellular glucose uptake, enhances glycolysis and glycogenesis, and inhibits gluconeogenesis and ketogenesis to keep blood glucose normal.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "কৃষি ও উদ্যানবিদ্যায় কৃত্রিম হরমোন ১ (মূল সৃষ্টি ও কলম): IBA ও NAA নামক কৃত্রিম অক্সিন গোলাপ, জবা ও আমের শাখাকলমে দ্রুত অস্থানিক মূল সৃষ্টিতে ব্যবহৃত হয়।",
+        "কৃত্রিম হরমোন ২ (পার্থেনোকার্পি, মোচন রোধ ও আগাছা নাশ): কৃত্রিম অক্সিন ও জিব্বেরেলিন বীজবিহীন বড় ফল (টমেটো, আঙুর) উৎপাদন ও ফলের অকাল মোচন রোধ করে; আর 2,4-D শস্যক্ষেতের দ্বিবীজপত্রী আগাছা ধ্বংস করে।",
+        "ইনসুলিনের প্রভাব ১ (গ্লুকোজ শোষণ ও জারণ): ইনসুলিন কোশপর্দার ভেদ্যতা বাড়িয়ে রক্ত থেকে পেশি ও মেদকোশে গ্লুকোজের দ্রুত শোষণ ঘটায় এবং গ্লাইকোলাইসিস প্রক্রিয়ায় গ্লুকোজের জারণ ত্বরান্বিত করে।",
+        "ইনসুলিনের প্রভাব ২ (গ্লাইকোজেনেসিস): রক্তের অতিরিক্ত গ্লুকোজকে যকৃৎ ও পেশিকোশে গ্লাইকোজেনরূপে সঞ্চিত (গ্লাইকোজেনেসিস) করে রক্তে শর্করার মাত্রা কমায়।",
+        "ইনসুলিনের প্রভাব ৩ (নিওগ্লুকোজেনেসিস ও লাইপোলাইসিস রোধ): যকৃতে প্রোটিন ও ফ্যাট থেকে নতুন গ্লুকোজ উৎপাদন (নিওগ্লুকোজেনেসিস) এবং ফ্যাটের ভাঙন (কিটোন বডি সৃষ্টি) প্রতিরোধ করে রক্তে গ্লুকোজের স্বাভাবিক মাত্রা বজায় রাখে।"
+      ],
+      "stepsEn": [
+        "Synthetic hormones 1 (Rooting in cuttings): Synthetic auxins (IBA, NAA) induce rapid adventitious rooting in stem cuttings of rose, hibiscus, and mango.",
+        "Synthetic hormones 2 (Parthenocarpy, abscission & weed control): Induce seedless fruits (tomato, grape), prevent premature fruit drop, and selectively kill dicot weeds via 2,4-D.",
+        "Insulin effect 1 (Cellular uptake & glycolysis): Increases membrane permeability to promote glucose uptake into muscle/adipose cells and accelerates glycolysis.",
+        "Insulin effect 2 (Glycogenesis): Stimulates conversion of excess blood glucose into stored glycogen in liver and skeletal muscles.",
+        "Insulin effect 3 (Inhibiting gluconeogenesis & lipolysis): Suppresses glucose synthesis from proteins/fats (gluconeogenesis) and prevents excess ketogenesis, preventing hyperglycaemia."
+      ],
+      "repeatedYears": [
+        2020,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2022-4.3-or",
+      "qNo": "4.3 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "দ্বিনেত্র দৃষ্টি ও একনেত্র দৃষ্টির নিম্নলিখিত বিষয়ে তিনটি পার্থক্য লেখো — (১) বস্তুর প্রতিবিম্ব গঠন, (২) দৃষ্টিক্ষেত্র, (৩) গভীরতা। সহজাত ও অর্জিত প্রতিবর্ত ক্রিয়ার মধ্যে নিম্নলিখিত যেকোনো দুটি বিষয়ে পার্থক্য নিরূপণ করো — প্রকৃতি, শর্ত, পূর্ব অভিজ্ঞতা, স্নায়ুপথ। (৩ + ২ = ৫)",
+      "questionEn": "Write three differences between binocular vision and monocular vision on: (1) Image formation, (2) Field of view, (3) Depth perception. Distinguish between unconditioned and conditioned reflex actions on any two of: Nature, Condition, Prior experience, Neural pathway. (3 + 2 = 5)",
+      "answerBn": "দ্বিনেত্র দৃষ্টিতে দুটি চোখে একই বস্তুর একটি সমন্বিত ত্রিমাত্রিক (গভীরতাসম্পন্ন) প্রতিবিম্ব তৈরি হয় কিন্তু দৃষ্টিক্ষেত্র তুলনামূলক ছোট; একনেত্র দৃষ্টিতে দুটি চোখে দুটি পৃথক দ্বিমাত্রিক প্রতিবিম্ব তৈরি হয় ও দৃষ্টিক্ষেত্র প্রশস্ত কিন্তু গভীরতা বোঝা যায় না। সহজাত প্রতিবর্ত জন্মগত ও শর্তনিরপেক্ষ; অর্জিত প্রতিবর্ত অভ্যাসলব্ধ ও শর্তসাপেক্ষ।",
+      "answerEn": "Binocular vision forms a single fused 3D image with accurate depth perception over a narrower field of view; monocular vision forms two separate 2D images over a wider field without depth perception. Unconditioned reflexes are inborn and permanent; conditioned reflexes are acquired via learning/practice.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "দ্বিনেত্র বনাম একনেত্র দৃষ্টি: উপরের সারণি অনুযায়ী (১) প্রতিবিম্ব গঠন, (২) দৃষ্টিক্ষেত্র এবং (৩) গভীরতার ভিত্তিতে তিনটি পার্থক্য লেখো।",
+        "সহজাত বনাম অর্জিত প্রতিবর্ত (প্রকৃতি ও শর্ত): সহজাত প্রতিবর্ত জন্মগত, বংশানুক্রমিক, স্থায়ী ও শর্তনিরপেক্ষ (যেমন হাঁচি, কাশি); অর্জিত প্রতিবর্ত জন্মের পর অনুশীলনের মাধ্যমে অর্জিত, অস্থায়ী ও শর্তসাপেক্ষ (যেমন সাইকেল চালানো, সাঁতার কাটা)।",
+        "সহজাত বনাম অর্জিত প্রতিবর্ত (পূর্ব অভিজ্ঞতা ও স্নায়ুপথ): সহজাত প্রতিবর্তে পূর্ব অভিজ্ঞতার প্রয়োজন হয় না এবং এর স্নায়ুপথ সুষুম্নাকাণ্ড দ্বারা নিয়ন্ত্রিত; অর্জিত প্রতিবর্তে পূর্ব অভিজ্ঞতা ও অভ্যাস অপরিহার্য এবং এতে গুরুমস্তিষ্কের সেরিব্রাল কর্টেক্স যুক্ত থাকে।"
+      ],
+      "stepsEn": [
+        "Binocular vs Monocular vision: Tabulate image formation, field of view, and depth perception as shown above.",
+        "Unconditioned vs Conditioned reflex (Nature & Condition): Unconditioned reflexes are inborn, heritable, permanent, and unconditional (e.g., sneezing); conditioned reflexes are acquired post-birth, temporary, and conditional (e.g., cycling).",
+        "Unconditioned vs Conditioned reflex (Prior experience & Pathway): Unconditioned reflexes require no prior training and rely on spinal reflex arcs; conditioned reflexes require prior experience/practice and involve the cerebral cortex."
+      ],
+      "repeatedYears": [
+        2017,
+        2022,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "পার্থক্যের বিষয় (Feature)",
+          "দ্বিনেত্র দৃষ্টি (Binocular Vision — মানুষ, প্যাঁচা)",
+          "একনেত্র দৃষ্টি (Monocular Vision — ব্যাঙ, গরু, পাখি)"
+        ],
+        "rows": [
+          [
+            "১. বস্তুর প্রতিবিম্ব গঠন (Image formation)",
+            "দুটি চোখ একযোগে একটি বস্তুর ওপর নিবদ্ধ হয়ে একটিমাত্র স্পষ্ট প্রতিবিম্ব গঠন করে।",
+            "দুটি চোখ একই সময়ে দুটি ভিন্ন বস্তুর দুটি পৃথক প্রতিবিম্ব গঠন করে।"
+          ],
+          [
+            "২. দৃষ্টিক্ষেত্র (Field of view)",
+            "দৃষ্টিক্ষেত্র তুলনামূলকভাবে সংকীর্ণ (প্রায় ১৮০°)।",
+            "দৃষ্টিক্ষেত্র অনেক বেশি প্রশস্ত (প্রায় ৩০০°–৩৬০°)।"
+          ],
+          [
+            "৩. গভীরতা (Depth perception)",
+            "বস্তুর ত্রিমাত্রিক (3D) অবস্থান, দূরত্ব ও গভীরতা নির্ভুলভাবে বোঝা যায়।",
+            "বস্তুর ত্রিমাত্রিক গভীরতা ও সঠিক দূরত্ব নির্ণয় করা যায় না।"
+          ]
+        ],
+        "caption": "দ্বিনেত্র দৃষ্টি ও একনেত্র দৃষ্টির পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.4",
+      "qNo": "4.4",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ফার্নের জনুক্রম একটি শব্দচিত্রের মাধ্যমে দেখাও। (৫)",
+      "questionEn": "Show the alternation of generations in a fern with the help of a word diagram. (5)",
+      "answerBn": "ফার্নের জীবনচক্রে প্রধান ডিপ্লয়েড রেণুধর উদ্ভিদ ($2n$) মিয়োসিস দ্বারা হ্যাপ্লয়েড রেণু ($n$) ও প্রোথ্যালাস ($n$) গঠন করে এবং পুং ও স্ত্রী গ্যামেটের নিষেকের মাধ্যমে পুনরায় ডিপ্লয়েড জাইগোট ($2n$) ও রেণুধর উদ্ভিদ ($2n$) সৃষ্টি করে — এই চক্রাকার আবর্তনই জনুক্রম।",
+      "answerEn": "In a fern's life cycle, the dominant diploid sporophyte ($2n$) produces haploid spores ($n$) by meiosis that grow into the gametophytic prothallus ($n$), whose gametes fuse to form a diploid zygote ($2n$) restoring the sporophyte ($2n$).",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. রেণুধর জনু ($2n$): পরিণত রেণুধর ফার্ন উদ্ভিদ ($2n$) → রেণুপত্রের সোরাস ($2n$) → রেণুস্থলী বা স্পোর‍্যাঞ্জিয়াম ($2n$) → রেণুমাতৃকোশ ($2n$)।",
+        "২. মিয়োসিস ও রেণু গঠন: রেণুমাতৃকোশ ($2n$) —(মিয়োসিস / হ্রাস বিভাজন)→ হ্যাপ্লয়েড রেণু ($n$) [এখানেই ডিপ্লয়েড থেকে হ্যাপ্লয়েড জনুর সূচনা]।",
+        "৩. লিঙ্গধর জনু ($n$): রেণু ($n$) অঙ্কুরিত হয়ে সবুজ হৃৎপিণ্ডাকার প্রোথ্যালাস ($n$) গঠন করে → প্রোথ্যালাসে পুংধানী (অ্যান্থেরিডিয়াম, $n$) থেকে সচল শুক্রাণু ($n$) এবং স্ত্রীধানী (আর্কিগোনিয়াম, $n$) থেকে ডিম্বাণু ($n$) উৎপন্ন হয়।",
+        "৪. নিষেক ও রেণুধর জনুর প্রত্যাবর্তন: শুক্রাণু ($n$) + ডিম্বাণু ($n$) —(নিষেক)→ ডিপ্লয়েড জাইগোট বা ঊস্পোর ($2n$) —(মাইটোসিস)→ ভ্রূণ ($2n$) → নতুন রেণুধর ফার্ন উদ্ভিদ ($2n$)।"
+      ],
+      "stepsEn": [
+        "1. Sporophytic phase ($2n$): Mature fern sporophyte ($2n$) → Sporophyll bearing sori ($2n$) → Sporangium ($2n$) → Spore mother cells ($2n$).",
+        "2. Meiosis: Spore mother cells ($2n$) $\\xrightarrow{\\text{Meiosis}}$ Haploid spores ($n$), initiating the haploid gametophytic generation.",
+        "3. Gametophytic phase ($n$): Spore ($n$) germinates into a green heart-shaped prothallus ($n$), developing antheridia (producing sperms, $n$) and archegonia (producing egg, $n$).",
+        "4. Fertilization: Sperm ($n$) + Egg ($n$) $\\xrightarrow{\\text{Fertilization}}$ Diploid zygote ($2n$) $\\xrightarrow{\\text{Mitosis}}$ Embryo ($2n$) → Young sporophytic fern plant ($2n$)."
+      ],
+      "examinerTipBn": "শব্দচিত্রে প্রতিটি পর্যায়ের পাশে অবশ্যই ক্রোমোজোম সংখ্যা ($2n$ বা $n$) উল্লেখ করবে এবং একটি অনুভূমিক বিভাজন রেখা টেনে ওপরে ডিপ্লয়েড ($2n$) ও নীচে হ্যাপ্লয়েড ($n$) দশা দেখাবে!",
+      "examinerTipEn": "Always annotate ploidy ($2n$ or $n$) at every node and draw a dashed dividing line separating the diploid ($2n$) and haploid ($n$) halves!",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2026
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "ফার্নের জনুক্রম (Alternation of Generations in Fern — WBBSE 2022 Q4.4)",
+        "caption": "ডিপ্লয়েড রেণুধর জনু ($2n$) ও হ্যাপ্লয়েড লিঙ্গধর জনুর ($n$) চক্রাকার আবর্তন",
+        "scene": "fern-lifecycle"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.4-or",
+      "qNo": "4.4 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "শব্দচিত্রের মাধ্যমে সপুষ্পক উদ্ভিদের যৌন জনন পদ্ধতিটি দেখাও। (৫)",
+      "questionEn": "Show the method of sexual reproduction in a flowering plant with the help of a word diagram. (5)",
+      "answerBn": "সপুষ্পক উদ্ভিদের যৌন জননে পরাগধানী থেকে পুংগ্যামেট ($n$) ও ডিম্বক থেকে ডিম্বাণু ($n$) ও নির্ণীত নিউক্লিয়াস ($2n$) উৎপন্ন হয় → পরাগযোগ → পরাগনালী গঠন → দ্বিনিষেক [জাইগোট ($2n$) ও শস্য নিউক্লিয়াস ($3n$)] → ভ্রূণ, বীজ ও ফল গঠন → অঙ্কুরোদ্‌গম → নতুন উদ্ভিদ।",
+      "answerEn": "Sexual reproduction in angiosperms proceeds from pollen ($n$) and ovule/embryo sac formation → pollination → pollen tube growth → double fertilization [zygote ($2n$) and endosperm ($3n$)] → embryo, seed, and fruit formation → germination into a new flowering plant.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "১. গ্যামেট উৎপাদন: সপুষ্পক উদ্ভিদ ($2n$) → পুংকেশরের পরাগধানীতে রেণুমাতৃকোশ ($2n$) —(মিয়োসিস)→ হ্যাপ্লয়েড পরাগরেণু ($n$) → দুটি পুংগ্যামেট ($n$)। অপরদিকে গর্ভকেশরের ডিম্বাশয়ে ডিম্বকের স্ত্রী-রেণুমাতৃকোশ ($2n$) —(মিয়োসিস)→ ভ্রূণস্থলী (যার ভেতর হ্যাপ্লয়েড ডিম্বাণু $n$ এবং ডিপ্লয়েড নির্ণীত নিউক্লিয়াস $2n$ থাকে)।",
+        "২. পরাগযোগ ও পরাগনালী গঠন: পরাগরেণু গর্ভমুণ্ডে স্থানান্তরিত (পরাগযোগ) হয়ে অঙ্কুরিত হয় এবং দুটি পুংগ্যামেটসহ পরাগনালী গর্ভদণ্ড ভেদ করে ডিম্বকরন্ধ্র দিয়ে ভ্রূণস্থলীতে প্রবেশ করে।",
+        "৩. দ্বিনিষেক (Double Fertilization): ১ম পুংগ্যামেট ($n$) + ডিম্বাণু ($n$) → ডিপ্লয়েড জাইগোট ($2n$); এবং ২য় পুংগ্যামেট ($n$) + নির্ণীত নিউক্লিয়াস ($2n$) → ট্রিপ্লয়েড শস্য নিউক্লিয়াস ($3n$) [ত্রিমিলন]।",
+        "৪. ভ্রূণ, বীজ, ফল ও নতুন উদ্ভিদ: জাইগোট ($2n$) → ভ্রূণ; শস্য নিউক্লিয়াস ($3n$) → শস্য; ডিম্বক → বীজ এবং ডিম্বাশয় → ফল। অনুকূল পরিবেশে বীজ অঙ্কুরিত হয়ে নতুন সপুষ্পক উদ্ভিদ ($2n$) সৃষ্টি করে।"
+      ],
+      "stepsEn": [
+        "1. Gamete formation: Flowering plant ($2n$) → Anther pollen mother cells ($2n$) $\\xrightarrow{\\text{Meiosis}}$ Pollen grains ($n$) → Two male gametes ($n$). Simultaneously, ovule megaspore mother cell ($2n$) $\\xrightarrow{\\text{Meiosis}}$ Embryo sac containing egg ($n$) and diploid secondary nucleus ($2n$).",
+        "2. Pollination & pollen tube: Pollen lands on the stigma, germinates into a pollen tube carrying two male gametes down the style, and enters the embryo sac via the micropyle.",
+        "3. Double fertilization: 1st male gamete ($n$) + Egg ($n$) → Diploid zygote ($2n$); 2nd male gamete ($n$) + Secondary nucleus ($2n$) → Triploid endosperm nucleus ($3n$).",
+        "4. Seed, fruit & new plant: Zygote → Embryo; Endosperm nourishes embryo; Ovule → Seed; Ovary → Fruit. Germination of the seed yields a new diploid plant ($2n$)."
+      ],
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "সপুষ্পক উদ্ভিদের নিষেক ও যৌন জনন (Fertilization in Flowering Plant — WBBSE 2022 Q4.4 OR)",
+        "caption": "পরাগযোগ, পরাগনালী বিস্তার এবং ভ্রূণস্থলীতে দ্বিনিষেক ($2n$ জাইগোট ও $3n$ শস্য গঠন)",
+        "scene": "flower-fertilization",
+        "labels": [
+          {
+            "id": "stigma",
+            "bn": "গর্ভমুণ্ড ও পরাগরেণু",
+            "en": "Stigma & Pollen grain"
+          },
+          {
+            "id": "tube",
+            "bn": "পরাগনালী",
+            "en": "Pollen tube"
+          },
+          {
+            "id": "polar",
+            "bn": "নির্ণীত নিউক্লিয়াস (2n)",
+            "en": "Secondary nucleus (2n)"
+          },
+          {
+            "id": "egg",
+            "bn": "ডিম্বাণু (n)",
+            "en": "Egg cell (n)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.5",
+      "qNo": "4.5",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "মাইটোসিস ও মিয়োসিসের মধ্যে নিম্নলিখিত তিনটি বিষয়ে পার্থক্য নিরূপণ করো — (১) সম্পাদনের স্থান, (২) ক্রোমোজোম বিভাজনের প্রকৃতি, (৩) উৎপন্ন কোশের সংখ্যা। মিয়োসিস কোশবিভাজন সম্পর্কিত নীচের ঘটনাগুলো ব্যাখ্যা করো — (ক) ক্রোমোজোম ও ক্রোমাটিডের পৃথকীকরণ, (খ) ক্রসিং-ওভার। (৩ + ২ = ৫)",
+      "questionEn": "Distinguish between mitosis and meiosis on: (1) Site of occurrence, (2) Nature of chromosome division, (3) Number of daughter cells. Explain the following events of meiosis — (a) Separation of chromosomes and chromatids, (b) Crossing over. (3 + 2 = 5)",
+      "answerBn": "মাইটোসিস দেহকোশে ঘটে (সমবিভাজন, ২টি অপত্য কোশ); মিয়োসিস জনন মাতৃকোশে ঘটে (হ্রাস বিভাজন, ৪টি হ্যাপ্লয়েড কোশ)। মিয়োসিস-I-এ সমসংস্থ ক্রোমোজোম জোড়া পৃথক হয় ও মিয়োসিস-II-এ সিস্টার ক্রোমাটিড পৃথক হয়; প্রোফেজ-I-এ নন-সিস্টার ক্রোমাটিডের খণ্ডবিনিময়ই হলো ক্রসিং-ওভার।",
+      "answerEn": "Mitosis occurs in somatic cells (equational, 2 cells); meiosis occurs in germ mother cells (reductional, 4 haploid cells). In meiosis, homologous chromosomes separate in Meiosis I and sister chromatids separate in Meiosis II; crossing over is the exchange of segments between non-sister chromatids in Prophase I.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "পার্থক্য: উপরের সারণি অনুযায়ী তিনটি বিষয়ের পার্থক্য লেখো।",
+        "(ক) ক্রোমোজোম ও ক্রোমাটিডের পৃথকীকরণ: মিয়োসিস-I (অ্যানাফেজ-I)-এ সেন্ট্রোমিয়ার বিভক্ত না হয়েই সমসংস্থ ক্রোমোজোম জোড়ার দুটি ক্রোমোজোম পৃথক হয়ে বিপরীত মেরুতে যায় (ক্রোমোজোম সংখ্যা অর্ধেক হয়); এরপর মিয়োসিস-II (অ্যানাফেজ-II)-এ সেন্ট্রোমিয়ার বিভক্ত হয়ে সিস্টার ক্রোমাটিড দুটি পৃথক হয়ে বিপরীত মেরুতে যায়।",
+        "(খ) ক্রসিং-ওভার: মিয়োসিস-I-এর প্রোফেজ-I (প্যাকাইটিন উপদশা)-এ একজোড়া সমসংস্থ ক্রোমোজোমের দুটি নন-সিস্টার ক্রোমাটিডের মধ্যে কায়াজমা অঞ্চলে দেহাংশের বিনিময় ঘটে — একেই ক্রসিং-ওভার বলে। এর ফলে জিনের পুনর্বিন্যাস ঘটে ও অপত্য জীবে নতুন প্রকরণ সৃষ্টি হয়।"
+      ],
+      "stepsEn": [
+        "Differences: Present the three tabular criteria clearly.",
+        "(a) Separation of chromosomes & chromatids: In Anaphase I of Meiosis I, homologous chromosomes separate and move to opposite poles without centromere splitting (halving chromosome number); in Anaphase II of Meiosis II, centromeres split so sister chromatids separate.",
+        "(b) Crossing over: During Pachytene of Prophase I, non-sister chromatids of homologous chromosomes exchange segments at chiasmata, generating genetic recombination and heritable variations."
+      ],
+      "repeatedYears": [
+        2019,
+        2020,
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "পার্থক্যের বিষয় (Feature)",
+          "মাইটোসিস (Mitosis)",
+          "মিয়োসিস (Meiosis)"
+        ],
+        "rows": [
+          [
+            "১. সম্পাদনের স্থান (Site)",
+            "উদ্ভিদ ও প্রাণীর দেহকোশে ঘটে।",
+            "জনন মাতৃকোশ ও রেণুমাতৃকোশে ঘটে।"
+          ],
+          [
+            "২. ক্রোমোজোম বিভাজনের প্রকৃতি (Nature)",
+            "সমবিভাজন — অপত্য কোশে ক্রোমোজোম সংখ্যা মাতৃকোশের সমান ($2n$) থাকে।",
+            "হ্রাস বিভাজন — অপত্য কোশে ক্রোমোজোম সংখ্যা অর্ধেক ($n$) হয়।"
+          ],
+          [
+            "৩. উৎপন্ন কোশের সংখ্যা (Cells produced)",
+            "একটি মাতৃকোশ থেকে ২টি অপত্য কোশ উৎপন্ন হয়।",
+            "একটি মাতৃকোশ থেকে ৪টি অপত্য কোশ উৎপন্ন হয়।"
+          ]
+        ],
+        "caption": "মাইটোসিস ও মিয়োসিসের তুলনামূলক পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.5-or",
+      "qNo": "4.5 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "উদ্ভিদকোশের সাইটোকাইনেসিস ও প্রাণীকোশের সাইটোকাইনেসিসের মধ্যে নিম্নলিখিত বিষয়ে পার্থক্য নিরূপণ করো — (১) পদ্ধতি, (২) সূচনার সময়কাল, (৩) গলগি বস্তুর ভূমিকা। জিন, DNA ও ক্রোমোজোমের মধ্যে আন্তঃসম্পর্ক প্রতিষ্ঠা করো। (৩ + ২ = ৫)",
+      "questionEn": "Distinguish between cytokinesis in plant cells and animal cells based on — (1) Method, (2) Time of initiation, (3) Role of Golgi bodies. Establish the interrelationship among gene, DNA, and chromosome. (3 + 2 = 5)",
+      "answerBn": "উদ্ভিদকোশে গলগি ভেসিকলের সাহায্যে টেলোফেজ দশায় কেন্দ্র থেকে পরিধির দিকে কোশপাত গঠনে সাইটোকাইনেসিস হয়; প্রাণীকোশে অ্যানাফেজের শেষদিকে পরিধি থেকে কেন্দ্রের দিকে ক্লিভেজ (খাঁজ গঠন) পদ্ধতিতে হয় (গলগি বস্তুর প্রত্যক্ষ ভূমিকা নেই)। জিন হলো DNA-এর কার্যগত খণ্ডাংশ এবং প্রোটিনসহ DNA-এর কুণ্ডলীকৃত গঠনই হলো ক্রোমোজোম।",
+      "answerEn": "Plant cytokinesis starts in telophase via Golgi vesicles assembling a cell plate centrifugally; animal cytokinesis starts in late anaphase via a cleavage furrow centripetally without direct Golgi participation. Genes are functional segments of DNA, which coils with proteins to form chromosomes.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সাইটোকাইনেসিসের পার্থক্য: উপরের সারণি অনুযায়ী পদ্ধতি, সূচনার সময়কাল ও গলগি বস্তুর ভূমিকা লেখো।",
+        "জিন, DNA ও ক্রোমোজোমের আন্তঃসম্পর্ক: (১) ইউক্যারিওটিক নিউক্লিয়াসে DNA অণু হিস্টোন ও নন-হিস্টোন প্রোটিনের সঙ্গে পেঁচিয়ে ক্রোমাটিন তন্তু ও বিভাজনকালে দণ্ডাকার ক্রোমোজোম গঠন করে; (২) DNA অণুর যে নির্দিষ্ট অংশ প্রোটিন সংশ্লেষের সংকেত বহন করে ও বংশগত বৈশিষ্ট্য নিয়ন্ত্রণ করে, তাকে জিন বলে; (৩) অর্থাৎ জিন হলো DNA-এর কার্যকরী একক এবং DNA হলো ক্রোমোজোমের মূল রাসায়নিক উপাদান (জিন ⊂ DNA ⊂ ক্রোমোজোম)।"
+      ],
+      "stepsEn": [
+        "Cytokinesis comparison: Tabulate method, timing of onset, and role of Golgi bodies clearly.",
+        "Gene–DNA–Chromosome interrelationship: A gene is a specific functional segment of DNA encoding a protein/trait; a long DNA molecule coils around histone and non-histone proteins to condense into a chromosome during cell division (Gene ⊂ DNA ⊂ Chromosome)."
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "পার্থক্যের বিষয় (Feature)",
+          "উদ্ভিদকোশের সাইটোকাইনেসিস (Plant)",
+          "প্রাণীকোশের সাইটোকাইনেসিস (Animal)"
+        ],
+        "rows": [
+          [
+            "১. পদ্ধতি (Method)",
+            "কোশের কেন্দ্র থেকে পরিধির দিকে কোশপাত (Cell plate) গঠনের মাধ্যমে ঘটে।",
+            "কোশপর্দায় পরিধি থেকে কেন্দ্রের দিকে ক্লিভেজ বা খাঁজ (Furrowing) সৃষ্টির মাধ্যমে ঘটে।"
+          ],
+          [
+            "২. সূচনার সময়কাল (Time of initiation)",
+            "সাধারণত টেলোফেজ দশার শুরুতে আরম্ভ হয়।",
+            "সাধারণত অ্যানাফেজ দশার শেষের দিকে আরম্ভ হয়।"
+          ],
+          [
+            "৩. গলগি বস্তুর ভূমিকা (Role of Golgi bodies)",
+            "গলগি বস্তুর ভেসিকলগুলি বিষুব অঞ্চলে সঞ্চিত হয়ে ফ্র্যাগমোপ্লাস্ট ও কোশপাত গঠনে মুখ্য ভূমিকা নেয়।",
+            "খাঁজ গঠনে গলগি বস্তুর কোনো প্রত্যক্ষ ভূমিকা নেই (মাইক্রোফিলামেন্ট সঙ্কোচী বলয় গঠন করে)।"
+          ]
+        ],
+        "caption": "উদ্ভিদকোশ ও প্রাণীকোশের সাইটোকাইনেসিসের পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.6",
+      "qNo": "4.6",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "নিম্নলিখিত ক্ষেত্রগুলোতে বংশগতি সংক্রান্ত ফলাফল কী হতে পারে — (১) বাবা বা মায়ের একজন থ্যালাসেমিক ও অন্যজন থ্যালাসেমিয়ার জিন বাহক, (২) বাবা ও মা উভয়ই থ্যালাসেমিয়ার জিন বাহক। থ্যালাসেমিয়ার লক্ষণগুলো কী কী? (২ + ৩ = ৫)",
+      "questionEn": "What can be the hereditary outcomes in the following cases — (1) One parent is thalassaemic and the other is a carrier, (2) Both father and mother are carriers of thalassaemia? What are the symptoms of thalassaemia? (2 + 3 = 5)",
+      "answerBn": "ক্ষেত্র (১) ($tt \\times Tt$): ৫০% সন্তান থ্যালাসেমিক ($tt$) ও ৫০% স্বাভাবিক বাহক ($Tt$) হয়। ক্ষেত্র (২) ($Tt \\times Tt$): ২৫% সম্পূর্ণ স্বাভাবিক ($TT$), ৫০% স্বাভাবিক বাহক ($Tt$) ও ২৫% থ্যালাসেমিক ($tt$) হয়। লক্ষণ: তীব্র রক্তাল্পতা, হাড়ের বিকৃতি, বৃদ্ধি ব্যাহত, যকৃৎ-প্লীহা বৃদ্ধি ও লৌহ সঞ্চয়।",
+      "answerEn": "Case (1) ($tt \\times Tt$): 50% thalassaemic ($tt$) and 50% healthy carriers ($Tt$). Case (2) ($Tt \\times Tt$): 25% completely normal ($TT$), 50% healthy carriers ($Tt$), and 25% thalassaemic ($tt$). Symptoms: severe anaemia, bone deformities, stunted growth, hepatosplenomegaly, and iron overload.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ধরি, অটোজোমে অবস্থিত স্বাভাবিক হিমোগ্লোবিন সংশ্লেষের প্রকট অ্যালিল = $T$ এবং থ্যালাসেমিয়ার প্রচ্ছন্ন অ্যালিল = $t$।",
+        "ক্ষেত্র ১ — একজন থ্যালাসেমিক ($tt$) × অন্যজন বাহক ($Tt$): ক্রসের ফলে $Tt$ (৫০% স্বাভাবিক কিন্তু বাহক) এবং $tt$ (৫০% থ্যালাসেমিয়া মেজর আক্রান্ত) সন্তান জন্মানোর সম্ভাবনা থাকে।",
+        "ক্ষেত্র ২ — বাবা ও মা উভয়ই বাহক ($Tt \\times Tt$): ক্রসের ফলে $TT$ (২৫% সম্পূর্ণ স্বাভাবিক), $Tt$ (৫০% স্বাভাবিক বাহক) এবং $tt$ (২৫% থ্যালাসেমিয়া মেজর আক্রান্ত) সন্তান জন্মানোর সম্ভাবনা থাকে।",
+        "থ্যালাসেমিয়ার লক্ষণ ১ (তীব্র রক্তাল্পতা): ত্রুটিপূর্ণ আলফা বা বিটা গ্লোবিন শৃঙ্খলের ফলে লোহিত রক্তকণিকা দ্রুত ধ্বংস হয়ে তীব্র অ্যানিমিয়া, ক্লান্তি, ফ্যাকাশে ত্বক ও জন্ডিস দেখা দেয়।",
+        "থ্যালাসেমিয়ার লক্ষণ ২ (অস্থির বিকৃতি ও অঙ্গবৃদ্ধি): অস্থিমজ্জা স্ফীত হয়ে মুখমণ্ডল ও করোটির অস্থির গঠন বিকৃত হয়, শারীরিক বৃদ্ধি ব্যাহত হয়, যকৃৎ ও প্লীহা অস্বাভাবিক বড় হয় (হেপাটোস্প্লেনোমেগালি) এবং বারবার রক্ত সঞ্চালনে হৃৎপিণ্ড ও যকৃতে অতিরিক্ত লৌহ (Iron) জমে অঙ্গহানি ঘটায়।"
+      ],
+      "stepsEn": [
+        "Let autosomal dominant normal allele = $T$ and recessive thalassaemia allele = $t$.",
+        "Case 1 ($tt \\times Tt$): Offspring are 50% healthy carriers ($Tt$) and 50% thalassaemia-major affected ($tt$).",
+        "Case 2 ($Tt \\times Tt$): Offspring are 25% completely normal ($TT$), 50% healthy carriers ($Tt$), and 25% thalassaemia-major affected ($tt$).",
+        "Symptoms 1 (Severe anaemia): Defective alpha/beta globin synthesis causes rapid RBC destruction, severe anaemia, pallor, fatigue, and jaundice.",
+        "Symptoms 2 (Bone deformity & organ damage): Bone marrow expansion distorts facial/cranial bones, growth is stunted, liver and spleen enlarge (hepatosplenomegaly), and repeated transfusions cause toxic iron overload in the heart and liver."
+      ],
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "পিতা-মাতার জিনোটাইপ (Parental Cross)",
+          "সৃষ্ট গ্যামেট (Gametes)",
+          "অপত্যের সম্ভাব্য জিনোটাইপ ও ফিনোটাইপ (Offspring Outcome)"
+        ],
+        "rows": [
+          [
+            "ক্ষেত্র ১: থ্যালাসেমিক ($tt$) × বাহক ($Tt$)",
+            "($t$) এবং ($T, t$)",
+            "$Tt$ (৫০% স্বাভাবিক বাহক) : $tt$ (৫০% থ্যালাসেমিয়া আক্রান্ত)"
+          ],
+          [
+            "ক্ষেত্র ২: বাহক ($Tt$) × বাহক ($Tt$)",
+            "($T, t$) এবং ($T, t$)",
+            "$TT$ (২৫% সম্পূর্ণ স্বাভাবিক) : $Tt$ (৫০% স্বাভাবিক বাহক) : $tt$ (২৫% থ্যালাসেমিয়া আক্রান্ত)"
+          ]
+        ],
+        "caption": "থ্যালাসেমিয়ার অটোজোমাল প্রচ্ছন্ন বংশগতির ফলাফল ($T$ = স্বাভাবিক অ্যালিল, $t$ = থ্যালাসেমিয়া অ্যালিল)"
+      }
+    },
+    {
+      "id": "pyq-ls-2022-4.6-or",
+      "qNo": "4.6 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "মেন্ডেল কর্তৃক নির্বাচিত মটরগাছের বীজ সংক্রান্ত তিনজোড়া বিপরীতধর্মী বৈশিষ্ট্য সারণির সাহায্যে দেখাও। মানুষের ক্ষেত্রে লিঙ্গ-নির্ধারণ পদ্ধতি একটি চেকারবোর্ডের সাহায্যে দেখাও। (৩ + ২ = ৫)",
+      "questionEn": "Represent in a table three pairs of contrasting seed-related traits of pea plants selected by Mendel. Show the mechanism of sex determination in humans with the help of a checkerboard. (3 + 2 = 5)",
+      "answerBn": "মটরগাছের বীজ সংক্রান্ত তিনজোড়া বিপরীতধর্মী বৈশিষ্ট্য: (১) বীজের আকার (গোল / কুঞ্চিত), (২) বীজপত্রের বর্ণ (হলুদ / সবুজ) এবং (৩) বীজত্বকের বর্ণ (ধূসর-বাদামি / সাদা)। মানব লিঙ্গ নির্ধারণে পিতার $X$ ও $Y$ শুক্রাণুর সঙ্গে মাতার $X$ ডিম্বাণুর নিষেকের ফলে ৫০% কন্যা ($44A+XX$) ও ৫০% পুত্র ($44A+XY$) জন্মায়।",
+      "answerEn": "Three contrasting seed traits in pea: (1) Seed shape (Round / Wrinkled), (2) Cotyledon colour (Yellow / Green), and (3) Seed coat colour (Grey-brown / White). In humans, fertilization of maternal $X$ ova by paternal $X$ or $Y$ sperms produces 50% daughters ($44A+XX$) and 50% sons ($44A+XY$).",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বীজ সংক্রান্ত তিনজোড়া বিপরীতধর্মী বৈশিষ্ট্য: উপরের সারণি অনুযায়ী বীজের আকার (গোল/কুঞ্চিত), বীজপত্রের বর্ণ (হলুদ/সবুজ) এবং বীজত্বকের বর্ণ (ধূসর-বাদামি/সাদা)।",
+        "মানব লিঙ্গ-নির্ধারণ পদ্ধতি — জনিতৃ জনু ($P$): মাতা ($44A + XX$) × পিতা ($44A + XY$)।",
+        "গ্যামেট: মাতা কেবল ১ প্রকার ডিম্বাণু ($22A + X$) এবং পিতা ২ প্রকার শুক্রাণু ($22A + X$ এবং $22A + Y$) তৈরি করেন।",
+        "চেকারবোর্ডের ফলাফল: $(22A+X) + (22A+X) \\to 44A + XX$ (৫০% কন্যাসন্তান) এবং $(22A+X) + (22A+Y) \\to 44A + XY$ (৫০% পুত্রসন্তান)। অর্থাৎ পিতার শুক্রাণুই সন্তানের লিঙ্গ নির্ধারণ করে।"
+      ],
+      "stepsEn": [
+        "Three seed traits: Tabulated above — Seed shape (Round/Wrinkled), Cotyledon colour (Yellow/Green), and Seed coat colour (Grey-brown/White).",
+        "Human sex determination — Parents ($P$): Mother ($44A + XX$) × Father ($44A + XY$).",
+        "Gametes: Mother produces only $22A + X$ ova; Father produces equal $22A + X$ and $22A + Y$ sperms.",
+        "Checkerboard results: $X$-ovum + $X$-sperm $\\to 44A + XX$ (50% daughters); $X$-ovum + $Y$-sperm $\\to 44A + XY$ (50% sons). Thus the father's sperm determines sex."
+      ],
+      "repeatedYears": [
+        2017,
+        2018,
+        2020,
+        2022,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "বীজ সংক্রান্ত চরিত্র (Seed Character)",
+          "প্রকট বৈশিষ্ট্য (Dominant Trait)",
+          "প্রচ্ছন্ন বৈশিষ্ট্য (Recessive Trait)"
+        ],
+        "rows": [
+          [
+            "১. বীজের আকার (Seed shape)",
+            "গোলাকার (Round)",
+            "কুঞ্চিত (Wrinkled)"
+          ],
+          [
+            "২. বীজপত্রের বর্ণ (Cotyledon colour)",
+            "হলুদ (Yellow)",
+            "সবুজ (Green)"
+          ],
+          [
+            "৩. বীজত্বকের বর্ণ (Seed coat colour)",
+            "ধূসর / বাদামি (Grey / Brown)",
+            "সাদা (White)"
+          ]
+        ],
+        "caption": "মেন্ডেল নির্বাচিত মটরগাছের বীজ সংক্রান্ত তিনজোড়া বিপরীতধর্মী বৈশিষ্ট্য"
+      }
+    }
+  ]
+}

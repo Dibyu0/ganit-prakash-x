@@ -57,6 +57,18 @@ export function concealDiagram(spec: DiagramSpec, q: Question, neutralTitle: str
         type: 'heights',
         labels: Object.fromEntries(Object.entries(spec.labels).map(([k, v]) => [k, mask(v) ?? v])),
       } as DiagramSpec;
+    case 'map-india':
+      return {
+        ...base,
+        type: 'map-india',
+        concealed: true,
+      } as DiagramSpec;
+    case 'science':
+      return {
+        ...base,
+        type: 'science',
+        concealed: true,
+      } as DiagramSpec;
     default:
       return base as DiagramSpec;
   }

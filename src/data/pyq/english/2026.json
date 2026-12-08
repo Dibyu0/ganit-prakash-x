@@ -1,0 +1,1440 @@
+{
+  "subjectId": "english",
+  "year": 2026,
+  "titleBn": "মাধ্যমিক ২০২৬ — ইংরেজি (দ্বিতীয় ভাষা) প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2026 — English (Second Language) Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত প্রকৃত বোর্ড প্রশ্নপত্রের সম্পূর্ণ ও যাচাইকৃত সমাধান।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik board question paper.",
+  "sections": [
+    {
+      "id": "A-Seen",
+      "titleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "titleEn": "Section A — Reading Comprehension (Seen)",
+      "instructionBn": "প্রদত্ত পাঠ্যবইয়ের (Bliss) গদ্যাংশ ও কবিতাটি মনোযোগ সহকারে পড়ে নিচের প্রশ্নগুলির উত্তর দাও।",
+      "instructionEn": "Read the seen prose passage and poem carefully and answer the questions that follow.",
+      "marksInfoBn": "১২ + ৮ = ২০",
+      "marksInfoEn": "12 + 8 = 20"
+    },
+    {
+      "id": "A-Unseen",
+      "titleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "titleEn": "Section A — Reading Comprehension (Unseen)",
+      "instructionBn": "প্রদত্ত অপঠিত অনুচ্ছেদটি মনোযোগ দিয়ে পড়ে MCQ, সত্য/মিথ্যা (সহায়ক বাক্যসহ) এবং সংক্ষিপ্ত প্রশ্নগুলির উত্তর দাও।",
+      "instructionEn": "Read the unseen passage carefully and answer the MCQs, True/False with supporting statements, and short questions.",
+      "marksInfoBn": "৬ + ৬ + ৮ = ২০",
+      "marksInfoEn": "6 + 6 + 8 = 20"
+    },
+    {
+      "id": "B",
+      "titleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "titleEn": "Section B — Grammar & Vocabulary",
+      "instructionBn": "ক্রিয়ার সঠিক রূপ, Article ও Preposition, নির্দেশানুযায়ী পরিবর্তন (Do as directed), Phrasal Verb এবং অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ খুঁজে লেখো।",
+      "instructionEn": "Fill in proper forms of verbs, articles & prepositions, transform sentences as directed, replace with phrasal verbs, and find words from the unseen passage (Q3).",
+      "marksInfoBn": "৩ + ৯ + ৮ = ২০",
+      "marksInfoEn": "3 + 9 + 8 = 20"
+    },
+    {
+      "id": "C",
+      "titleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "titleEn": "Section C — Writing Skills",
+      "instructionBn": "প্রদত্ত সংকেত ও পর্ষদ-স্বীকৃত নিয়ম মেনে প্রতিটি লিখন প্রায় ১০০ শব্দের মধ্যে লেখো।",
+      "instructionEn": "Write each composition in about 100 words following the given hints and official WBBSE format.",
+      "marksInfoBn": "১০ × ৩ = ৩০",
+      "marksInfoEn": "10 × 3 = 30"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-en-2026-1a-a",
+      "qNo": "1A(a)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "passage": "1. Read the passage carefully and answer the questions that follow:\n[From 'Our Runaway Kite' (Unit 1) — Lucy Maud Montgomery]\n\nOf course, there was nobody for us to play with on the Big Half Moon. We just had to make the most of each other, and we did.\n\nWe live on the Big Half Moon island. We are Father and Claude and I and Aunt Esther and Mimi and Dick. It used to be only Father and Claude and I. It is all on account of the kite that there are more of us. This is what I want to tell you about.\n\nFather is the keeper of the Big Half Moon Lighthouse. I am eleven years old. Claude is twelve. In winter, when the harbour is frozen over, we all move over to the mainland. As soon as spring comes, back we sail to our own dear island.\n\nThe funny part used to be that people always pitied us when the time came for us to return. They said we must be so lonesome over there, with no other children near us. Of course Claude and I would have liked to have someone to play with us. It is hard to run pirate caves and things like that with only two. But we used to quarrel a good deal with the mainland children in winter. So it was perhaps just as well that there were none of them on the Big Half Moon. Claude and I never quarrelled.\n\nTo be sure, Father didn't seem to have any relations except us. This used to puzzle Claude and me. Everybody on the mainland had relations. Why hadn't we? Was it because we lived on an island? We thought it would be so jolly to have an uncle and aunt and some cousins. Once we asked Father about it, but he looked so sorrowful that we wished we hadn't. He said it was all his fault. Claude and I didn't understand what he meant.",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Big Half Moon is the name of a/an — (বিগ হাফ মুন কিসের নাম?)",
+      "questionEn": "Write the correct alternative in the given space to complete the sentence: Big Half Moon is the name of a/an —",
+      "optionsBn": [
+        "(i) hotel (হোটেল)",
+        "(ii) city (শহর)",
+        "(iii) island (দ্বীপ)",
+        "(iv) tower (মিনার)"
+      ],
+      "optionsEn": [
+        "(i) hotel",
+        "(ii) city",
+        "(iii) island",
+        "(iv) tower"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) island (দ্বীপ) — 'We live on the Big Half Moon island.'",
+      "answerEn": "(iii) island",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদের প্রথম বাক্যেই আছে: 'We live on the Big Half Moon island.'"
+      ],
+      "stepsEn": [
+        "Paragraph 2 explicitly states: 'We live on the Big Half Moon island.'"
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1a-b",
+      "qNo": "1A(b)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The age of Claude is — (ক্লডের বয়স কত?)",
+      "questionEn": "Write the correct alternative in the given space to complete the sentence: The age of Claude is —",
+      "optionsBn": [
+        "(i) eleven years (এগারো বছর)",
+        "(ii) twelve years (বারো বছর)",
+        "(iii) fifteen years (পনেরো বছর)",
+        "(iv) ten years (দশ বছর)"
+      ],
+      "optionsEn": [
+        "(i) eleven years",
+        "(ii) twelve years",
+        "(iii) fifteen years",
+        "(iv) ten years"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) twelve years (বারো বছর) — কথক ফিলিপ্পার বয়স ১১ বছর, আর ক্লডের বয়স ১২ বছর।",
+      "answerEn": "(ii) twelve years",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদে আছে: 'I am eleven years old. Claude is twelve.'"
+      ],
+      "stepsEn": [
+        "Paragraph 3 directly says: 'I am eleven years old. Claude is twelve.'"
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1a-c",
+      "qNo": "1A(c)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Esther is the — (এস্থার আসলে কে?)",
+      "questionEn": "Write the correct alternative in the given space to complete the sentence: Esther is the —",
+      "optionsBn": [
+        "(i) cousin of Claude and the narrator (ক্লড ও কথকের তুতো বোন)",
+        "(ii) mother of the narrator and Claude (কথক ও ক্লডের মা)",
+        "(iii) neighbour of the narrator's father (কথকের বাবার প্রতিবেশী)",
+        "(iv) sister of the narrator's father (কথকের বাবার বোন)"
+      ],
+      "optionsEn": [
+        "(i) cousin of Claude and the narrator",
+        "(ii) mother of the narrator and Claude",
+        "(iii) neighbour of the narrator's father",
+        "(iv) sister of the narrator's father"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) sister of the narrator's father (কথকের বাবার বোন / পিসিমা)",
+      "answerEn": "(iv) sister of the narrator's father",
+      "stepsBn": [
+        "পাঠ্যাংশে 'Aunt Esther' (পিসিমা এস্থার) বলা হয়েছে — গল্প অনুযায়ী তিনি কথকের বাবার বোন।"
+      ],
+      "stepsEn": [
+        "In the passage she is 'Aunt Esther', Father's sister (Aunt to Claude and the narrator)."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1a-d",
+      "qNo": "1A(d)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Claude and the narrator used to quarrel — (ক্লড এবং কথক কাদের সাথে ঝগড়া করত?)",
+      "questionEn": "Write the correct alternative in the given space to complete the sentence: Claude and the narrator used to quarrel —",
+      "optionsBn": [
+        "(i) with the mainland children (মূল ভূখণ্ডের শিশুদের সাথে)",
+        "(ii) among themselves only (শুধুমাত্র নিজেদের মধ্যে)",
+        "(iii) with their cousins (তাদের তুতো ভাইবোনদের সাথে)",
+        "(iv) with other children of the island (দ্বীপের অন্যান্য শিশুদের সাথে)"
+      ],
+      "optionsEn": [
+        "(i) with the mainland children",
+        "(ii) among themselves only",
+        "(iii) with their cousins",
+        "(iv) with other children of the island"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) with the mainland children (মূল ভূখণ্ডের শিশুদের সাথে) — নিজেদের মধ্যে তারা কখনো ঝগড়া করত না।",
+      "answerEn": "(i) with the mainland children",
+      "stepsBn": [
+        "চতুর্থ অনুচ্ছেদে আছে: 'But we used to quarrel a good deal with the mainland children in winter... Claude and I never quarrelled.'"
+      ],
+      "stepsEn": [
+        "Paragraph 4 states: 'we used to quarrel a good deal with the mainland children in winter.'"
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1a-e",
+      "qNo": "1A(e)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Father looked sad when — (বাবা কখন দুঃখিত দেখাতেন?)",
+      "questionEn": "Write the correct alternative in the given space to complete the sentence: Father looked sad when —",
+      "optionsBn": [
+        "(i) the children felt lonely (শিশুরা একাকী বোধ করলে)",
+        "(ii) aunt Esther was found (পিসিমা এস্থারের খোঁজ মিললে)",
+        "(iii) the family left the island (পরিবার দ্বীপ ছেড়ে গেলে)",
+        "(iv) he was asked about relatives (তাঁকে আত্মীয়দের সম্পর্কে জিজ্ঞাসা করা হলে)"
+      ],
+      "optionsEn": [
+        "(i) the children felt lonely",
+        "(ii) aunt Esther was found",
+        "(iii) the family left the island",
+        "(iv) he was asked about relatives"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) he was asked about relatives (তাঁকে যখন আত্মীয়স্বজনদের কথা জিজ্ঞাসা করা হয়েছিল)",
+      "answerEn": "(iv) he was asked about relatives",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে আছে: 'Once we asked Father about it [relations], but he looked so sorrowful that we wished we hadn't.' ('sorrowful' = sad)।"
+      ],
+      "stepsEn": [
+        "The final paragraph states: 'Once we asked Father about it [relations], but he looked so sorrowful...'"
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1b-i",
+      "qNo": "1B(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: The father of the two children worked as ____________________.",
+      "questionEn": "Complete the following sentence with information from the text: The father of the two children worked as ____________________.",
+      "answerBn": "the keeper of the Big Half Moon Lighthouse. (দুই শিশুর বাবা বিগ হাফ মুন লাইটহাউসের রক্ষক হিসেবে কাজ করতেন।)",
+      "answerEn": "the keeper of the Big Half Moon Lighthouse.",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদের প্রথম বাক্য: 'Father is the keeper of the Big Half Moon Lighthouse.'"
+      ],
+      "stepsEn": [
+        "Directly from paragraph 3: 'the keeper of the Big Half Moon Lighthouse.'"
+      ],
+      "importanceScore": 80,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1b-ii",
+      "qNo": "1B(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: The family used to move over to the mainland because ____________________.",
+      "questionEn": "Complete the following sentence with information from the text: The family used to move over to the mainland because ____________________.",
+      "answerBn": "in winter the harbour was frozen over. (কারণ শীতকালে পোতাশ্রয়টি বরফে জমে যেত।)",
+      "answerEn": "in winter the harbour was frozen over.",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদে আছে: 'In winter, when the harbour is frozen over, we all move over to the mainland.' — 'used to' (Past) থাকায় 'was frozen over' লেখা সবচেয়ে ব্যাকরণসম্মত।"
+      ],
+      "stepsEn": [
+        "Match the past-tense stem ('used to move') smoothly: 'in winter the harbour was frozen over.'"
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1b-iii",
+      "qNo": "1B(iii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: People of the mainland pitied the narrator's family when ____________________.",
+      "questionEn": "Complete the following sentence with information from the text: People of the mainland pitied the narrator's family when ____________________.",
+      "answerBn": "the time came for them to return to the Big Half Moon island. (যখন তাদের বিগ হাফ মুন দ্বীপে ফিরে যাওয়ার সময় আসত।)",
+      "answerEn": "the time came for them to return to the Big Half Moon island.",
+      "stepsBn": [
+        "চতুর্থ অনুচ্ছেদে 'for us to return' আছে; তৃতীয় পুরুষে পরিবর্তন করে 'for them to return to the island' লিখতে হবে।"
+      ],
+      "stepsEn": [
+        "Shift 'us' to third-person 'them': 'the time came for them to return to the Big Half Moon island.'"
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1c-i",
+      "qNo": "1C(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং পাঠ্যাংশ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nThe family found their relative because of the kite. (ঘুড়িটির কারণেই পরিবারটি তাদের আত্মীয়দের খুঁজে পেয়েছিল।)",
+      "questionEn": "State whether the statement is 'True' (T) or 'False' (F) and provide a supporting sentence/phrase from the passage:\nThe family found their relative because of the kite.",
+      "answerBn": "উত্তর: T (সত্য)\nSupporting Statement: \"It is all on account of the kite that there are more of us.\"\n\nবাংলা ব্যাখ্যা: 'on account of' অর্থ কারণে (because of) — ঘুড়ির কারণেই তাদের পরিবারের সদস্য সংখ্যা বেড়েছিল (পিসিমা এস্থার ও তাঁর ছেলেমেয়েরা ফিরে এসেছিল)।",
+      "answerEn": "T (True)\nSupporting Statement: \"It is all on account of the kite that there are more of us.\"",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে 'It is all on account of the kite that there are more of us.' বিবৃতিটিকে সমর্থন করে -> True (T)।"
+      ],
+      "stepsEn": [
+        "'on account of the kite' = because of the kite -> True (T)."
+      ],
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-1c-ii",
+      "qNo": "1C(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "পঠিত গদ্য — Our Runaway Kite",
+      "topicEn": "Seen Prose — Our Runaway Kite",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং পাঠ্যাংশ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nNo family living on the mainland had relatives. (মূল ভূখণ্ডে বসবাসকারী কোনো পরিবারেরই আত্মীয়স্বজন ছিল না।)",
+      "questionEn": "State whether the statement is 'True' (T) or 'False' (F) and provide a supporting sentence/phrase from the passage:\nNo family living on the mainland had relatives.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"Everybody on the mainland had relations.\"\n\nবাংলা ব্যাখ্যা: ঠিক উল্টোটা — মূল ভূখণ্ডের প্রত্যেকেরই আত্মীয়স্বজন ('relations') ছিল; কেবল কথকদের ছিল না।",
+      "answerEn": "F (False)\nSupporting Statement: \"Everybody on the mainland had relations.\"",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে স্পষ্ট বলা আছে 'Everybody on the mainland had relations.' — তাই 'No family' বিবৃতিটি False (F)।"
+      ],
+      "stepsEn": [
+        "The text directly contradicts 'No family' with 'Everybody on the mainland had relations.' -> False (F)."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2a-a",
+      "qNo": "2A(a)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "passage": "2. Read the poem and answer the questions that follow:\n[From 'The Snail' — William Cowper]\n\nTo grass, or leaf, or fruit, or wall\nThe snail sticks close, nor fears to fall\nAs if he grew there, house and all,\nTogether.\n\nWithin that house secure he hides\nWhen danger imminent betides\nOf storm, or other harm besides\nOf weather.\n\nGive but his horns the slightest touch,\nHis self-collecting pow'r is such,\nHe shrinks into his house with much\nDispleasure.\n\nWhere'er he dwells, he dwells alone,\nExcept himself has chattels none,\nWell satisfied to be his own\nWhole treasure.\n\nThus, hermit-like, his life he leads,\nNor partner of his banquet needs,\nAnd if he meets one, only feeds\nThe faster.",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The snail sticks to the wall as if — (শামুকটি দেওয়ালে এমনভাবে লেগে থাকে যেন —)",
+      "questionEn": "Tick the correct alternative to complete the sentence: The snail sticks to the wall as if —",
+      "optionsBn": [
+        "(i) he grew there (সে সেখানেই বেড়ে উঠেছে)",
+        "(ii) it is afraid to fall (সে পড়ে যাওয়ার ভয় পায়)",
+        "(iii) he is fond of it (সে এটিকে ভালোবাসে)",
+        "(iv) it is his house (এটি তার বাড়ি)"
+      ],
+      "optionsEn": [
+        "(i) he grew there",
+        "(ii) it is afraid to fall",
+        "(iii) he is fond of it",
+        "(iv) it is his house"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) he grew there (সে সেখানেই জন্মেছে / বেড়ে উঠেছে)",
+      "answerEn": "(i) he grew there",
+      "stepsBn": [
+        "প্রথম স্তবকে আছে: 'The snail sticks close, nor fears to fall / As if he grew there, house and all, Together.'"
+      ],
+      "stepsEn": [
+        "Stanza 1 line 3 directly states: 'As if he grew there, house and all'."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2a-b",
+      "qNo": "2A(b)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: With the slightest touch the snail shrinks with — (সামান্যতম স্পর্শেই শামুকটি কিসের সাথে নিজেকে গুটিয়ে নেয়?)",
+      "questionEn": "Tick the correct alternative to complete the sentence: With the slightest touch the snail shrinks with —",
+      "optionsBn": [
+        "(i) disappointment (হতাশা)",
+        "(ii) delight (আনন্দ)",
+        "(iii) displeasure (অসন্তোষ)",
+        "(iv) defiance (অবাধ্যতা)"
+      ],
+      "optionsEn": [
+        "(i) disappointment",
+        "(ii) delight",
+        "(iii) displeasure",
+        "(iv) defiance"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) displeasure (অসন্তোষের সাথে)",
+      "answerEn": "(iii) displeasure",
+      "stepsBn": [
+        "তৃতীয় স্তবকে আছে: 'He shrinks into his house with much / Displeasure.'"
+      ],
+      "stepsEn": [
+        "Stanza 3 lines 3–4 read verbatim: 'He shrinks into his house with much / Displeasure.'"
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2a-c",
+      "qNo": "2A(c)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The phrase \"danger imminent\" in the second stanza refers to dangers — (দ্বিতীয় স্তবকে 'danger imminent' বলতে কেমন বিপদকে বোঝানো হয়েছে?)",
+      "questionEn": "Tick the correct alternative to complete the sentence: The phrase \"danger imminent\" in the second stanza refers to dangers —",
+      "optionsBn": [
+        "(i) that cannot be faced (যা মোকাবিলা করা যায় না)",
+        "(ii) likely to happen soon (যা শীঘ্রই ঘটতে চলেছে / আসন্ন)",
+        "(iii) being faced at present (যা বর্তমানে চলছে)",
+        "(iv) that happened in the past (যা অতীতে ঘটেছিল)"
+      ],
+      "optionsEn": [
+        "(i) that cannot be faced",
+        "(ii) likely to happen soon",
+        "(iii) being faced at present",
+        "(iv) that happened in the past"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) likely to happen soon (আসন্ন / শীঘ্রই ঘটতে চলেছে এমন বিপদ)",
+      "answerEn": "(ii) likely to happen soon",
+      "stepsBn": [
+        "'imminent' শব্দের অর্থ আসন্ন বা খুব শীঘ্রই ঘটতে চলেছে এমন (about to happen / likely to happen soon)।"
+      ],
+      "stepsEn": [
+        "'Imminent' means about to occur very soon ('likely to happen soon')."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2a-d",
+      "qNo": "2A(d)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Wherever the snail lives, it lives — (শামুক যেখানেই বাস করুক না কেন, সে কীভাবে বাস করে?)",
+      "questionEn": "Tick the correct alternative to complete the sentence: Wherever the snail lives, it lives —",
+      "optionsBn": [
+        "(i) with family (পরিবারের সাথে)",
+        "(ii) with chattels (জিনিসপত্রের সাথে)",
+        "(iii) with friends (বন্ধুদের সাথে)",
+        "(iv) with none (কারও সাথেই নয় / একা)"
+      ],
+      "optionsEn": [
+        "(i) with family",
+        "(ii) with chattels",
+        "(iii) with friends",
+        "(iv) with none"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) with none (একা / কারও সঙ্গ ছাড়াই) — 'Where'er he dwells, he dwells alone'।",
+      "answerEn": "(iv) with none",
+      "stepsBn": [
+        "চতুর্থ স্তবকের প্রথম লাইন: 'Where'er he dwells, he dwells alone' — অর্থাৎ সে সম্পূর্ণ একা ('with none') বাস করে।"
+      ],
+      "stepsEn": [
+        "Stanza 4 line 1 states: 'Where'er he dwells, he dwells alone', meaning it lives with none."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2b-i",
+      "qNo": "2B(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "questionBn": "প্রশ্নটির উত্তর দাও: What does the snail do when it meets another snail? (যখন শামুকটির সাথে আরেকটি শামুকের দেখা হয়, তখন সে কী করে?)",
+      "questionEn": "Answer the following question: What does the snail do when it meets another snail?",
+      "answerBn": "ইংরেজি উত্তর: The snail does not need any partner for his meal; when he meets another snail while eating, he only feeds the faster.\n\nবাংলা ব্যাখ্যা: শামুক তার ভোজের জন্য কোনো সঙ্গী চায় না; খাওয়ার সময় অন্য কোনো শামুকের সাথে দেখা হলে সে আরও দ্রুত খেতে শুরু করে ('only feeds the faster')।",
+      "answerEn": "The snail does not need any partner for his meal; when he meets another snail while eating, he only feeds the faster.",
+      "stepsBn": [
+        "পঞ্চম স্তবকের শেষ দুই লাইন: 'Nor partner of his banquet needs, / And if he meets one, only feeds / The faster.'"
+      ],
+      "stepsEn": [
+        "From stanza 5 lines 2–4: 'Nor partner of his banquet needs, / And if he meets one, only feeds / The faster.'"
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-2b-ii",
+      "qNo": "2B(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পঠিত কবিতা — The Snail",
+      "topicEn": "Seen Poem — The Snail",
+      "questionBn": "প্রশ্নটির উত্তর দাও: With whose life is the life of the snail compared and what similarity can be found in their lives? (শামুকের জীবনকে কার জীবনের সাথে তুলনা করা হয়েছে এবং তাদের জীবনে কী সাদৃশ্য পাওয়া যায়?)",
+      "questionEn": "Answer the following question: With whose life is the life of the snail compared and what similarity can be found in their lives?",
+      "answerBn": "ইংরেজি উত্তর: The life of the snail is compared with the life of a hermit. Just like a hermit, the snail lives a solitary life all alone, owns no worldly possessions (\"chattels none\"), needs no companion for his meals, and remains completely self-satisfied with himself.\n\nবাংলা ব্যাখ্যা: শামুকের জীবনকে একজন সন্ন্যাসীর (hermit) জীবনের সাথে তুলনা করা হয়েছে। সন্ন্যাসীর মতোই শামুক সম্পূর্ণ নির্জনে একা বাস করে, তার কোনো পার্থিব সম্পত্তি নেই এবং সে নিজের মধ্যেই পরিতৃপ্ত থাকে।",
+      "answerEn": "The life of the snail is compared with the life of a hermit. Just like a hermit, the snail lives a solitary life all alone, owns no worldly possessions (\"chattels none\"), needs no companion for his meals, and remains completely self-satisfied with himself.",
+      "stepsBn": [
+        "অংশ ১ (১ নম্বর): 'hermit' (সন্ন্যাসী)-এর জীবনের সাথে তুলনা করা হয়েছে ('hermit-like, his life he leads')।",
+        "অংশ ২ (১ নম্বর): একাকী নির্জন জীবনযাপন, পার্থিব জিনিসপত্রহীনতা ও আত্মতুষ্টি — এই সাদৃশ্যগুলি লেখো।"
+      ],
+      "stepsEn": [
+        "Part 1 (1 mark): Compared to a 'hermit'.",
+        "Part 2 (1 mark): Both live in solitude without worldly possessions, needing no partner and staying self-content."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-3a-a",
+      "qNo": "3A(a)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "passage": "3. Read the passage carefully and answer the questions that follow:\n\nEvery year, the third Sunday in July will be celebrated as the \"Kingfisher Day\" in Bengal. Starting today, the third Sunday of every July will also see Bengal birders undertaking a survey to know status and distribution of Kingfishers in Bengal. The decision was taken during the Bengal Birders' Meet on Sunday. While white-throated Kingfisher is the state bird of Bengal, the state is also home to 11 more species of Kingfisher.\n\n\"The Birdwatchers' Society (BWS) is proud to propose that beginning this year, the week starting from the third Sunday will be observed as 'Kingfisher Census Week' across Bengal. This will focus on documenting the distribution and diversity of Kingfishers,\" said Suhas Banerjee of BWS.\n\n\"Kingfishers are critical indicators of fresh water eco-system health. Species that rely on muddy ponds and river-banks are uniquely adapted, yet they face mounting threats from habitat loss and degradation. Targeted conservation efforts are essential to secure their future,\" said Ardhendu Das, ecologist and BWS member.\n\n\"Bengal holds the unique distinction of having recorded all 12 species of Kingfishers found in India — an ecological honour that makes this initiative all the more significant. As awareness grows, we envision Kingfisher Day evolving into a national movement,\" added Banerjee.\n\nThe Birdwatchers' Society in association with eBird and Bird Count India kicked off two-day Bengal Birders' Meet 2025 on Saturday, the 19th of July. This year, the meet is being held with over 350 participants. Among the speakers are eminent conservationist and ornithologist Asad Rahmani, wildlife ecologist Aparajita Dutta, Sunderbans Tiger Reserve deputy field director Justin-Jones, DFO Malda Jiju Jasper, Aswin Viswanathan of Nature Conservation Foundation, Major B. S. Parihar and IFS Milan Mandal.\n[Adapted from an article published in 'The Times of India' dated 20th July 2025]",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: Kingfisher Day is going to be celebrated in Bengal on the — (বাংলায় কবে 'কিংফিশার ডে' পালিত হবে?)",
+      "questionEn": "Tick the right answer: Kingfisher Day is going to be celebrated in Bengal on the —",
+      "optionsBn": [
+        "(i) third Sunday of August (আগস্টের তৃতীয় রবিবার)",
+        "(ii) third Sunday of July (জুলাইয়ের তৃতীয় রবিবার)",
+        "(iii) third Saturday of July (জুলাইয়ের তৃতীয় শনিবার)",
+        "(iv) first Sunday of July (জুলাইয়ের প্রথম রবিবার)"
+      ],
+      "optionsEn": [
+        "(i) third Sunday of August",
+        "(ii) third Sunday of July",
+        "(iii) third Saturday of July",
+        "(iv) first Sunday of July"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) third Sunday of July (জুলাই মাসের তৃতীয় রবিবার)",
+      "answerEn": "(ii) third Sunday of July",
+      "stepsBn": [
+        "প্রথম বাক্যেই আছে: 'Every year, the third Sunday in July will be celebrated as the \"Kingfisher Day\" in Bengal.'"
+      ],
+      "stepsEn": [
+        "Sentence 1 explicitly names 'the third Sunday in July'."
+      ],
+      "importanceScore": 81,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3a-b",
+      "qNo": "3A(b)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: Bengal birders will undertake a survey to know the — (বাংলার পক্ষীপর্যবেক্ষকেরা কী জানার জন্য সমীক্ষা চালাবেন?)",
+      "questionEn": "Tick the right answer: Bengal birders will undertake a survey to know the —",
+      "optionsBn": [
+        "(i) habitat loss and degradation of Kingfishers across Bengal (বাংলা জুড়ে মাছরাঙার আবাসস্থলের ক্ষয়)",
+        "(ii) effect of habitat loss of the Kingfishers in India (ভারতে মাছরাঙার আবাসস্থল ক্ষয়ের প্রভাব)",
+        "(iii) status and distribution of Kingfishers all over Bengal (সমগ্র বাংলায় মাছরাঙাদের বর্তমান অবস্থা ও বণ্টন)",
+        "(iv) distribution of Kingfishers in different parts of India (ভারতের বিভিন্ন অংশে মাছরাঙার বণ্টন)"
+      ],
+      "optionsEn": [
+        "(i) habitat loss and degradation of Kingfishers across Bengal",
+        "(ii) effect of habitat loss of the Kingfishers in India",
+        "(iii) status and distribution of Kingfishers all over Bengal",
+        "(iv) distribution of Kingfishers in different parts of India"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) status and distribution of Kingfishers all over Bengal (সমগ্র বাংলা জুড়ে মাছরাঙাদের অবস্থান ও বণ্টন)",
+      "answerEn": "(iii) status and distribution of Kingfishers all over Bengal",
+      "stepsBn": [
+        "প্রথম অনুচ্ছেদের দ্বিতীয় বাক্যে আছে: 'undertaking a survey to know status and distribution of Kingfishers in Bengal.'"
+      ],
+      "stepsEn": [
+        "Sentence 2 states verbatim: 'undertaking a survey to know status and distribution of Kingfishers in Bengal.'"
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3a-c",
+      "qNo": "3A(c)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: The number of associations involved in organizing Bengal Birders' Meet 2025 is — (বেঙ্গল বার্ডার্স মিট ২০২৫ আয়োজনে মোট কয়টি সংস্থা যুক্ত রয়েছে?)",
+      "questionEn": "Tick the right answer: The number of associations involved in organizing Bengal Birders' Meet 2025 is —",
+      "optionsBn": [
+        "(i) three (তিনটি)",
+        "(ii) ten (দশটি)",
+        "(iii) two (দুটি)",
+        "(iv) four (চারটি)"
+      ],
+      "optionsEn": [
+        "(i) three",
+        "(ii) ten",
+        "(iii) two",
+        "(iv) four"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) three (তিনটি) — (১) The Birdwatchers' Society, (২) eBird এবং (৩) Bird Count India।",
+      "answerEn": "(i) three",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে তিনটি সংস্থার নাম আছে: (1) The Birdwatchers' Society, (2) eBird, এবং (3) Bird Count India। মোট = ৩টি।"
+      ],
+      "stepsEn": [
+        "Count the three organizing bodies in paragraph 5: The Birdwatchers' Society + eBird + Bird Count India = 3."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3a-d",
+      "qNo": "3A(d)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: Bengal Birders' Meet started on a — (বেঙ্গল বার্ডার্স মিট কোন বারে শুরু হয়েছিল?)",
+      "questionEn": "Tick the right answer: Bengal Birders' Meet started on a —",
+      "optionsBn": [
+        "(i) Sunday (রবিবার)",
+        "(ii) Friday (শুক্রবার)",
+        "(iii) Monday (সোমবার)",
+        "(iv) Saturday (শনিবার)"
+      ],
+      "optionsEn": [
+        "(i) Sunday",
+        "(ii) Friday",
+        "(iii) Monday",
+        "(iv) Saturday"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) Saturday (শনিবার) — ১৯শে জুলাই শনিবার দু-দিনের সম্মেলন শুরু হয়েছিল।",
+      "answerEn": "(iv) Saturday",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে আছে: 'kicked off two-day Bengal Birders' Meet 2025 on Saturday, the 19th of July.' (সতর্কতা: সিদ্ধান্ত নেওয়া হয়েছিল রবিবার, কিন্তু সম্মেলন শুরু হয়েছিল শনিবার!)।"
+      ],
+      "stepsEn": [
+        "Paragraph 5 states the two-day meet 'kicked off... on Saturday, the 19th of July' (the decision was taken on Sunday, day 2)."
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3a-e",
+      "qNo": "3A(e)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: Ardhendu Das is a BWS member and an — (অর্ধেন্দু দাস BWS-এর সদস্য এবং একজন —)",
+      "questionEn": "Tick the right answer: Ardhendu Das is a BWS member and an —",
+      "optionsBn": [
+        "(i) ornithologist (পক্ষীবিজ্ঞানী)",
+        "(ii) anthropologist (নৃতত্ত্ববিদ)",
+        "(iii) ecologist (বাস্তুতন্ত্রবিদ)",
+        "(iv) economist (অর্থনীতিবিদ)"
+      ],
+      "optionsEn": [
+        "(i) ornithologist",
+        "(ii) anthropologist",
+        "(iii) ecologist",
+        "(iv) economist"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) ecologist (বাস্তুতন্ত্রবিদ / ecologist)",
+      "answerEn": "(iii) ecologist",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদের শেষে আছে: 'said Ardhendu Das, ecologist and BWS member.'"
+      ],
+      "stepsEn": [
+        "Paragraph 3 explicitly identifies him as 'Ardhendu Das, ecologist and BWS member.'"
+      ],
+      "importanceScore": 80,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3a-f",
+      "qNo": "3A(f)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — বাংলায় মাছরাঙা দিবস ও পক্ষীপর্যবেক্ষক সম্মেলন",
+      "topicEn": "Unseen Passage — Kingfisher Day & Bengal Birders' Meet 2025",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: The number of participants in Bengal Birders' Meet 2025 was — (বেঙ্গল বার্ডার্স মিট ২০২৫-এ অংশগ্রহণকারীর সংখ্যা কত ছিল?)",
+      "questionEn": "Tick the right answer: The number of participants in Bengal Birders' Meet 2025 was —",
+      "optionsBn": [
+        "(i) more than three hundred and fifty (সাড়ে তিনশোর বেশি)",
+        "(ii) less than three hundred and fifty (সাড়ে তিনশোর কম)",
+        "(iii) more than four hundred and fifty (সাড়ে চারশোর বেশি)",
+        "(iv) less than two hundred and fifty (আড়াইশোর কম)"
+      ],
+      "optionsEn": [
+        "(i) more than three hundred and fifty",
+        "(ii) less than three hundred and fifty",
+        "(iii) more than four hundred and fifty",
+        "(iv) less than two hundred and fifty"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) more than three hundred and fifty (সাড়ে তিনশোর বেশি) — অনুচ্ছেদে 'over 350 participants' বলা হয়েছে।",
+      "answerEn": "(i) more than three hundred and fifty",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে আছে: 'with over 350 participants' — 'over 350' = more than three hundred and fifty।"
+      ],
+      "stepsEn": [
+        "'over 350 participants' directly paraphrases 'more than three hundred and fifty'."
+      ],
+      "importanceScore": 81,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3b-i",
+      "qNo": "3B(i)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nThe Birdwatchers' Society of Bengal hopes that observing 'Kingfisher Day' will become a national movement in future. (বাংলার বার্ডওয়াচার্স সোসাইটি আশা করে ভবিষ্যতে 'কিংফিশার ডে' পালন একটি জাতীয় আন্দোলনে পরিণত হবে।)",
+      "questionEn": "State whether the statement is 'True' (T) or 'False' (F) and write a suitable supporting line/phrase from the passage:\nThe Birdwatchers' Society of Bengal hopes that observing 'Kingfisher Day' will become a national movement in future.",
+      "answerBn": "উত্তর: T (সত্য)\nSupporting Statement: \"As awareness grows, we envision Kingfisher Day evolving into a national movement,\" added Banerjee.\n\nবাংলা ব্যাখ্যা: BWS-এর সুহাস বন্দ্যোপাধ্যায় আশা প্রকাশ করেছেন ('envision') যে সচেতনতা বাড়ার সঙ্গে সঙ্গে এটি একটি জাতীয় আন্দোলনে রূপ নেবে -> সত্য (T)।",
+      "answerEn": "T (True)\nSupporting Statement: \"As awareness grows, we envision Kingfisher Day evolving into a national movement,\" added Banerjee.",
+      "stepsBn": [
+        "চতুর্থ অনুচ্ছেদে 'envision Kingfisher Day evolving into a national movement' বিবৃতিটিকে সমর্থন করে -> True (T)।"
+      ],
+      "stepsEn": [
+        "'envision' means imagine/hope for the future, matching the statement exactly -> True (T)."
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3b-ii",
+      "qNo": "3B(ii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nKingfishers are critical indicators of only urban ecosystem health. (মাছরাঙারা শুধুমাত্র শহুরে বাস্তুতন্ত্রের স্বাস্থ্যের গুরুত্বপূর্ণ সূচক।)",
+      "questionEn": "State whether the statement is 'True' (T) or 'False' (F) and write a suitable supporting line/phrase from the passage:\nKingfishers are critical indicators of only urban ecosystem health.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"Kingfishers are critical indicators of fresh water eco-system health.\"\n\nবাংলা ব্যাখ্যা: মাছরাঙা শহুরে ('urban') নয়, বরং মিষ্টি জলের বাস্তুতন্ত্রের ('fresh water eco-system') স্বাস্থ্যের গুরুত্বপূর্ণ সূচক -> মিথ্যা (F)।",
+      "answerEn": "F (False)\nSupporting Statement: \"Kingfishers are critical indicators of fresh water eco-system health.\"",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদের প্রথম বাক্যে 'fresh water eco-system' বলা আছে, 'only urban ecosystem' নয় -> False (F)।"
+      ],
+      "stepsEn": [
+        "Paragraph 3 states 'fresh water eco-system health', directly contradicting 'only urban ecosystem health' -> False (F)."
+      ],
+      "importanceScore": 87,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3b-iii",
+      "qNo": "3B(iii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nJiju Jasper is an eminent conservationist and ornithologist. (জিজু জ্যাসপার একজন বিশিষ্ট সংরক্ষণবিদ ও পক্ষীবিজ্ঞানী।)",
+      "questionEn": "State whether the statement is 'True' (T) or 'False' (F) and write a suitable supporting line/phrase from the passage:\nJiju Jasper is an eminent conservationist and ornithologist.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"Among the speakers are eminent conservationist and ornithologist Asad Rahmani, wildlife ecologist Aparajita Dutta, Sunderbans Tiger Reserve deputy field director Justin-Jones, DFO Malda Jiju Jasper...\"\n\nবাংলা ব্যাখ্যা: বিশিষ্ট সংরক্ষণবিদ ও পক্ষীবিজ্ঞানী হলেন আসাদ রহমানি; জিজু জ্যাসপার হলেন মালদার DFO (Divisional Forest Officer) -> তাই বিবৃতিটি মিথ্যা (F)।",
+      "answerEn": "F (False)\nSupporting Statement: \"Among the speakers are eminent conservationist and ornithologist Asad Rahmani, wildlife ecologist Aparajita Dutta, Sunderbans Tiger Reserve deputy field director Justin-Jones, DFO Malda Jiju Jasper...\"",
+      "stepsBn": [
+        "শেষ বাক্যে প্রতিটি বক্তার পদবি ঠিক তার নামের আগে লেখা আছে: আসাদ রহমানি = eminent conservationist and ornithologist; আর জিজু জ্যাসপার = DFO Malda -> False (F)।"
+      ],
+      "stepsEn": [
+        "The passage identifies Asad Rahmani as the eminent conservationist and ornithologist, whereas Jiju Jasper is DFO Malda -> False (F)."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "Must-Do Board Classic"
+    },
+    {
+      "id": "pyq-en-2026-3c-i",
+      "qNo": "3C(i)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: Which Kingfisher is the state bird of Bengal? How many other species of Kingfishers can be found in Bengal? (কোন মাছরাঙা বাংলার রাজ্যপাখি? বাংলায় আরও কতগুলি প্রজাতির মাছরাঙা দেখা যায়?)",
+      "questionEn": "Answer the following question: Which Kingfisher is the state bird of Bengal? How many other species of Kingfishers can be found in Bengal?",
+      "answerBn": "ইংরেজি উত্তর: The white-throated Kingfisher is the state bird of Bengal. Eleven (11) other species of Kingfishers can be found in Bengal.\n\nবাংলা ব্যাখ্যা: সাদা-গলা মাছরাঙা (white-throated Kingfisher) হলো বাংলার রাজ্যপাখি। এছাড়া আরও ১১টি প্রজাতির মাছরাঙা বাংলায় পাওয়া যায় (মোট ১২টি)।",
+      "answerEn": "The white-throated Kingfisher is the state bird of Bengal. Eleven (11) other species of Kingfishers can be found in Bengal.",
+      "stepsBn": [
+        "অংশ ১ (১ নম্বর): white-throated Kingfisher। অংশ ২ (১ নম্বর): 11 other species (সতর্কতা: প্রশ্নে 'other species' জিজ্ঞেস করেছে, তাই 12 নয়, 11 লিখবে!)।"
+      ],
+      "stepsEn": [
+        "Part 1 (1 mark): White-throated Kingfisher. Part 2 (1 mark): 11 other species (do not confuse with total 12)."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3c-ii",
+      "qNo": "3C(ii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: What will be the focus of 'Kingfisher Census Week'? ('কিংফিশার সেন্সাস উইক'-এর মূল লক্ষ্য কী হবে?)",
+      "questionEn": "Answer the following question: What will be the focus of 'Kingfisher Census Week'?",
+      "answerBn": "ইংরেজি উত্তর: 'Kingfisher Census Week' will focus on documenting the distribution and diversity of Kingfishers across Bengal.\n\nবাংলা ব্যাখ্যা: সমগ্র বাংলা জুড়ে মাছরাঙাদের বণ্টন (distribution) এবং বৈচিত্র্য (diversity) নথিভুক্ত করাই হবে 'কিংফিশার সেন্সাস উইক'-এর মূল লক্ষ্য।",
+      "answerEn": "'Kingfisher Census Week' will focus on documenting the distribution and diversity of Kingfishers across Bengal.",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদ থেকে সরাসরি লেখো: 'documenting the distribution and diversity of Kingfishers across Bengal.'"
+      ],
+      "stepsEn": [
+        "Quote/adapt from paragraph 2: 'documenting the distribution and diversity of Kingfishers across Bengal.'"
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3c-iii",
+      "qNo": "3C(iii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: Which ecological honour does Bengal have? What is essential to secure the future of Kingfishers? (বাংলার কোন বাস্তুতান্ত্রিক গৌরব রয়েছে? মাছরাঙাদের ভবিষ্যৎ সুরক্ষিত করতে কী অপরিহার্য?)",
+      "questionEn": "Answer the following question: Which ecological honour does Bengal have? What is essential to secure the future of Kingfishers?",
+      "answerBn": "ইংরেজি উত্তর: Bengal has the unique ecological honour of having recorded all 12 species of Kingfishers found in India. Targeted conservation efforts are essential to secure the future of Kingfishers.\n\nবাংলা ব্যাখ্যা: ভারতে প্রাপ্ত ১২টি প্রজাতির মাছরাঙার সব কটিকেই নথিভুক্ত করার অনন্য বাস্তুতান্ত্রিক গৌরব বাংলার রয়েছে। মাছরাঙাদের ভবিষ্যৎ সুরক্ষার জন্য সুনির্দিষ্ট সংরক্ষণ প্রচেষ্টা (targeted conservation efforts) অপরিহার্য।",
+      "answerEn": "Bengal has the unique ecological honour of having recorded all 12 species of Kingfishers found in India. Targeted conservation efforts are essential to secure the future of Kingfishers.",
+      "stepsBn": [
+        "অংশ ১ (১ নম্বর, অনুচ্ছেদ ৪): ভারতে প্রাপ্ত সব ১২টি প্রজাতির মাছরাঙা বাংলায় নথিভুক্ত হয়েছে।",
+        "অংশ ২ (১ নম্বর, অনুচ্ছেদ ৩): 'Targeted conservation efforts' অপরিহার্য।"
+      ],
+      "stepsEn": [
+        "Part 1 (1 mark, para 4): Recording all 12 species of Kingfishers found in India.",
+        "Part 2 (1 mark, para 3): Targeted conservation efforts."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-3c-iv",
+      "qNo": "3C(iv)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: Write the names of two speakers who attended the Bengal Birders' Meet 2025. (বেঙ্গল বার্ডার্স মিট ২০২৫-এ উপস্থিত দুজন বক্তার নাম লেখো।)",
+      "questionEn": "Answer the following question: Write the names of two speakers who attended the Bengal Birders' Meet 2025.",
+      "answerBn": "ইংরেজি উত্তর: Two speakers who attended the Bengal Birders' Meet 2025 are Asad Rahmani and Aparajita Dutta. (অন্যান্য বক্তা: Justin-Jones, Jiju Jasper, Aswin Viswanathan, Major B. S. Parihar, IFS Milan Mandal — যেকোনো দুটি নাম লিখলেই চলবে।)",
+      "answerEn": "Two speakers who attended the Bengal Birders' Meet 2025 are Asad Rahmani and Aparajita Dutta (any two of the seven listed speakers).",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদের শেষ বাক্য থেকে যেকোনো দুজন বক্তার নাম নির্ভুল বানানে পূর্ণ বাক্যে লেখো।"
+      ],
+      "stepsEn": [
+        "Choose any two names accurately from the final sentence of paragraph 5."
+      ],
+      "importanceScore": 77,
+      "importanceTier": "Important"
+    },
+    {
+      "id": "pyq-en-2026-4",
+      "qNo": "4",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 3,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — ক্রিয়ার সঠিক রূপ (Tense / Verb Forms)",
+      "topicEn": "Grammar — Proper Forms of Verbs",
+      "questionBn": "বন্ধনীর বিকল্পগুলি থেকে সঠিক ক্রিয়াপদ বেছে শূন্যস্থান পূরণ করো (১×৩ = ৩):\nOne day the Giant __________ (comes/came/was coming) back. He __________ (had been/has been/was) to visit his friend the Cornish Ogre and __________ (was staying/had stayed/had been staying) with him for seven years.",
+      "questionEn": "Choose the correct alternatives to fill in the blanks (1×3 = 3):\nOne day the Giant __________ (comes/came/was coming) back. He __________ (had been/has been/was) to visit his friend the Cornish Ogre and __________ (was staying/had stayed/had been staying) with him for seven years.",
+      "answerBn": "সঠিক উত্তর: (1) came, (2) had been, (3) had stayed\n\nসম্পূর্ণ অনুচ্ছেদ: One day the Giant **came** back. He **had been** to visit his friend the Cornish Ogre and **had stayed** with him for seven years.",
+      "answerEn": "(1) came, (2) had been, (3) had stayed\n\nCompleted passage: One day the Giant came back. He had been to visit his friend the Cornish Ogre and had stayed with him for seven years.",
+      "stepsBn": [
+        "প্রথম শূন্যস্থান — 'came': 'One day' দিয়ে অতীত গল্পের ঘটনা শুরু হওয়ায় Simple Past ('came') বসবে।",
+        "দ্বিতীয় শূন্যস্থান — 'had been': দৈত্য ফিরে আসার ('came') আগেই তার বন্ধুর বাড়ি গিয়েছিল — আগে ঘটে যাওয়া অতীত কাজের জন্য Past Perfect ('had been')।",
+        "তৃতীয় শূন্যস্থান — 'had stayed': এটি অস্কার ওয়াইল্ডের 'The Selfish Giant' গল্পের হুবহু বাক্য ('had been to visit... and had stayed with him for seven years') — তার সাত বছরের থাকা ফিরে আসার আগেই সম্পূর্ণ হয়েছিল, তাই সমান্তরাল Past Perfect 'had stayed' সবচেয়ে নির্ভুল!"
+      ],
+      "stepsEn": [
+        "Blank 1 — 'came': Simple Past for the main narrative event ('One day...').",
+        "Blank 2 — 'had been': Past Perfect for the prior completed visit before returning.",
+        "Blank 3 — 'had stayed': Verbatim from Oscar Wilde's 'The Selfish Giant' — Past Perfect parallel with 'had been' for the completed seven-year stay before his return."
+      ],
+      "examinerTipBn": "সতর্কতা: এটি Oscar Wilde-এর 'The Selfish Giant'-এর হুবহু অংশ — ফিরে আসার আগে সাত বছরের অবস্থান শেষ হয়ে গিয়েছিল বলে 'had stayed' হলো প্রকৃত প্রামাণ্য উত্তর!",
+      "examinerTipEn": "Verbatim from Oscar Wilde's 'The Selfish Giant': 'came... had been... and had stayed with him for seven years.'",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5a",
+      "qNo": "5A",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 3,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Articles ও Prepositions",
+      "topicEn": "Grammar — Articles and Prepositions",
+      "questionBn": "উপযুক্ত Article ও Preposition বসিয়ে শূন্যস্থান পূরণ করো (১×৩ = ৩):\nOn 4th August 2023 __________ Indian women's archery team achieved a historic feat __________ securing the gold medal __________ the World Archery Championship in Berlin.",
+      "questionEn": "Fill in the blanks with appropriate articles and prepositions (1×3 = 3):\nOn 4th August 2023 __________ Indian women's archery team achieved a historic feat __________ securing the gold medal __________ the World Archery Championship in Berlin.",
+      "answerBn": "সঠিক উত্তর: (1) the, (2) by, (3) in (অথবা at)\n\nসম্পূর্ণ অনুচ্ছেদ: On 4th August 2023, **the** Indian women's archery team achieved a historic feat **by** securing the gold medal **in** the World Archery Championship in Berlin.",
+      "answerEn": "(1) the, (2) by, (3) in (note: 'at' is also acceptable)\n\nCompleted passage: On 4th August 2023, the Indian women's archery team achieved a historic feat by securing the gold medal in the World Archery Championship in Berlin.",
+      "stepsBn": [
+        "প্রথম শূন্যস্থান — 'the': নির্দিষ্ট একটি জাতীয় দল ('Indian women's archery team') বোঝাতে Definite Article 'the' বসে।",
+        "দ্বিতীয় শূন্যস্থান — 'by': কীভাবে কৃতিত্ব অর্জন করেছে (উপায় / মাধ্যম + verb-ing 'securing') বোঝাতে Preposition 'by' বসে।",
+        "তৃতীয় শূন্যস্থান — 'in': কোনো বড় প্রতিযোগিতা বা চ্যাম্পিয়নশিপে ('in the World Archery Championship') অর্থে 'in' (অথবা 'at') বসে।"
+      ],
+      "stepsEn": [
+        "Blank 1 — 'the': Definite article before a specific national team.",
+        "Blank 2 — 'by': 'by + gerund' ('by securing') expresses the means by which the feat was achieved.",
+        "Blank 3 — 'in': Standard preposition for major tournaments ('in the World Archery Championship'; 'at' is also accepted)."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5b-i",
+      "qNo": "5B(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — বাক্য সংযোজন (Joining into a Single Sentence)",
+      "topicEn": "Grammar — Joining into a Single Sentence",
+      "questionBn": "নির্দেশানুযায়ী বাক্য দুটিকে একটি বাক্যে যুক্ত করো:\nMy father lives in a big house. The house is near the river. (Join into a single sentence)",
+      "questionEn": "Rewrite the following sentences according to the instruction given in brackets:\nMy father lives in a big house. The house is near the river. (Join into a single sentence)",
+      "answerBn": "ইংরেজি উত্তর: My father lives in a big house which is near the river. (অথবা সরল বাক্যে: My father lives in a big house near the river.)\n\nবাংলা ব্যাখ্যা: এখানে যেকোনো একটি বাক্যে যুক্ত করতে বলা হয়েছে (Simple/Complex নির্দিষ্ট করা নেই)। 'The house' (বস্তু)-এর পরিবর্তে Relative Pronoun 'which' (অথবা 'that') বসিয়ে জটিল বাক্য করা যায়, অথবা সরাসরি 'near the river' যোগ করে সরল বাক্যও করা যায়—উভয়ই সম্পূর্ণ শুদ্ধ!",
+      "answerEn": "My father lives in a big house which is near the river. (Simple sentence alternative: My father lives in a big house near the river.)",
+      "stepsBn": [
+        "পদ্ধতি ১ (Complex — Relative Clause): দ্বিতীয় বাক্যের 'The house' বাদ দিয়ে 'which' (বস্তুর জন্য) বসাও: 'My father lives in a big house which is near the river.'",
+        "পদ্ধতি ২ (Simple — Prepositional Phrase): 'The house is' বাদ দিয়ে 'near the river' যুক্ত করো: 'My father lives in a big house near the river.'"
+      ],
+      "stepsEn": [
+        "Since 'single sentence' allows either Complex or Simple, use a relative clause ('which is near the river') or a concise prepositional phrase ('near the river')."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5b-ii",
+      "qNo": "5B(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Narration Change (Assertive Sentence)",
+      "topicEn": "Grammar — Narration Change (Assertive)",
+      "questionBn": "নির্দেশানুযায়ী বাক্যটি রূপান্তর করো:\n\"You are half an hour late,\" Samuel said. (Change into indirect speech / পরোক্ষ উক্তিতে পরিবর্তন করো)",
+      "questionEn": "Rewrite the following sentence according to the instruction given in brackets:\n\"You are half an hour late,\" Samuel said. (Change into indirect speech)",
+      "answerBn": "ইংরেজি উত্তর: Samuel said that I was half an hour late. (অথবা 'Father's Help' গল্পের প্রেক্ষিতে স্বামীকে উদ্দেশ্য করে: Samuel told Swami that he was half an hour late / Samuel said that he was half an hour late.)\n\nবাংলা ব্যাখ্যা: Reporting verb 'said'-এর পরে শ্রোতার উল্লেখ না থাকায় প্রচলিত ব্যাকরণ অনুযায়ী শ্রোতাকে উত্তম পুরুষ ('me') ধরে 'You' -> 'I' এবং 'are' -> 'was' হয়।",
+      "answerEn": "Samuel said that I was half an hour late. (Contextual alternative from 'Father's Help': Samuel said that he was half an hour late.)",
+      "stepsBn": [
+        "Assertive sentence-এ Linker 'that' বসাও।",
+        "Reporting verb 'said' (Past Tense)-এর পর object না থাকলে 'You' সাধারণত 'I' (অথবা 'he') হয় এবং 'are' বদলে 'was' হয়।"
+      ],
+      "stepsEn": [
+        "Use linker 'that'; when no listener object follows 'said', standard WBBSE convention converts 'You' to 'I' (or 'he') and backshifts 'are' to 'was'."
+      ],
+      "examinerTipBn": "পাঠ্যবইয়ের 'Father's Help' অধ্যায় থেকে নেওয়া বাক্য! object উল্লেখ না থাকলে 'Samuel said that I was half an hour late.' লেখাই ব্যাকরণগতভাবে সবচেয়ে নিরাপদ।",
+      "examinerTipEn": "When no object is given after 'said', changing 'You' -> 'I' ('Samuel said that I was half an hour late.') is the safest standard answer.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5b-iii",
+      "qNo": "5B(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Voice Change (Special Preposition: filled with)",
+      "topicEn": "Grammar — Voice Change (Prepositional Exception)",
+      "questionBn": "নির্দেশানুযায়ী বাক্যটি রূপান্তর করো:\nAt every station sorrowful crowds filled the platform. (Change the voice / বাচ্য পরিবর্তন করো)",
+      "questionEn": "Rewrite the following sentence according to the instruction given in brackets:\nAt every station sorrowful crowds filled the platform. (Change the voice)",
+      "answerBn": "ইংরেজি উত্তর: At every station the platform was filled with sorrowful crowds. (অথবা: The platform was filled with sorrowful crowds at every station.)\n\nবাংলা ব্যাখ্যা: অত্যন্ত গুরুত্বপূর্ণ ব্যতিক্রম! 'fill' ক্রিয়ার Passive Voice-এ কখনোই 'by' বসে না, সর্বদা **'filled with'** বসে!",
+      "answerEn": "At every station the platform was filled with sorrowful crowds.",
+      "stepsBn": [
+        "Object = 'the platform' (একবচন), Verb = 'filled' (Simple Past) -> 'was filled'।",
+        "বিশেষ নিয়ম: 'filled'-এর পর agent-এর আগে 'by' নয়, অবশ্যই Preposition **'with'** বসবে: 'was filled with sorrowful crowds'!"
+      ],
+      "stepsEn": [
+        "Simple Past Passive of 'filled' takes the fixed preposition 'with' (NEVER 'by'): 'the platform was filled with sorrowful crowds.'"
+      ],
+      "examinerTipBn": "মাধ্যমিকের বিখ্যাত ব্যাকরণ ফাঁদ! 'known to', 'filled with', 'pleased with', 'surprised at'—এই ব্যতিক্রমী Passive Preposition-গুলো মুখস্থ রাখবে ('filled by' লিখলে নম্বর কাটা যাবে!)।",
+      "examinerTipEn": "Classic WBBSE voice trap: NEVER write 'filled by'—always use 'filled with' (like 'known to', 'pleased with', 'covered with').",
+      "importanceScore": 97,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5c-i",
+      "qNo": "5C(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [put on, give up, give in, bring out] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nNandini has **published** her first novel.",
+      "questionEn": "Choose the correct phrasal verb from the list [put on, give up, give in, bring out] to replace the underlined/bold word (changing form where necessary):\nNandini has **published** her first novel.",
+      "answerBn": "সঠিক উত্তর: brought out\n\nবাংলা ব্যাখ্যা: 'bring out' অর্থ প্রকাশ করা (publish)। বাক্যে 'has'-এর পর Past Participle (V3) 'published' থাকায় 'bring'-এর V3 রূপ 'brought out' হবে।",
+      "answerEn": "brought out",
+      "stepsBn": [
+        "অর্থ মেলানো: bring out = publish (বই/পত্রিকা প্রকাশ করা)।",
+        "Tense/Form মেলানো: 'has published' (Present Perfect -> V3) -> 'brought out'।"
+      ],
+      "stepsEn": [
+        "'bring out' = publish; match the past participle after 'has' ('published' -> 'brought out')."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5c-ii",
+      "qNo": "5C(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [put on, give up, give in, bring out] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nI will **wear** a new dress tomorrow.",
+      "questionEn": "Choose the correct phrasal verb from the list [put on, give up, give in, bring out] to replace the underlined/bold word (changing form where necessary):\nI will **wear** a new dress tomorrow.",
+      "answerBn": "সঠিক উত্তর: put on\n\nবাংলা ব্যাখ্যা: 'put on' অর্থ পোশাক পরিধান করা (wear)। Modal 'will'-এর পর মূল রূপ 'put on' বসবে।",
+      "answerEn": "put on",
+      "stepsBn": [
+        "অর্থ: put on = wear (পরিধান করা)।",
+        "Modal 'will'-এর পরে V1 (base form) 'put on' অপরিবর্তিত থাকবে।"
+      ],
+      "stepsEn": [
+        "'put on' = wear; retain base form after modal 'will'."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-5c-iii",
+      "qNo": "5C(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [put on, give up, give in, bring out] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nWe should **abandon** bad habits.",
+      "questionEn": "Choose the correct phrasal verb from the list [put on, give up, give in, bring out] to replace the underlined/bold word (changing form where necessary):\nWe should **abandon** bad habits.",
+      "answerBn": "সঠিক উত্তর: give up\n\nবাংলা ব্যাখ্যা: 'give up' অর্থ ত্যাগ করা (abandon/stop)। ('give in' অর্থ নতি স্বীকার করা/আত্মসমর্পণ করা, ত্যাগ করা নয়!) Modal 'should'-এর পরে 'give up' বসবে।",
+      "answerEn": "give up",
+      "stepsBn": [
+        "অর্থ: give up = abandon (বদ-অভ্যাস ত্যাগ করা); অন্যদিকে 'give in' = surrender (বশ্যতা স্বীকার করা)।",
+        "Modal 'should'-এর পরে V1 'give up' বসবে।"
+      ],
+      "stepsEn": [
+        "'give up' = abandon (do not confuse with 'give in' = surrender); retain base form after 'should'."
+      ],
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-6-i",
+      "qNo": "6(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(i) The natural home of a plant or an animal (উদ্ভিদ বা প্রাণীর প্রাকৃতিক আবাসস্থল)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(i) The natural home of a plant or an animal",
+      "answerBn": "সঠিক উত্তর: habitat (প্রাকৃতিক আবাসস্থল) — অনুচ্ছেদের বাক্যাংশ: 'mounting threats from habitat loss and degradation'.",
+      "answerEn": "habitat",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদে 'habitat loss' শব্দগুচ্ছটি রয়েছে। ২০২৫ সালেও হুবহু একই শব্দ Q6(i)-এ এসেছিল!"
+      ],
+      "stepsEn": [
+        "Paragraph 3 contains 'habitat loss'; direct repeat of Madhyamik 2025 Q6(i)!"
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-6-ii",
+      "qNo": "6(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(ii) Variety (বৈচিত্র্য)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(ii) Variety",
+      "answerBn": "সঠিক উত্তর: diversity (বৈচিত্র্য) — অনুচ্ছেদের বাক্যাংশ: 'documenting the distribution and diversity of Kingfishers'.",
+      "answerEn": "diversity",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে 'distribution and diversity' কথাটি আছে — 'diversity' অর্থ বৈচিত্র্য (variety)।"
+      ],
+      "stepsEn": [
+        "Paragraph 2 states 'distribution and diversity of Kingfishers' — 'diversity' means variety."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-6-iii",
+      "qNo": "6(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(iii) Preservation (সংরক্ষণ)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(iii) Preservation",
+      "answerBn": "সঠিক উত্তর: conservation (সংরক্ষণ) — অনুচ্ছেদের বাক্যাংশ: 'Targeted conservation efforts are essential'.",
+      "answerEn": "conservation",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদে আছে: 'Targeted conservation efforts' — 'conservation' অর্থ সংরক্ষণ (preservation)।"
+      ],
+      "stepsEn": [
+        "Paragraph 3 mentions 'Targeted conservation efforts' — 'conservation' matches 'preservation'."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-6-iv",
+      "qNo": "6(iv)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(iv) Famous and respected for outstanding quality (বিশিষ্ট / অসামান্য গুণের জন্য খ্যাতনামা ও শ্রদ্ধেয়)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(iv) Famous and respected for outstanding quality",
+      "answerBn": "সঠিক উত্তর: eminent (বিশিষ্ট / প্রখ্যাত) — অনুচ্ছেদের বাক্যাংশ: 'eminent conservationist and ornithologist Asad Rahmani'.",
+      "answerEn": "eminent",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে 'eminent conservationist' কথাটি আছে — 'eminent' অর্থ প্রখ্যাত বা বিশিষ্ট।"
+      ],
+      "stepsEn": [
+        "Paragraph 5 refers to 'eminent conservationist and ornithologist Asad Rahmani' — 'eminent' means famous and respected."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2026-7",
+      "qNo": "7",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — গল্প লিখন (Story Writing)",
+      "topicEn": "Writing Skills — Story Writing",
+      "questionBn": "নিচের সংকেতগুলির সাহায্যে একটি গল্প (প্রায় ১০০ শব্দের মধ্যে) লেখো এবং গল্পটির একটি উপযুক্ত শিরোনাম দাও:\n[A dog crossing a bridge over a stream — a piece of flesh in mouth — sees the image in water — takes it for another dog — becomes greedy — jumps down.]",
+      "questionEn": "Write a story (in about 100 words) using the following hints. Give a title to your story:\n[A dog crossing a bridge over a stream — a piece of flesh in mouth — sees the image in water — takes it for another dog — becomes greedy — jumps down.]",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো (WBBSE Story Writing Format):\n• শিরোনাম (Title): গল্পের উপরে স্পষ্ট শিরোনাম — 'The Greedy Dog' (এর জন্য ১–২ নম্বর থাকে!)।\n• কাল (Tense): গল্প সবসময় **Past Tense**-এ (stole, walked, looked, mistook, jumped, slipped, sank) লিখবে।\n• নীতিবাক্য (Moral): গল্পের শেষে এক লাইনে 'Moral: Greed leads to loss.' (অথবা 'Grasp all, lose all.') লিখলে পরীক্ষকের দৃষ্টি আকর্ষণ করে এবং পূর্ণ নম্বর মেলে!\n\nআদর্শ ইংরেজি উত্তর (Model Story):\nThe Greedy Dog\n\nOnce upon a time, a hungry stray dog stole a juicy piece of flesh from a butcher's shop and ran away to enjoy it in peace. On his way, he had to cross a narrow wooden bridge over a clear, flowing stream. As he walked across the bridge, he chanced to look down into the shining water and saw his own reflection. Being foolish, he mistook the shadow for another dog carrying an even bigger piece of flesh in its mouth. Overcome by greed, he decided to snatch that piece too. He barked fiercely and jumped down into the stream to attack his imaginary rival. The moment he opened his mouth, his own piece of flesh slipped out and sank into the deep water. The wet, miserable dog swam ashore, regretting his folly.\n\nMoral: Greed leads to loss. / Grasp all, lose all.",
+      "answerEn": "The Greedy Dog\n\nOnce upon a time, a hungry stray dog stole a juicy piece of flesh from a butcher's shop and ran away to enjoy it in peace. On his way, he had to cross a narrow wooden bridge over a clear, flowing stream. As he walked across the bridge, he chanced to look down into the shining water and saw his own reflection. Being foolish, he mistook the shadow for another dog carrying an even bigger piece of flesh in its mouth. Overcome by greed, he decided to snatch that piece too. He barked fiercely and jumped down into the stream to attack his imaginary rival. The moment he opened his mouth, his own piece of flesh slipped out and sank into the deep water. The wet, miserable dog swam ashore, regretting his folly.\n\nMoral: Greed leads to loss. / Grasp all, lose all.",
+      "stepsBn": [
+        "উপযুক্ত শিরোনাম ('The Greedy Dog') দাও।",
+        "'Once upon a time...' দিয়ে শুরু করে প্রতিটি সংকেত ধারাবাহিকভাবে Past Tense-এ প্রাণবন্ত ভাষায় সাজাও।",
+        "শেষ বাক্যে পরিণতি (নিজের মাংসের টুকরোও হারানো ও অনুশোচনা) লিখে নিচে স্পষ্ট Moral যোগ করো।"
+      ],
+      "stepsEn": [
+        "Include a crisp Title at the top, narrate all hints vividly in Past Tense (~115 words), and close with a concise Moral."
+      ],
+      "examinerTipBn": "গল্প লিখনে Title (শিরোনাম) এবং Moral (নীতিবাক্য) কখনোই বাদ দেবে না; এবং Present Tense-এর সংকেতগুলিকে অবশ্যই Past Tense-এ রূপান্তর করবে।",
+      "examinerTipEn": "Always convert present-tense hints into consistent Past Tense and include both a Title and a Moral.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-8",
+      "qNo": "8",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — বিজ্ঞপ্তি লিখন (Notice Writing)",
+      "topicEn": "Writing Skills — Notice Writing",
+      "questionBn": "আগামী মাসে এক বিখ্যাত জাদুকর তোমাদের বিদ্যালয়ে আসবেন। ছাত্র সংসদের সম্পাদক (Secretary of the Student Council) হিসেবে ছাত্রছাত্রীদের জন্য একটি বিজ্ঞপ্তি (প্রায় ১০০ শব্দের মধ্যে) লেখো—যাতে জাদু প্রদর্শনীর তারিখ, সময় ও স্থান উল্লেখ থাকবে এবং শ্রেণিশিক্ষকদের কাছ থেকে বিনামূল্যে টিকিট সংগ্রহের কথাও জানানো হবে।",
+      "questionEn": "A renowned magician will come to your school next month. As the Secretary of the Student Council, write a notice (in about 100 words) for the students announcing the date, time and place where students can attend the magic show. Mention that tickets are available free of cost from class teachers.",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো (WBBSE Notice Format):\n• সম্পূর্ণ Notice-টি একটি বক্সের মধ্যে সাজিয়ে লেখো।\n• শীর্ষে: বিদ্যালয়ের নাম -> 'NOTICE' -> বাম দিকে Ref. No. এবং ডান দিকে প্রকাশের তারিখ -> মাঝখানে শিরোনাম ('Grand Magic Show at School')।\n• আবশ্যিক তথ্য: (১) আগামী মাসের তারিখ (14th March, 2026), (২) সময় (11:30 a.m. to 1:30 p.m.), (৩) স্থান (School Auditorium), এবং (৪) শ্রেণিশিক্ষকদের কাছ থেকে বিনামূল্যে টিকিট সংগ্রহ (free of cost from respective class teachers)।\n• নিচে বাম দিকে Headmaster-এর Countersignature এবং ডান দিকে Secretary, Student Council-এর স্বাক্ষর।\n\nআদর্শ ইংরেজি উত্তর (Model Notice):\nXYZ HIGH SCHOOL\nNOTICE\n\nRef. No.: SC/2026/08\nDate: 18th February, 2026\n\nGrand Magic Show at School\n\nAll students of our school are hereby informed with immense pleasure that our Student Council is going to organise a thrilling Magic Show performed by the renowned magician P. C. Sarkar (Jr.) next month. The show will be held on Saturday, 14th March, 2026, from 11:30 a.m. to 1:30 p.m. in the School Auditorium. It promises to be an enchanting blend of illusion, humour, and wonder for students of all classes.\n\nEntry tickets are available completely free of cost and can be collected from the respective class teachers between 5th March and 10th March, 2026. Students are requested to maintain discipline and take their seats by 11:15 a.m.\n\nCountersigned by\nHeadmaster\nXYZ High School\n\nSd/-\nAnanya Das\nSecretary, Student Council",
+      "answerEn": "XYZ HIGH SCHOOL\nNOTICE\n\nRef. No.: SC/2026/08\nDate: 18th February, 2026\n\nGrand Magic Show at School\n\nAll students of our school are hereby informed with immense pleasure that our Student Council is going to organise a thrilling Magic Show performed by the renowned magician P. C. Sarkar (Jr.) next month. The show will be held on Saturday, 14th March, 2026, from 11:30 a.m. to 1:30 p.m. in the School Auditorium. It promises to be an enchanting blend of illusion, humour, and wonder for students of all classes.\n\nEntry tickets are available completely free of cost and can be collected from the respective class teachers between 5th March and 10th March, 2026. Students are requested to maintain discipline and take their seats by 11:15 a.m.\n\nCountersigned by\nHeadmaster\nXYZ High School\n\nSd/-\nAnanya Das\nSecretary, Student Council",
+      "stepsBn": [
+        "প্রশ্নে 'next month' বলা হয়েছে—তাই বিজ্ঞপ্তির তারিখ ফেব্রুয়ারি হলে অনুষ্ঠানের তারিখ অবশ্যই পরের মাস (মার্চ) দেবে!",
+        "তারিখ, সময়, স্থান এবং শ্রেণিশিক্ষকদের কাছ থেকে বিনামূল্যে টিকিট পাওয়ার সময়সীমা স্পষ্টভাবে লেখো।",
+        "বাম নিচে 'Countersigned by Headmaster' ও ডান নিচে 'Secretary, Student Council' স্বাক্ষর দাও।"
+      ],
+      "stepsEn": [
+        "Respect 'next month': date the notice in February and schedule the show in March.",
+        "Clearly state date, time, venue, and free ticket collection from class teachers, plus Headmaster's countersignature."
+      ],
+      "examinerTipBn": "প্রশ্নে 'next month' লেখা থাকায় Notice-এর তারিখ ও অনুষ্ঠানের তারিখের মধ্যে মাসের ব্যবধান বজায় রাখা অত্যন্ত জরুরি!",
+      "examinerTipEn": "Make sure the show date actually falls in the month AFTER the notice issue date ('next month').",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2026-9",
+      "qNo": "9",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — ব্যক্তিগত পত্র (Informal Letter)",
+      "topicEn": "Writing Skills — Informal Letter to Cousin",
+      "questionBn": "বর্ষাকালে নতুন চারাগাছ রোপণ করার পরামর্শ দিয়ে তোমার তুতো ভাই বা বোনকে একটি চিঠি (প্রায় ১০০ শব্দের মধ্যে) লেখো। চিঠিতে কেন প্রতি বছর গাছ লাগানো উচিত এবং বৃক্ষরোপণের জন্য কেন বর্ষাকালকে বেছে নেওয়া হয়—উভয় কারণ অবশ্যই উল্লেখ করবে।",
+      "questionEn": "Write a letter (in about 100 words) to your cousin advising him/her to plant saplings or new plants during the rainy season. Your letter should include reasons why you are advising him/her to plant trees every year and why the rainy season is chosen for tree plantation.",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো (WBBSE Personal Letter Format):\n• উপরের ডান কোণে: প্রেরকের ঠিকানা ও বর্ষাকালের উপযোগী তারিখ (যেমন 10th July, 2026)।\n• বাম দিকে সম্বোধন: 'Dear Riya,' (তুতো বোন/ভাইয়ের নাম)।\n• দুটি মূল অংশই স্পষ্টভাবে লিখবে: (১) কেন প্রতি বছর গাছ লাগানো জরুরি (অক্সিজেন, দূষণ ও বিশ্ব উষ্ণায়ন রোধ, ভূমিক্ষয় প্রতিরোধ, জীববৈচিত্র্য রক্ষা), এবং (২) কেন বর্ষাকাল সেরা সময় (নরম ও আর্দ্র মাটি, প্রাকৃতিক বৃষ্টিতে শিকড় সহজে গজানো ও চারা বাঁচার উচ্চ হার)।\n• নিচের ডান দিকে 'Yours lovingly,' + প্রথম নাম এবং বাম দিকে প্রাপকের ঠিকানা (Stamp Box)।\n\nআদর্শ ইংরেজি উত্তর (Model Informal Letter):\n22, Park Road\nBurdwan – 713101\n10th July, 2026\n\nDear Riya,\n\nI hope you and Aunt and Uncle are doing well. As the monsoon has just arrived, I am writing to advise you to plant a few saplings every year during the rainy season. With rising global warming, air pollution, and rapid deforestation, planting trees has become our foremost duty. Trees supply life-giving oxygen, absorb carbon dioxide, prevent soil erosion, bring rain, and shelter birds and wildlife.\n\nThe rainy season is the best time for tree plantation because regular rainfall keeps the soil soft, moist, and rich in nutrients. Young saplings strike root quickly without frequent manual watering and enjoy a much higher survival rate. Let us both plant at least five saplings this monsoon to build a greener, healthier Earth.\n\nConvey my regards to elders.\n\nYours lovingly,\nArpita\n\n[Envelope / Stamp Box]\nTo:\nRiya Banerjee\nC/O Mr. Subrata Banerjee\nCollege Para, Siliguri – 734001",
+      "answerEn": "22, Park Road\nBurdwan – 713101\n10th July, 2026\n\nDear Riya,\n\nI hope you and Aunt and Uncle are doing well. As the monsoon has just arrived, I am writing to advise you to plant a few saplings every year during the rainy season. With rising global warming, air pollution, and rapid deforestation, planting trees has become our foremost duty. Trees supply life-giving oxygen, absorb carbon dioxide, prevent soil erosion, bring rain, and shelter birds and wildlife.\n\nThe rainy season is the best time for tree plantation because regular rainfall keeps the soil soft, moist, and rich in nutrients. Young saplings strike root quickly without frequent manual watering and enjoy a much higher survival rate. Let us both plant at least five saplings this monsoon to build a greener, healthier Earth.\n\nConvey my regards to elders.\n\nYours lovingly,\nArpita\n\n[Envelope / Stamp Box]\nTo:\nRiya Banerjee\nC/O Mr. Subrata Banerjee\nCollege Para, Siliguri – 734001",
+      "stepsBn": [
+        "উপরে প্রেরকের ঠিকানা ও তারিখ (জুলাই মাস) এবং 'Dear Riya,' দিয়ে শুরু করো।",
+        "প্রথম অনুচ্ছেদে প্রতি বছর বৃক্ষরোপণের প্রয়োজনীয়তা (অক্সিজেন, বিশ্ব উষ্ণায়ন ও দূষণ রোধ, ভূমিক্ষয় রোধ) লেখো।",
+        "দ্বিতীয় অনুচ্ছেদে বর্ষাকালকে বেছে নেওয়ার বৈজ্ঞানিক কারণ (নরম-ভেজা মাটি, প্রাকৃতিক বৃষ্টি ও চারার বেঁচে থাকার উচ্চ হার) ব্যাখ্যা করো।",
+        "শেষে ভালোবাসা জানিয়ে প্রথম নাম এবং নিচে বামদিকে প্রাপকের ঠিকানার বক্স (Stamp Box) দাও।"
+      ],
+      "stepsEn": [
+        "Follow full WBBSE informal letter format (sender address & July date, salutation, two crisp paragraphs covering BOTH required reasons, warm close + first name, recipient stamp box)."
+      ],
+      "examinerTipBn": "চিঠিতে দুটি আলাদা বিষয় ('কেন প্রতি বছর গাছ লাগাবে' এবং 'কেন বর্ষাকাল উপযুক্ত') স্পষ্টভাবে দুটি ছোট অনুচ্ছেদে লিখলে পরীক্ষকের চোখে পড়া সহজ হয়।",
+      "examinerTipEn": "Dedicate one concise paragraph to WHY we must plant trees every year and a second to WHY the rainy season is ideal.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2024,
+        2026
+      ]
+    }
+  ]
+}

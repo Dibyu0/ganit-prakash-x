@@ -3866,7 +3866,7 @@
             "Organize the $27$ observations into an ordered frequency table showing how often each distinct value appears.",
             "Inspect the frequency column to locate the **maximum frequency**: $f_{\\max} = 7$.",
             "The single value attaining the highest frequency $7$ is **$131$**.",
-            "Therefore, the mode is **$131$\\text{ cm}**."
+            "Therefore, the mode is **$131\\text{ cm}$**."
           ],
           "finalAnswer": "Mode of heights $= 131\\text{ cm}$.",
           "pythonCheck": "assert statistics.multimode([131,130,130,132,131,133,131,134,131,132,132,131,133,130,132,130,133,135,131,135,131,135,130,132,135,134,133]) == [131]",

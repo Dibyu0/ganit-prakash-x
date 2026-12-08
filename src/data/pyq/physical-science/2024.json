@@ -1,0 +1,2101 @@
+{
+  "subjectId": "physical-science",
+  "year": 2024,
+  "titleBn": "মাধ্যমিক ২০২৪ — ভৌতবিজ্ঞান ও পরিবেশ প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2024 — Physical Science Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত প্রকৃত মাধ্যমিক ২০২৪ ভৌতবিজ্ঞান বোর্ড প্রশ্নপত্রের সম্পূর্ণ ও যাচাইকৃত সমাধান (সমস্ত বিকল্প প্রশ্নসহ)।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik 2024 Physical Science board paper (including all OR alternatives).",
+  "sections": [
+    {
+      "id": "A",
+      "titleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "titleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "instructionBn": "প্রতিটি প্রশ্নের নীচে চারটি করে বিকল্প উত্তর দেওয়া আছে। সঠিক উত্তরটি নির্বাচন করে লেখো।",
+      "instructionEn": "Four alternatives are given for each question. Choose the correct alternative.",
+      "marksInfoBn": "১ × ১৫ = ১৫",
+      "marksInfoEn": "1 × 15 = 15"
+    },
+    {
+      "id": "B",
+      "titleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "titleEn": "Group B — Very Short Answer Questions (VSA)",
+      "instructionBn": "নিম্নলিখিত প্রশ্নগুলির উত্তর দাও (বিকল্প প্রশ্নগুলি লক্ষণীয়)।",
+      "instructionEn": "Answer the following questions (alternatives are to be noted).",
+      "marksInfoBn": "১ × ২১ = ২১",
+      "marksInfoEn": "1 × 21 = 21"
+    },
+    {
+      "id": "C",
+      "titleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "titleEn": "Group C — Short Answer Questions",
+      "instructionBn": "নিম্নলিখিত প্রশ্নগুলির সংক্ষিপ্ত উত্তর দাও (বিকল্প প্রশ্নগুলি লক্ষণীয়)।",
+      "instructionEn": "Answer the following short questions (alternatives are to be noted).",
+      "marksInfoBn": "২ × ৯ = ১৮",
+      "marksInfoEn": "2 × 9 = 18"
+    },
+    {
+      "id": "D",
+      "titleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "titleEn": "Group D — Long Answer & Numerical Questions",
+      "instructionBn": "নিম্নলিখিত প্রশ্নগুলির উত্তর দাও (বিকল্প প্রশ্নগুলি লক্ষণীয়)।",
+      "instructionEn": "Answer the following long and numerical questions (alternatives are to be noted).",
+      "marksInfoBn": "৩ × ১২ = ৩৬",
+      "marksInfoEn": "3 × 12 = 36"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-phy-2024-1-1",
+      "qNo": "1.1",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরিবেশের জন্য ভাবনা",
+      "topicEn": "Concerns about our Environment",
+      "questionBn": "বায়োগ্যাসের মূল উপাদান হল —",
+      "questionEn": "The main constituent of biogas is —",
+      "answerBn": "সঠিক উত্তর: (a) $\\text{CH}_4$ (মিথেন, প্রায় $60\\text{--}65\\%$)।",
+      "answerEn": "Correct answer: (a) $\\text{CH}_4$ (Methane, about $60\\text{--}65\\%$).",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$\\text{CH}_4$",
+        "$\\text{CFC}$",
+        "$\\text{CO}_2$",
+        "$\\text{CO}$"
+      ],
+      "optionsEn": [
+        "$\\text{CH}_4$",
+        "$\\text{CFC}$",
+        "$\\text{CO}_2$",
+        "$\\text{CO}$"
+      ],
+      "correctOptionIndex": 0,
+      "repeatedYears": [
+        2017,
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-2",
+      "qNo": "1.2",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "বাস্তব গ্যাস একটি আদর্শ গ্যাসের ন্যায় আচরণ করে —",
+      "questionEn": "A real gas behaves like an ideal gas at —",
+      "answerBn": "সঠিক উত্তর: (c) নিম্নচাপে এবং উচ্চ তাপমাত্রায়। এই অবস্থায় গ্যাস অণুগুলির মধ্যবর্তী দূরত্ব খুব বেশি হওয়ায় আন্তঃআণবিক আকর্ষণ বল ও অণুর নিজস্ব আয়তন নগণ্য হয়।",
+      "answerEn": "Correct answer: (c) Low pressure and high temperature. Under these conditions intermolecular forces and molecular volume become negligible.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "উচ্চচাপে এবং উচ্চ উষ্ণতায়",
+        "উচ্চচাপে এবং নিম্ন উষ্ণতায়",
+        "নিম্নচাপে এবং উচ্চ তাপমাত্রায়",
+        "নিম্নচাপে এবং নিম্ন তাপমাত্রায়"
+      ],
+      "optionsEn": [
+        "High pressure and high temperature",
+        "High pressure and low temperature",
+        "Low pressure and high temperature",
+        "Low pressure and low temperature"
+      ],
+      "correctOptionIndex": 2,
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-3",
+      "qNo": "1.3",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "রাসায়নিক গণনা",
+      "topicEn": "Chemical Calculations",
+      "questionBn": "STP-তে $44.8\\text{ L}$ $\\text{CO}_2$-এর মোল সংখ্যা —",
+      "questionEn": "The number of moles in $44.8\\text{ L}$ of $\\text{CO}_2$ at STP is —",
+      "answerBn": "সঠিক উত্তর: (c) $2$। STP-তে $1\\text{ mol}$ যেকোনো গ্যাসের আয়তন $22.4\\text{ L}$, তাই $n = \\frac{44.8}{22.4} = 2\\text{ mol}$।",
+      "answerEn": "Correct answer: (c) $2$. Since $1\\text{ mol}$ of any gas occupies $22.4\\text{ L}$ at STP, $n = \\frac{44.8}{22.4} = 2\\text{ mol}$.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$3$",
+        "$1$",
+        "$2$",
+        "$1.5$"
+      ],
+      "optionsEn": [
+        "$3$",
+        "$1$",
+        "$2$",
+        "$1.5$"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "মোল সংখ্যা $n = \\frac{V\\text{ (STP)}}{22.4\\text{ L}} = \\frac{44.8}{22.4} = 2$।"
+      ],
+      "stepsEn": [
+        "Number of moles $n = \\frac{V\\text{ (at STP)}}{22.4\\text{ L}} = \\frac{44.8}{22.4} = 2$."
+      ],
+      "repeatedYears": [
+        2018,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-4",
+      "qNo": "1.4",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "তাপের ঘটনাসমূহ",
+      "topicEn": "Thermal Phenomena",
+      "questionBn": "আদর্শ গ্যাসের ক্ষেত্রে আয়তন গুণাঙ্ক ও চাপ গুণাঙ্কের অনুপাতের মান হয় —",
+      "questionEn": "For an ideal gas, the ratio of the volume expansion coefficient to the pressure coefficient is —",
+      "answerBn": "সঠিক উত্তর: (d) $1$। আদর্শ গ্যাসের ক্ষেত্রে $\\gamma_p = \\gamma_v = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1}$, তাই এদের অনুপাত $\\frac{\\gamma_p}{\\gamma_v} = 1$।",
+      "answerEn": "Correct answer: (d) $1$. For an ideal gas, $\\gamma_p = \\gamma_v = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1}$, so their ratio is $1$.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$\\frac{1}{2}$",
+        "$0$",
+        "$\\frac{1}{273}$",
+        "$1$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{2}$",
+        "$0$",
+        "$\\frac{1}{273}$",
+        "$1$"
+      ],
+      "correctOptionIndex": 3,
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-5",
+      "qNo": "1.5",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "প্রতিসরাঙ্ক ও আলোর তরঙ্গদৈর্ঘ্যের সম্পর্ক প্রকাশকারী সমীকরণটি হল —",
+      "questionEn": "The equation expressing the relation between refractive index and wavelength of light is —",
+      "answerBn": "সঠিক উত্তর: (d) $\\mu = A + \\frac{B}{\\lambda^2}$। এটি কশি-র (Cauchy's) সমীকরণ নামে পরিচিত, যেখানে $A$ ও $B$ মাধ্যমের প্রকৃতির ওপর নির্ভরশীল ধ্রুবক।",
+      "answerEn": "Correct answer: (d) $\\mu = A + \\frac{B}{\\lambda^2}$ (Cauchy's equation, where $A$ and $B$ are constants depending on the medium).",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$\\mu = A + \\frac{B}{\\lambda}$",
+        "$\\mu = A + B\\lambda^2$",
+        "$\\mu = A\\lambda + B$",
+        "$\\mu = A + \\frac{B}{\\lambda^2}$"
+      ],
+      "optionsEn": [
+        "$\\mu = A + \\frac{B}{\\lambda}$",
+        "$\\mu = A + B\\lambda^2$",
+        "$\\mu = A\\lambda + B$",
+        "$\\mu = A + \\frac{B}{\\lambda^2}$"
+      ],
+      "correctOptionIndex": 3,
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-6",
+      "qNo": "1.6",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "বিবর্ধিত অসদবিম্ব গঠিত হয় —",
+      "questionEn": "A magnified virtual image is formed by —",
+      "answerBn": "সঠিক উত্তর: (b) উত্তল লেন্স দ্বারা। বস্তু উত্তল লেন্সের আলোককেন্দ্র ও ফোকাসের মধ্যে থাকলে বিবর্ধিত, সমশীর্ষ ও অসদবিম্ব গঠিত হয়।",
+      "answerEn": "Correct answer: (b) Convex lens. When an object lies between the optical centre and focus of a convex lens, a virtual, erect, magnified image is formed.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "উত্তল দর্পণ দ্বারা",
+        "উত্তল লেন্স দ্বারা",
+        "সমতল দর্পণ দ্বারা",
+        "অবতল লেন্স দ্বারা"
+      ],
+      "optionsEn": [
+        "Convex mirror",
+        "Convex lens",
+        "Plane mirror",
+        "Concave lens"
+      ],
+      "correctOptionIndex": 1,
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2025
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "উত্তল লেন্স দ্বারা বিবর্ধিত অসদবিম্ব গঠন (Magnified Virtual Image in Convex Lens)",
+        "caption": "উত্তল লেন্সের ফোকাসের ভিতরে বস্তু রাখলে অসদ, সমশীর্ষ ও বিবর্ধিত প্রতিবিম্ব গঠিত হয়।",
+        "scene": "convex-lens-ray",
+        "variant": "virtual"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-1-7",
+      "qNo": "1.7",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "একটি তারের মধ্য দিয়ে তড়িৎ প্রবাহ হচ্ছে। এই অবস্থায় তারটি টেনে এর দৈর্ঘ্য বৃদ্ধি করলে তারের মধ্য দিয়ে তড়িৎ প্রবাহমাত্রা —",
+      "questionEn": "Current is flowing through a wire. If the wire is stretched to increase its length, the current through the wire will —",
+      "answerBn": "সঠিক উত্তর: (b) হ্রাস পাবে। তারটি টেনে লম্বা করলে দৈর্ঘ্য বাড়ে ও প্রস্থচ্ছেদ কমে, ফলে রোধ ($R = \\rho\\frac{l}{A}$) বৃদ্ধি পায় এবং একই বিভব প্রভেদে প্রবাহমাত্রা ($I = \\frac{V}{R}$) হ্রাস পায়।",
+      "answerEn": "Correct answer: (b) Decrease. Stretching increases length and decreases area, raising resistance ($R = \\rho\\frac{l}{A}$), hence reducing current ($I = \\frac{V}{R}$).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "বৃদ্ধি পাবে",
+        "হ্রাস পাবে",
+        "প্রথমে বৃদ্ধি পাবে ও পরে হ্রাস পাবে",
+        "তারের দৈর্ঘ্য বৃদ্ধির ওপর নির্ভর করবে না"
+      ],
+      "optionsEn": [
+        "Increase",
+        "Decrease",
+        "First increase then decrease",
+        "Not depend on increase in length"
+      ],
+      "correctOptionIndex": 1,
+      "repeatedYears": [
+        2020,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-8",
+      "qNo": "1.8",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "$5\\text{ A}$ তড়িৎ প্রবাহমাত্রা কোনো পরিবাহীর মধ্য দিয়ে $30\\text{ s}$ সময়ে প্রবাহিত হলে মোট প্রবাহিত আধান হবে —",
+      "questionEn": "If a current of $5\\text{ A}$ flows through a conductor for $30\\text{ s}$, the total charge flown will be —",
+      "answerBn": "সঠিক উত্তর: (b) $150\\text{ C}$। $Q = I \\times t = 5 \\times 30 = 150\\text{ C}$।",
+      "answerEn": "Correct answer: (b) $150\\text{ C}$. Using $Q = I \\times t = 5 \\times 30 = 150\\text{ C}$.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$6$ কুলম্ব",
+        "$150$ কুলম্ব",
+        "$300$ কুলম্ব",
+        "$30$ কুলম্ব"
+      ],
+      "optionsEn": [
+        "$6\\text{ C}$",
+        "$150\\text{ C}$",
+        "$300\\text{ C}$",
+        "$30\\text{ C}$"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "$Q = I \\cdot t = 5\\text{ A} \\times 30\\text{ s} = 150\\text{ C}$।"
+      ],
+      "stepsEn": [
+        "$Q = I \\cdot t = 5\\text{ A} \\times 30\\text{ s} = 150\\text{ C}$."
+      ],
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-9",
+      "qNo": "1.9",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরমাণুর নিউক্লিয়াস",
+      "topicEn": "Atomic Nucleus",
+      "questionBn": "$^{222}_{86}\\text{A} \\to {}^{210}_{84}\\text{B}$ বিক্রিয়াটিতে নিঃসৃত $\\alpha$ ও $\\beta$ কণার সংখ্যা হবে যথাক্রমে —",
+      "questionEn": "In the nuclear reaction $^{222}_{86}\\text{A} \\to {}^{210}_{84}\\text{B}$, the numbers of $\\alpha$ and $\\beta$ particles emitted are respectively —",
+      "answerBn": "সঠিক উত্তর: (b) $3\\alpha, 4\\beta$। ভরসংখ্যা কমেছে $222 - 210 = 12$, তাই $\\alpha$ কণা $= \\frac{12}{4} = 3$টি। $3\\alpha$ নির্গমনে $Z$ হয় $86 - 6 = 80$; কিন্তু উৎপন্ন $Z = 84$, তাই $\\beta$ কণা $= 84 - 80 = 4$টি।",
+      "answerEn": "Correct answer: (b) $3\\alpha, 4\\beta$. Mass number decreases by $222 - 210 = 12 \\implies 3\\alpha$ particles. Atomic number drops to $86 - 2(3) = 80$, so $84 - 80 = 4\\beta$ particles are emitted.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$6\\alpha, 3\\beta$",
+        "$3\\alpha, 4\\beta$",
+        "$4\\alpha, 3\\beta$",
+        "$3\\alpha, 6\\beta$"
+      ],
+      "optionsEn": [
+        "$6\\alpha, 3\\beta$",
+        "$3\\alpha, 4\\beta$",
+        "$4\\alpha, 3\\beta$",
+        "$3\\alpha, 6\\beta$"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "$\\alpha$ কণার সংখ্যা $= \\frac{222 - 210}{4} = \\frac{12}{4} = 3$।",
+        "$3$টি $\\alpha$ কণা নির্গত হলে পারমাণবিক সংখ্যা $= 86 - 2 \\times 3 = 80$।",
+        "$\\beta$ কণার সংখ্যা $= 84 - 80 = 4$।"
+      ],
+      "stepsEn": [
+        "Number of $\\alpha$ particles $= \\frac{222 - 210}{4} = 3$.",
+        "Atomic number after $3\\alpha = 86 - 6 = 80$.",
+        "Number of $\\beta$ particles $= 84 - 80 = 4$."
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-10",
+      "qNo": "1.10",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পর্যায় সারণি ও মৌলদের ধর্মের পর্যাবৃত্ততা",
+      "topicEn": "Periodic Table & Periodicity",
+      "questionBn": "মৌলগুলিকে তড়িৎ-ধনাত্মকতার নিম্নক্রম (অধঃক্রম) অনুসারে সাজালে কোনটি সঠিক হবে তা নির্বাচন করো —",
+      "questionEn": "Choose the correct decreasing order of electropositivity of the elements —",
+      "answerBn": "সঠিক উত্তর: (b) $\\text{C} > \\text{N} > \\text{O} > \\text{F}$। দ্বিতীয় পর্যায়ে বাম থেকে ডানে গেলে পরমাণুর আকার কমে ও তড়িৎ-ঋণাত্মকতা বাড়ে, ফলে তড়িৎ-ধনাত্মকতা ক্রমশ হ্রাস পায়।",
+      "answerEn": "Correct answer: (b) $\\text{C} > \\text{N} > \\text{O} > \\text{F}$. Across Period 2 from left to right, electronegativity increases ($\\text{C} < \\text{N} < \\text{O} < \\text{F}$), so electropositivity decreases ($\\text{C} > \\text{N} > \\text{O} > \\text{F}$).",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$\\text{C} < \\text{N} < \\text{O} < \\text{F}$",
+        "$\\text{C} > \\text{N} > \\text{O} > \\text{F}$",
+        "$\\text{O} < \\text{N} < \\text{C} < \\text{F}$",
+        "$\\text{F} > \\text{C} > \\text{O} > \\text{N}$"
+      ],
+      "optionsEn": [
+        "$\\text{C} < \\text{N} < \\text{O} < \\text{F}$",
+        "$\\text{C} > \\text{N} > \\text{O} > \\text{F}$",
+        "$\\text{O} < \\text{N} < \\text{C} < \\text{F}$",
+        "$\\text{F} > \\text{C} > \\text{O} > \\text{N}$"
+      ],
+      "correctOptionIndex": 1,
+      "examinerTipBn": "মনে রেখো: একই পর্যায়ে বাম থেকে ডানে তড়িৎ-ধনাত্মকতা কমে ($\\text{C} > \\text{N} > \\text{O} > \\text{F}$) এবং তড়িৎ-ঋণাত্মকতা বাড়ে ($\\text{C} < \\text{N} < \\text{O} < \\text{F}$)।",
+      "examinerTipEn": "Remember: Across a period, electropositivity decreases ($\\text{C} > \\text{N} > \\text{O} > \\text{F}$) while electronegativity increases ($\\text{C} < \\text{N} < \\text{O} < \\text{F}$).",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-11",
+      "qNo": "1.11",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "আয়নীয় ও সমযোজী বন্ধন",
+      "topicEn": "Ionic & Covalent Bonding",
+      "questionBn": "$\\text{NaCl}$ যৌগে $\\text{Na}$ ও $\\text{Cl}$ পরমাণুর (আয়নের) ইলেকট্রন বিন্যাস হল —",
+      "questionEn": "The electronic configurations of $\\text{Na}$ and $\\text{Cl}$ in the compound $\\text{NaCl}$ are —",
+      "answerBn": "সঠিক উত্তর: (d) $\\text{Na}: 2, 8$; $\\text{Cl}: 2, 8, 8$। $\\text{NaCl}$ গঠনের সময় $\\text{Na}$ ($2,8,1$) একটি ইলেকট্রন ত্যাগ করে $\\text{Na}^+$ ($2,8$) এবং $\\text{Cl}$ ($2,8,7$) তা গ্রহণ করে $\\text{Cl}^-$ ($2,8,8$) আয়নে পরিণত হয়।",
+      "answerEn": "Correct answer: (d) $\\text{Na}: 2, 8$; $\\text{Cl}: 2, 8, 8$. In $\\text{NaCl}$, $\\text{Na}^+$ has configuration $2, 8$ and $\\text{Cl}^-$ has configuration $2, 8, 8$.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$\\text{Na}: 2,8,8\\ ;\\ \\text{Cl}: 2,8$",
+        "$\\text{Na}: 2,8,7\\ ;\\ \\text{Cl}: 2,8,7$",
+        "$\\text{Na}: 2,8,1\\ ;\\ \\text{Cl}: 2,8,7$",
+        "$\\text{Na}: 2,8\\ ;\\ \\text{Cl}: 2,8,8$"
+      ],
+      "optionsEn": [
+        "$\\text{Na}: 2,8,8\\ ;\\ \\text{Cl}: 2,8$",
+        "$\\text{Na}: 2,8,7\\ ;\\ \\text{Cl}: 2,8,7$",
+        "$\\text{Na}: 2,8,1\\ ;\\ \\text{Cl}: 2,8,7$",
+        "$\\text{Na}: 2,8\\ ;\\ \\text{Cl}: 2,8,8$"
+      ],
+      "correctOptionIndex": 3,
+      "repeatedYears": [
+        2018,
+        2023,
+        2024
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "NaCl যৌগে আয়নীয় ইলেকট্রন স্থানান্তর (Ionic Configuration in NaCl)",
+        "caption": "Na⁺-এর বিন্যাস 2,8 এবং Cl⁻-এর বিন্যাস 2,8,8।",
+        "scene": "lewis-dot",
+        "variant": "nacl"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-1-12",
+      "qNo": "1.12",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "তড়িৎপ্রবাহ ও রাসায়নিক বিক্রিয়া",
+      "topicEn": "Electricity & Chemical Reactions",
+      "questionBn": "তড়িৎবিশ্লেষ্যের মধ্য দিয়ে তড়িৎ পরিবহন সংক্রান্ত নীচের কোন্ বক্তব্যটি সঠিক নয় তা স্থির করো —",
+      "questionEn": "Identify which of the following statements regarding electrical conduction through an electrolyte is NOT correct —",
+      "answerBn": "সঠিক উত্তর: (c) উষ্ণতা বৃদ্ধিতে সাধারণত রোধ বাড়ে। এটি ভুল, কারণ তড়িৎবিশ্লেষ্যের উষ্ণতা বাড়ালে আয়নন ও আয়নের গতিশীলতা বৃদ্ধি পায়, ফলে রোধ কমে (পরিবাহিতা বাড়ে)।",
+      "answerEn": "Correct answer: (c) Resistance generally increases with increase in temperature. This is incorrect because heating an electrolyte increases ionic mobility and dissociation, thereby decreasing resistance.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "রাসায়নিক পরিবর্তন হয়",
+        "দ্রবীভূত বা গলিত অবস্থায় তড়িৎ পরিবহন করে",
+        "উষ্ণতা বৃদ্ধিতে সাধারণত রোধ বাড়ে",
+        "আয়ন দ্বারা তড়িৎ পরিবাহিত হয়"
+      ],
+      "optionsEn": [
+        "Chemical change takes place",
+        "Conducts electricity in dissolved or molten state",
+        "Resistance generally increases with rise in temperature",
+        "Electricity is conducted by ions"
+      ],
+      "correctOptionIndex": 2,
+      "repeatedYears": [
+        2020,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-13",
+      "qNo": "1.13",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "যে গ্যাসটি নেসলার বিকারক ব্যবহার করে শনাক্ত করা যায় তা হল —",
+      "questionEn": "The gas that can be identified using Nessler's reagent is —",
+      "answerBn": "সঠিক উত্তর: (d) $\\text{NH}_3$ (অ্যামোনিয়া)। অ্যামোনিয়া গ্যাস ক্ষারীয় নেসলার বিকারকের ($\\text{K}_2\\text{HgI}_4$) সঙ্গে বিক্রিয়া করে বাদামি বর্ণের অধঃক্ষেপ উৎপন্ন করে।",
+      "answerEn": "Correct answer: (d) $\\text{NH}_3$ (Ammonia). Ammonia produces a characteristic brown precipitate with alkaline Nessler's reagent ($\\text{K}_2\\text{HgI}_4$).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$\\text{NO}_2$",
+        "$\\text{H}_2\\text{S}$",
+        "$\\text{HCl}$",
+        "$\\text{NH}_3$"
+      ],
+      "optionsEn": [
+        "$\\text{NO}_2$",
+        "$\\text{H}_2\\text{S}$",
+        "$\\text{HCl}$",
+        "$\\text{NH}_3$"
+      ],
+      "correctOptionIndex": 3,
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-14",
+      "qNo": "1.14",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "ধাতুবিদ্যা",
+      "topicEn": "Metallurgy",
+      "questionBn": "তাপীয় বিজারণ পদ্ধতিতে নিষ্কাশিত ধাতুটি হল —",
+      "questionEn": "The metal extracted by thermal reduction (carbon reduction) is —",
+      "answerBn": "সঠিক উত্তর: (c) $\\text{Fe}$ (আয়রন)। মধ্যম তড়িৎ-ধনাত্মক ধাতু যেমন $\\text{Fe}, \\text{Zn}$ কার্বন বিজারণ বা তাপীয় বিজারণ পদ্ধতিতে নিষ্কাশিত হয় (অপরদিকে $\\text{Mg}$ তড়িৎবিজারণ দ্বারা নিষ্কাশিত হয়)।",
+      "answerEn": "Correct answer: (c) $\\text{Fe}$ (Iron). Moderately reactive metals like $\\text{Fe}$ and $\\text{Zn}$ are extracted by thermal (carbon) reduction of their oxides.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$\\text{Ag}$",
+        "$\\text{Mg}$",
+        "$\\text{Fe}$",
+        "$\\text{Au}$"
+      ],
+      "optionsEn": [
+        "$\\text{Ag}$",
+        "$\\text{Mg}$",
+        "$\\text{Fe}$",
+        "$\\text{Au}$"
+      ],
+      "correctOptionIndex": 2,
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-1-15",
+      "qNo": "1.15",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "কোন্ রাসায়নিক বিক্রিয়াটিতে ক্লোরোফর্ম উৎপন্ন হয় তা শনাক্ত করো —",
+      "questionEn": "Identify the chemical reaction in which chloroform is produced —",
+      "answerBn": "সঠিক উত্তর: (c) $\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2$। বিক্ষিপ্ত সূর্যালোকে মিথিলিন ক্লোরাইডের সঙ্গে ক্লোরিনের প্রতিস্থাপন বিক্রিয়ায় ক্লোরোফর্ম ($\\text{CHCl}_3$) উৎপন্ন হয়।",
+      "answerEn": "Correct answer: (c) $\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2$. Substitution of dichloromethane with chlorine in diffused sunlight produces chloroform ($\\text{CHCl}_3$).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$\\text{CH}_4 + \\text{Cl}_2$",
+        "$\\text{CH}_3\\text{Cl} + \\text{Cl}_2$",
+        "$\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2$",
+        "$\\text{CHCl}_3 + \\text{Cl}_2$"
+      ],
+      "optionsEn": [
+        "$\\text{CH}_4 + \\text{Cl}_2$",
+        "$\\text{CH}_3\\text{Cl} + \\text{Cl}_2$",
+        "$\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2$",
+        "$\\text{CHCl}_3 + \\text{Cl}_2$"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "$\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CHCl}_3 + \\text{HCl}$"
+      ],
+      "stepsEn": [
+        "$\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CHCl}_3 + \\text{HCl}$"
+      ],
+      "repeatedYears": [
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-1",
+      "qNo": "2.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরিবেশের জন্য ভাবনা",
+      "topicEn": "Concerns about our Environment",
+      "questionBn": "ক্লোরিন পরমাণু ($\\text{Cl}$) ওজোন অণুর ($\\text{O}_3$) বিনষ্টি ঘটায় — একটি বিক্রিয়ার সাহায্যে দেখাও।",
+      "questionEn": "Show with a chemical reaction how a chlorine atom ($\\text{Cl}$) destroys an ozone molecule ($\\text{O}_3$).",
+      "answerBn": "$\\text{Cl}\\cdot + \\text{O}_3 \\to \\text{ClO}\\cdot + \\text{O}_2$ (সক্রিয় ক্লোরিন পরমাণু ওজোনকে ভেঙে অক্সিজেনে পরিণত করে)।",
+      "answerEn": "$\\text{Cl}\\cdot + \\text{O}_3 \\to \\text{ClO}\\cdot + \\text{O}_2$ (Active chlorine radical decomposes ozone into molecular oxygen).",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-2",
+      "qNo": "2.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরিবেশের জন্য ভাবনা",
+      "topicEn": "Concerns about our Environment",
+      "questionBn": "বায়ুমণ্ডলের কোন্ স্তরে সর্বনিম্ন তাপমাত্রা লক্ষ করা যায়?",
+      "questionEn": "In which layer of the atmosphere is the lowest temperature observed?",
+      "answerBn": "মেসোস্ফিয়ার (Mesosphere) — এর ঊর্ধ্বসীমা বা মেসোপজে তাপমাত্রা প্রায় $-93^\\circ\\text{C}$ পর্যন্ত নেমে যায়।",
+      "answerEn": "Mesosphere — at the mesopause, the temperature drops to about $-93^\\circ\\text{C}$.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-2-or",
+      "qNo": "2.2 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরিবেশের জন্য ভাবনা",
+      "topicEn": "Concerns about our Environment",
+      "questionBn": "আন্তর্জাতিক স্পেস স্টেশনের কক্ষপথটি বায়ুমণ্ডলের কোন্ স্তরে অবস্থিত?",
+      "questionEn": "In which layer of the atmosphere is the orbit of the International Space Station (ISS) located?",
+      "answerBn": "থার্মোস্ফিয়ার (Thermosphere) — আন্তর্জাতিক স্পেস স্টেশন ভূপৃষ্ঠ থেকে প্রায় $400\\text{ km}$ উচ্চতায় থার্মোস্ফিয়ার স্তরে আবর্তন করে (পর্ষদের প্রচলিত কিছু সহায়কায় এক্সোস্ফিয়ারের উল্লেখও থাকে, তবে উচ্চতা অনুযায়ী থার্মোস্ফিয়ার বিজ্ঞানসম্মতভাবে সঠিক)।",
+      "answerEn": "Thermosphere — the International Space Station orbits at about $400\\text{ km}$ altitude within the thermosphere (below the exosphere which begins above $\\sim 500\\text{ km}$).",
+      "importanceScore": 82,
+      "importanceTier": "Important",
+      "examinerTipBn": "ISS-এর কক্ষপথের উচ্চতা $\\approx 400\\text{ km}$, যা থার্মোস্ফিয়ার ($85\\text{--}500\\text{ km}$) স্তরের অন্তর্গত।",
+      "examinerTipEn": "The ISS orbits at $\\approx 400\\text{ km}$ altitude, which lies well within the thermosphere ($85\\text{--}500\\text{ km}$).",
+      "repeatedYears": [
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-3",
+      "qNo": "2.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "$P$ বনাম $\\frac{1}{V}$ লেখচিত্রের প্রকৃতি কী?",
+      "questionEn": "What is the nature of the $P$ versus $\\frac{1}{V}$ graph?",
+      "answerBn": "স্থির উষ্ণতায় নির্দিষ্ট ভরের গ্যাসের ক্ষেত্রে বয়েলের সূত্রানুসারে $P \\propto \\frac{1}{V}$ হওয়ায় $P$ বনাম $\\frac{1}{V}$ লেখচিত্রটি মূলবিন্দুগামী একটি সরলরেখা হয়।",
+      "answerEn": "By Boyle's law ($P \\propto \\frac{1}{V}$ at constant $T$), the $P$ versus $\\frac{1}{V}$ graph is a straight line passing through the origin.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "বয়েলের সূত্রের লেখচিত্র (Boyle's Law P–V Graph)",
+        "caption": "P বনাম V লেখচিত্র সমপরাবৃত্ত, আর P বনাম 1/V লেখচিত্র মূলবিন্দুগামী সরলরেখা।",
+        "scene": "gas-law-graph",
+        "variant": "boyle-pv"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-2-4",
+      "qNo": "2.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "পরম উষ্ণতার সঙ্গে গ্যাসের ঘনত্বের সম্পর্কটি লেখো।",
+      "questionEn": "Write the relation between the density of a gas and its absolute temperature.",
+      "answerBn": "স্থির চাপে গ্যাসের ঘনত্ব ($d$) পরম উষ্ণতার ($T$) ব্যস্তানুপাতিক, অর্থাৎ $d \\propto \\frac{1}{T}$ (যেহেতু $d = \\frac{PM}{RT}$)।",
+      "answerEn": "At constant pressure, the density ($d$) of a gas is inversely proportional to its absolute temperature ($T$), i.e., $d \\propto \\frac{1}{T}$ (from $d = \\frac{PM}{RT}$).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-5",
+      "qNo": "2.5",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "তাপের ঘটনাসমূহ",
+      "topicEn": "Thermal Phenomena",
+      "questionBn": "অ্যালুমিনিয়ামের দৈর্ঘ্য প্রসারণ গুণাঙ্ক $24 \\times 10^{-6}\\ ^\\circ\\text{C}^{-1}$ হলে, SI এককে এর মান কত হবে?",
+      "questionEn": "If the coefficient of linear expansion of aluminium is $24 \\times 10^{-6}\\ ^\\circ\\text{C}^{-1}$, what will be its value in SI unit?",
+      "answerBn": "SI এককে মান একই থাকবে: $24 \\times 10^{-6}\\text{ K}^{-1}$।",
+      "answerEn": "In SI unit, its value is $24 \\times 10^{-6}\\text{ K}^{-1}$.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-5-or",
+      "qNo": "2.5 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "তাপের ঘটনাসমূহ",
+      "topicEn": "Thermal Phenomena",
+      "questionBn": "কোন্ সূত্র থেকে গ্যাসের আয়তন প্রসারণ গুণাঙ্কের মান পাওয়া যায়?",
+      "questionEn": "From which law is the value of the coefficient of volume expansion of a gas obtained?",
+      "answerBn": "চার্লসের সূত্র (Charles's Law) থেকে গ্যাসের আয়তন প্রসারণ গুণাঙ্কের মান ($\\gamma_p = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1}$) পাওয়া যায়।",
+      "answerEn": "Charles's law gives the value of the volume expansion coefficient of a gas ($\\gamma_p = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1}$).",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-6",
+      "qNo": "2.6",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "আপতন কোণ বাড়ালে মাধ্যমের প্রতিসরাঙ্ক বাড়বে না কমবে?",
+      "questionEn": "If the angle of incidence is increased, will the refractive index of a medium increase or decrease?",
+      "answerBn": "কোনো পরিবর্তন হবে না (অপরিবর্তিত থাকবে), কারণ নির্দিষ্ট মাধ্যম ও নির্দিষ্ট বর্ণের আলোর ক্ষেত্রে প্রতিসরাঙ্ক আপতন কোণের ওপর নির্ভর করে না।",
+      "answerEn": "It remains unchanged, because for a given pair of media and a given colour of light, the refractive index is independent of the angle of incidence.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-7",
+      "qNo": "2.7",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "উত্তল লেন্স থেকে $f$ ও $2f$ দূরত্বের মধ্যে বস্তু রাখলে এর প্রতিবিম্ব কোথায় গঠিত হবে?",
+      "questionEn": "Where will the image be formed if an object is placed between $f$ and $2f$ in front of a convex lens?",
+      "answerBn": "লেন্সের বিপরীত পাশে $2f$-এর চেয়ে বেশি দূরত্বে ($2f$ এবং অসীমের মধ্যে) সদ, অবশীর্ষ ও বিবর্ধিত প্রতিবিম্ব গঠিত হবে।",
+      "answerEn": "On the opposite side of the lens beyond $2f$ (between $2f$ and infinity); the image is real, inverted, and magnified.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "উত্তল লেন্সে F₁ ও 2F₁-এর মধ্যে বস্তুর প্রতিবিম্ব (Convex Lens Object Between F₁ and 2F₁)",
+        "caption": "প্রতিবিম্বটি বিপরীত পাশে 2F₂-এর বাইরে সদ, অবশীর্ষ ও বিবর্ধিত হয়।",
+        "scene": "convex-lens-ray",
+        "variant": "object-between-f-2f"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-2-8",
+      "qNo": "2.8",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "numerical",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "একটি বর্তনীতে $6\\ \\Omega$ ও $3\\ \\Omega$ রোধের সমান্তরাল সমবায়ের সঙ্গে $1\\ \\Omega$ রোধকে শ্রেণি সমবায়ে যুক্ত করলে বর্তনীর তুল্য রোধ কত হবে?",
+      "questionEn": "In a circuit, if a $1\\ \\Omega$ resistor is connected in series with the parallel combination of $6\\ \\Omega$ and $3\\ \\Omega$ resistors, what is the equivalent resistance?",
+      "answerBn": "তুল্য রোধ $= 3\\ \\Omega$।",
+      "answerEn": "Equivalent resistance $= 3\\ \\Omega$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "$6\\ \\Omega$ ও $3\\ \\Omega$-এর সমান্তরাল সমবায়ের তুল্য রোধ: $R_p = \\frac{6 \\times 3}{6 + 3} = \\frac{18}{9} = 2\\ \\Omega$।",
+        "$1\\ \\Omega$ শ্রেণিতে যুক্ত করলে মোট তুল্য রোধ: $R = R_p + 1 = 2 + 1 = 3\\ \\Omega$।"
+      ],
+      "stepsEn": [
+        "Parallel combination of $6\\ \\Omega$ and $3\\ \\Omega$: $R_p = \\frac{6 \\times 3}{6 + 3} = 2\\ \\Omega$.",
+        "In series with $1\\ \\Omega$: $R = 2 + 1 = 3\\ \\Omega$."
+      ],
+      "repeatedYears": [
+        2019,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-9",
+      "qNo": "2.9",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "বার্লো চক্রের ঘূর্ণনের অভিমুখ কোন্ সূত্র দ্বারা নির্ণীত হয়?",
+      "questionEn": "By which rule is the direction of rotation of Barlow's wheel determined?",
+      "answerBn": "ফ্লেমিং-এর বামহস্ত নিয়ম (Fleming's Left-Hand Rule) দ্বারা।",
+      "answerEn": "Fleming's Left-Hand Rule.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-10",
+      "qNo": "2.10",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরমাণুর নিউক্লিয়াস",
+      "topicEn": "Atomic Nucleus",
+      "questionBn": "নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়ার একটি ব্যবহারিক প্রয়োগ উল্লেখ করো।",
+      "questionEn": "Mention one practical application of a controlled chain reaction.",
+      "answerBn": "নিউক্লীয় চুল্লিতে (পারমাণবিক বিদ্যুৎকেন্দ্রে) নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়ার মাধ্যমে নিউক্লীয় শক্তিকে তড়িৎশক্তিতে রূপান্তরিত করা হয়।",
+      "answerEn": "In nuclear reactors (nuclear power plants) to convert nuclear energy into electrical energy safely.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-10-or",
+      "qNo": "2.10 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরমাণুর নিউক্লিয়াস",
+      "topicEn": "Atomic Nucleus",
+      "questionBn": "নিউক্লীয় সংযোজনের আগে নিউক্লীয় বিভাজন ঘটানো হয় কেন?",
+      "questionEn": "Why is nuclear fission carried out before nuclear fusion?",
+      "answerBn": "নিউক্লীয় সংযোজন শুরু করার জন্য প্রায় $10^7\\text{--}10^8\\text{ K}$ অতি উচ্চ উষ্ণতার প্রয়োজন হয়, যা সৃষ্টির জন্য আগে নিউক্লীয় বিভাজন ঘটানো হয়।",
+      "answerEn": "Nuclear fusion requires an extremely high temperature ($\\sim 10^7\\text{--}10^8\\text{ K}$) to overcome electrostatic repulsion, which is generated by triggering nuclear fission first.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-11",
+      "qNo": "2.11",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 4,
+      "type": "match",
+      "topicBn": "পর্যায় সারণি ও ধাতুবিদ্যা",
+      "topicEn": "Periodic Table & Metallurgy",
+      "questionBn": "বামস্তম্ভের সঙ্গে ডানস্তম্ভের সামঞ্জস্য বিধান করো ($1 \\times 4 = 4$): (1) নোবেল গ্যাস, (2) ইনভার, (3) সর্বনিম্ন তড়িৎ-ঋণাত্মক মৌল, (4) $\\text{ZnO} + \\text{C} \\to \\text{Zn} + \\text{CO}$।",
+      "questionEn": "Match the Left Column with the Right Column ($1 \\times 4 = 4$): (1) Noble gas, (2) Invar, (3) Least electronegative element, (4) $\\text{ZnO} + \\text{C} \\to \\text{Zn} + \\text{CO}$.",
+      "answerBn": "সঠিক মিল: (1) নোবেল গ্যাস — (b) $\\text{Rn}$; (2) ইনভার — (d) একটি সংকর ধাতু; (3) সর্বনিম্ন তড়িৎ-ঋণাত্মক মৌল — (a) $\\text{Cs}$; (4) $\\text{ZnO} + \\text{C} \\to \\text{Zn} + \\text{CO}$ — (c) কার্বন দ্বারা বিজারণ।",
+      "answerEn": "Correct matches: (1) Noble gas — (b) $\\text{Rn}$; (2) Invar — (d) An alloy; (3) Least electronegative element — (a) $\\text{Cs}$; (4) $\\text{ZnO} + \\text{C} \\to \\text{Zn} + \\text{CO}$ — (c) Carbon reduction.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "বামস্তম্ভ (Left Column)",
+          "ডানস্তম্ভ (Right Column)",
+          "সঠিক উত্তর (Match)"
+        ],
+        "rows": [
+          [
+            "(1) নোবেল গ্যাস (Noble gas)",
+            "(a) Cs",
+            "(b) Rn"
+          ],
+          [
+            "(2) ইনভার (Invar)",
+            "(b) Rn",
+            "(d) একটি সংকর ধাতু"
+          ],
+          [
+            "(3) সর্বনিম্ন তড়িৎ-ঋণাত্মক মৌল (Least electronegative)",
+            "(c) কার্বন দ্বারা বিজারণ",
+            "(a) Cs"
+          ],
+          [
+            "(4) ZnO + C → Zn + CO",
+            "(d) একটি সংকর ধাতু",
+            "(c) কার্বন দ্বারা বিজারণ"
+          ]
+        ],
+        "caption": "মাধ্যমিক ২০২৪ — বিভাগ 'খ' প্রশ্ন ২.১১ (স্তম্ভ মেলানো)"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-2-12",
+      "qNo": "2.12",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "আয়নীয় ও সমযোজী বন্ধন",
+      "topicEn": "Ionic & Covalent Bonding",
+      "questionBn": "জল ও বেঞ্জিনের মধ্যে কোনটিতে $\\text{KCl}$ দ্রবীভূত হয়?",
+      "questionEn": "Between water and benzene, in which solvent does $\\text{KCl}$ dissolve?",
+      "answerBn": "জলে দ্রবীভূত হয়, কারণ $\\text{KCl}$ একটি আয়নীয় যৌগ এবং জল একটি ধ্রুবীয় দ্রাবক (বেঞ্জিন অধ্রুবীয় জৈব দ্রাবক)।",
+      "answerEn": "Water, because $\\text{KCl}$ is an ionic compound and dissolves in polar solvents like water (not in non-polar benzene).",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-13",
+      "qNo": "2.13",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "তড়িৎপ্রবাহ ও রাসায়নিক বিক্রিয়া",
+      "topicEn": "Electricity & Chemical Reactions",
+      "questionBn": "জলের তড়িৎবিশ্লেষণের সময় কোন্ তড়িদ্বারে জারণ ঘটে?",
+      "questionEn": "At which electrode does oxidation occur during the electrolysis of water?",
+      "answerBn": "অ্যানোডে জারণ ঘটে ($4\\text{OH}^- - 4e^- \\to 2\\text{H}_2\\text{O} + \\text{O}_2\\uparrow$) এবং অক্সিজেন গ্যাস উৎপন্ন হয়।",
+      "answerEn": "Oxidation occurs at the anode ($4\\text{OH}^- - 4e^- \\to 2\\text{H}_2\\text{O} + \\text{O}_2\\uparrow$), liberating oxygen gas.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2025
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "জলের তড়িৎবিশ্লেষণ কোশ (Electrolysis of Acidulated Water)",
+        "caption": "অ্যানোডে জারণ ঘটে O₂ উৎপন্ন হয় এবং ক্যাথোডে বিজারণ ঘটে H₂ উৎপন্ন হয়।",
+        "scene": "electrolysis"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-2-13-or",
+      "qNo": "2.13 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "তড়িৎপ্রবাহ ও রাসায়নিক বিক্রিয়া",
+      "topicEn": "Electricity & Chemical Reactions",
+      "questionBn": "তড়িৎবিশ্লেষণের সময় $\\text{AC}$ আর $\\text{DC}$-এর মধ্যে কোনটি ব্যবহৃত হয়?",
+      "questionEn": "Between $\\text{AC}$ and $\\text{DC}$, which one is used during electrolysis?",
+      "answerBn": "$\\text{DC}$ (সমপ্রবাহ / Direct Current) ব্যবহৃত হয়।",
+      "answerEn": "$\\text{DC}$ (Direct Current).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-14",
+      "qNo": "2.14",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "তড়িৎপ্রবাহ ও রাসায়নিক বিক্রিয়া",
+      "topicEn": "Electricity & Chemical Reactions",
+      "questionBn": "$\\text{HCl}$ গ্যাসের জলীয় দ্রবণ তড়িৎ পরিবহন করে কেন?",
+      "questionEn": "Why does an aqueous solution of $\\text{HCl}$ gas conduct electricity?",
+      "answerBn": "$\\text{HCl}$ সমযোজী যৌগ হলেও ধ্রুবীয় প্রকৃতির হওয়ায় জলে দ্রবীভূত হয়ে আয়নিত হয় ($\\text{HCl} + \\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{Cl}^-$); এই মুক্ত $\\text{H}_3\\text{O}^+$ ও $\\text{Cl}^-$ আয়নগুলি তড়িৎ পরিবহন করে।",
+      "answerEn": "Being a polar covalent compound, $\\text{HCl}$ ionizes in water ($\\text{HCl} + \\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{Cl}^-$); these free ions conduct electricity.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-15",
+      "qNo": "2.15",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "অ্যামোনিয়া থেকে উৎপন্ন একটি জৈব সারের নাম ও সংকেত লেখো।",
+      "questionEn": "Write the name and formula of an organic fertilizer produced from ammonia.",
+      "answerBn": "নাম: ইউরিয়া (Urea); সংকেত: $\\text{CO(NH}_2)_2$।",
+      "answerEn": "Name: Urea; Formula: $\\text{CO(NH}_2)_2$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-15-or",
+      "qNo": "2.15 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "সিলভার নাইট্রেটের জলীয় দ্রবণে $\\text{H}_2\\text{S}$ গ্যাস চালনা করলে যে কালো রঙের অধঃক্ষেপ পড়ে তার সংকেত লেখো।",
+      "questionEn": "Write the formula of the black precipitate formed when $\\text{H}_2\\text{S}$ gas is passed through an aqueous solution of silver nitrate.",
+      "answerBn": "সিলভার সালফাইড: $\\text{Ag}_2\\text{S}$। বিক্রিয়া: $2\\text{AgNO}_3 + \\text{H}_2\\text{S} \\to \\text{Ag}_2\\text{S}\\downarrow + 2\\text{HNO}_3$।",
+      "answerEn": "Silver sulphide: $\\text{Ag}_2\\text{S}$ ($2\\text{AgNO}_3 + \\text{H}_2\\text{S} \\to \\text{Ag}_2\\text{S}\\downarrow + 2\\text{HNO}_3$).",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-16",
+      "qNo": "2.16",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "মেলামাইন প্রস্তুতির জন্য কোন্ যৌগ ব্যবহৃত হয়?",
+      "questionEn": "Which compound is used for the preparation of melamine?",
+      "answerBn": "ইউরিয়া ($\\text{CO(NH}_2)_2$)।",
+      "answerEn": "Urea ($\\text{CO(NH}_2)_2$).",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-17",
+      "qNo": "2.17",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "$\\text{C}_2\\text{H}_6\\text{O}$ সংকেত দ্বারা যে দুটি ভিন্ন কার্যকরীমূলক যুক্ত জৈব যৌগ চিহ্নিত করা যায় তাদের নাম লেখো।",
+      "questionEn": "Write the names of the two organic compounds having different functional groups represented by the molecular formula $\\text{C}_2\\text{H}_6\\text{O}$.",
+      "answerBn": "(১) ইথাইল অ্যালকোহল বা ইথানল ($\\text{CH}_3\\text{CH}_2\\text{OH}$) এবং (২) ডাইমিথাইল ইথার বা মিথক্সিমিথেন ($\\text{CH}_3\\text{OCH}_3$)।",
+      "answerEn": "(1) Ethyl alcohol / Ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$) and (2) Dimethyl ether / Methoxymethane ($\\text{CH}_3\\text{OCH}_3$).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-18",
+      "qNo": "2.18",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "LPG-এর মূল উপাদানের গঠনমূলক সংকেত লেখো।",
+      "questionEn": "Write the structural formula of the main constituent of LPG.",
+      "answerBn": "LPG-এর মূল উপাদান $n$-বিউটেন ($\\text{C}_4\\text{H}_{10}$)। গঠনমূলক সংকেত: $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_3$।",
+      "answerEn": "The main constituent of LPG is $n$-butane ($\\text{C}_4\\text{H}_{10}$): $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_3$.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-2-18-or",
+      "qNo": "2.18 (অথবা)",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্নোত্তর (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "$1,1,2,2$-টেট্রাব্রোমোইথেনের গঠনমূলক সংকেত লেখো।",
+      "questionEn": "Write the structural formula of $1,1,2,2$-tetrabromoethane.",
+      "answerBn": "গঠনমূলক সংকেত: $\\text{CHBr}_2-\\text{CHBr}_2$ (অর্থাৎ দুটি কার্বনের প্রতিটির সঙ্গে দুটি করে $-\\text{Br}$ ও একটি করে $-\\text{H}$ একবন্ধনে যুক্ত)।",
+      "answerEn": "Structural formula: $\\text{CHBr}_2-\\text{CHBr}_2$ (each of the two carbons bonded to two $\\text{Br}$ atoms and one $\\text{H}$ atom, joined by a $\\text{C}-\\text{C}$ single bond).",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-1",
+      "qNo": "3.1",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরিবেশের জন্য ভাবনা",
+      "topicEn": "Concerns about our Environment",
+      "questionBn": "Fire Ice-এর সংকেত লেখো। এর থেকে কীভাবে মিথেন গ্যাস পাওয়া যায়? ($1 + 1$)",
+      "questionEn": "Write the formula of Fire Ice. How is methane gas obtained from it? ($1 + 1$)",
+      "answerBn": "ফায়ার আইস (মিথেন হাইড্রেট)-এর সংকেত: $4\\text{CH}_4 \\cdot 23\\text{H}_2\\text{O}$। সমুদ্রতলের হিমশীতল জলে উচ্চ চাপে আবদ্ধ এই কেলাসাকার মিথেন হাইড্রেটকে উত্তপ্ত করলে বা চাপ কমালে এটি বিয়োজিত হয়ে প্রচুর মিথেন ($\\text{CH}_4$) গ্যাস ও জল উৎপন্ন করে।",
+      "answerEn": "Formula of Fire Ice (methane hydrate): $4\\text{CH}_4 \\cdot 23\\text{H}_2\\text{O}$. When this ice-like solid clathrate trapped on the ocean floor is heated or depressurized, it decomposes to release methane ($\\text{CH}_4$) gas and water.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-2",
+      "qNo": "3.2",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "numerical",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "$-3^\\circ\\text{C}$ উষ্ণতায় নির্দিষ্ট পরিমাণ একটি গ্যাসের আয়তন $750\\text{ cm}^3$। গ্যাসটিকে স্থির চাপে উত্তপ্ত করা হল যতক্ষণ না পর্যন্ত এর আয়তন $1\\text{ L}$ হয়। এর চূড়ান্ত উষ্ণতা কত?",
+      "questionEn": "A fixed mass of gas occupies $750\\text{ cm}^3$ at $-3^\\circ\\text{C}$. It is heated at constant pressure until its volume becomes $1\\text{ L}$. What is its final temperature?",
+      "answerBn": "গ্যাসটির চূড়ান্ত উষ্ণতা $= 360\\text{ K}$ বা $87^\\circ\\text{C}$।",
+      "answerEn": "The final temperature of the gas is $360\\text{ K}$ or $87^\\circ\\text{C}$.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "প্রদত্ত: $T_1 = -3 + 273 = 270\\text{ K}$, $V_1 = 750\\text{ cm}^3$, $V_2 = 1\\text{ L} = 1000\\text{ cm}^3$।",
+        "চার্লসের সূত্রানুসারে, $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$।",
+        "$T_2 = \\frac{V_2 \\times T_1}{V_1} = \\frac{1000 \\times 270}{750} = 360\\text{ K}$।",
+        "সেলসিয়াস স্কেলে উষ্ণতা $t_2 = 360 - 273 = 87^\\circ\\text{C}$।"
+      ],
+      "stepsEn": [
+        "Given: $T_1 = -3 + 273 = 270\\text{ K}$, $V_1 = 750\\text{ cm}^3$, $V_2 = 1\\text{ L} = 1000\\text{ cm}^3$.",
+        "By Charles's law: $T_2 = \\frac{V_2 T_1}{V_1} = \\frac{1000 \\times 270}{750} = 360\\text{ K}$.",
+        "In Celsius: $t_2 = 360 - 273 = 87^\\circ\\text{C}$."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-2-or",
+      "qNo": "3.2 (অথবা)",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "numerical",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "$4\\text{ atm}$ চাপে ও $27^\\circ\\text{C}$ উষ্ণতায় $8\\text{ g}$ $\\text{H}_2$ গ্যাসের ($\\text{H} = 1$) আয়তন কত হবে? [$R = 0.082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$]",
+      "questionEn": "What will be the volume of $8\\text{ g}$ of $\\text{H}_2$ gas ($\\text{H} = 1$) at $4\\text{ atm}$ pressure and $27^\\circ\\text{C}$? [$R = 0.082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$]",
+      "answerBn": "$\\text{H}_2$ গ্যাসের আয়তন হবে $24.6\\text{ L}$।",
+      "answerEn": "The volume of $\\text{H}_2$ gas will be $24.6\\text{ L}$.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "প্রদত্ত: $P = 4\\text{ atm}$, $T = 27 + 273 = 300\\text{ K}$, $\\text{H}_2$-এর মোলার ভর $M = 2\\text{ g}\\cdot\\text{mol}^{-1}$।",
+        "মোল সংখ্যা $n = \\frac{w}{M} = \\frac{8}{2} = 4\\text{ mol}$।",
+        "আদর্শ গ্যাস সমীকরণ $PV = nRT$ থেকে পাই: $V = \\frac{nRT}{P} = \\frac{4 \\times 0.082 \\times 300}{4} = 24.6\\text{ L}$।"
+      ],
+      "stepsEn": [
+        "Given: $P = 4\\text{ atm}$, $T = 27 + 273 = 300\\text{ K}$, $n = \\frac{8}{2} = 4\\text{ mol}$.",
+        "From $PV = nRT$: $V = \\frac{4 \\times 0.082 \\times 300}{4} = 24.6\\text{ L}$."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-3",
+      "qNo": "3.3",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "numerical",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "একটি সমবাহু প্রিজমের পৃষ্ঠে একটি আলোকরশ্মি কত কোণে আপতিত হলে রশ্মিটির ন্যূনতম চ্যুতিকোণ $20^\\circ$ হবে?",
+      "questionEn": "At what angle of incidence should a ray of light fall on the face of an equilateral prism so that the angle of minimum deviation is $20^\\circ$?",
+      "answerBn": "প্রিজমের পৃষ্ঠে আলোকরশ্মি $40^\\circ$ কোণে আপতিত হলে ন্যূনতম চ্যুতিকোণ $20^\\circ$ হবে।",
+      "answerEn": "The angle of incidence must be $40^\\circ$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সমবাহু প্রিজমের প্রতিসারক কোণ $A = 60^\\circ$ এবং ন্যূনতম চ্যুতিকোণ $\\delta_m = 20^\\circ$।",
+        "ন্যূনতম চ্যুতির শর্তে $i_1 = i_2 = i$ এবং $\\delta_m = 2i - A$।",
+        "$20^\\circ = 2i - 60^\\circ \\implies 2i = 80^\\circ \\implies i = 40^\\circ$।"
+      ],
+      "stepsEn": [
+        "For an equilateral prism, $A = 60^\\circ$ and $\\delta_m = 20^\\circ$.",
+        "Using $\\delta_m = 2i - A$: $20^\\circ = 2i - 60^\\circ \\implies 2i = 80^\\circ \\implies i = 40^\\circ$."
+      ],
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-3-or",
+      "qNo": "3.3 (অথবা)",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "numerical",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "$2\\text{ mm}$ বেধের একটি কাচের ফলক অতিক্রম করতে একটি আলোকরশ্মির কত সময় লাগবে তা গণনা করো। কাচের প্রতিসরাঙ্ক $= 1.5$।",
+      "questionEn": "Calculate the time taken by a ray of light to cross a glass slab of thickness $2\\text{ mm}$. Refractive index of glass $= 1.5$.",
+      "answerBn": "আলোকরশ্মিটির $10^{-11}\\text{ s}$ সময় লাগবে।",
+      "answerEn": "The time taken by the ray of light is $10^{-11}\\text{ s}$.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "কাচের মধ্যে আলোর বেগ $v = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.5} = 2 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$।",
+        "কাচের ফলকের বেধ $d = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$।",
+        "প্রয়োজনীয় সময় $t = \\frac{d}{v} = \\frac{2 \\times 10^{-3}}{2 \\times 10^8} = 10^{-11}\\text{ s}$।"
+      ],
+      "stepsEn": [
+        "Velocity of light in glass: $v = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.5} = 2 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$.",
+        "Thickness $d = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$.",
+        "Time taken $t = \\frac{d}{v} = \\frac{2 \\times 10^{-3}}{2 \\times 10^8} = 10^{-11}\\text{ s}$."
+      ],
+      "repeatedYears": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-4",
+      "qNo": "3.4",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "একটি বৈদ্যুতিক কোশের অভ্যন্তরীণ রোধ ও EMF-এর মধ্যে সম্পর্ক প্রতিষ্ঠা করো।",
+      "questionEn": "Establish the relation between the internal resistance and EMF of an electric cell.",
+      "answerBn": "$E$ তড়িচ্চালক বল ও $r$ অভ্যন্তরীণ রোধবিশিষ্ট কোনো কোশকে $R$ বহিঃস্থ রোধের সঙ্গে যুক্ত করলে বর্তনীর প্রবাহমাত্রা $I$ হয়। অভ্যন্তরীণ নষ্ট ভোল্ট $v = Ir$ এবং বহিঃস্থ প্রান্তীয় বিভব প্রভেদ $V = IR$। শক্তির সংরক্ষণ অনুযায়ী $E = V + Ir = IR + Ir = I(R + r)$, বা $r = \\left(\\frac{E - V}{V}\\right)R$।",
+      "answerEn": "When a cell of EMF $E$ and internal resistance $r$ drives current $I$ through an external resistor $R$, the terminal potential difference is $V = IR$ and the lost volt is $Ir$. Hence $E = V + Ir = I(R + r)$, or $r = \\left(\\frac{E - V}{V}\\right)R$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "তড়িৎকোশ ও রোধকের বদ্ধ বর্তনী (Closed Circuit with Cell and Resistors)",
+        "caption": "বদ্ধ বর্তনীতে E = V + Ir = I(R + r)।",
+        "scene": "ohm-circuit",
+        "variant": "series"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-3-5",
+      "qNo": "3.5",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "আয়নীয় ও সমযোজী বন্ধন",
+      "topicEn": "Ionic & Covalent Bonding",
+      "questionBn": "অষ্টক সূত্রের সংজ্ঞা দাও। অষ্টক সূত্রের ব্যতিক্রম দেখা যায় এমন দুটি যৌগের উদাহরণ দাও। ($1 + 1$)",
+      "questionEn": "Define the octet rule. Give examples of two compounds that show exception to the octet rule. ($1 + 1$)",
+      "answerBn": "অষ্টক সূত্র: রাসায়নিক বিক্রিয়াকালে বিভিন্ন মৌলের পরমাণু ইলেকট্রন গ্রহণ, বর্জন বা সমভাবে ব্যবহারের মাধ্যমে সর্ববহিঃস্থ কক্ষে $8$ টি ইলেকট্রন অর্জন করে নিকটতম নিষ্ক্রিয় গ্যাসের সুস্থিত বিন্যাস লাভের প্রবণতা দেখায় — এই নিয়মকে অষ্টক সূত্র বলে। ব্যতিক্রমী যৌগ: $\\text{LiH}$ (দ্বৈত পূর্তি), $\\text{BF}_3$ (অষ্টক সংকোচন), $\\text{PCl}_5$ বা $\\text{SF}_6$ (অষ্টক সম্প্রসারণ)।",
+      "answerEn": "Octet rule: Atoms tend to gain, lose, or share electrons during chemical bonding so as to acquire $8$ electrons in their valence shell like noble gases. Exceptions: $\\text{LiH}$ (duplet), $\\text{BF}_3$ (incomplete octet), and $\\text{PCl}_5$ or $\\text{SF}_6$ (expanded octet).",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-5-or",
+      "qNo": "3.5 (অথবা)",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "আয়নীয় ও সমযোজী বন্ধন",
+      "topicEn": "Ionic & Covalent Bonding",
+      "questionBn": "আয়নীয় যৌগ ও সমযোজী যৌগের দুটি গুরুত্বপূর্ণ পার্থক্য লেখো।",
+      "questionEn": "Write two important differences between ionic compounds and covalent compounds.",
+      "answerBn": "(১) গলনাঙ্ক ও স্ফুটনাঙ্ক: আয়নীয় যৌগের গলনাঙ্ক ও স্ফুটনাঙ্ক অত্যন্ত বেশি হয়; সমযোজী যৌগের গলনাঙ্ক ও স্ফুটনাঙ্ক তুলনামূলকভাবে অনেক কম। (২) তড়িৎ পরিবাহিতা: আয়নীয় যৌগ গলিত অবস্থায় বা জলীয় দ্রবণে তীব্র তড়িৎ পরিবাহী; সমযোজী যৌগ সাধারণত তড়িৎ অপরিবাহী।",
+      "answerEn": "(1) Melting & boiling points: Ionic compounds have high melting and boiling points, whereas covalent compounds generally have low melting and boiling points. (2) Electrical conductivity: Ionic compounds conduct electricity in molten or aqueous state, whereas covalent compounds are generally non-conductors.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "বিষয় (Property)",
+          "আয়নীয় যৌগ (Ionic Compound)",
+          "সমযোজী যৌগ (Covalent Compound)"
+        ],
+        "rows": [
+          [
+            "গলনাঙ্ক ও স্ফুটনাঙ্ক",
+            "অত্যন্ত উচ্চ (দৃঢ় স্থির-তড়িৎ বল)",
+            "সাধারণত কম (দুর্বল আন্তঃআণবিক বল)"
+          ],
+          [
+            "তড়িৎ পরিবাহিতা",
+            "গলিত বা জলীয় দ্রবণে সুপরিবাহী",
+            "সাধারণত তড়িৎ অপরিবাহী"
+          ]
+        ],
+        "caption": "আয়নীয় ও সমযোজী যৌগের পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-3-6",
+      "qNo": "3.6",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "আয়নীয় ও সমযোজী বন্ধন",
+      "topicEn": "Ionic & Covalent Bonding",
+      "questionBn": "আয়নীয় যৌগের ক্ষেত্রে আণবিক ওজনের পরিবর্তে সংকেত ওজন ব্যবহার করা যথাযথ কেন?",
+      "questionEn": "Why is it more appropriate to use formula weight instead of molecular weight for ionic compounds?",
+      "answerBn": "আয়নীয় যৌগে (যেমন $\\text{NaCl}$) কোনো স্বতন্ত্র অণুর অস্তিত্ব থাকে না; এর কেলাসে অসংখ্য $\\text{Na}^+$ এবং $\\text{Cl}^-$ আয়ন স্থির-তড়িৎ আকর্ষণ বল দ্বারা ত্রিমাত্রিক জালক গঠন করে থাকে। যেহেতু পৃথক অণু নেই, কেবল ক্যাটায়ন ও অ্যানায়নের সরলতম অনুপাত প্রকাশকারী সংকেত আছে, তাই আয়নীয় যৌগের ক্ষেত্রে আণবিক ওজনের পরিবর্তে সংকেত ওজন (যেমন $\\text{NaCl}$-এর সংকেত ভর $= 23 + 35.5 = 58.5$) ব্যবহার করা যথাযথ।",
+      "answerEn": "Ionic compounds like $\\text{NaCl}$ do not exist as discrete molecules; they form a giant three-dimensional crystal lattice of oppositely charged ions. Since the chemical formula represents only the simplest ratio of ions rather than a discrete molecule, formula weight ($58.5$ for $\\text{NaCl}$) is used instead of molecular weight.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-7",
+      "qNo": "3.7",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "অ্যামোনিয়া গ্যাস শুষ্ক করার জন্য গাঢ় $\\text{H}_2\\text{SO}_4$ ব্যবহার করা হয় না কেন?",
+      "questionEn": "Why is concentrated $\\text{H}_2\\text{SO}_4$ not used for drying ammonia gas?",
+      "answerBn": "অ্যামোনিয়া ($\\text{NH}_3$) ক্ষারধর্মী গ্যাস এবং গাঢ় সালফিউরিক অ্যাসিড ($\\text{H}_2\\text{SO}_4$) তীব্র অ্যাসিডধর্মী। তাই গাঢ় $\\text{H}_2\\text{SO}_4$ দিয়ে $\\text{NH}_3$ শুষ্ক করতে গেলে এরা পরস্পর রাসায়নিক বিক্রিয়া করে অ্যামোনিয়াম সালফেট লবণ উৎপন্ন করে: $2\\text{NH}_3 + \\text{H}_2\\text{SO}_4 \\to (\\text{NH}_4)_2\\text{SO}_4$। তাই $\\text{NH}_3$ শুষ্ক করতে ক্ষারীয় নিরুদক পোড়া চুন ($\\text{CaO}$) ব্যবহৃত হয়।",
+      "answerEn": "Ammonia ($\\text{NH}_3$) is basic while concentrated $\\text{H}_2\\text{SO}_4$ is acidic, so they react chemically to form ammonium sulphate salt: $2\\text{NH}_3 + \\text{H}_2\\text{SO}_4 \\to (\\text{NH}_4)_2\\text{SO}_4$. Hence basic quicklime ($\\text{CaO}$) is used instead.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-8",
+      "qNo": "3.8",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "ধাতুবিদ্যা",
+      "topicEn": "Metallurgy",
+      "questionBn": "সোডিয়াম ক্লোরাইডের তড়িৎবিশ্লেষণের মাধ্যমে সোডিয়াম ধাতু নিষ্কাশনের সময়ে অনার্দ্র ক্যালসিয়াম ক্লোরাইড যোগ করা হয় কেন?",
+      "questionEn": "Why is anhydrous calcium chloride added during the extraction of sodium metal by electrolysis of molten sodium chloride?",
+      "answerBn": "বিশুদ্ধ $\\text{NaCl}$-এর গলনাঙ্ক অত্যন্ত বেশি (প্রায় $801^\\circ\\text{C}$), যে উষ্ণতায় উৎপন্ন সোডিয়াম ধাতু বাষ্পীভূত হয়ে যায় এবং প্রচুর তাপশক্তি ব্যয় হয়। $\\text{NaCl}$-এর সঙ্গে অনার্দ্র $\\text{CaCl}_2$ (ও সামান্য $\\text{KF}$) মেশালে মিশ্রণের গলনাঙ্ক কমে প্রায় $580^\\circ\\text{C}\\text{--}600^\\circ\\text{C}$ হয়, ফলে কম তাপশক্তিতে নিরাপদে $\\text{Na}$ নিষ্কাশন করা সম্ভব হয়।",
+      "answerEn": "Pure $\\text{NaCl}$ has a very high melting point ($\\approx 801^\\circ\\text{C}$), at which sodium vaporizes and energy cost is high. Adding anhydrous $\\text{CaCl}_2$ lowers the fusion temperature of the electrolyte mixture to about $580^\\circ\\text{C}\\text{--}600^\\circ\\text{C}$, enabling safe and economical extraction.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-8-or",
+      "qNo": "3.8 (অথবা)",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "ধাতুবিদ্যা",
+      "topicEn": "Metallurgy",
+      "questionBn": "লোহায় মরচে পড়া প্রতিরোধের দুটি উপায় উল্লেখ করো।",
+      "questionEn": "Mention two methods for preventing rusting of iron.",
+      "answerBn": "(১) লোহার বস্তুর ওপর রং, বার্নিশ বা আলকাতরার প্রলেপ দিয়ে বাতাস ও জলীয় বাষ্পের সংস্পর্শ রোধ করা। (২) গ্যালভানাইজেশন (লোহার ওপর জিঙ্কের প্রলেপ) অথবা তড়িৎলেপনের মাধ্যমে নিকেল বা ক্রোমিয়ামের প্রলেপ দেওয়া।",
+      "answerEn": "(1) Painting, varnishing, or greasing the iron surface to prevent contact with air and moisture. (2) Galvanization (coating iron with zinc) or electroplating with nickel/chromium.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-9",
+      "qNo": "3.9",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "ডিনেচার্ড স্পিরিট কী?",
+      "questionEn": "What is denatured spirit?",
+      "answerBn": "শিল্পক্ষেত্রে ব্যবহৃত রেক্টিফায়েড স্পিরিটকে ($95.6\\%$ ইথানল) পানের অযোগ্য করার জন্য এর সঙ্গে প্রায় $10\\%$ বিষাক্ত মিথানল এবং সামান্য পিরিডিন, ন্যাপথা বা কপার সালফেট মেশানো হয়। এই মিশ্রণকে মেথিলেটেড স্পিরিট বা ডিনেচার্ড স্পিরিট বলে।",
+      "answerEn": "Rectified spirit ($95.6\\%$ ethanol) made unfit for human consumption by adding about $10\\%$ poisonous methanol along with small amounts of pyridine, naphtha, or copper sulphate is called denatured spirit (methylated spirit).",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-3-9-or",
+      "qNo": "3.9 (অথবা)",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন",
+      "groupTitleEn": "Group C — Short Answer Questions",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "ইথাইল অ্যালকোহল ও অ্যাসিটিক অ্যাসিডের একটি করে ব্যবহার লেখো। ($1 + 1$)",
+      "questionEn": "Write one use each of ethyl alcohol and acetic acid. ($1 + 1$)",
+      "answerBn": "(১) ইথাইল অ্যালকোহলের ব্যবহার: রং, বার্নিশ, ওষুধ ও সুগন্ধি শিল্পে দ্রাবক রূপে এবং জীবাণুনাশক (হ্যান্ড স্যানিটাইজার) তৈরিতে ব্যবহৃত হয়। (২) অ্যাসিটিক অ্যাসিডের ব্যবহার: $5\\text{--}8\\%$ জলীয় দ্রবণ ভিনিগার রূপে খাদ্য ও আচার সংরক্ষণে এবং সাদা লেড ও রেয়ন তৈরিতে ব্যবহৃত হয়।",
+      "answerEn": "(1) Ethyl alcohol: Used as a solvent in paints, varnishes, medicines, and perfumes, and as an antiseptic. (2) Acetic acid: Used as vinegar ($5\\text{--}8\\%$ aqueous solution) for food preservation and in making rayon and cellulose acetate.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-1",
+      "qNo": "4.1",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "গ্যাসের আচরণ",
+      "topicEn": "Behaviour of Gases",
+      "questionBn": "একটি ঘটনা উল্লেখ করো যেখান থেকে বোঝা যায় যে গ্যাসের অণুগুলি সর্বদা গতিশীল। গ্যাসের গতিতত্ত্বের ত্রুটিপূর্ণ স্বীকার্য দুটি উল্লেখ করো। ($1 + 2$)",
+      "questionEn": "Mention one phenomenon that proves gas molecules are always in motion. State the two faulty postulates of the kinetic theory of gases. ($1 + 2$)",
+      "answerBn": "ঘটনা: ঘরের এক কোণে সুগন্ধি বা ধূপকাঠি জ্বালালে তার গন্ধ ব্যাপন প্রক্রিয়ায় খুব দ্রুত সারা ঘরে ছড়িয়ে পড়ে — এ থেকে বোঝা যায় গ্যাসের অণুগুলি সর্বদা গতিশীল। গ্যাসের গতিতত্ত্বের দুটি ত্রুটিপূর্ণ স্বীকার্য: (১) গ্যাস অণুগুলির নিজস্ব আয়তন গ্যাসাধারের মোট আয়তনের তুলনায় নগণ্য ধরা হয়েছে (উচ্চ চাপে এটি সঠিক নয়)। (২) গ্যাস অণুগুলির মধ্যে কোনো আন্তঃআণবিক আকর্ষণ বা বিকর্ষণ বল নেই ধরা হয়েছে (নিম্ন উষ্ণতা ও উচ্চ চাপে আকর্ষণ বল কার্যকর হয়)।",
+      "answerEn": "Phenomenon: Diffusion — the fragrance of incense or perfume lit in one corner of a room spreads quickly throughout the room, proving constant motion of gas molecules. Two faulty postulates: (1) The volume occupied by gas molecules themselves is negligible compared to the container volume (fails at high pressure). (2) There are no intermolecular forces of attraction between gas molecules (fails at high pressure and low temperature).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-2",
+      "qNo": "4.2",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "numerical",
+      "topicBn": "রাসায়নিক গণনা",
+      "topicEn": "Chemical Calculations",
+      "questionBn": "$21\\text{ g}$ লোহিত তপ্ত আয়রনের ওপর দিয়ে স্টিম চালনা করলে কী পরিমাণ $\\text{H}_2$ পাওয়া যাবে? STP-তে ওই $\\text{H}_2$-এর আয়তন কত হবে? [$\\text{Fe} = 56$] ($2 + 1$)",
+      "questionEn": "What mass of $\\text{H}_2$ will be obtained when steam is passed over $21\\text{ g}$ of red-hot iron? What will be the volume of that $\\text{H}_2$ at STP? [$\\text{Fe} = 56$] ($2 + 1$)",
+      "answerBn": "উৎপন্ন $\\text{H}_2$-এর ভর $= 1\\text{ g}$ এবং STP-তে আয়তন $= 11.2\\text{ L}$।",
+      "answerEn": "Mass of $\\text{H}_2$ obtained $= 1\\text{ g}$, and its volume at STP $= 11.2\\text{ L}$.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সমিত রাসায়নিক সমীকরণ: $3\\text{Fe} + 4\\text{H}_2\\text{O}\\ (\\text{steam}) \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2\\uparrow$",
+        "$3\\text{ mol Fe} = 3 \\times 56 = 168\\text{ g}$ থেকে উৎপন্ন $\\text{H}_2 = 4 \\times 2 = 8\\text{ g}$ ($4\\text{ mol}$)।",
+        "অতএব $21\\text{ g Fe}$ থেকে প্রাপ্ত $\\text{H}_2$-এর ভর $= \\frac{8 \\times 21}{168} = 1\\text{ g}$।",
+        "$1\\text{ g}$ $\\text{H}_2$-এর মোল সংখ্যা $= \\frac{1}{2} = 0.5\\text{ mol}$।",
+        "STP-তে $0.5\\text{ mol}$ $\\text{H}_2$-এর আয়তন $= 0.5 \\times 22.4 = 11.2\\text{ L}$।"
+      ],
+      "stepsEn": [
+        "Balanced equation: $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2\\uparrow$.",
+        "$3 \\times 56 = 168\\text{ g}$ of $\\text{Fe}$ produces $4 \\times 2 = 8\\text{ g}$ of $\\text{H}_2$.",
+        "From $21\\text{ g Fe}$, mass of $\\text{H}_2 = \\frac{8 \\times 21}{168} = 1\\text{ g} = 0.5\\text{ mol}$.",
+        "Volume at STP $= 0.5 \\times 22.4 = 11.2\\text{ L}$."
+      ],
+      "examinerTipBn": "আয়রন ও স্টিমের বিক্রিয়ার সমিত সমীকরণে $\\text{Fe}_3\\text{O}_4$ এবং $4\\text{H}_2$ লেখা অত্যন্ত জরুরি।",
+      "examinerTipEn": "Be sure to balance the steam-iron equation accurately as $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$.",
+      "repeatedYears": [
+        2017,
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-2-or",
+      "qNo": "4.2 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "numerical",
+      "topicBn": "রাসায়নিক গণনা",
+      "topicEn": "Chemical Calculations",
+      "questionBn": "$\\text{O}_2$-এর উপস্থিতিতে $\\text{SO}_2$-এর জারণের ফলে $\\text{SO}_3$ প্রস্তুত করা হল। $40\\text{ g}$ $\\text{SO}_3$ উৎপন্ন করতে কত গ্রাম $\\text{SO}_2$-এর প্রয়োজন? [$\\text{S} = 32, \\text{O} = 16$]",
+      "questionEn": "$\\text{SO}_3$ is prepared by oxidizing $\\text{SO}_2$ in the presence of $\\text{O}_2$. How many grams of $\\text{SO}_2$ are needed to produce $40\\text{ g}$ of $\\text{SO}_3$? [$\\text{S} = 32, \\text{O} = 16$]",
+      "answerBn": "$40\\text{ g}$ $\\text{SO}_3$ উৎপন্ন করতে $32\\text{ g}$ $\\text{SO}_2$-এর প্রয়োজন।",
+      "answerEn": "$32\\text{ g}$ of $\\text{SO}_2$ are required to produce $40\\text{ g}$ of $\\text{SO}_3$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সমিত সমীকরণ: $2\\text{SO}_2 + \\text{O}_2 \\to 2\\text{SO}_3$",
+        "$\\text{SO}_2$-এর আণবিক ভর $= 32 + 32 = 64$; $2\\text{ mol SO}_2 = 128\\text{ g}$।",
+        "$\\text{SO}_3$-এর আণবিক ভর $= 32 + 48 = 80$; $2\\text{ mol SO}_3 = 160\\text{ g}$।",
+        "$160\\text{ g SO}_3$ উৎপন্ন করতে লাগে $128\\text{ g SO}_2$, তাই $40\\text{ g SO}_3$ উৎপন্ন করতে লাগবে $= \\frac{128 \\times 40}{160} = 32\\text{ g}$ $\\text{SO}_2$।"
+      ],
+      "stepsEn": [
+        "Balanced equation: $2\\text{SO}_2 + \\text{O}_2 \\to 2\\text{SO}_3$.",
+        "$M(\\text{SO}_2) = 64\\text{ g}\\cdot\\text{mol}^{-1}$, $M(\\text{SO}_3) = 80\\text{ g}\\cdot\\text{mol}^{-1}$.",
+        "Mass of $\\text{SO}_2$ required for $40\\text{ g SO}_3 = \\frac{64}{80} \\times 40 = 32\\text{ g}$."
+      ],
+      "repeatedYears": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-3",
+      "qNo": "4.3",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "তাপের ঘটনাসমূহ",
+      "topicEn": "Thermal Phenomena",
+      "questionBn": "তাপ পরিবাহিতাঙ্কের সংজ্ঞা দাও। SI পদ্ধতিতে তাপীয় রোধের একক কী? ($2 + 1$)",
+      "questionEn": "Define thermal conductivity. What is the SI unit of thermal resistance? ($2 + 1$)",
+      "answerBn": "তাপ পরিবাহিতাঙ্ক ($K$): কোনো পদার্থের একক ঘনকের বিপরীত দুটি পৃষ্ঠের উষ্ণতার পার্থক্য একক ($1\\text{ K}$) হলে, স্থিতাবস্থায় ওই দুই পৃষ্ঠের মধ্য দিয়ে লম্বভাবে একক সময়ে যে পরিমাণ তাপ পরিবাহিত হয়, তাকে ওই পদার্থের তাপ পরিবাহিতাঙ্ক বলে ($K = \\frac{Qd}{A(\\theta_1 - \\theta_2)t}$)। SI পদ্ধতিতে তাপীয় রোধের ($R_{\\text{th}} = \\frac{d}{KA}$) একক হল $\\text{K}\\cdot\\text{W}^{-1}$ (কেলভিন প্রতি ওয়াট)।",
+      "answerEn": "Thermal conductivity ($K$): The quantity of heat conducted per second normally across opposite faces of a unit cube of a material in steady state when the temperature difference between the faces is unity ($K = \\frac{Qd}{A(\\theta_1 - \\theta_2)t}$). SI unit of thermal resistance ($R_{\\text{th}} = \\frac{d}{KA}$) is $\\text{K}\\cdot\\text{W}^{-1}$.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-3-or",
+      "qNo": "4.3 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "তাপের ঘটনাসমূহ",
+      "topicEn": "Thermal Phenomena",
+      "questionBn": "গ্যাসের আয়তন প্রসারণ গুণাঙ্কের সংজ্ঞা দাও। চার্লসের সূত্র থেকে এর মান নির্ণয় করো। ($1 + 2$)",
+      "questionEn": "Define the coefficient of volume expansion of a gas. Determine its value from Charles's law. ($1 + 2$)",
+      "answerBn": "সংজ্ঞা: স্থির চাপে নির্দিষ্ট ভরের কোনো গ্যাসের উষ্ণতা $0^\\circ\\text{C}$ থেকে প্রতি $1^\\circ\\text{C}$ বৃদ্ধি করলে $0^\\circ\\text{C}$ উষ্ণতার একক আয়তনে যে পরিমাণ আয়তন বৃদ্ধি ঘটে, তাকে গ্যাসের আয়তন প্রসারণ গুণাঙ্ক ($\\gamma_p$) বলে: $\\gamma_p = \\frac{V_t - V_0}{V_0 t}$। চার্লসের সূত্রানুসারে $V_t = V_0\\left(1 + \\frac{t}{273}\\right) \\implies V_t - V_0 = \\frac{V_0 t}{273} \\implies \\gamma_p = \\frac{V_t - V_0}{V_0 t} = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1} \\approx 3.66 \\times 10^{-3}\\ ^\\circ\\text{C}^{-1}$।",
+      "answerEn": "Definition: At constant pressure, the volume expansion coefficient ($\\gamma_p$) of a gas is the increase in volume per unit volume at $0^\\circ\\text{C}$ per degree Celsius rise in temperature: $\\gamma_p = \\frac{V_t - V_0}{V_0 t}$. By Charles's law, $V_t = V_0\\left(1 + \\frac{t}{273}\\right) \\implies \\gamma_p = \\frac{1}{273}\\ ^\\circ\\text{C}^{-1} \\approx 3.66 \\times 10^{-3}\\ ^\\circ\\text{C}^{-1}$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2024,
+        2026
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "চার্লসের সূত্র থেকে গ্যাসের আয়তন প্রসারণ গুণাঙ্ক (Charles's Law V vs t Graph)",
+        "caption": "Vₜ = V₀(1 + t/273) থেকে গ্যাসের আয়তন গুণাঙ্ক γₚ = 1/273 °C⁻¹।",
+        "scene": "gas-law-graph",
+        "variant": "charles"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-4-4",
+      "qNo": "4.4",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "আপেক্ষিক প্রতিসরাঙ্ক ও পরম প্রতিসরাঙ্কের মধ্যে সম্পর্কটি লেখো। কোনো মাধ্যমের আপেক্ষিক প্রতিসরাঙ্ক কোন্ কোন্ বিষয়ের ওপর নির্ভর করে? ($1 + 2$)",
+      "questionEn": "Write the relation between relative refractive index and absolute refractive index. On what factors does the relative refractive index of a medium depend? ($1 + 2$)",
+      "answerBn": "সম্পর্ক: প্রথম ও দ্বিতীয় মাধ্যমের পরম প্রতিসরাঙ্ক যথাক্রমে $\\mu_1$ ও $\\mu_2$ হলে, প্রথম মাধ্যমের সাপেক্ষে দ্বিতীয় মাধ্যমের আপেক্ষিক প্রতিসরাঙ্ক ${}_{1}\\mu_{2} = \\frac{\\mu_2}{\\mu_1}$। নির্ভরশীলতা: আপেক্ষিক প্রতিসরাঙ্ক নির্ভর করে — (১) মাধ্যম দুটির প্রকৃতি (আলোকীয় ঘনত্ব ও উষ্ণতা) এবং (২) আপতিত আলোর বর্ণ বা তরঙ্গদৈর্ঘ্যের ($\\lambda$) ওপর।",
+      "answerEn": "Relation: If $\\mu_1$ and $\\mu_2$ are the absolute refractive indices of media 1 and 2 respectively, the relative refractive index is ${}_{1}\\mu_{2} = \\frac{\\mu_2}{\\mu_1}$. Factors: It depends on (1) the nature (optical density and temperature) of the pair of media, and (2) the colour/wavelength ($\\lambda$) of the incident light.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-4-or",
+      "qNo": "4.4 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "দেখাও যে একটি একবর্ণী আলোকরশ্মি সমবাহু প্রিজমের মধ্যে দিয়ে প্রতিসমভাবে নির্গত হলে আলোকরশ্মির চ্যুতিকোণ হবে সর্বনিম্ন।",
+      "questionEn": "Show that when a monochromatic ray of light passes symmetrically through an equilateral prism, the angle of deviation is minimum.",
+      "answerBn": "প্রিজমের মধ্য দিয়ে প্রতিসরণের ক্ষেত্রে চ্যুতিকোণ $\\delta = i_1 + i_2 - A$ এবং $r_1 + r_2 = A$। প্রতিসম নির্গমনের শর্ত হল $i_1 = i_2 = i$ এবং $r_1 = r_2 = r = \\frac{A}{2}$। আলোকরশ্মির প্রত্যাবর্তন নীতি অনুযায়ী কোনো একটি নির্দিষ্ট চ্যুতিকোণ $\\delta$-এর জন্য দুটি ভিন্ন আপতন কোণ ($i_1$ ও $i_2$) পাওয়া যায়, কিন্তু ন্যূনতম চ্যুতিকোণ $\\delta_m$-এর জন্য কেবল একটি অনন্য আপতন কোণ থাকে, যা তখনই সম্ভব যখন $i_1 = i_2 = i$ হয়। তখন রশ্মিটি সমবাহু প্রিজমের ভূমির সমান্তরালে প্রতিসমভাবে অতিক্রম করে এবং $\\delta_m = 2i - A = 2i - 60^\\circ$ সর্বনিম্ন হয়।",
+      "answerEn": "For a prism, $\\delta = i_1 + i_2 - A$ and $r_1 + r_2 = A$. By reversibility of light, for any given deviation $\\delta > \\delta_m$, two distinct angles of incidence ($i_1$ and $i_2$) yield the same deviation. At minimum deviation $\\delta_m$, there is a unique angle of incidence, which occurs precisely when $i_1 = i_2 = i$ and $r_1 = r_2 = \\frac{A}{2}$—meaning the ray traverses symmetrically parallel to the base of the equilateral prism, giving $\\delta_m = 2i - A$.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-5",
+      "qNo": "4.5",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "আলো",
+      "topicEn": "Light",
+      "questionBn": "আলোর বিচ্ছুরণের সংজ্ঞা দাও। প্রিজমের সাহায্যে কীভাবে একবর্ণী ও যৌগিক আলো শনাক্ত করবে? ($1 + 2$)",
+      "questionEn": "Define dispersion of light. How will you distinguish between monochromatic light and polychromatic (composite) light using a prism? ($1 + 2$)",
+      "answerBn": "আলোর বিচ্ছুরণ: সাদা বা যেকোনো যৌগিক আলো প্রিজম বা কোনো প্রতিসারক মাধ্যমের মধ্য দিয়ে প্রতিসরণের ফলে তার উপাদান বর্ণগুলিতে বিভক্ত হয়ে পড়ার ঘটনাকে আলোর বিচ্ছুরণ বলে। শনাক্তকরণ: প্রদত্ত আলোকরশ্মিকে একটি কাচের প্রিজমের মধ্য দিয়ে পাঠিয়ে অপর পাশে সাদা পর্দায় ফেলতে হবে — (১) যদি পর্দায় কেবল একটিই বর্ণের আলোকবিন্দু দেখা যায় (কোনো বর্ণালি গঠিত না হয়, কেবল চ্যুতি ঘটে), তবে আলোটি একবর্ণী। (২) যদি পর্দায় একাধিক বর্ণের পটি বা বর্ণালি গঠিত হয়, তবে আলোটি যৌগিক আলো।",
+      "answerEn": "Dispersion of light: The splitting of white or composite light into its constituent colours upon refraction through a prism or dispersive medium. Identification: Pass the light beam through a glass prism onto a white screen: (1) If the emergent beam only deviates without splitting into multiple colours, it is monochromatic light. (2) If it splits into a spectrum of multiple colours, it is composite (polychromatic) light.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2024
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "প্রিজমে আলোর বিচ্ছুরণ (Prism Dispersion of Composite Light)",
+        "caption": "যৌগিক আলো প্রিজমের মধ্য দিয়ে গেলে সাতটি উপাদান বর্ণে (VIBGYOR) বিভক্ত হয়।",
+        "scene": "prism-dispersion"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-4-6",
+      "qNo": "4.6",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "numerical",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "দুটি পরিবাহীর শ্রেণি সমবায় এবং সমান্তরাল সমবায়ের তুল্য রোধ যথাক্রমে $9\\ \\Omega$ এবং $2\\ \\Omega$। পরিবাহী দুটির রোধ নির্ণয় করো।",
+      "questionEn": "The equivalent resistances of two conductors in series and in parallel are $9\\ \\Omega$ and $2\\ \\Omega$ respectively. Determine the resistance of each conductor.",
+      "answerBn": "পরিবাহী দুটির রোধ $6\\ \\Omega$ এবং $3\\ \\Omega$।",
+      "answerEn": "The resistances of the two conductors are $6\\ \\Omega$ and $3\\ \\Omega$.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ধরি, পরিবাহী দুটির রোধ $R_1$ ও $R_2$।",
+        "শ্রেণি সমবায়ে: $R_1 + R_2 = 9$ ... (i)",
+        "সমান্তরাল সমবায়ে: $\\frac{R_1 R_2}{R_1 + R_2} = 2 \\implies \\frac{R_1 R_2}{9} = 2 \\implies R_1 R_2 = 18$ ... (ii)",
+        "$(R_1 - R_2)^2 = (R_1 + R_2)^2 - 4 R_1 R_2 = 9^2 - 4 \\times 18 = 81 - 72 = 9 \\implies R_1 - R_2 = 3$ ... (iii)",
+        "(i) ও (iii) সমাধান করে পাই: $R_1 = 6\\ \\Omega$ এবং $R_2 = 3\\ \\Omega$।"
+      ],
+      "stepsEn": [
+        "Let the two resistances be $R_1$ and $R_2$.",
+        "Series: $R_1 + R_2 = 9$. Parallel: $\\frac{R_1 R_2}{R_1 + R_2} = 2 \\implies R_1 R_2 = 18$.",
+        "$(R_1 - R_2)^2 = (R_1 + R_2)^2 - 4 R_1 R_2 = 81 - 72 = 9 \\implies R_1 - R_2 = 3$.",
+        "Solving gives $R_1 = 6\\ \\Omega$ and $R_2 = 3\\ \\Omega$."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-6-or",
+      "qNo": "4.6 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "numerical",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "নিম্নলিখিত বর্তনীর $A$ ও $B$ বিন্দুর মধ্যে তুল্য রোধ নির্ণয় করো (যেখানে $1\\ \\Omega$, $2\\ \\Omega$ এবং $3\\ \\Omega$ মানের তিনটি রোধ $A$ ও $B$ বিন্দুর মধ্যে পরস্পর সমান্তরাল সমবায়ে যুক্ত)।",
+      "questionEn": "Determine the equivalent resistance between points $A$ and $B$ of the given circuit (where three resistors of $1\\ \\Omega$, $2\\ \\Omega$, and $3\\ \\Omega$ are connected in parallel between $A$ and $B$).",
+      "answerBn": "$A$ ও $B$ বিন্দুর মধ্যে তুল্য রোধ $R_{AB} = \\frac{6}{11}\\ \\Omega \\approx 0.545\\ \\Omega$।",
+      "answerEn": "The equivalent resistance between $A$ and $B$ is $R_{AB} = \\frac{6}{11}\\ \\Omega \\approx 0.545\\ \\Omega$.",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বর্তনীতে $R_1 = 1\\ \\Omega$, $R_2 = 2\\ \\Omega$, $R_3 = 3\\ \\Omega$ পরস্পর সমান্তরাল সমবায়ে যুক্ত।",
+        "সমান্তরাল সমবায়ের সূত্রানুসারে, $\\frac{1}{R_{AB}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3} = \\frac{1}{1} + \\frac{1}{2} + \\frac{1}{3}$।",
+        "$\\frac{1}{R_{AB}} = \\frac{6 + 3 + 2}{6} = \\frac{11}{6} \\implies R_{AB} = \\frac{6}{11}\\ \\Omega \\approx 0.545\\ \\Omega$।"
+      ],
+      "stepsEn": [
+        "The three resistors $1\\ \\Omega, 2\\ \\Omega, 3\\ \\Omega$ are in parallel across $A$ and $B$.",
+        "$\\frac{1}{R_{AB}} = \\frac{1}{1} + \\frac{1}{2} + \\frac{1}{3} = \\frac{11}{6} \\implies R_{AB} = \\frac{6}{11}\\ \\Omega \\approx 0.545\\ \\Omega$."
+      ],
+      "repeatedYears": [
+        2020,
+        2024,
+        2025
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "সমান্তরাল সমবায় বর্তনী (Parallel Resistor Combination)",
+        "caption": "সমান্তরাল সমবায়ে 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃।",
+        "scene": "ohm-circuit",
+        "variant": "parallel"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-4-7",
+      "qNo": "4.7",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "চলতড়িৎ",
+      "topicEn": "Current Electricity",
+      "questionBn": "ডায়নামো ও বৈদ্যুতিক মোটরের মধ্যে পার্থক্য লেখো। আর্থিং কী? ($2 + 1$)",
+      "questionEn": "Write the differences between a dynamo and an electric motor. What is earthing? ($2 + 1$)",
+      "answerBn": "পার্থক্য: (১) ডায়নামো যান্ত্রিক শক্তিকে তড়িৎশক্তিতে রূপান্তরিত করে; বৈদ্যুতিক মোটর তড়িৎশক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করে। (২) ডায়নামো তড়িৎচুম্বকীয় আবেশ ও ফ্লেমিং-এর দক্ষিণহস্ত নিয়মে কাজ করে; মোটর চুম্বকক্ষেত্রে তড়িৎবাহী পরিবাহীর ওপর ক্রিয়াশীল বল ও ফ্লেমিং-এর বামহস্ত নিয়মে কাজ করে। আর্থিং: বৈদ্যুতিক যন্ত্রের ধাতব আবরণকে একটি পরিবাহী তারের সাহায্যে মাটির গভীরে তামার পাতের সঙ্গে যুক্ত করার নিরাপত্তামূলক ব্যবস্থাকে আর্থিং বলে, যা তড়িৎশক থেকে রক্ষা করে।",
+      "answerEn": "Differences: (1) A dynamo converts mechanical energy into electrical energy, whereas an electric motor converts electrical energy into mechanical energy. (2) A dynamo works on electromagnetic induction (Fleming's Right-Hand Rule), whereas a motor works on magnetic force on a current-carrying conductor (Fleming's Left-Hand Rule). Earthing: Connecting the metallic casing of an electrical appliance to the earth via a conducting wire to safely discharge leakage current and prevent electric shock.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-8",
+      "qNo": "4.8",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "পরমাণুর নিউক্লিয়াস",
+      "topicEn": "Atomic Nucleus",
+      "questionBn": "$\\alpha$ ও $\\gamma$ রশ্মির আধান, ভেদন ক্ষমতা ও আয়নিত করার ক্ষমতার তুলনা করো।",
+      "questionEn": "Compare $\\alpha$ and $\\gamma$ rays with respect to charge, penetrating power, and ionizing power.",
+      "answerBn": "(১) আধান: $\\alpha$-রশ্মি ধনাত্মক আধানযুক্ত ($+2e$, হিলিয়াম নিউক্লিয়াস); $\\gamma$-রশ্মি নিস্তড়িৎ (আধান শূন্য)। (২) ভেদন ক্ষমতা: $\\alpha$-রশ্মির ভেদন ক্ষমতা সর্বনিম্ন (একটি পাতলা কাগজও একে আটকে দিতে পারে); $\\gamma$-রশ্মির ভেদন ক্ষমতা সর্বাধিক (পুরু সিসার পাতও ভেদ করতে পারে)। (৩) গ্যাসকে আয়নিত করার ক্ষমতা: $\\alpha$-রশ্মির আয়নিত করার ক্ষমতা সর্বাধিক ($\\gamma$-রশ্মির তুলনায় প্রায় $10{,}000$ গুণ); $\\gamma$-রশ্মির আয়নিত করার ক্ষমতা সর্বনিম্ন।",
+      "answerEn": "(1) Charge: $\\alpha$-rays carry $+2e$ positive charge; $\\gamma$-rays are electrically neutral (zero charge). (2) Penetrating power: $\\alpha$-rays have the lowest penetrating power; $\\gamma$-rays have the highest penetrating power. (3) Ionizing power: $\\alpha$-rays have maximum ionizing power ($\\sim 10{,}000$ times that of $\\gamma$-rays); $\\gamma$-rays have the lowest ionizing power.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2023,
+        2024,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "বৈশিষ্ট্য (Property)",
+          "α-রশ্মি (α-ray)",
+          "γ-রশ্মি (γ-ray)"
+        ],
+        "rows": [
+          [
+            "আধান (Charge)",
+            "+2e (ধনাত্মক হিলিয়াম নিউক্লিয়াস)",
+            "নিস্তড়িৎ (0)"
+          ],
+          [
+            "ভেদন ক্ষমতা (Penetrating power)",
+            "সর্বনিম্ন (Lowest)",
+            "সর্বাধিক (Highest)"
+          ],
+          [
+            "আয়নিত করার ক্ষমতা (Ionizing power)",
+            "সর্বাধিক (Highest)",
+            "সর্বনিম্ন (Lowest)"
+          ]
+        ],
+        "caption": "α ও γ রশ্মির তুলনা"
+      }
+    },
+    {
+      "id": "pyq-phy-2024-4-9",
+      "qNo": "4.9",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "পর্যায় সারণি ও মৌলদের ধর্মের পর্যাবৃত্ততা",
+      "topicEn": "Periodic Table & Periodicity",
+      "questionBn": "কোনো মৌলের পরমাণুর আয়নাইজেশন শক্তি বলতে কী বোঝায়? $\\text{Na}$, $\\text{Rb}$, $\\text{Li}$ ও $\\text{Cs}$-কে আয়নাইজেশন শক্তির ঊর্ধ্বক্রমে সাজাও। ($2 + 1$)",
+      "questionEn": "What is meant by the ionization energy of an atom of an element? Arrange $\\text{Na}$, $\\text{Rb}$, $\\text{Li}$, and $\\text{Cs}$ in increasing order of their ionization energies. ($2 + 1$)",
+      "answerBn": "আয়নাইজেশন শক্তি: সর্বনিম্ন শক্তিস্তরে থাকা কোনো মৌলের একটি বিচ্ছিন্ন গ্যাসীয় পরমাণুর সর্ববহিঃস্থ কক্ষ থেকে সবচেয়ে আলগাভাবে আবদ্ধ একটি ইলেকট্রনকে সম্পূর্ণ অপসারিত করে একক ধনাত্মক আধানযুক্ত গ্যাসীয় ক্যাটায়নে পরিণত করতে যে ন্যূনতম শক্তির প্রয়োজন হয়, তাকে ওই মৌলের আয়নাইজেশন শক্তি বলে। গ্রুপ $1$-এ ওপর থেকে নীচে পারমাণবিক ব্যাসার্ধ বাড়ার সাথে সাথে আয়নাইজেশন শক্তি কমে; তাই ঊর্ধ্বক্রম: $\\text{Cs} < \\text{Rb} < \\text{Na} < \\text{Li}$।",
+      "answerEn": "Ionization energy: The minimum energy required to remove the most loosely bound valence electron from an isolated gaseous atom in its ground state to form a unipositive gaseous cation. Down Group 1, atomic size increases so ionization energy decreases; hence increasing order: $\\text{Cs} < \\text{Rb} < \\text{Na} < \\text{Li}$.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-9-or",
+      "qNo": "4.9 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "পর্যায় সারণি ও মৌলদের ধর্মের পর্যাবৃত্ততা",
+      "topicEn": "Periodic Table & Periodicity",
+      "questionBn": "$A$, $B$ ও $C$ মৌলের পরমাণু ক্রমাঙ্ক যথাক্রমে $(n - 2)$, $n$, $(n + 1)$। '$B$' মৌলটি নিষ্ক্রিয় গ্যাস। '$A$' ও '$C$' পর্যায় সারণির কোন্ শ্রেণিতে অবস্থিত? এদের মধ্যে কার বিজারণ ক্ষমতা বেশি? '$A$' ও '$C$' যুক্ত হয়ে যে যৌগ গঠন করে তার সংকেত লেখো। ($1 + 1 + 1$)",
+      "questionEn": "The atomic numbers of elements $A$, $B$, and $C$ are $(n - 2)$, $n$, and $(n + 1)$ respectively. '$B$' is a noble gas. To which groups of the periodic table do '$A$' and '$C$' belong? Which one has greater reducing power? Write the formula of the compound formed by '$A$' and '$C$'. ($1 + 1 + 1$)",
+      "answerBn": "(১) '$B$' নিষ্ক্রিয় গ্যাস (গ্রুপ $18$), তাই $(n - 2)$ পরমাণু ক্রমাঙ্কবিশিষ্ট '$A$' মৌলটি গ্রুপ $16$ (চ্যালকোজেন) এবং $(n + 1)$ পরমাণু ক্রমাঙ্কবিশিষ্ট '$C$' মৌলটি পরবর্তী পর্যায়ের গ্রুপ $1$ (ক্ষার ধাতু)-এ অবস্থিত। (২) '$C$' (ক্ষার ধাতু)-এর ইলেকট্রন বর্জনের প্রবণতা বেশি হওয়ায় '$C$'-এর বিজারণ ক্ষমতা বেশি। (৩) '$C$'-এর যোজ্যতা $1$ ($C^+$) এবং '$A$'-এর যোজ্যতা $2$ ($A^{2-}$), তাই উৎপন্ন যৌগের সংকেত $C_2A$।",
+      "answerEn": "(1) Since $B$ is a noble gas (Group $18$), $A$ ($n-2$) belongs to Group $16$ and $C$ ($n+1$) belongs to Group $1$ (alkali metal). (2) $C$ is a strongly electropositive alkali metal, so $C$ has greater reducing power. (3) Valency of $C$ is $1$ ($C^+$) and valency of $A$ is $2$ ($A^{2-}$), so the formula is $C_2A$.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-10",
+      "qNo": "4.10",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "তড়িৎপ্রবাহ ও রাসায়নিক বিক্রিয়া",
+      "topicEn": "Electricity & Chemical Reactions",
+      "questionBn": "তড়িৎলেপনের উদ্দেশ্য কী? কোনো বস্তুর ওপর সোনার প্রলেপ দিতে তড়িৎবিশ্লেষ্য হিসাবে কী ব্যবহার করা হয়? ($2 + 1$)",
+      "questionEn": "What are the purposes of electroplating? What is used as the electrolyte for gold plating over an object? ($2 + 1$)",
+      "answerBn": "তড়িৎলেপনের উদ্দেশ্য: (১) অপেক্ষাকৃত সক্রিয় ধাতু (যেমন লোহা) নির্মিত বস্তুকে বাতাসের জলীয় বাষ্প ও অক্সিজেনের ক্ষয়কারক ক্রিয়া (মরচে পড়া) থেকে রক্ষা করা। (২) অপেক্ষাকৃত কম দামি ধাতব বস্তুর ওপর দামি ধাতুর (সোনা, রুপো, নিকেল) প্রলেপ দিয়ে বস্তুটির সৌন্দর্য, উজ্জ্বলতা ও স্থায়িত্ব বৃদ্ধি করা। সোনার প্রলেপের তড়িৎবিশ্লেষ্য: পটাশিয়াম অরোসায়ানাইডের জলীয় দ্রবণ ($\\text{K}[\\text{Au(CN)}_2]$)।",
+      "answerEn": "Purposes of electroplating: (1) To protect reactive base metals (like iron) from corrosion and rusting. (2) To enhance the appearance, lustre, and durability of less expensive metallic articles by coating them with noble or shining metals. Electrolyte for gold plating: Aqueous potassium aurocyanide ($\\text{K}[\\text{Au(CN)}_2]$).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-11",
+      "qNo": "4.11",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "পরীক্ষাগার ও রাসায়নিক শিল্পে অজৈব রসায়ন",
+      "topicEn": "Inorganic Chemistry in Lab & Industry",
+      "questionBn": "ইউরিয়ার শিল্পোৎপাদনে ব্যবহৃত রাসায়নিক পদার্থগুলির নাম ও বিক্রিয়ার সমিত রাসায়নিক সমীকরণ লেখো। ($1 + 2$)",
+      "questionEn": "Write the names of the chemical substances used in the industrial manufacture of urea and the balanced chemical equations of the reactions involved. ($1 + 2$)",
+      "answerBn": "ব্যবহৃত রাসায়নিক পদার্থ: তরল অ্যামোনিয়া ($\\text{NH}_3$) এবং কার্বন ডাইঅক্সাইড ($\\text{CO}_2$)। প্রায় $180^\\circ\\text{C}\\text{--}200^\\circ\\text{C}$ উষ্ণতায় ও $150\\text{--}200\\text{ atm}$ চাপে দুটি ধাপে ইউরিয়া উৎপন্ন হয়: ধাপ ১: $2\\text{NH}_3 + \\text{CO}_2 \\rightleftharpoons \\text{NH}_2\\text{COONH}_4$ (অ্যামোনিয়াম কার্বামেট); ধাপ ২: $\\text{NH}_2\\text{COONH}_4 \\xrightarrow{\\Delta} \\text{CO(NH}_2)_2 + \\text{H}_2\\text{O}$। সামগ্রিক সমীকরণ: $2\\text{NH}_3 + \\text{CO}_2 \\to \\text{CO(NH}_2)_2 + \\text{H}_2\\text{O}$।",
+      "answerEn": "Raw materials: Liquid ammonia ($\\text{NH}_3$) and carbon dioxide ($\\text{CO}_2$). At $180^\\circ\\text{C}\\text{--}200^\\circ\\text{C}$ and $150\\text{--}200\\text{ atm}$: Step 1: $2\\text{NH}_3 + \\text{CO}_2 \\rightleftharpoons \\text{NH}_2\\text{COONH}_4$ (ammonium carbamate); Step 2: $\\text{NH}_2\\text{COONH}_4 \\to \\text{CO(NH}_2)_2 + \\text{H}_2\\text{O}$. Overall: $2\\text{NH}_3 + \\text{CO}_2 \\to \\text{CO(NH}_2)_2 + \\text{H}_2\\text{O}$.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-12",
+      "qNo": "4.12",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "শিল্পক্ষেত্রে ইথিলিন প্রস্তুতির বিক্রিয়াটি লেখো। ইথিলিনের দুটি ব্যবহার উল্লেখ করো। ($1 + 2$)",
+      "questionEn": "Write the reaction for the preparation of ethylene. Mention two uses of ethylene. ($1 + 2$)",
+      "answerBn": "ইথিলিন প্রস্তুতি: ইথানলকে অতিরিক্ত গাঢ় $\\text{H}_2\\text{SO}_4$-এর সঙ্গে প্রায় $170^\\circ\\text{C}$ উষ্ণতায় উত্তপ্ত করলে (অথবা ইথানল বাষ্পকে $350^\\circ\\text{C}$ উষ্ণতায় উত্তপ্ত $\\text{Al}_2\\text{O}_3$-এর ওপর দিয়ে চালনা করলে) ইথিলিন উৎপন্ন হয়: $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. }\\text{H}_2\\text{SO}_4,\\ 170^\\circ\\text{C}} \\text{CH}_2=\\text{CH}_2\\uparrow + \\text{H}_2\\text{O}$ (শিল্পক্ষেত্রে পেট্রোলিয়ামের তাপীয় ভঞ্জন বা cracking দ্বারাও ইথিলিন উৎপন্ন হয়: $\\text{C}_2\\text{H}_6 \\xrightarrow{700^\\circ\\text{C}} \\text{C}_2\\text{H}_4 + \\text{H}_2$)। ব্যবহার: (১) পলিথিন (পলিইথিলিন) প্লাস্টিক প্রস্তুতিতে মনোমার হিসাবে। (২) কাঁচা ফল কৃত্রিমভাবে পাকানোর কাজে।",
+      "answerEn": "Preparation: Dehydration of ethanol with excess conc. $\\text{H}_2\\text{SO}_4$ at $170^\\circ\\text{C}$ (or catalytic cracking of ethane in industry: $\\text{C}_2\\text{H}_6 \\xrightarrow{700^\\circ\\text{C}} \\text{C}_2\\text{H}_4 + \\text{H}_2$): $\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow{\\text{conc. }\\text{H}_2\\text{SO}_4,\\ 170^\\circ\\text{C}} \\text{CH}_2=\\text{CH}_2 + \\text{H}_2\\text{O}$. Uses: (1) Monomer for manufacturing polyethylene (polythene) plastic. (2) Artificial ripening of raw fruits.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-phy-2024-4-12-or",
+      "qNo": "4.12 (অথবা)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও গাণিতিক প্রশ্ন",
+      "groupTitleEn": "Group D — Long Answer & Numerical Questions",
+      "marks": 3,
+      "type": "long",
+      "topicBn": "জৈব রসায়ন",
+      "topicEn": "Organic Chemistry",
+      "questionBn": "মিথেনের হাইড্রোজেন পরমাণু ক্লোরিন দ্বারা ধাপে ধাপে প্রতিস্থাপিত হয়ে কার্বন টেট্রাক্লোরাইড উৎপন্ন করে কীভাবে? সমিত রাসায়নিক সমীকরণসহ লেখো।",
+      "questionEn": "How are the hydrogen atoms of methane substituted step by step by chlorine to form carbon tetrachloride? Write with balanced chemical equations.",
+      "answerBn": "বিক্ষিপ্ত সূর্যালোকের উপস্থিতিতে মিথেন ($\\text{CH}_4$) গ্যাস অতিরিক্ত ক্লোরিন ($\\text{Cl}_2$) গ্যাসের সঙ্গে চারটি ধারাবাহিক প্রতিস্থাপন বিক্রিয়ায় অংশগ্রহণ করে এবং প্রতিটি ধাপে একটি করে $\\text{H}$ পরমাণু $\\text{Cl}$ দ্বারা প্রতিস্থাপিত হয়ে যথাক্রমে মিথাইল ক্লোরাইড, মিথিলিন ক্লোরাইড, ক্লোরোফর্ম এবং অবশেষে কার্বন টেট্রাক্লোরাইড ($\\text{CCl}_4$) উৎপন্ন করে।",
+      "answerEn": "In diffused sunlight, methane reacts with excess chlorine in four consecutive substitution steps, replacing one hydrogen atom with chlorine in each step until carbon tetrachloride ($\\text{CCl}_4$) is formed.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ধাপ ১: $\\text{CH}_4 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CH}_3\\text{Cl} + \\text{HCl}$ (মিথাইল ক্লোরাইড)",
+        "ধাপ ২: $\\text{CH}_3\\text{Cl} + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CH}_2\\text{Cl}_2 + \\text{HCl}$ (মিথিলিন ক্লোরাইড)",
+        "ধাপ ৩: $\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CHCl}_3 + \\text{HCl}$ (ক্লোরোফর্ম)",
+        "ধাপ ৪: $\\text{CHCl}_3 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CCl}_4 + \\text{HCl}$ (কার্বন টেট্রাক্লোরাইড)"
+      ],
+      "stepsEn": [
+        "Step 1: $\\text{CH}_4 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CH}_3\\text{Cl} + \\text{HCl}$ (Methyl chloride)",
+        "Step 2: $\\text{CH}_3\\text{Cl} + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CH}_2\\text{Cl}_2 + \\text{HCl}$ (Dichloromethane)",
+        "Step 3: $\\text{CH}_2\\text{Cl}_2 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CHCl}_3 + \\text{HCl}$ (Chloroform)",
+        "Step 4: $\\text{CHCl}_3 + \\text{Cl}_2 \\xrightarrow{h\\nu} \\text{CCl}_4 + \\text{HCl}$ (Carbon tetrachloride)"
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2023,
+        2024
+      ]
+    }
+  ]
+}

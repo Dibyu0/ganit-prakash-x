@@ -1,0 +1,2491 @@
+{
+  "subjectId": "life-science",
+  "year": 2023,
+  "titleBn": "মাধ্যমিক ২০২৩ — জীবনবিজ্ঞান ও পরিবেশ প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2023 — Life Science Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত ২০২৩ সালের প্রকৃত মাধ্যমিক জীবনবিজ্ঞান প্রশ্নপত্রের (বিভাগ 'ক' থেকে বিভাগ 'ঘ' — সকল 'অথবা' ও চিত্রাঙ্কনসহ) সম্পূর্ণ ও যাচাইকৃত সমাধান।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik 2023 Life Science question paper (Groups A to D, including all OR alternatives and scientific diagrams).",
+  "sections": [
+    {
+      "id": "A",
+      "titleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "titleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "instructionBn": "প্রতিটি প্রশ্নের সঠিক উত্তরটি নির্বাচন করে তার ক্রমিক সংখ্যাসহ লেখো। (সমস্ত প্রশ্ন আবশ্যিক)",
+      "instructionEn": "Choose the correct alternative and write it with its serial number. (All questions compulsory)",
+      "marksInfoBn": "১ × ১৫ = ১৫",
+      "marksInfoEn": "1 × 15 = 15"
+    },
+    {
+      "id": "B",
+      "titleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "titleEn": "Group B — Very Short Answer Questions (VSA)",
+      "instructionBn": "২৬টি প্রশ্ন থেকে নির্দেশ অনুসারে যে কোনো ২১টি প্রশ্নের উত্তর লেখো (শূন্যস্থান ৫টি, সত্য/মিথ্যা ৫টি, স্তম্ভ মেলানো ৫টি, এক কথায় ৬টি)।",
+      "instructionEn": "Answer any 21 questions out of 26 as instructed (5 Fill-in-blanks, 5 True/False, 5 Match Columns, 6 One-word/sentence).",
+      "marksInfoBn": "১ × ২১ = ২১",
+      "marksInfoEn": "1 × 21 = 21"
+    },
+    {
+      "id": "C",
+      "titleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "titleEn": "Group C — Short Answer Questions (SA)",
+      "instructionBn": "নীচের ১৭টি প্রশ্ন থেকে যে কোনো ১২টি প্রশ্নের উত্তর দুই-তিনটি বাক্যে লেখো।",
+      "instructionEn": "Answer any 12 questions out of 17 in two to three sentences.",
+      "marksInfoBn": "২ × ১২ = ২৪",
+      "marksInfoEn": "2 × 12 = 24"
+    },
+    {
+      "id": "D",
+      "titleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "titleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "instructionBn": "নীচের ৬টি প্রশ্ন বা তার বিকল্প ('অথবা') প্রশ্নের উত্তর লেখো। প্রতিটি প্রশ্নের মান ৫।",
+      "instructionEn": "Answer the following 6 questions or their OR alternatives. Each question carries 5 marks.",
+      "marksInfoBn": "৫ × ৬ = ৩০",
+      "marksInfoEn": "5 × 6 = 30"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-ls-2023-1.1",
+      "qNo": "1.1",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের কোনটি অ্যাক্সনের গঠনসংক্রান্ত বৈশিষ্ট্য নয়?",
+      "questionEn": "Which of the following is NOT a structural feature of an axon?",
+      "answerBn": "(গ) নিজল দানা",
+      "answerEn": "(c) Nissl granules",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "র‍্যানভিয়ারের পর্ব",
+        "মায়েলিন সিদ্‌",
+        "নিজল দানা",
+        "সোয়ান কোশ"
+      ],
+      "optionsEn": [
+        "Node of Ranvier",
+        "Myelin sheath",
+        "Nissl granules",
+        "Schwann cell"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "র‍্যানভিয়ারের পর্ব, মায়েলিন সিদ্‌ ও সোয়ান কোশ — এই তিনটিই মেডুলেটেড অ্যাক্সনের অংশ।",
+        "নিজল দানা (রাইবোনিউক্লিওপ্রোটিন কণা) কেবল নিউরোনের কোশদেহ (সাইটন) ও ডেনড্রাইটে থাকে, অ্যাক্সনে থাকে না।"
+      ],
+      "stepsEn": [
+        "Node of Ranvier, myelin sheath, and Schwann cells are all parts of a myelinated axon.",
+        "Nissl granules (ribonucleoprotein bodies) are present only in the cell body (cyton) and dendrites, never in the axon."
+      ],
+      "repeatedYears": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.2",
+      "qNo": "1.2",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের কোনটি ADH হরমোনের কাজ?",
+      "questionEn": "Which of the following is a function of ADH hormone?",
+      "answerBn": "(ক) উপধমনীকে সংকুচিত করে রক্তচাপ বাড়ায়",
+      "answerEn": "(a) Constricts arterioles and raises blood pressure",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "উপধমনীকে সংকুচিত করে রক্তচাপ বাড়ায়",
+        "পরিণত বয়সে শুক্রাণু ও ডিম্বাণু উৎপাদনে সাহায্য করে",
+        "যকৃত ও পেশিকোশে গ্লুকোজকে গ্লাইকোজেনে রূপান্তরিত করে সঞ্চিত রাখে",
+        "স্নায়ুতন্ত্রের বিকাশ ঘটায় ও স্বাভাবিক ক্রিয়া বজায় রাখে"
+      ],
+      "optionsEn": [
+        "Constricts arterioles and raises blood pressure",
+        "Helps in the production of sperms and ova at maturity",
+        "Converts glucose into glycogen and stores it in liver and muscle cells",
+        "Promotes development and normal functioning of the nervous system"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "ADH (অ্যান্টি-ডাইইউরেটিক হরমোন বা ভ্যাসোপ্রেসিন) পশ্চাৎ পিটুইটারি থেকে ক্ষরিত হয়।",
+        "এটি বৃক্কীয় নালিকায় জলের পুনঃশোষণ ঘটায় এবং উপধমনী সংকুচিত করে রক্তচাপ বৃদ্ধি করে।"
+      ],
+      "stepsEn": [
+        "ADH (Anti-Diuretic Hormone or Vasopressin) is released by the posterior pituitary.",
+        "It promotes water reabsorption in kidney tubules and constricts arterioles to increase blood pressure."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.3",
+      "qNo": "1.3",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "কর্নিয়া, কোরয়েড, লেন্স, অ্যাকুয়াস হিউমর, আইরিস, ভিট্রিয়াস হিউমর — অক্ষিগোলকের এই অংশগুলোর মধ্যে কয়টি অক্ষিগোলকের প্রতিসারক মাধ্যম?",
+      "questionEn": "Cornea, choroid, lens, aqueous humour, iris, vitreous humour — how many of these parts are refractive media of the eyeball?",
+      "answerBn": "(খ) 4",
+      "answerEn": "(b) 4",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "মানুষের চোখের চারটি প্রতিসারক মাধ্যম হলো: (১) কর্নিয়া, (২) অ্যাকুয়াস হিউমর, (৩) লেন্স এবং (৪) ভিট্রিয়াস হিউমর।",
+        "কোরয়েড ও আইরিস প্রতিসারক মাধ্যম নয়; এরা যথাক্রমে পুষ্টি/আলোর প্রতিফলন রোধ এবং তারারন্ধ্র নিয়ন্ত্রণে সাহায্য করে।"
+      ],
+      "stepsEn": [
+        "The four refractive media of the human eye are: (1) Cornea, (2) Aqueous humour, (3) Lens, and (4) Vitreous humour.",
+        "Choroid and iris are not refractive media; choroid prevents internal reflection and nourishes the retina, while iris regulates pupil size."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.4",
+      "qNo": "1.4",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "নিউক্লিওটাইডের রাসায়নিক উপাদান সংক্রান্ত নীচের কোনটি সঠিক?",
+      "questionEn": "Which of the following is correct regarding the chemical constituents of a nucleotide?",
+      "answerBn": "(ঘ) 5-C যুক্ত শর্করা + $\\text{N}_2$ যুক্ত ক্ষারক + ফসফরিক অ্যাসিড = নিউক্লিওটাইড",
+      "answerEn": "(d) 5-C sugar + Nitrogenous base + Phosphoric acid = Nucleotide",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "5-C যুক্ত শর্করা + ফসফরিক অ্যাসিড = নিউক্লিওটাইড",
+        "$\\text{N}_2$ যুক্ত ক্ষারক + ফসফরিক অ্যাসিড = নিউক্লিওটাইড",
+        "5-C যুক্ত শর্করা + $\\text{N}_2$ যুক্ত ক্ষারক = নিউক্লিওটাইড",
+        "5-C যুক্ত শর্করা + $\\text{N}_2$ যুক্ত ক্ষারক + ফসফরিক অ্যাসিড = নিউক্লিওটাইড"
+      ],
+      "optionsEn": [
+        "5-C sugar + Phosphoric acid = Nucleotide",
+        "Nitrogenous base + Phosphoric acid = Nucleotide",
+        "5-C sugar + Nitrogenous base = Nucleotide",
+        "5-C sugar + Nitrogenous base + Phosphoric acid = Nucleotide"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "পেন্টোজ (5-C) শর্করা + নাইট্রোজেনযুক্ত ক্ষারক = নিউক্লিওসাইড।",
+        "নিউক্লিওসাইড + ফসফরিক অ্যাসিড = নিউক্লিওটাইড।"
+      ],
+      "stepsEn": [
+        "Pentose (5-C) sugar + Nitrogenous base = Nucleoside.",
+        "Nucleoside + Phosphoric acid = Nucleotide."
+      ],
+      "repeatedYears": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.5",
+      "qNo": "1.5",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ইতরপরাগযোগের পদ্ধতির ক্ষেত্রে নীচের কোন জোড়টি সঠিক?",
+      "questionEn": "Which of the following pairs is correct regarding methods of cross-pollination?",
+      "answerBn": "(ঘ) পক্ষিপরাগী — পলাশ",
+      "answerEn": "(d) Ornithophilous (Bird-pollinated) — Palash",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "বায়ুপরাগী — আম",
+        "জলপরাগী — ধান",
+        "পতঙ্গপরাগী — হাইড্রিলা",
+        "পক্ষিপরাগী — পলাশ"
+      ],
+      "optionsEn": [
+        "Anemophilous (Wind) — Mango",
+        "Hydrophilous (Water) — Paddy",
+        "Entomophilous (Insect) — Hydrilla",
+        "Ornithophilous (Bird) — Palash"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "পলাশ ও শিমুল উজ্জ্বল বর্ণের পক্ষিপরাগী (Ornithophilous) ফুল।",
+        "সঠিক জোড়গুলি হলো: ধান — বায়ুপরাগী, হাইড্রিলা (পাতাশ্যাওলা) — জলপরাগী, আম — পতঙ্গপরাগী।"
+      ],
+      "stepsEn": [
+        "Palash and Shimul are brightly coloured bird-pollinated (ornithophilous) flowers.",
+        "For the others: Paddy is wind-pollinated, Hydrilla is water-pollinated, and Mango is insect-pollinated."
+      ],
+      "repeatedYears": [
+        2017,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.6",
+      "qNo": "1.6",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ফার্ণের জনুক্রমে নীচের কোন দশাটি রেণুধর জনুর অন্তর্গত নয়?",
+      "questionEn": "Which of the following stages in the alternation of generations of fern does NOT belong to the sporophytic generation?",
+      "answerBn": "(ক) প্রোথ্যালাস",
+      "answerEn": "(a) Prothallus",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "প্রোথ্যালাস",
+        "সোরাস",
+        "রেণুস্থলী",
+        "রেণুমাতৃকোশ"
+      ],
+      "optionsEn": [
+        "Prothallus",
+        "Sorus",
+        "Sporangium",
+        "Spore mother cell"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "প্রোথ্যালাস হলো ফার্ণের হ্যাপ্লয়েড ($n$) লিঙ্গধর (Gametophyte) দশা।",
+        "সোরাস, রেণুস্থলী ও রেণুমাতৃকোশ — সবকটিই ডিপ্লয়েড ($2n$) রেণুধর (Sporophyte) জনুর অংশ।"
+      ],
+      "stepsEn": [
+        "Prothallus is the haploid ($n$) gametophytic stage of a fern.",
+        "Sorus, sporangium, and spore mother cell all belong to the diploid ($2n$) sporophytic generation."
+      ],
+      "repeatedYears": [
+        2022,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.7",
+      "qNo": "1.7",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "গিনিপিগের ক্ষেত্রে দ্বিসংকর জননের $F_2$ জনুতে উৎপন্ন $BbRr$ ও $BBRR$ জিনোটাইপ দুটির সংখ্যার অনুপাতটি কী?",
+      "questionEn": "What is the numerical ratio of $BbRr$ and $BBRR$ genotypes produced in the $F_2$ generation of a dihybrid cross in guinea pig?",
+      "answerBn": "(খ) $4 : 1$",
+      "answerEn": "(b) $4 : 1$",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$2 : 1$",
+        "$4 : 1$",
+        "$1 : 2$",
+        "$1 : 1$"
+      ],
+      "optionsEn": [
+        "$2 : 1$",
+        "$4 : 1$",
+        "$1 : 2$",
+        "$1 : 1$"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "দ্বিসংকর জননের $F_2$ জনুতে মোট 16টি অপত্যের মধ্যে $BbRr$ জিনোটাইপের সংখ্যা 4 এবং $BBRR$ জিনোটাইপের সংখ্যা 1।",
+        "সুতরাং $BbRr : BBRR = 4 : 1$।"
+      ],
+      "stepsEn": [
+        "Out of 16 offspring in the $F_2$ generation of a dihybrid cross, $BbRr$ appears 4 times and $BBRR$ appears 1 time.",
+        "Therefore, $BbRr : BBRR = 4 : 1$."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.8",
+      "qNo": "1.8",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "নীচের কোন দুটি জিনোটাইপ হলুদ বর্ণ ও কুঞ্চিত আকৃতির বীজযুক্ত মটরগাছের জিনোটাইপ প্রদর্শন করে?",
+      "questionEn": "Which two genotypes below represent a pea plant having yellow-coloured and wrinkled seeds?",
+      "answerBn": "(ক) $YYrr$, $Yyrr$",
+      "answerEn": "(a) $YYrr$, $Yyrr$",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "$YYrr$, $Yyrr$",
+        "$YYRr$, $YyRR$",
+        "$yyRR$, $yyRr$",
+        "$YYRR$, $yyrr$"
+      ],
+      "optionsEn": [
+        "$YYrr$, $Yyrr$",
+        "$YYRr$, $YyRR$",
+        "$yyRR$, $yyRr$",
+        "$YYRR$, $yyrr$"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "মটরগাছের বীজের হলুদ বর্ণ প্রকট ($Y$) এবং কুঞ্চিত আকার প্রচ্ছন্ন ($r$) বৈশিষ্ট্য।",
+        "হলুদ বর্ণের জন্য $YY$ বা $Yy$ এবং কুঞ্চিত আকারের জন্য বিশুদ্ধ প্রচ্ছন্ন $rr$ থাকা আবশ্যিক; তাই জিনোটাইপ দুটি হলো $YYrr$ ও $Yyrr$।"
+      ],
+      "stepsEn": [
+        "In pea seeds, yellow colour ($Y$) is dominant and wrinkled shape ($r$) is recessive.",
+        "Yellow requires $YY$ or $Yy$, and wrinkled requires homozygous $rr$; hence the genotypes are $YYrr$ and $Yyrr$."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.9",
+      "qNo": "1.9",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "অসম্পূর্ণ প্রকটতার ক্ষেত্রে সঙ্কর জননের $F_2$ জনুতে জিনোটাইপ ও ফিনোটাইপ অনুপাত কোনটি?",
+      "questionEn": "In case of incomplete dominance, what is the genotypic and phenotypic ratio in the $F_2$ generation of a hybrid cross?",
+      "answerBn": "(গ) $1 : 2 : 1$",
+      "answerEn": "(c) $1 : 2 : 1$",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "$2 : 1 : 1$",
+        "$1 : 1 : 1$",
+        "$1 : 2 : 1$",
+        "$1 : 2 : 2$"
+      ],
+      "optionsEn": [
+        "$2 : 1 : 1$",
+        "$1 : 1 : 1$",
+        "$1 : 2 : 1$",
+        "$1 : 2 : 2$"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "সন্ধ্যামালতী (Mirabilis jalapa) ফুলে লাল ($RR$) ও সাদা ($rr$) ফুলের সংকরায়ণে $F_1$ জনুতে সব ফুল গোলাপি ($Rr$) হয়।",
+        "$F_2$ জনুতে ফিনোটাইপ অনুপাত (লাল : গোলাপি : সাদা) এবং জিনোটাইপ অনুপাত ($RR : Rr : rr$) উভয়ই $1 : 2 : 1$ হয়।"
+      ],
+      "stepsEn": [
+        "In four-o'clock plant (Mirabilis jalapa), crossing red ($RR$) and white ($rr$) gives all pink ($Rr$) in $F_1$.",
+        "In $F_2$, both phenotypic ratio (Red : Pink : White) and genotypic ratio ($RR : Rr : rr$) are $1 : 2 : 1$."
+      ],
+      "repeatedYears": [
+        2017,
+        2022,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.10",
+      "qNo": "1.10",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "নীচের কোনটি ডারউইন মতবাদের বক্তব্য নয়?",
+      "questionEn": "Which of the following is NOT a tenet of Darwin's theory?",
+      "answerBn": "(ক) অর্জিত বৈশিষ্ট্যের বংশানুসরণ",
+      "answerEn": "(a) Inheritance of acquired characters",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "অর্জিত বৈশিষ্ট্যের বংশানুসরণ",
+        "জীবনসংগ্রাম",
+        "প্রকরণ",
+        "প্রাকৃতিক নির্বাচন"
+      ],
+      "optionsEn": [
+        "Inheritance of acquired characters",
+        "Struggle for existence",
+        "Variation",
+        "Natural selection"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "অর্জিত বৈশিষ্ট্যের বংশানুসরণ হলো ফরাসি বিজ্ঞানী জ্যাঁ-ব্যাপটিস্ট ল্যামার্কের মতবাদের (ল্যামার্কবাদ) মূল প্রতিপাদ্য।",
+        "জীবনসংগ্রাম, প্রকরণ ও প্রাকৃতিক নির্বাচন — এই তিনটিই চার্লস ডারউইনের প্রাকৃতিক নির্বাচনবাদের অন্তর্গত।"
+      ],
+      "stepsEn": [
+        "Inheritance of acquired characters is a core postulate of Lamarckism (Jean-Baptiste Lamarck).",
+        "Struggle for existence, variation, and natural selection are all postulates of Darwin's theory of natural selection."
+      ],
+      "repeatedYears": [
+        2018,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.11",
+      "qNo": "1.11",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "সমসংস্থ অঙ্গের বৈশিষ্ট্য শনাক্ত করো —",
+      "questionEn": "Identify the characteristic of homologous organs —",
+      "answerBn": "(ঘ) উৎপত্তি ও গঠনগতভাবে অভিন্ন হলেও কার্যগতভাবে ভিন্ন",
+      "answerEn": "(d) Similar in origin and structure but different in function",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "গঠনগতভাবে ভিন্ন কিন্তু উৎপত্তি আর কার্যগতভাবে অভিন্ন",
+        "উৎপত্তি আর কার্যগতভাবে ভিন্ন হলেও গঠনগতভাবে অভিন্ন",
+        "গঠনগত ও কার্যগতভাবে অভিন্ন হলেও উৎপত্তিগতভাবে ভিন্ন",
+        "উৎপত্তি ও গঠনগতভাবে অভিন্ন হলেও কার্যগতভাবে ভিন্ন"
+      ],
+      "optionsEn": [
+        "Different in structure but similar in origin and function",
+        "Different in origin and function but similar in structure",
+        "Similar in structure and function but different in origin",
+        "Similar in origin and structure but different in function"
+      ],
+      "correctOptionIndex": 3,
+      "stepsBn": [
+        "যে সকল অঙ্গের উৎপত্তি ও অন্তর্গঠন একই রকম কিন্তু পরিবেশের প্রয়োজনে কাজ ভিন্ন হয়, তাদের সমসংস্থ অঙ্গ বলে (যেমন — মানুষের হাত, পাখির ডানা, তিমির ফ্লিপার)।",
+        "এগুলি অপসারী (Divergent) বিবর্তন নির্দেশ করে।"
+      ],
+      "stepsEn": [
+        "Organs having the same embryonic origin and basic internal structure but performing different functions are homologous organs (e.g., human hand, bird wing, whale flipper).",
+        "They provide evidence for divergent evolution."
+      ],
+      "repeatedYears": [
+        2017,
+        2019,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.12",
+      "qNo": "1.12",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "জীবনের রাসায়নিক উৎপত্তি-সংক্রান্ত মিলার ও উরের পরীক্ষায় ব্যবহৃত বিকারকগুলো কী কী?",
+      "questionEn": "What were the reactants used in the Miller and Urey experiment regarding the chemical origin of life?",
+      "answerBn": "(খ) জল, মিথেন, অ্যামোনিয়া, হাইড্রোজেন",
+      "answerEn": "(b) Water, methane, ammonia, hydrogen",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "অক্সিজেন, মিথেন, নাইট্রোজেন ডাইঅক্সাইড",
+        "জল, মিথেন, অ্যামোনিয়া, হাইড্রোজেন",
+        "মিথেন, হাইড্রোজেন সালফাইড, কার্বন মনোক্সাইড",
+        "নাইট্রাস অক্সাইড, মিথেন, কার্বন ডাইঅক্সাইড"
+      ],
+      "optionsEn": [
+        "Oxygen, methane, nitrogen dioxide",
+        "Water, methane, ammonia, hydrogen",
+        "Methane, hydrogen sulphide, carbon monoxide",
+        "Nitrous oxide, methane, carbon dioxide"
+      ],
+      "correctOptionIndex": 1,
+      "stepsBn": [
+        "মিলার ও উরে তাঁদের পরীক্ষায় $2:2:1$ অনুপাতে মিথেন ($\\text{CH}_4$), অ্যামোনিয়া ($\\text{NH}_3$) ও হাইড্রোজেন ($\\text{H}_2$) গ্যাস এবং ফুটন্ত জলীয় বাষ্প ($\\text{H}_2\\text{O}$) ব্যবহার করেন।",
+        "আদি পৃথিবীর বায়ুমণ্ডল বিজারক হওয়ায় এতে কোনো মুক্ত অক্সিজেন ছিল না।"
+      ],
+      "stepsEn": [
+        "Miller and Urey used methane ($\\text{CH}_4$), ammonia ($\\text{NH}_3$), and hydrogen ($\\text{H}_2$) in a $2:2:1$ ratio along with water vapour ($\\text{H}_2\\text{O}$).",
+        "Free oxygen was absent because the primitive Earth's atmosphere was reducing."
+      ],
+      "repeatedYears": [
+        2017,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.13",
+      "qNo": "1.13",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "নাইট্রোজেন চক্রের সঠিক ক্রমটি শনাক্ত করো —",
+      "questionEn": "Identify the correct sequence of the nitrogen cycle —",
+      "answerBn": "(গ) নাইট্রোজেন স্থিতিকরণ → অ্যামোনিফিকেশন → নাইট্রিফিকেশন → ডিনাইট্রিফিকেশন",
+      "answerEn": "(c) Nitrogen fixation → Ammonification → Nitrification → Denitrification",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "নাইট্রোজেন স্থিতিকরণ → ডিনাইট্রিফিকেশন → অ্যামোনিফিকেশন → নাইট্রিফিকেশন",
+        "অ্যামোনিফিকেশন → নাইট্রিফিকেশন → নাইট্রোজেন স্থিতিকরণ → ডিনাইট্রিফিকেশন",
+        "নাইট্রোজেন স্থিতিকরণ → অ্যামোনিফিকেশন → নাইট্রিফিকেশন → ডিনাইট্রিফিকেশন",
+        "নাইট্রিফিকেশন → নাইট্রোজেন স্থিতিকরণ → ডিনাইট্রিফিকেশন → অ্যামোনিফিকেশন"
+      ],
+      "optionsEn": [
+        "Nitrogen fixation → Denitrification → Ammonification → Nitrification",
+        "Ammonification → Nitrification → Nitrogen fixation → Denitrification",
+        "Nitrogen fixation → Ammonification → Nitrification → Denitrification",
+        "Nitrification → Nitrogen fixation → Denitrification → Ammonification"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "নাইট্রোজেন চক্রের চারটি প্রধান পর্যায়ক্রমিক ধাপ: (১) নাইট্রোজেন স্থিতিকরণ, (২) অ্যামোনিফিকেশন, (৩) নাইট্রিফিকেশন এবং (৪) ডিনাইট্রিফিকেশন (মুক্ত $\\text{N}_2$ বায়ুতে ফেরা)।"
+      ],
+      "stepsEn": [
+        "The four sequential steps of the nitrogen cycle are: (1) Nitrogen fixation, (2) Ammonification, (3) Nitrification, and (4) Denitrification (releasing free $\\text{N}_2$ back to air)."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.14",
+      "qNo": "1.14",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "জীববৈচিত্র্য হ্রাসের ক্ষেত্রে নীচের হ্রাসের কারণ ও ক্ষতিগ্রস্ত প্রজাতির কোন জোড়টি সঠিক?",
+      "questionEn": "Which of the following pairs of cause of biodiversity loss and affected species is correct?",
+      "answerBn": "(গ) বিশ্ব উষ্ণায়ন এবং জলবায়ুর পরিবর্তন — মেরুভল্লুক",
+      "answerEn": "(c) Global warming and climate change — Polar bear",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "optionsBn": [
+        "বহিরাগত প্রজাতির অনুপ্রবেশ — একশৃঙ্গ গন্ডার",
+        "দূষণ — রয়্যাল বেঙ্গল টাইগার",
+        "বিশ্ব উষ্ণায়ন এবং জলবায়ুর পরিবর্তন — মেরুভল্লুক",
+        "শিকার এবং চোরাশিকার — শকুন"
+      ],
+      "optionsEn": [
+        "Invasion of exotic species — One-horned rhinoceros",
+        "Pollution — Royal Bengal tiger",
+        "Global warming and climate change — Polar bear",
+        "Hunting and poaching — Vulture"
+      ],
+      "correctOptionIndex": 2,
+      "stepsBn": [
+        "বিশ্ব উষ্ণায়নের ফলে মেরু অঞ্চলের বরফ গলে যাওয়ায় মেরুভল্লুকের আবাসস্থল ও শিকারক্ষেত্র ধ্বংস হচ্ছে।",
+        "অন্যদিকে একশৃঙ্গ গন্ডার চোরাশিকারের ফলে এবং শকুন ডাইক্লোফেনাক দূষণের ফলে বিপন্ন হয়েছে।"
+      ],
+      "stepsEn": [
+        "Global warming melts Arctic sea ice, destroying the habitat and hunting ground of polar bears.",
+        "By contrast, one-horned rhinos are threatened by poaching and vultures by diclofenac poisoning (pollution)."
+      ],
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-1.15",
+      "qNo": "1.15",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "কোনো একটি খাদ্যশৃঙ্খলে ক্লোরিনযুক্ত কীটনাশক প্রবেশ করলে নীচের কোন ঘটনাটি ঘটে?",
+      "questionEn": "Which of the following phenomena occurs when chlorinated pesticides enter a food chain?",
+      "answerBn": "(ক) জীববিবর্ধন",
+      "answerEn": "(a) Biomagnification",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "optionsBn": [
+        "জীববিবর্ধন",
+        "ইউট্রফিকেশন",
+        "বিশ্ব উষ্ণায়ন",
+        "বধিরত্ব"
+      ],
+      "optionsEn": [
+        "Biomagnification",
+        "Eutrophication",
+        "Global warming",
+        "Deafness"
+      ],
+      "correctOptionIndex": 0,
+      "stepsBn": [
+        "DDT-এর মতো ক্লোরিনযুক্ত অভঙ্গুর কীটনাশক খাদ্যশৃঙ্খলের প্রতিটি পুষ্টিস্তরে ক্রমশ বেশি ঘনত্বে সঞ্চিত হয় — একে জীববিবর্ধন (Biomagnification) বলে।"
+      ],
+      "stepsEn": [
+        "Non-biodegradable chlorinated pesticides like DDT accumulate in progressively higher concentrations at each successive trophic level — this is biomagnification."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.1",
+      "qNo": "2.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "শূন্যস্থান পূরণ করো: ন্যাস্টিক চলন বহিঃস্থ উদ্দীপকের ______ দ্বারা প্রভাবিত ও নিয়ন্ত্রিত হয়।",
+      "questionEn": "Fill in the blank: Nastic movement is influenced and controlled by the ______ of the external stimulus.",
+      "answerBn": "তীব্রতা",
+      "answerEn": "intensity",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "ন্যাস্টিক চলন উদ্দীপকের গতিপথ দ্বারা নয়, কেবল তীব্রতা (Intensity) দ্বারা নিয়ন্ত্রিত হয়।"
+      ],
+      "stepsEn": [
+        "Nastic movement depends solely on the intensity of the external stimulus, not its direction."
+      ],
+      "repeatedYears": [
+        2017,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.2",
+      "qNo": "2.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "শূন্যস্থান পূরণ করো: ______ কোশবিভাজন প্রজাতির ক্রোমোজোম সংখ্যা ধ্রুবক রাখে।",
+      "questionEn": "Fill in the blank: ______ cell division keeps the chromosome number of a species constant.",
+      "answerBn": "মিয়োসিস",
+      "answerEn": "Meiosis",
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "মিয়োসিস হ্রাসবিভাজনের মাধ্যমে হ্যাপ্লয়েড ($n$) গ্যামেট তৈরি হয়, যা নিষেকের পর আবার ডিপ্লয়েড ($2n$) অবস্থা ফিরিয়ে আনে।"
+      ],
+      "stepsEn": [
+        "Meiosis (reduction division) forms haploid ($n$) gametes, restoring the diploid ($2n$) number upon fertilization."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.3",
+      "qNo": "2.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "শূন্যস্থান পূরণ করো: বীজের কুঞ্চিত আকার একটি ______ বৈশিষ্ট্য।",
+      "questionEn": "Fill in the blank: Wrinkled shape of seed is a ______ trait.",
+      "answerBn": "প্রচ্ছন্ন",
+      "answerEn": "recessive",
+      "importanceScore": 82,
+      "importanceTier": "Important",
+      "stepsBn": [
+        "মটরগাছের বীজের গোলাকার আকার প্রকট এবং কুঞ্চিত আকার প্রচ্ছন্ন বৈশিষ্ট্য।"
+      ],
+      "stepsEn": [
+        "In pea plants, round seed shape is dominant while wrinkled seed shape is recessive."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.4",
+      "qNo": "2.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "শূন্যস্থান পূরণ করো: উটের রক্তের RBC-এর আকৃতি ______ হওয়ায় এটি অধিক মাত্রায় জলক্ষয় সহন করতে পারে।",
+      "questionEn": "Fill in the blank: Because the shape of RBC in camel's blood is ______, it can withstand excessive water loss.",
+      "answerBn": "ডিম্বাকার",
+      "answerEn": "oval (elliptical)",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "উটের ডিম্বাকার ও নিউক্লিয়াসযুক্ত RBC জলশূন্যতায় সরু রক্তবাহ দিয়ে সহজে প্রবাহিত হয় এবং প্রচুর জল শোষণ করলেও ফেটে যায় না।"
+      ],
+      "stepsEn": [
+        "Oval, nucleated RBCs in camels flow smoothly through narrow capillaries during dehydration and can swell without bursting on rehydration."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.5",
+      "qNo": "2.5",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "শূন্যস্থান পূরণ করো: বায়ুদূষণের সঙ্গে সংশ্লিষ্ট একটি ব্যাধি হলো ______।",
+      "questionEn": "Fill in the blank: A disease associated with air pollution is ______.",
+      "answerBn": "অ্যাজমা / হাঁপানি (অথবা ব্রঙ্কাইটিস / ফুসফুসের ক্যানসার)",
+      "answerEn": "asthma (or bronchitis / lung cancer)",
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.6",
+      "qNo": "2.6",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "শূন্যস্থান পূরণ করো: নীলগিরি ও ______ উভয়ই হলো বায়োস্ফিয়ার রিজার্ভ।",
+      "questionEn": "Fill in the blank: Both Nilgiri and ______ are biosphere reserves.",
+      "answerBn": "সুন্দরবন (অথবা নন্দাদেবী / মানস / সিমলিপাল)",
+      "answerEn": "Sundarbans (or Nanda Devi / Manas / Simlipal)",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.7",
+      "qNo": "2.7",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: অক্সিন হরমোন অগ্রমুকুলের বৃদ্ধি রোধ করে এবং কাক্ষিক মুকুলের বৃদ্ধি ঘটায়।",
+      "questionEn": "State True or False: Auxin hormone inhibits the growth of apical bud and promotes the growth of axillary buds.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "সঠিক তথ্য: অক্সিন অগ্রমুকুলের বৃদ্ধি ঘটায় এবং কাক্ষিক মুকুলের বৃদ্ধি রোধ করে (অগ্রস্থ প্রকটতা বা Apical dominance)।"
+      ],
+      "stepsEn": [
+        "Correction: Auxin promotes apical bud growth and inhibits axillary bud growth (apical dominance)."
+      ],
+      "repeatedYears": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.8",
+      "qNo": "2.8",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: চেক পয়েন্টগুলোর কাজ বিঘ্নিত হলে কোশবিভাজন অনিয়ন্ত্রিত হয়।",
+      "questionEn": "State True or False: If the functioning of checkpoints is disrupted, cell division becomes uncontrolled.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "কোশচক্রের চেক পয়েন্ট নষ্ট হলে কোশ অনিয়ন্ত্রিতভাবে বিভাজিত হয়ে টিউমার বা ক্যানসার সৃষ্টি করে।"
+      ],
+      "stepsEn": [
+        "Failure of cell-cycle checkpoints leads to uncontrolled cell proliferation, causing tumours or cancer."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.9",
+      "qNo": "2.9",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: $YyRR$ জিনোটাইপযুক্ত মটরগাছ থেকে কেবলমাত্র এক ধরনের গ্যামেট উৎপন্ন হয়।",
+      "questionEn": "State True or False: Only one type of gamete is produced from a pea plant with genotype $YyRR$.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "$YyRR$ একটি হেটেরোজাইগাস জোড়া ($Yy$) ধারণ করে, তাই এ থেকে $2^1 = 2$ প্রকারের গ্যামেট ($YR$ এবং $yR$) উৎপন্ন হয়।"
+      ],
+      "stepsEn": [
+        "$YyRR$ has one heterozygous pair ($Yy$), so it produces $2^1 = 2$ types of gametes ($YR$ and $yR$)."
+      ],
+      "repeatedYears": [
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.10",
+      "qNo": "2.10",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: একটি বনে বিভিন্ন ধরনের বাঘেদের মধ্যে অন্তঃপ্রজাতি ও আন্তঃপ্রজাতি সংগ্রাম উভয়ই পরিলক্ষিত হতে পারে।",
+      "questionEn": "State True or False: Both intraspecific and interspecific struggle can be observed among different tigers in a forest.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 84,
+      "importanceTier": "Important",
+      "stepsBn": [
+        "বাঘেরা একই প্রজাতির (Panthera tigris) অন্তর্গত হওয়ায় এদের নিজেদের মধ্যে কেবল অন্তঃপ্রজাতি সংগ্রাম (Intraspecific struggle) দেখা যায়।",
+        "আন্তঃপ্রজাতি সংগ্রাম দুটি ভিন্ন প্রজাতির জীবের মধ্যে ঘটে।"
+      ],
+      "stepsEn": [
+        "All tigers belong to the same species (Panthera tigris), so only intraspecific struggle occurs among them.",
+        "Interspecific struggle occurs between organisms of different species."
+      ],
+      "repeatedYears": [
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.11",
+      "qNo": "2.11",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: নাইট্রাস অক্সাইড একটি গ্রিনহাউস গ্যাস।",
+      "questionEn": "State True or False: Nitrous oxide is a greenhouse gas.",
+      "answerBn": "সত্য",
+      "answerEn": "True",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "নাইট্রাস অক্সাইড ($\\text{N}_2\\text{O}$) একটি শক্তিশালী গ্রিনহাউস গ্যাস, যা বিশ্ব উষ্ণায়নে ভূমিকা রাখে।"
+      ],
+      "stepsEn": [
+        "Nitrous oxide ($\\text{N}_2\\text{O}$) is a potent greenhouse gas contributing to global warming."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.12",
+      "qNo": "2.12",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "সত্য অথবা মিথ্যা নিরূপণ করো: ট্রাইসেপ্‌স একটি ফ্লেক্সর পেশি।",
+      "questionEn": "State True or False: Triceps is a flexor muscle.",
+      "answerBn": "মিথ্যা",
+      "answerEn": "False",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "ট্রাইসেপ্‌স হলো এক্সটেনসর (Extensor) পেশি, যা বাহুকে প্রসারিত করতে সাহায্য করে; বাইসেপ্‌স হলো ফ্লেক্সর পেশি।"
+      ],
+      "stepsEn": [
+        "Triceps is an extensor muscle that straightens the arm; biceps is the flexor muscle."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.13-18",
+      "qNo": "2.13–2.18",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 5,
+      "type": "match",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "'A'-স্তম্ভে দেওয়া শব্দের সঙ্গে 'B'-স্তম্ভে দেওয়া সর্বাপেক্ষা উপযুক্ত শব্দটির সমতা বিধান করে উভয় স্তম্ভের ক্রমিক নং উল্লেখসহ সঠিক জোড়টি পুনরায় লেখো (যে কোনো পাঁচটি, ১ × ৫ = ৫):",
+      "questionEn": "Match the words in Column A with the most appropriate ones in Column B and rewrite the correct pairs mentioning serial numbers (any five, 1 × 5 = 5):",
+      "answerBn": "২.১৩ — (ঙ) | ২.১৪ — (ছ) | ২.১৫ — (চ) | ২.১৬ — (ক) | ২.১৭ — (খ) | ২.১৮ — (গ)",
+      "answerEn": "2.13 — (e) | 2.14 — (g) | 2.15 — (f) | 2.16 — (a) | 2.17 — (b) | 2.18 — (c)",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "২.১৩ মেনিনজেস — (ঙ) মস্তিষ্ক ও সুষুম্নাকাণ্ডকে যান্ত্রিক আঘাত থেকে রক্ষা করে।",
+        "২.১৪ যৌন জনন — (ছ) গ্যামেট উৎপাদন ও গ্যামেটের মিলনের মাধ্যমে ঘটে।",
+        "২.১৫ রোলার জিভ — (চ) অটোজোম দ্বারা নিয়ন্ত্রিত।",
+        "২.১৬ ঘোড়ার বিবর্তন — (ক) পায়ের আঙুলের সংখ্যা হ্রাস।",
+        "২.১৭ সুন্দরবনের পরিবেশগত সমস্যা — (খ) দ্বীপভূমির নিমজ্জন।",
+        "২.১৮ ক্রোমোজোমকে বেমতন্তুর সঙ্গে যুক্ত করে — (গ) সেন্ট্রোমিয়ার।"
+      ],
+      "stepsEn": [
+        "2.13 Meninges — (e) Protects brain and spinal cord from mechanical injury.",
+        "2.14 Sexual reproduction — (g) Occurs through gamete production and fusion.",
+        "2.15 Roller tongue — (f) Controlled by autosome.",
+        "2.16 Evolution of horse — (a) Reduction in number of toes.",
+        "2.17 Environmental problem of Sundarbans — (b) Submergence of islands.",
+        "2.18 Attaches chromosome to spindle fibres — (c) Centromere."
+      ],
+      "examinerTipBn": "স্তম্ভ মেলানোর উত্তর লেখার সময় শুধু অক্ষর না লিখে উভয় স্তম্ভের ক্রমিক সংখ্যা ও সম্পূর্ণ শব্দ/বাক্যাংশ পাশাপাশি লেখো।",
+      "examinerTipEn": "Always rewrite both column numbers and the full matching phrases side by side for full credit.",
+      "repeatedYears": [
+        2018,
+        2020,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "'A'-স্তম্ভ (Column A)",
+          "'B'-স্তম্ভ (Column B)"
+        ],
+        "rows": [
+          [
+            "২.১৩ মেনিনজেস (Meninges)",
+            "(ক) পায়ের আঙুলের সংখ্যা হ্রাস (Reduction in number of toes)"
+          ],
+          [
+            "২.১৪ যৌন জনন (Sexual reproduction)",
+            "(খ) দ্বীপভূমির নিমজ্জন (Submergence of islands)"
+          ],
+          [
+            "২.১৫ রোলার জিভ (Roller tongue)",
+            "(গ) সেন্ট্রোমিয়ার (Centromere)"
+          ],
+          [
+            "২.১৬ ঘোড়ার বিবর্তন (Evolution of horse)",
+            "(ঘ) টেলোমিয়ার (Telomere)"
+          ],
+          [
+            "২.১৭ সুন্দরবনের পরিবেশগত সমস্যা (Environmental problem of Sundarbans)",
+            "(ঙ) মস্তিষ্ক ও সুষুম্নাকাণ্ডকে যান্ত্রিক আঘাত থেকে রক্ষা করে (Protects brain & spinal cord from mechanical injury)"
+          ],
+          [
+            "২.১৮ ক্রোমোজোমকে বেমতন্তুর সঙ্গে যুক্ত করে (Attaches chromosome to spindle fibres)",
+            "(চ) অটোজোম দ্বারা নিয়ন্ত্রিত (Controlled by autosome)"
+          ],
+          [
+            "—",
+            "(ছ) গ্যামেট উৎপাদন ও গ্যামেটের মিলনের মাধ্যমে ঘটে (Occurs through gamete production and fusion)"
+          ]
+        ],
+        "caption": "অতিরিক্ত একটি বিকল্প (ঘ) টেলোমিয়ার অব্যবহৃত থাকবে। (Extra distractor: (d) Telomere)"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-2.19",
+      "qNo": "2.19",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "বিসদৃশ শব্দটি বেছে লেখো: টেস্টোস্টেরন, ইনসুলিন, প্রোজেস্টেরন, ইস্ট্রোজেন।",
+      "questionEn": "Choose the odd one out: Testosterone, Insulin, Progesterone, Oestrogen.",
+      "answerBn": "ইনসুলিন",
+      "answerEn": "Insulin",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "টেস্টোস্টেরন, প্রোজেস্টেরন ও ইস্ট্রোজেন হলো জননগ্রন্থি নিঃসৃত স্টেরয়েড যৌন হরমোন; ইনসুলিন অগ্ন্যাশয় নিঃসৃত প্রোটিনধর্মী হরমোন।"
+      ],
+      "stepsEn": [
+        "Testosterone, progesterone, and oestrogen are steroid sex hormones from gonads; insulin is a peptide hormone from the pancreas."
+      ],
+      "repeatedYears": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.20",
+      "qNo": "2.20",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "চোখের উপযোজনের সঙ্গে লেন্সের সম্পর্ক কী?",
+      "questionEn": "What is the relation of the eye lens with accommodation of the eye?",
+      "answerBn": "বিভিন্ন দূরত্বের বস্তু স্পষ্টভাবে দেখার জন্য সিলিয়ারি পেশির সাহায্যে চোখের লেন্সের বক্রতা ও ফোকাস দৈর্ঘ্যের পরিবর্তন ঘটিয়ে রেটিনায় স্পষ্ট প্রতিবিম্ব গঠন করা হয়।",
+      "answerEn": "To focus clearly on objects at varying distances, the eye lens alters its curvature and focal length via ciliary muscles so that a sharp image forms on the retina.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.21",
+      "qNo": "2.21",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "নীচের প্রথম শব্দজোড়টির সম্পর্ক বুঝে দ্বিতীয় শব্দজোড়টির শূন্যস্থানে উপযুক্ত শব্দ বসাও:\nমাইটোসিস : সমবিভাজন :: ______ : হ্রাস বিভাজন",
+      "questionEn": "Understand the relationship of the first pair and fill in the blank in the second pair:\nMitosis : Equational division :: ______ : Reduction division",
+      "answerBn": "মিয়োসিস",
+      "answerEn": "Meiosis",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.22",
+      "qNo": "2.22",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "একটি জীব একটি চরিত্রের জন্য বিশুদ্ধ হলেও আর একটি চরিত্রের জন্য অন্য কী হতে পারে?",
+      "questionEn": "Even if an organism is pure for one character, what else can it be for another character?",
+      "answerBn": "সংকর (হেটেরোজাইগাস)",
+      "answerEn": "Hybrid (Heterozygous)",
+      "importanceScore": 82,
+      "importanceTier": "Important",
+      "stepsBn": [
+        "যেমন $TTRr$ জিনোটাইপযুক্ত মটরগাছ উচ্চতার জন্য বিশুদ্ধ ($TT$) হলেও বীজের আকারের জন্য সংকর ($Rr$) হয়।"
+      ],
+      "stepsEn": [
+        "For example, a pea plant with genotype $TTRr$ is pure (homozygous) for height ($TT$) but hybrid (heterozygous) for seed shape ($Rr$)."
+      ],
+      "repeatedYears": [
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.23",
+      "qNo": "2.23",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বর্ণান্ধতার জন্য দায়ী জিনটির একটি বৈশিষ্ট্য লেখো।",
+      "questionEn": "Write one characteristic of the gene responsible for colour blindness.",
+      "answerBn": "এটি X-ক্রোমোজোম বাহিত (লিঙ্গ সংযোজিত) প্রচ্ছন্ন মিউট্যান্ট জিন।",
+      "answerEn": "It is an X-linked (sex-linked) recessive mutant gene.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.24",
+      "qNo": "2.24",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "বিভিন্ন মেরুদণ্ডী প্রাণীর ভ্রূণের তুলনামূলক আলোচনা থেকে কোন তত্ত্বে পৌঁছানো সম্ভব?",
+      "questionEn": "Which theory or conclusion can be reached from the comparative study of embryos of different vertebrates?",
+      "answerBn": "বায়োজেনেটিক সূত্র বা পুনরাবৃত্তি মতবাদ ('ব্যক্তিজনি জাতিজনিকে পুনরাবৃত্তি করে') — অর্থাৎ সকল মেরুদণ্ডী প্রাণীর পূর্বপুরুষ একই ছিল।",
+      "answerEn": "Biogenetic Law or Recapitulation Theory ('Ontogeny recapitulates phylogeny') — proving that all vertebrates descended from a common ancestor.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.25",
+      "qNo": "2.25",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "নীচের চারটি বিষয়ের মধ্যে কোনো তিনটি অপর বিষয়টির অন্তর্গত। সেই বিষয়টি খুঁজে বার করো এবং লেখো:\nকৃষিজমির হ্রাস, মিষ্টি জলের অভাব, ক্রমবর্ধমান জনসংখ্যার সমস্যা, অরণ্য ধ্বংস",
+      "questionEn": "Among the following four terms, one includes the other three. Find it out and write it:\nReduction of agricultural land, scarcity of fresh water, problems of ever-increasing population, deforestation",
+      "answerBn": "ক্রমবর্ধমান জনসংখ্যার সমস্যা",
+      "answerEn": "Problems of ever-increasing population",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-2.26",
+      "qNo": "2.26",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতি সংক্ষিপ্ত প্রশ্ন (VSA)",
+      "groupTitleEn": "Group B — Very Short Answer Questions (VSA)",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "জীববৈচিত্র্যের হটস্পটের একটি বৈশিষ্ট্য লেখো।",
+      "questionEn": "Write one characteristic of a biodiversity hotspot.",
+      "answerBn": "কোনো অঞ্চলে বিপুল সংখ্যক এন্ডেমিক (স্থানীয়) প্রজাতির উপস্থিতি (অন্তত ১৫০০ প্রজাতির সংবহনকলাযুক্ত উদ্ভিদ) এবং প্রাকৃতিক উদ্ভিজ্জের অন্তত ৭০% ধ্বংসপ্রাপ্ত হয়ে বিপন্ন অবস্থায় থাকা।",
+      "answerEn": "Presence of a very high number of endemic species (at least 1,500 endemic vascular plant species) and loss of at least 70% of its original natural habitat.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.1",
+      "qNo": "3.1",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "হাঁচি ও কাশি প্রতিবর্ত দুটি বিপদ এড়াতে সাহায্য করে — বক্তব্যটির যথার্থতা বিচার করো।",
+      "questionEn": "Justify the statement that the reflex actions of sneezing and coughing help avoid danger.",
+      "answerBn": "হাঁচি ও কাশি হলো প্রতিরক্ষামূলক সহজাত প্রতিবর্ত ক্রিয়া, যা শ্বাসনালী ও নাসাপথে প্রবেশ করা অবাঞ্ছিত কণা, জীবাণু বা বিষাক্ত গ্যাসকে দ্রুত বের করে ফুসফুসকে বিপদ থেকে রক্ষা করে।",
+      "answerEn": "Sneezing and coughing are protective inborn reflexes that rapidly expel dust, microbes, or foreign irritants from the nasal passage and trachea, shielding the lungs from injury or choking.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "হাঁচি (Sneezing): নাসাপথে ধূলিকণা, পরাগরেণু, ধোঁয়া বা জীবাণু প্রবেশ করলে নাসামিউকোসা উদ্দীপ্ত হয় এবং প্রবল বায়ুচাপে হাঁচির মাধ্যমে সেগুলি দেহের বাইরে নির্গত হয়।",
+        "কাশি (Coughing): শ্বাসনালীতে খাদ্যের কণা, জল, শ্লেষ্মা বা বিষাক্ত গ্যাস ঢুকে পড়লে তাৎক্ষণিক কাশির ফলে ফুসফুসীয় বায়ুর ধাক্কায় সেগুলি বেরিয়ে যায় এবং শ্বাসরোধের বিপদ এড়ানো যায়।"
+      ],
+      "stepsEn": [
+        "Sneezing: When dust, pollen, smoke, or irritants enter the nasal cavity, receptors trigger a forceful blast of air through the nose to expel them.",
+        "Coughing: When food particles, water, excess mucus, or toxic fumes enter the trachea, coughing forcefully expels them from the airway to prevent choking and lung damage."
+      ],
+      "repeatedYears": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.2",
+      "qNo": "3.2",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "জিব্বেরেলিন হরমোন কীভাবে বীজের অঙ্কুরোদ্‌গম ঘটায় ও উদ্ভিদের দৈর্ঘ্য বৃদ্ধি করে?",
+      "questionEn": "How does gibberellin hormone induce seed germination and increase the length of plants?",
+      "answerBn": "জিব্বেরেলিন বীজের সুপ্তাবস্থা ভঙ্গ করে উৎসেচকের সক্রিয়তা বাড়িয়ে অঙ্কুরোদ্‌গম ঘটায় এবং পর্বমধ্যের কোশ বিভাজন ও প্রসারণ ঘটিয়ে উদ্ভিদের দৈর্ঘ্য বৃদ্ধি করে।",
+      "answerEn": "Gibberellin breaks seed dormancy by activating hydrolytic enzymes for germination and stimulates internodal cell division and elongation to increase plant height.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "বীজের অঙ্কুরোদ্‌গম: জিব্বেরেলিন বীজত্বকের সুপ্তাবস্থা ভঙ্গ করে এবং অ্যামাইলেজ-সহ বিভিন্ন আর্দ্রবিশ্লেষক উৎসেচকের ক্ষরণ বাড়িয়ে সঞ্চিত শ্বেতসারকে গ্লুকোজে পরিণত করে, যা ভ্রূণের বৃদ্ধিতে সাহায্য করে।",
+        "উদ্ভিদের দৈর্ঘ্য বৃদ্ধি: এটি কাণ্ডের নিবেশিত ভাজক কলার কোশবিভাজন ও কোশের আয়তন বৃদ্ধির মাধ্যমে পর্বমধ্যের (Internode) দৈর্ঘ্য বাড়িয়ে খর্বাকৃতি উদ্ভিদকেও দীর্ঘ করে।"
+      ],
+      "stepsEn": [
+        "Seed germination: Gibberellin breaks seed dormancy and induces enzymes like alpha-amylase that hydrolyse stored starch into sugars to nourish the growing embryo.",
+        "Stem elongation: It promotes cell division and cell elongation in intercalary meristems, lengthening the internodes and increasing overall stem height."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.3",
+      "qNo": "3.3",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "হৃৎপিণ্ড ও লোহিত রক্তকণিকার ওপর থাইরক্সিন হরমোনের একটি করে প্রভাব লেখো।",
+      "questionEn": "Write one effect each of thyroxine hormone on the heart and red blood corpuscles (RBC).",
+      "answerBn": "থাইরক্সিন হৃৎস্পন্দনের হার ও হার্দ-উৎপাদ বাড়ায় এবং লোহিত রক্তকণিকার ক্রমপরিণতিতে (Erythropoiesis) সাহায্য করে।",
+      "answerEn": "Thyroxine increases heart rate and cardiac output, and promotes the maturation of red blood corpuscles (erythropoiesis).",
+      "importanceScore": 84,
+      "importanceTier": "Important",
+      "stepsBn": [
+        "হৃৎপিণ্ডের ওপর প্রভাব: থাইরক্সিন হৃৎপেশির সংকোচন ক্ষমতা ও হৃৎস্পন্দনের হার বৃদ্ধি করে।",
+        "লোহিত রক্তকণিকার ওপর প্রভাব: এটি অস্থিমজ্জায় লোহিত রক্তকণিকার (RBC) গঠন ও ক্রমপরিণতিতে (Erythropoiesis) সহায়তা করে।"
+      ],
+      "stepsEn": [
+        "Effect on heart: Thyroxine increases the rate and force of heartbeat (cardiac output).",
+        "Effect on RBC: It stimulates erythropoiesis and helps in the maturation of red blood corpuscles in bone marrow."
+      ],
+      "repeatedYears": [
+        2020,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.4",
+      "qNo": "3.4",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "নীচের শব্দ দুটি ব্যাখ্যা করো: (ক) গ্যাংলিয়া, (খ) সাইন্যাপস।",
+      "questionEn": "Explain the following two terms: (a) Ganglia, (b) Synapse.",
+      "answerBn": "গ্যাংলিয়া হলো প্রান্তীয় স্নায়ুতন্ত্রে স্নায়ুকোশের কোশদেহগুলির স্ফীত সমষ্টি; সাইন্যাপস হলো দুটি নিউরোনের মধ্যবর্তী সূক্ষ্ম কার্যগত সংযোগস্থল।",
+      "answerEn": "Ganglia are swollen clusters of neuronal cell bodies outside the CNS; a synapse is the functional junction between two neurons for transmitting nerve impulses.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "গ্যাংলিয়া (Ganglia): কেন্দ্রীয় স্নায়ুতন্ত্রের বাইরে প্রান্তীয় স্নায়ুতন্ত্রে অবস্থিত বহু নিউরোনের কোশদেহ (সাইটন) মিলিত হয়ে যে স্ফীত গ্রন্থিসদৃশ গঠন তৈরি করে, তাকে স্নায়ুগ্রন্থি বা গ্যাংলিয়া বলে। এগুলি স্নায়ুস্পন্দন সমন্বয়ে সাহায্য করে।",
+        "সাইন্যাপস (Synapse): একটি নিউরোনের অ্যাক্সনের প্রান্তবুরুশ এবং পরবর্তী নিউরোনের ডেনড্রাইট বা কোশদেহের মধ্যবর্তী যে সূক্ষ্ম ফাঁকযুক্ত কার্যগত সংযোগস্থলের মাধ্যমে নিউরোট্রান্সমিটারের সাহায্যে স্নায়ুস্পন্দন একমুখীভাবে প্রবাহিত হয়, তাকে সাইন্যাপস বা প্রান্তসন্নিকর্ষ বলে।"
+      ],
+      "stepsEn": [
+        "Ganglia: Swollen masses or clusters of neuron cell bodies (cytons) located outside the central nervous system (in the PNS) that act as relay and integration centres.",
+        "Synapse: The microscopic functional junction between the axon terminal of one neuron and the dendrite or cell body of the next neuron across which nerve impulses pass unidirectionally via neurotransmitters."
+      ],
+      "repeatedYears": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.5",
+      "qNo": "3.5",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "অ্যামাইটোসিস কোশবিভাজনের দুটি বৈশিষ্ট্য লেখো।",
+      "questionEn": "Write two characteristics of amitosis cell division.",
+      "answerBn": "(১) এতে বেমতন্তু ও ক্রোমোজোম গঠিত হয় না; (২) নিউক্লিয়াস ও সাইটোপ্লাজম প্রত্যক্ষভাবে বিভাজিত হয়ে দুটি অপত্য কোশ সৃষ্টি করে।",
+      "answerEn": "(1) Neither spindle fibres nor distinct chromosomes are formed; (2) The nucleus and cytoplasm divide directly by constriction into two daughter cells.",
+      "importanceScore": 87,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "বেমতন্তু ও ক্রোমোজোম অনুপস্থিত: অ্যামাইটোসিস বা প্রত্যক্ষ কোশবিভাজনে নিউক্লীয় পর্দা অবলুপ্ত হয় না এবং কোনো ক্রোমোজোম বা বেমতন্তু গঠিত হয় না।",
+        "প্রত্যক্ষ বিভাজন: মাতৃকোশের নিউক্লিয়াসটি ডাম্বেল আকৃতি ধারণ করে মাঝখান থেকে খাঁজ হয়ে দুটি অপত্য নিউক্লিয়াসে বিভক্ত হয় এবং সঙ্গে সঙ্গে সাইটোপ্লাজম বিভাজিত হয়ে দুটি অপত্য কোশ সৃষ্টি করে (যেমন — অ্যামিবা, ব্যাকটেরিয়া, ইস্ট)।"
+      ],
+      "stepsEn": [
+        "Absence of spindle and chromosomes: The nuclear membrane does not dissolve, and no spindle apparatus or condensed chromosomes are formed.",
+        "Direct division: The nucleus elongates into a dumbbell shape and pinches directly into two daughter nuclei, followed immediately by cytoplasmic constriction to form two daughter cells (e.g., Amoeba, bacteria, yeast)."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.6",
+      "qNo": "3.6",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "ইন্টারফেজের $G_1$ দশার দুটি ঘটনা উল্লেখ করো।",
+      "questionEn": "Mention two events of the $G_1$ phase of interphase.",
+      "answerBn": "$G_1$ দশায় (১) DNA সংশ্লেষণের জন্য প্রয়োজনীয় RNA, প্রোটিন ও উৎসেচক সংশ্লেষিত হয়; (২) কোশের আয়তন বৃদ্ধি পায় ও কোশ অঙ্গাণুর সংখ্যা দ্বিগুণ হয়।",
+      "answerEn": "During the $G_1$ phase: (1) RNA, proteins, and enzymes required for DNA replication are synthesized; (2) Cell size increases and cell organelles duplicate.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "জৈব অণু সংশ্লেষণ: পরবর্তী $S$ দশায় DNA প্রতিলিপিকরণের জন্য প্রয়োজনীয় mRNA, tRNA, rRNA, প্রোটিন ও উৎসেচক সংশ্লেষিত হয়।",
+        "কোশের বৃদ্ধি ও অঙ্গাণুর দ্বিত্বকরণ: কোশের সামগ্রিক আয়তন বাড়ে এবং মাইটোকন্ড্রিয়া, রাইবোজোম, এন্ডোপ্লাজমিক রেটিকুলাম ইত্যাদি অঙ্গাণুর সংখ্যা বৃদ্ধি পায়।"
+      ],
+      "stepsEn": [
+        "Biomolecule synthesis: Synthesis of RNA (mRNA, tRNA, rRNA), structural proteins, and enzymes required for DNA replication in the upcoming $S$ phase.",
+        "Cell growth and organelle duplication: The cell grows in volume and duplicates organelles such as mitochondria, ribosomes, and endoplasmic reticulum."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.7",
+      "qNo": "3.7",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "উদ্ভিদের একটি উপযুক্ত উদাহরণের সাহায্যে খণ্ডীভবন প্রক্রিয়াটি ব্যাখ্যা করো।",
+      "questionEn": "Explain the process of fragmentation with a suitable example from plants.",
+      "answerBn": "খণ্ডীভবন হলো এমন এক অযৌন জনন পদ্ধতি যেখানে জনিতৃ উদ্ভিদের দেহ একাধিক খণ্ডে ভেঙে গিয়ে প্রতিটি খণ্ড মাইটোসিস বিভাজনের মাধ্যমে নতুন অপত্য উদ্ভিদ সৃষ্টি করে; যেমন — স্পাইরোগাইরা শৈবাল।",
+      "answerEn": "Fragmentation is an asexual reproduction method in which the parent plant body breaks into two or more fragments, and each fragment grows by mitosis into a complete new individual; e.g., Spirogyra.",
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "সংজ্ঞা ও পদ্ধতি: জলস্রোত বা কোনো যান্ত্রিক আঘাতে সূত্রাকার উদ্ভিদদেহ দুই বা ততোধিক খণ্ডে বিভক্ত হয়। প্রতিটি বিচ্ছিন্ন খণ্ডের কোশগুলি মাইটোসিস পদ্ধতিতে বিভাজিত হয়ে একটি পূর্ণাঙ্গ অপত্য উদ্ভিদ গঠন করে।",
+        "উদাহরণ: স্পাইরোগাইরা (Spirogyra) নামক সূত্রাকার সবুজ শৈবাল খণ্ডীভবন পদ্ধতিতে বংশবিস্তার করে।"
+      ],
+      "stepsEn": [
+        "Process: Due to water currents or mechanical injury, the filamentous parent body breaks into fragments; cells of each fragment divide mitotically to develop into a new complete plant.",
+        "Example: Spirogyra, a filamentous green alga, reproduces asexually by fragmentation."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.8",
+      "qNo": "3.8",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বিবাহ সম্পর্ক স্থাপনের ক্ষেত্রে জেনেটিক কাউন্সেলিং-এর গুরুত্ব কী?",
+      "questionEn": "What is the importance of genetic counselling before establishing marital relations?",
+      "answerBn": "বিবাহের পূর্বে জেনেটিক কাউন্সেলিং-এর মাধ্যমে হবু দম্পতি থ্যালাসেমিয়া বা অন্য বংশগত রোগের বাহক কিনা তা নির্ণয় করে ভবিষ্যৎ সন্তানের জিনগত রোগের ঝুঁকি প্রতিরোধ করা যায়।",
+      "answerEn": "Pre-marital genetic counselling detects whether prospective partners are carriers of hereditary disorders like thalassemia, preventing the birth of affected children.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বাহক শনাক্তকরণ: রক্ত পরীক্ষা (যেমন HPLC) ও পারিবারিক বংশলতিকা বিশ্লেষণের মাধ্যমে পাত্র-পাত্রী থ্যালাসেমিয়া, হিমোফিলিয়া বা বর্ণান্ধতার বাহক কিনা তা নির্ণয় করা হয়।",
+        "সুস্থ প্রজন্ম গঠন: উভয়েই বাহক হলে (যেমন দুজনেই থ্যালাসেমিয়া মাইনর) সন্তানদের মধ্যে ২৫% থ্যালাসেমিয়া মেজর হওয়ার ঝুঁকি সম্পর্কে দম্পতিকে অবহিত করা হয়, যাতে সমাজে জিনগত রোগের বিস্তার রোধ করা যায়।"
+      ],
+      "stepsEn": [
+        "Carrier detection: Blood screening (such as HPLC) and pedigree analysis determine whether either or both prospective partners carry recessive genes for thalassemia, haemophilia, or colour blindness.",
+        "Preventing hereditary disorders: If both partners are carriers (e.g., thalassemia minor), counselling informs them of the 25% risk of a thalassemia major child, helping prevent transmission of genetic diseases."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.9",
+      "qNo": "3.9",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বংশগতি সংক্রান্ত পরীক্ষা-নিরীক্ষার জন্য মেন্ডেলের মটরগাছ নির্বাচনের দুটি কারণ লেখো।",
+      "questionEn": "Write two reasons why Mendel selected pea plants for his experiments on heredity.",
+      "answerBn": "(১) মটর ফুল উভলিঙ্গ ও স্বপরাগযোগী হওয়ায় বিশুদ্ধ বংশধারা বজায় রাখা এবং প্রয়োজনে ইতর পরাগযোগ ঘটানো সহজ; (২) মটরগাছে ৭ জোড়া সুস্পষ্ট বিপরীতধর্মী বৈশিষ্ট্য বর্তমান ও আয়ুষ্কাল স্বল্প।",
+      "answerEn": "(1) Pea flowers are bisexual and naturally self-pollinating (maintaining pure lines) yet easily cross-pollinated artificially; (2) Pea plants possess 7 pairs of sharply contrasting traits and a short life cycle.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "উভলিঙ্গ ও স্বপরাগযোগী ফুল: মটর ফুল উভলিঙ্গ হওয়ায় প্রাকৃতিকভাবে স্বপরাগযোগ ঘটে এবং বিশুদ্ধ বৈশিষ্ট্য বজায় থাকে; আবার পুংকেশর অপসারণ করে সহজেই কৃত্রিম ইতর পরাগযোগ ঘটানো যায়।",
+        "বিপরীতধর্মী বৈশিষ্ট্য ও স্বল্প আয়ুষ্কাল: মটরগাছে সাত জোড়া সুস্পষ্ট বিপরীতধর্মী বৈশিষ্ট্য (যেমন লম্বা/বেঁটে, গোল/কুঞ্চিত বীজ) দেখা যায় এবং এটি একবর্ষজীবী হওয়ায় অল্প সময়ে একাধিক প্রজন্ম পর্যবেক্ষণ করা সম্ভব হয়।"
+      ],
+      "stepsEn": [
+        "Bisexual and self-pollinating flowers: Natural self-pollination ensures pure-breeding lines, while emasculation enables easy controlled cross-pollination.",
+        "Contrasting traits and short life cycle: Pea plants display 7 distinct pairs of contrasting traits and complete their life cycle quickly, allowing observation of multiple generations."
+      ],
+      "repeatedYears": [
+        2018,
+        2022,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.10",
+      "qNo": "3.10",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বাবা বর্ণান্ধ এবং মাতা সম্পূর্ণ স্বাভাবিক হলে তাদের ছেলেমেয়েদের মধ্যে কত শতাংশ বর্ণান্ধ হতে পারে তার সম্ভাবনা যুক্তিসহ বিচার করে লেখো।",
+      "questionEn": "If the father is colour-blind and the mother is completely normal, judge with reasoning what percentage of their sons and daughters could be colour-blind.",
+      "answerBn": "তাঁদের ছেলেমেয়েদের মধ্যে 0% (কেউই নয়) বর্ণান্ধ হবে; সকল পুত্রসন্তান (100%) সম্পূর্ণ স্বাভাবিক এবং সকল কন্যাসন্তান (100%) আপাত স্বাভাবিক কিন্তু বর্ণান্ধতার বাহক হবে।",
+      "answerEn": "0% of their children will be colour-blind; 100% of sons will be completely normal and 100% of daughters will be apparently normal carriers.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "ধরি, স্বাভাবিক দৃষ্টির প্রকট জিন $X^C$ এবং বর্ণান্ধতার প্রচ্ছন্ন জিন $X^c$।",
+        "বর্ণান্ধ পিতার জিনোটাইপ $X^c Y$ (গ্যামেট: $X^c, Y$) এবং সম্পূর্ণ স্বাভাবিক মাতার জিনোটাইপ $X^C X^C$ (গ্যামেট: $X^C, X^C$)।",
+        "চেকার বোর্ড অনুযায়ী: সকল কন্যা $X^C X^c$ (আপাত স্বাভাবিক, বাহক) এবং সকল পুত্র $X^C Y$ (সম্পূর্ণ স্বাভাবিক)।",
+        "সিদ্ধান্ত: কোনো ছেলে বা মেয়েই বর্ণান্ধ হবে না (বর্ণান্ধতার সম্ভাবনা 0%)।"
+      ],
+      "stepsEn": [
+        "Let $X^C$ be the normal dominant allele and $X^c$ be the recessive allele for colour blindness.",
+        "Colour-blind father has genotype $X^c Y$ (gametes: $X^c, Y$) and completely normal mother has $X^C X^C$ (gametes: $X^C, X^C$).",
+        "From the Punnett square: all daughters are $X^C X^c$ (normal vision, carriers) and all sons are $X^C Y$ (completely normal).",
+        "Conclusion: 0% of the sons or daughters will be colour-blind."
+      ],
+      "repeatedYears": [
+        2017,
+        2023,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "গ্যামেট (মাতা \\ পিতা)",
+          "$X^c$ (শুক্রাণু)",
+          "$Y$ (শুক্রাণু)"
+        ],
+        "rows": [
+          [
+            "$X^C$ (ডিম্বাণু)",
+            "$X^C X^c$ (বাহক কন্যা — স্বাভাবিক দৃষ্টি)",
+            "$X^C Y$ (স্বাভাবিক পুত্র)"
+          ],
+          [
+            "$X^C$ (ডিম্বাণু)",
+            "$X^C X^c$ (বাহক কন্যা — স্বাভাবিক দৃষ্টি)",
+            "$X^C Y$ (স্বাভাবিক পুত্র)"
+          ]
+        ],
+        "caption": "পিতা: $X^c Y$ (বর্ণান্ধ) × মাতা: $X^C X^C$ (সম্পূর্ণ স্বাভাবিক)"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-3.11",
+      "qNo": "3.11",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "জীবের একটি সহজাত বৈশিষ্ট্য হলো অত্যধিক হারে বংশবৃদ্ধি করা; এর ফলে জীবের সংখ্যা জ্যামিতিক হারে বৃদ্ধি পায় — দুটি উদাহরণের সাহায্যে বক্তব্যটির যথার্থতা প্রমাণ করো।",
+      "questionEn": "Overproduction is an inherent property of living organisms resulting in geometric increase in numbers — justify the statement with two examples.",
+      "answerBn": "ডারউইনের মতে প্রতিটি জীব বিপুল হারে বংশবিস্তার করে: (১) একটি স্ত্রী স্যামন মাছ এক প্রজনন ঋতুতে প্রায় ২.৮–৩ কোটি ডিম পাড়ে; (২) একটি ঝিনুক এক বছরে প্রায় ৬–১২ কোটি ডিম্বাণু উৎপাদন করে।",
+      "answerEn": "According to Darwin, organisms reproduce prodigiously: (1) A female salmon lays nearly 28–30 million eggs in a single breeding season; (2) A single oyster produces about 60–114 million eggs in a year.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "স্যামন মাছের উদাহরণ: একটি স্ত্রী স্যামন মাছ একটি প্রজনন ঋতুতে প্রায় ২ কোটি ৮০ লক্ষ থেকে ৩ কোটি ডিম পাড়ে; সব ডিম বেঁচে থাকলে অল্প সময়েই সমুদ্র স্যামনে ভরে যেত।",
+        "ঝিনুক বা হাতির উদাহরণ: একটি ঝিনুক এক বছরে কয়েক কোটি ডিম্বাণু ছাড়ে; এমনকি ধীর প্রজননকারী একজোড়া হাতি থেকেও ৭৫০ বছরে প্রায় ১ কোটি ৯০ লক্ষ হাতি সৃষ্টি হতে পারে।"
+      ],
+      "stepsEn": [
+        "Example of salmon: A single female salmon lays around 28–30 million eggs in one season; if all survived, oceans would rapidly fill with salmon.",
+        "Example of oyster/elephant: One oyster produces tens of millions of eggs per year; even slow-breeding elephants starting from a single pair could yield ~19 million descendants in 750 years."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.12",
+      "qNo": "3.12",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "কর্মী মৌমাছিরা খাদ্যের কোনো উৎসের সন্ধান পেলে কীভাবে মৌচাকের অন্যান্য কর্মী মৌমাছিদের কাছে সেই বার্তা আদান-প্রদান করে?",
+      "questionEn": "How do worker honeybees communicate the location of a newly discovered food source to other worker bees in the hive?",
+      "answerBn": "কর্মী মৌমাছিরা দুটি বিশেষ নৃত্যের মাধ্যমে বার্তা বিনিময় করে: খাদ্যের উৎস ৫০–৭৫ মিটারের মধ্যে হলে বৃত্তাকার নৃত্য (Round dance) এবং ১০০ মিটারের বেশি দূরে হলে ইংরেজি '8' আকৃতির ওয়াগ্‌ল নৃত্য (Waggle dance) প্রদর্শন করে।",
+      "answerEn": "Worker honeybees communicate via two distinct dances: the Round dance when food is within 50–75 m, and the figure-'8' Waggle dance when food is farther than 100 m.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বৃত্তাকার নৃত্য (Round Dance): খাদ্যের উৎস মৌচাক থেকে ৫০–৭৫ মিটার (বা ১০০ মিটারের কম) দূরত্বের মধ্যে হলে সন্ধানী মৌমাছি পর্যায়ক্রমে ঘড়ির কাঁটার দিকে ও বিপরীত দিকে বৃত্তাকার পথে ঘুরে খাদ্যের উপস্থিতি ও গন্ধ জানায়।",
+        "ওয়াগ্‌ল নৃত্য (Waggle Dance): খাদ্যের উৎস ১০০ মিটারের বেশি দূরে হলে মৌমাছি উল্লম্ব মৌচাকে ইংরেজি '8' আকৃতিতে নেচে মাঝের সরলরৈখিক পথে উদর আন্দোলিত করে। নৃত্যের ঊর্ধ্বমুখী বা নিম্নমুখী কোণ সূর্যের সাপেক্ষে খাদ্যের দিক এবং উদর কম্পনের হার দূরত্ব নির্দেশ করে।"
+      ],
+      "stepsEn": [
+        "Round Dance: When the food source lies within 50–75 m (less than 100 m) of the hive, the scout bee moves in alternating clockwise and anticlockwise circles to signal nearby food.",
+        "Waggle Dance: When food is beyond 100 m, the bee performs a figure-'8' dance on the vertical comb, waggling its abdomen along the central straight run; the angle relative to gravity encodes direction with respect to the Sun, while waggle tempo indicates distance."
+      ],
+      "examinerTipBn": "সতর্কতা: বৃত্তাকার নৃত্য (কাছের খাদ্য) ও ওয়াগ্‌ল নৃত্য (দূরের খাদ্য) আলাদা করে উল্লেখ করতে হবে — দুটিকে গুলিয়ে ফেললে নম্বর কাটা যায়।",
+      "examinerTipEn": "Clearly distinguish between the Round dance (near food) and the Waggle dance (distant food); confusing them costs marks.",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.13",
+      "qNo": "3.13",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "প্রাকৃতিক নির্বাচন বলতে কী বোঝ?",
+      "questionEn": "What do you mean by natural selection?",
+      "answerBn": "ডারউইনের মতে, যে প্রাকৃতিক প্রক্রিয়ায় অনুকূল ভেদ বা প্রকরণযুক্ত জীবেরা জীবনসংগ্রামে জয়ী হয়ে পৃথিবীতে টিকে থাকার ও বংশবিস্তারের সুযোগ পায় এবং প্রতিকূল বৈশিষ্ট্যযুক্ত জীবেরা ধীরে ধীরে বিলুপ্ত হয়, তাকে প্রাকৃতিক নির্বাচন বলে।",
+      "answerEn": "According to Darwin, natural selection is the natural process by which organisms possessing favourable variations survive the struggle for existence and reproduce more successfully, while less adapted organisms perish.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "সংজ্ঞা: প্রকৃতি নিজেই নির্বাচনকারীর ভূমিকা পালন করে উপযোগী প্রকরণসম্পন্ন জীবদের ('যোগ্যতম') টিকে থাকার জন্য নির্বাচিত করে।",
+        "তাৎপর্য: নির্বাচিত জীবদের অনুকূল বৈশিষ্ট্য বংশপরম্পরায় সঞ্চারিত হয়ে দীর্ঘ সময়ে নতুন প্রজাতির উদ্ভব ঘটায়।"
+      ],
+      "stepsEn": [
+        "Definition: Nature acts as the selecting agent, favouring organisms with advantageous variations ('survival of the fittest').",
+        "Significance: Over successive generations, accumulated favourable traits in selected populations lead to the origin of new species."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.14",
+      "qNo": "3.14",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "ক্রমবর্ধমান জনসংখ্যার একটি সমস্যা হলো জলাভূমি ধ্বংস — এর ফলে যে যে ঘটনা ঘটতে পারে তার দুটি উল্লেখ করো।",
+      "questionEn": "Destruction of wetlands is a problem of ever-increasing population — mention two consequences that may result from it.",
+      "answerBn": "(১) বন্যার প্রকোপ বৃদ্ধি ও ভূগর্ভস্থ জলস্তর হ্রাস; (২) জলজ জীববৈচিত্র্য ও পরিযায়ী পাখির আবাসস্থল ধ্বংস।",
+      "answerEn": "(1) Increased flooding and depletion of groundwater recharge; (2) Loss of aquatic biodiversity and habitats of migratory birds.",
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "বন্যা নিয়ন্ত্রণ ও জল শোধন ব্যাহত: জলাভূমি 'প্রকৃতির বৃক্ক' হিসেবে অতিরিক্ত বৃষ্টির জল শোষণ করে বন্যা রোধ করে ও দূষিত জল শোধন করে; জলাভূমি বুজিয়ে ফেললে জলজমাট ও বন্যার ঝুঁকি বাড়ে এবং ভূগর্ভস্থ জলভাণ্ডার কমে যায়।",
+        "জীববৈচিত্র্য হ্রাস: মাছ, উভচর, জলজ উদ্ভিদ এবং পরিযায়ী পাখির প্রজনন ও খাদ্যক্ষেত্র নষ্ট হওয়ায় বাস্তুতন্ত্রের ভারসাম্য ভেঙে পড়ে।"
+      ],
+      "stepsEn": [
+        "Loss of flood control and water purification: Wetlands act as 'kidneys of nature' by absorbing stormwater and filtering pollutants; their destruction increases floods and reduces groundwater recharge.",
+        "Decline in biodiversity: Aquatic plants, fish, amphibians, and migratory birds lose breeding and feeding habitats, disrupting ecosystems."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.15",
+      "qNo": "3.15",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "বহিরাগত প্রজাতির অনুপ্রবেশের ফলে জীববৈচিত্র্যের হ্রাস ঘটে — ভারতের ক্ষেত্রে এই বক্তব্যের যথার্থতা দুটি উদাহরণসহ প্রমাণ করো।",
+      "questionEn": "Invasion of exotic species causes loss of biodiversity — justify this statement in the context of India with two examples.",
+      "answerBn": "(১) তেলাপিয়া ও হাইব্রিড মাগুর (Clarias gariepinus) মাছের অনুপ্রবেশে ভারতের দেশীয় মৌরলা, পুঁটি ও দেশি মাগুর বিপন্ন হচ্ছে; (২) কচুরিপানা (Eichhornia) ও পার্থেনিয়াম আগাছার বিস্তারে দেশীয় উদ্ভিদ ও জলজ জীবের অস্তিত্ব সংকটে পড়েছে।",
+      "answerEn": "(1) Exotic fish like tilapia and African/hybrid magur (Clarias gariepinus) outcompete native Indian fish like mourala and indigenous magur; (2) Exotic weeds like water hyacinth (Eichhornia) and Parthenium displace native flora and choke aquatic life.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "প্রাণী উদাহরণ: আফ্রিকান হাইব্রিড মাগুর ও তেলাপিয়া দ্রুত বংশবিস্তার ও শিকারি স্বভাবের মাধ্যমে ভারতের জলাশয়ের দেশি মাগুর, মৌরলা ও পুঁটি মাছকে বিপন্ন করে তুলছে।",
+        "উদ্ভিদ উদাহরণ: আমেরিকা থেকে আগত কচুরিপানা জলাশয় ঢেকে ফেলে জলজ অক্সিজেন কমিয়ে দেয় এবং পার্থেনিয়াম বা ল্যান্টানা ক্যামেরা দেশীয় তৃণ ও ভেষজ উদ্ভিদের বৃদ্ধি রুদ্ধ করে।"
+      ],
+      "stepsEn": [
+        "Animal example: Exotic African catfish (hybrid magur) and tilapia breed rapidly and prey on native Indian fish such as mourala, punti, and native magur.",
+        "Plant example: Introduced water hyacinth (Eichhornia) blankets water bodies, depleting dissolved oxygen, while Parthenium and Lantana camara suppress native Indian herbs and grasses."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.16",
+      "qNo": "3.16",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "পূর্ব হিমালয় হটস্পটের একটি বিলুপ্তপ্রায় উদ্ভিদ ও একটি বিলুপ্তপ্রায় স্তন্যপায়ী প্রাণীর নাম লেখো।",
+      "questionEn": "Name one endangered plant and one endangered mammal of the Eastern Himalaya biodiversity hotspot.",
+      "answerBn": "বিলুপ্তপ্রায় উদ্ভিদ: রডোডেনড্রন (Rhododendron) বা কলসপত্রী (Nepenthes khasiana) / অর্কিড; বিলুপ্তপ্রায় স্তন্যপায়ী প্রাণী: রেড পান্ডা (Ailurus fulgens) বা তুষার চিতা (Snow leopard)।",
+      "answerEn": "Endangered plant: Rhododendron (or Pitcher plant / Nepenthes khasiana); Endangered mammal: Red panda (Ailurus fulgens) or Snow leopard.",
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "পূর্ব হিমালয় হটস্পটের বিলুপ্তপ্রায় উদ্ভিদ: রডোডেনড্রন (অথবা সর্পগন্ধা / পডোফাইলাম)।",
+        "পূর্ব হিমালয় হটস্পটের বিলুপ্তপ্রায় স্তন্যপায়ী প্রাণী: রেড পান্ডা (অথবা কস্তুরী মৃগ / তুষার চিতা / একশৃঙ্গ গন্ডার)।"
+      ],
+      "stepsEn": [
+        "Endangered plant of Eastern Himalaya hotspot: Rhododendron (or Rauvolfia serpentina / Nepenthes khasiana).",
+        "Endangered mammal of Eastern Himalaya hotspot: Red panda (or Musk deer / Snow leopard / One-horned rhinoceros)."
+      ],
+      "repeatedYears": [
+        2018,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-3.17",
+      "qNo": "3.17",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরভিত্তিক প্রশ্ন (SA)",
+      "groupTitleEn": "Group C — Short Answer Questions (SA)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "জীববৈচিত্র্য সংরক্ষণে জয়েন্ট ফরেস্ট ম্যানেজমেন্ট (JFM) এবং পিপল্‌স বায়োডাইভারসিটি রেজিস্টার (PBR)-এর একটি করে ভূমিকা লেখো।",
+      "questionEn": "Write one role each of Joint Forest Management (JFM) and People's Biodiversity Register (PBR) in biodiversity conservation.",
+      "answerBn": "JFM স্থানীয় মানুষ ও বনদপ্তরের যৌথ উদ্যোগে অবৈধ বৃক্ষছেদন, চোরাশিকার ও দাবানল রোধ করে বন সংরক্ষণ করে; PBR স্থানীয় প্রজাতি, এন্ডেমিক জীব ও ঐতিহ্যগত জ্ঞানের নথিবদ্ধকরণ করে সংরক্ষণে সহায়তা করে।",
+      "answerEn": "JFM conserves forests through collaboration between local communities and the Forest Department to stop poaching, illegal logging, and forest fires; PBR documents local biodiversity, rare/endemic species, and traditional ecological knowledge.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "JFM-এর ভূমিকা: বন সুরক্ষা কমিটি (FPC)-এর মাধ্যমে স্থানীয় গ্রামবাসী ও বনদপ্তর যৌথভাবে বন পাহারা দেয়, বেআইনি গাছ কাটা ও চোরাশিকার রোধ করে এবং অবক্ষয়িত অরণ্য পুনরুদ্ধার করে।",
+        "PBR-এর ভূমিকা: গ্রাম বা ব্লক স্তরে স্থানীয় উদ্ভিদ, প্রাণী, বিরল ও বিপন্ন প্রজাতি এবং তাদের ভেষজ ও ঐতিহ্যগত ব্যবহারের প্রামাণ্য নথি তৈরি করে বায়োপাইরেসি রোধ ও স্থানীয় সংরক্ষণ সচেতনতা গড়ে তোলে।"
+      ],
+      "stepsEn": [
+        "Role of JFM: Through Forest Protection Committees (FPCs), local villagers partner with the Forest Department to prevent illegal felling, poaching, and forest fires while regenerating degraded forests.",
+        "Role of PBR: Creates a village/block-level legal inventory of local flora, fauna, endangered species, and traditional knowledge, preventing biopiracy and promoting community-led conservation."
+      ],
+      "repeatedYears": [
+        2017,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-4.1",
+      "qNo": "4.1",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবজগতে নিয়ন্ত্রণ ও সমন্বয়",
+      "topicEn": "Control and Coordination in Living Organisms",
+      "questionBn": "মানুষের অক্ষিগোলকের লম্বচ্ছেদের একটি বিজ্ঞানসম্মত চিত্র অঙ্কন করো এবং নিম্নলিখিত অংশগুলো চিহ্নিত করো (৩ + ২ = ৫):\n(ক) কোরয়েড  (খ) লেন্স  (গ) কর্নিয়া  (ঘ) ভিট্রিয়াস হিউমর",
+      "questionEn": "Draw a neat scientific diagram of the vertical section of the human eyeball and label the following parts (3 + 2 = 5):\n(a) Choroid  (b) Lens  (c) Cornea  (d) Vitreous humour",
+      "answerBn": "মানুষের অক্ষিগোলকের লম্বচ্ছেদের পরিচ্ছন্ন চিত্র অঙ্কন করে ডানপাশে সমান্তরাল নির্দেশক রেখার সাহায্যে (ক) কোরয়েড, (খ) লেন্স, (গ) কর্নিয়া ও (ঘ) ভিট্রিয়াস হিউমর চিহ্নিত করতে হবে।",
+      "answerEn": "Draw a clean vertical section of the human eyeball with parallel horizontal pointer lines labelling (a) Choroid, (b) Lens, (c) Cornea, and (d) Vitreous humour.",
+      "importanceScore": 98,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বহিরাবরণ (স্ক্লেরা ও কর্নিয়া): বৃত্তাকার অক্ষিগোলকের বাইরের শক্ত আবরণী হলো স্ক্লেরা, যার সামনের ১/৬ অংশ স্বচ্ছ ও উত্তল — এটিই (গ) কর্নিয়া।",
+        "মধ্য আবরণী (কোরয়েড): স্ক্লেরার ঠিক ভেতরে কৃষ্ণবর্ণ ও রক্তজালকসমৃদ্ধ স্তরটি হলো (ক) কোরয়েড, যা আলোর অভ্যন্তরীণ প্রতিফলন রোধ করে।",
+        "লেন্স: আইরিশের ঠিক পিছনে সাসপেনসরি লিগামেন্ট দিয়ে ঝোলানো দ্বি-উত্তল স্বচ্ছ অংশটি হলো (খ) লেন্স।",
+        "ভিট্রিয়াস হিউমর: লেন্স ও রেটিনার মধ্যবর্তী বৃহৎ পশ্চাৎ প্রকোষ্ঠটি জেলির মতো স্বচ্ছ তরল অর্থাৎ (ঘ) ভিট্রিয়াস হিউমর দ্বারা পূর্ণ থাকে।"
+      ],
+      "stepsEn": [
+        "Outer coat (Sclera & Cornea): Draw the spherical sclera with its bulging transparent anterior one-sixth portion labelled as (c) Cornea.",
+        "Middle coat (Choroid): Draw the dark, vascular layer directly inside the sclera labelled as (a) Choroid.",
+        "Lens: Place the transparent biconvex (b) Lens behind the iris, held by suspensory ligaments.",
+        "Vitreous humour: Label the large posterior chamber between the lens and retina filled with transparent jelly-like (d) Vitreous humour."
+      ],
+      "examinerTipBn": "পেন্সিল দিয়ে পরিচ্ছন্ন চিত্র আঁকো, সকল তীরচিহ্ন বা নির্দেশক রেখা যেন পরস্পরকে ছেদ না করে, এবং চিত্রের নীচে অবশ্যই শিরোনাম ('চিত্র: মানুষের অক্ষিগোলকের লম্বচ্ছেদ') লেখো।",
+      "examinerTipEn": "Draw neatly in pencil, keep leader lines non-intersecting and aligned, and write a clear figure caption beneath the diagram for full 3 + 2 marks.",
+      "repeatedYears": [
+        2017,
+        2020,
+        2023,
+        2025
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "মানুষের অক্ষিগোলকের লম্বচ্ছেদ (Vertical Section of Human Eyeball — WBBSE 2023 Q4.1)",
+        "caption": "বোর্ড-নির্ধারিত ৪টি চিহ্নিত অংশ: [ক] কোরয়েড, [খ] লেন্স, [গ] কর্নিয়া, [ঘ] ভিট্রিয়াস হিউমর",
+        "scene": "human-eye",
+        "labels": [
+          {
+            "id": "choroid",
+            "bn": "কোরয়েড [ক]",
+            "en": "Choroid [a]"
+          },
+          {
+            "id": "lens",
+            "bn": "লেন্স [খ]",
+            "en": "Lens [b]"
+          },
+          {
+            "id": "cornea",
+            "bn": "কর্নিয়া [গ]",
+            "en": "Cornea [c]"
+          },
+          {
+            "id": "vitreous",
+            "bn": "ভিট্রিয়াস হিউমর [ঘ]",
+            "en": "Vitreous humour [d]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.1-or",
+      "qNo": "4.1 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "diagram",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "প্রাণীকোশের মাইটোসিস কোশবিভাজনের অ্যানাফেজ দশার একটি বিজ্ঞানসম্মত চিত্র অঙ্কন করে নিম্নলিখিত অংশগুলো চিহ্নিত করো (৩ + ২ = ৫):\n(ক) সেন্ট্রোমিয়ার  (খ) অপত্য ক্রোমোজোম  (গ) মেরু অঞ্চল  (ঘ) বেমতন্তু",
+      "questionEn": "Draw a neat scientific diagram of the anaphase stage of mitosis in an animal cell and label the following parts (3 + 2 = 5):\n(a) Centromere  (b) Daughter chromosomes  (c) Polar region  (d) Spindle fibres",
+      "answerBn": "প্রাণীকোশের মাইটোসিসের অ্যানাফেজ দশার চিত্র অঙ্কন করে দুটি বিপরীত মেরুর দিকে ধাবমান V/J-আকৃতির অপত্য ক্রোমোজোম, সেন্ট্রোমিয়ার, মেরু অঞ্চল ও বেমতন্তু চিহ্নিত করতে হবে।",
+      "answerEn": "Draw an animal cell in mitotic anaphase showing V/J-shaped daughter chromosomes moving toward opposite poles with centromeres leading, labelling centromere, daughter chromosomes, polar region, and spindle fibres.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "কোশপর্দা ও দুই মেরু: গোলাকার প্রাণীকোশের দুই বিপরীত প্রান্তে (গ) মেরু অঞ্চলে সেন্ট্রিওল ও অ্যাস্ট্রাল রশ্মি আঁকো।",
+        "বেমতন্তু: দুই মেরুর মধ্যে (ঘ) বেমতন্তু (ক্রোমোজোমাল, অবিচ্ছিন্ন ও ইন্টারজোনাল তন্তু) আঁকো।",
+        "অপত্য ক্রোমোজোম ও সেন্ট্রোমিয়ার: নিরক্ষীয় অঞ্চল থেকে দুই মেরুর দিকে অগ্রসরমান দুটি সেট V/L/J আকৃতির (খ) অপত্য ক্রোমোজোম আঁকো, যাদের অগ্রভাগে (ক) সেন্ট্রোমিয়ার মেরুমুখী ও বাহুগুলি বিষুবমুখী থাকবে।"
+      ],
+      "stepsEn": [
+        "Cell outline and poles: Draw a round animal cell with centrioles and astral rays at the two opposite (c) Polar regions.",
+        "Spindle fibres: Draw (d) Spindle fibres (chromosomal, continuous, and interzonal) spanning between the poles.",
+        "Daughter chromosomes & Centromere: Show two sets of V/L/J-shaped (b) Daughter chromosomes migrating toward opposite poles with their (a) Centromeres directed poleward and arms trailing behind."
+      ],
+      "examinerTipBn": "অ্যানাফেজ চিত্রে V-আকৃতির ক্রোমোজোমের শীর্ষবিন্দু (সেন্ট্রোমিয়ার) যেন অবশ্যই মেরুর দিকে এবং খোলা বাহু দুটি কোশের কেন্দ্রের দিকে থাকে!",
+      "examinerTipEn": "Ensure the V-shaped daughter chromosomes point their apex (centromere) toward the poles and their arms toward the equator!",
+      "repeatedYears": [
+        2018,
+        2020,
+        2023,
+        2025
+      ],
+      "diagram": {
+        "type": "science",
+        "title": "প্রাণীকোশের মাইটোসিসের অ্যানাফেজ দশা (Anaphase of Mitosis in Animal Cell — WBBSE 2023 Q4.1 OR)",
+        "caption": "বোর্ড-নির্ধারিত ৪টি চিহ্নিত অংশ: [ক] সেন্ট্রোমিয়ার, [খ] অপত্য ক্রোমোজোম, [গ] মেরু অঞ্চল, [ঘ] বেমতন্তু",
+        "scene": "mitosis-anaphase",
+        "labels": [
+          {
+            "id": "chromatids",
+            "bn": "অপত্য ক্রোমোজোম ও সেন্ট্রোমিয়ার [ক, খ]",
+            "en": "Daughter chromosomes & Centromere [a, b]"
+          },
+          {
+            "id": "pole",
+            "bn": "মেরু অঞ্চল [গ]",
+            "en": "Polar region [c]"
+          },
+          {
+            "id": "spindle",
+            "bn": "বেমতন্তু [ঘ]",
+            "en": "Spindle fibres [d]"
+          },
+          {
+            "id": "centriole",
+            "bn": "সেন্ট্রিওল ও অ্যাস্ট্রাল রশ্মি",
+            "en": "Centriole & Aster"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.2",
+      "qNo": "4.2",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "কোশবিভাজনের নিম্নলিখিত তিনটি তাৎপর্য ব্যাখ্যা করো — বৃদ্ধি, ক্ষয়পূরণ, প্রজনন। জীবজগতে মিয়োসিস কোশবিভাজনের সংঘটনস্থানগুলো সারণির সাহায্যে লেখো। (৩ + ২ = ৫)",
+      "questionEn": "Explain the following three significances of cell division — Growth, Repair, Reproduction. Write the sites of occurrence of meiotic cell division in the living world with the help of a table. (3 + 2 = 5)",
+      "answerBn": "মাইটোসিস কোশবিভাজন বহুকোশী জীবের বৃদ্ধি ও ক্ষয়পূরণে এবং মিয়োসিস ও মাইটোসিস উভয়েই প্রজননে মুখ্য ভূমিকা পালন করে। মিয়োসিস প্রধানত উদ্ভিদ ও প্রাণীর জনন মাতৃকোশে ঘটে।",
+      "answerEn": "Mitosis drives growth and tissue repair in multicellular organisms, while both mitosis and meiosis enable reproduction. Meiosis occurs in reproductive mother cells of plants and animals.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "বৃদ্ধি (Growth): এককোশী জাইগোট থেকে বারবার মাইটোসিস কোশবিভাজনের ফলে কোশের সংখ্যা বৃদ্ধি পায় এবং জীবদেহের সামগ্রিক আকার ও ওজনের স্থায়ী বৃদ্ধি ঘটে।",
+        "ক্ষয়পূরণ (Repair): জীবদেহে প্রতিনিয়ত পুরোনো ও জীর্ণ কোশ (যেমন ত্বকের কোশ, RBC) নষ্ট হয় এবং আঘাতে ক্ষত সৃষ্টি হয়; মাইটোসিস বিভাজনের মাধ্যমে নতুন সমগুণসম্পন্ন কোশ তৈরি হয়ে এই ক্ষয় পূরণ হয়।",
+        "প্রজনন (Reproduction): এককোশী জীবেরা অ্যামাইটোসিস বা মাইটোসিসের মাধ্যমে বংশবিস্তার করে এবং বহুকোশী জীবে মিয়োসিস বিভাজনের ফলে হ্যাপ্লয়েড গ্যামেট (শুক্রাণু ও ডিম্বাণু) সৃষ্টি হয়ে যৌন জনন সম্পন্ন হয়।",
+        "মিয়োসিসের সংঘটনস্থান: উপরের সারণি অনুযায়ী উদ্ভিদের রেণুমাতৃকোশ এবং প্রাণীর শুক্রাশয় ও ডিম্বাশয়ের জনন মাতৃকোশে মিয়োসিস ঘটে।"
+      ],
+      "stepsEn": [
+        "Growth: Repeated mitotic divisions transform a single-celled zygote into a multicellular organism by increasing cell number and body mass.",
+        "Repair: Worn-out, aged, or injured cells (such as skin epithelial cells and blood cells) are continuously replaced by genetically identical daughter cells formed via mitosis.",
+        "Reproduction: Unicellular organisms multiply by amitosis/mitosis, whereas sexually reproducing multicellular organisms undergo meiosis to form haploid gametes (sperms and ova).",
+        "Sites of meiosis: Listed clearly in the table above for flowering plants, bryophytes/pteridophytes, and higher animals."
+      ],
+      "examinerTipBn": "দ্বিতীয় অংশে অবশ্যই সারণি (Table) আকারে উদ্ভিদ ও প্রাণীর সংঘটনস্থান আলাদা করে দেখাও।",
+      "examinerTipEn": "Present the second part strictly in tabular form separating plant and animal sites as instructed.",
+      "repeatedYears": [
+        2019,
+        2023,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "জীবগোষ্ঠী (Organism Group)",
+          "মিয়োসিসের সংঘটনস্থান (Sites of Meiosis)"
+        ],
+        "rows": [
+          [
+            "সপুষ্পক উদ্ভিদ (Flowering plants)",
+            "পরাগধানীর পরাগরেণু মাতৃকোশ ও ডিম্বকের স্ত্রী রেণুমাতৃকোশ (Pollen mother cells in anther & Megaspore mother cells in ovule)"
+          ],
+          [
+            "মস ও ফার্ন (Moss & Fern)",
+            "রেণুস্থলীর রেণুমাতৃকোশ (Spore mother cells inside sporangium)"
+          ],
+          [
+            "উন্নত প্রাণী (Higher animals)",
+            "শুক্রাশয়ের আদি পুং জননকোশ ও ডিম্বাশয়ের আদি স্ত্রী জননকোশ (Primary spermatocytes in testis & Primary oocytes in ovary)"
+          ]
+        ],
+        "caption": "জীবজগতে মিয়োসিস কোশবিভাজনের সংঘটনস্থান (Sites of Meiosis)"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.2-or",
+      "qNo": "4.2 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "জীবনের প্রবহমানতা",
+      "topicEn": "Continuity of Life",
+      "questionBn": "মাইক্রোপ্রপাগেশন পদ্ধতিটি ব্যাখ্যা করো। অযৌন ও যৌন জননের মধ্যে নিম্নলিখিত তিনটি বিষয়ে পার্থক্য নিরূপণ করো — জনিতৃ জীবের সংখ্যা, কোশ বিভাজন, ভেদ বা প্রকরণের উৎপত্তি। (২ + ৩ = ৫)",
+      "questionEn": "Explain the method of micropropagation. Distinguish between asexual and sexual reproduction on the basis of the following three features — Number of parents, Cell division, Origin of variation. (2 + 3 = 5)",
+      "answerBn": "মাইক্রোপ্রপাগেশন হলো কলাকর্ষণ প্রযুক্তির সাহায্যে উদ্ভিদের ক্ষুদ্র অংশ (এক্সপ্লান্ট) থেকে অল্প সময়ে অসংখ্য রোগমুক্ত ক্লোন চারাগাছ তৈরির আধুনিক পদ্ধতি। অযৌন ও যৌন জননের পার্থক্য নিচে সারণিতে দেওয়া হলো।",
+      "answerEn": "Micropropagation is a tissue-culture technique for rapidly producing numerous disease-free clonal plantlets from a tiny plant explant. Differences between asexual and sexual reproduction are tabulated below.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "মাইক্রোপ্রপাগেশন ধাপ ১ (এক্সপ্লান্ট সংগ্রহ ও জীবাণুমুক্তকরণ): সুস্থ উদ্ভিদের কাক্ষিক মুকুল, কাণ্ড বা মূলের অগ্রভাগ (এক্সপ্লান্ট) সংগ্রহ করে জীবাণুমুক্ত করা হয়।",
+        "মাইক্রোপ্রপাগেশন ধাপ ২ (ক্যালাস গঠন): এক্সপ্লান্টকে অক্সিন ও সাইটোকাইনিন হরমোনযুক্ত পুষ্টিমাধ্যমে (MS মিডিয়াম) স্থাপন করলে কোশবিভাজনের মাধ্যমে অবিভেদিত কোশপুঞ্জ বা ক্যালাস (Callus) তৈরি হয়।",
+        "মাইক্রোপ্রপাগেশন ধাপ ৩ (এমব্রয়েড ও চারাগাছ গঠন): ক্যালাস থেকে এমব্রয়েড এবং তা থেকে অসংখ্য ক্ষুদ্র চারাগাছ (Plantlets) উৎপন্ন হয়, যেগুলিকে পরে টবে ও মাটিতে স্থানান্তর করা হয়।",
+        "পার্থক্য: উপরের সারণি অনুযায়ী নির্দিষ্ট তিনটি বিষয়ের ভিত্তিতে অযৌন ও যৌন জননের পার্থক্য লেখো।"
+      ],
+      "stepsEn": [
+        "Micropropagation Step 1 (Explant & sterilization): A small tissue piece (explant) such as shoot apex or bud is excised and surface-sterilized.",
+        "Micropropagation Step 2 (Callus formation): Culturing the explant on a sterile nutrient medium containing auxin and cytokinin produces an undifferentiated cell mass called callus.",
+        "Micropropagation Step 3 (Embryoid & plantlet development): Callus differentiates into embryoids and numerous clonal plantlets, which are acclimatized and transplanted into soil.",
+        "Comparison: Tabulate the three requested distinguishing criteria between asexual and sexual reproduction."
+      ],
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ],
+      "tableData": {
+        "headers": [
+          "পার্থক্যের বিষয় (Feature)",
+          "অযৌন জনন (Asexual Reproduction)",
+          "যৌন জনন (Sexual Reproduction)"
+        ],
+        "rows": [
+          [
+            "১. জনিতৃ জীবের সংখ্যা (Number of parents)",
+            "একটিমাত্র জনিতৃ জীবের প্রয়োজন হয় (Uniparental)।",
+            "সাধারণত দুটি বিপরীত লিঙ্গের জনিতৃ জীবের প্রয়োজন হয় (Biparental)।"
+          ],
+          [
+            "২. কোশ বিভাজন (Cell division)",
+            "কেবল মাইটোসিস বা অ্যামাইটোসিস কোশবিভাজন ঘটে; মিয়োসিস ঘটে না।",
+            "গ্যামেট গঠনে মিয়োসিস এবং জাইগোটের বৃদ্ধিতে মাইটোসিস ঘটে।"
+          ],
+          [
+            "৩. ভেদ বা প্রকরণের উৎপত্তি (Origin of variation)",
+            "ক্রসিং ওভার ও গ্যামেট মিলন না ঘটায় প্রকরণ সৃষ্টি হয় না (অপত্য হুবহু জনিতৃর অনুরূপ)।",
+            "মিয়োসিসে ক্রসিং ওভার ও গ্যামেটের মিলনের ফলে প্রচুর নতুন প্রকরণ সৃষ্টি হয়।"
+          ]
+        ],
+        "caption": "অযৌন ও যৌন জননের তুলনামূলক পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.3",
+      "qNo": "4.3",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "বিশুদ্ধ কালো বর্ণ ও অমসৃণ লোমযুক্ত একটি গিনিপিগের সঙ্গে বিশুদ্ধ সাদা বর্ণ ও মসৃণ লোমযুক্ত একটি গিনিপিগের সংকরায়ণ ঘটালে দ্বিতীয় অপত্য বংশে সৃষ্ট অপত্যগুলোর ফিনোটাইপ অনুপাত চেকারবোর্ডের সাহায্যে দেখাও। \"সন্তানের লিঙ্গ নির্ধারণে বাবার ভূমিকাই মুখ্য\" — একটি চেকারবোর্ডের সাহায্যে বক্তব্যটির সত্যতা যাচাই করো। (৩ + ২ = ৫)",
+      "questionEn": "Show with the help of a checkerboard the phenotypic ratio of offspring produced in the second filial generation when a pure black rough-haired guinea pig is crossed with a pure white smooth-haired guinea pig. Verify with a checkerboard the statement: 'Father plays the main role in determining the sex of a child.' (3 + 2 = 5)",
+      "answerBn": "দ্বিসংকর জননে $F_2$ জনুতে ফিনোটাইপ অনুপাত = কালো-অমসৃণ : কালো-মসৃণ : সাদা-অমসৃণ : সাদা-মসৃণ = $9 : 3 : 3 : 1$। মানব লিঙ্গ নির্ধারণে পিতার X বা Y শুক্রাণুই সন্তানের লিঙ্গ নির্ধারণ করে (৫০% কন্যা $XX$, ৫০% পুত্র $XY$)।",
+      "answerEn": "In the dihybrid cross, the $F_2$ phenotypic ratio is Black-Rough : Black-Smooth : White-Rough : White-Smooth = $9 : 3 : 3 : 1$. In human sex determination, the father's X or Y sperm solely determines the child's sex (50% daughter $XX$, 50% son $XY$).",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "গিনিপিগ দ্বিসংকর জনন — জনিতৃ জনু ($P$): বিশুদ্ধ কালো-অমসৃণ ($BBRR$) × বিশুদ্ধ সাদা-মসৃণ ($bbrr$) → গ্যামেট: $BR$ এবং $br$ → $F_1$ জনু: সকল অপত্য সংকর কালো-অমসৃণ ($BbRr$)।",
+        "$F_1 \\times F_1$ ($BbRr \\times BbRr$) থেকে ৪ প্রকার গ্যামেট ($BR, Br, bR, br$) উৎপন্ন হয়। উপরের $4 \\times 4$ চেকারবোর্ড অনুযায়ী $F_2$ ফিনোটাইপ অনুপাত = ৯টি কালো-অমসৃণ : ৩টি কালো-মসৃণ : ৩টি সাদা-অমসৃণ : ১টি সাদা-মসৃণ ($9 : 3 : 3 : 1$)।",
+        "মানব লিঙ্গ নির্ধারণ ক্রস: মাতা ($44A + XX$) কেবল এক প্রকার ডিম্বাণু ($22A + X$) তৈরি করেন, কিন্তু পিতা ($44A + XY$) দুই প্রকার শুক্রাণু ($22A + X$ এবং $22A + Y$) তৈরি করেন।",
+        "লিঙ্গ নির্ধারণ ফলাফল: $(22A+X) + (22A+X) \\to 44A+XX$ (কন্যা, ৫০%) এবং $(22A+X) + (22A+Y) \\to 44A+XY$ (পুত্র, ৫০%)। যেহেতু পিতার শুক্রাণুতে $X$ না $Y$ ক্রোমোজোম আছে তার ওপরই সন্তানের লিঙ্গ নির্ভর করে, তাই বাবার ভূমিকাই মুখ্য।"
+      ],
+      "stepsEn": [
+        "Guinea pig dihybrid cross — Parental ($P$): Pure Black-Rough ($BBRR$) × Pure White-Smooth ($bbrr$) → Gametes: $BR$ and $br$ → $F_1$: All hybrid Black-Rough ($BbRr$).",
+        "$F_1 \\times F_1$ ($BbRr \\times BbRr$) produces 4 gamete types ($BR, Br, bR, br$). From the $4 \\times 4$ Punnett square above, the $F_2$ phenotypic ratio is 9 Black-Rough : 3 Black-Smooth : 3 White-Rough : 1 White-Smooth ($9 : 3 : 3 : 1$).",
+        "Human sex determination: Mother ($44A + XX$) produces only one kind of ovum ($22A + X$), whereas Father ($44A + XY$) produces two kinds of sperms ($22A + X$ and $22A + Y$).",
+        "Fertilization outcome: $X$-sperm + $X$-ovum $\\to XX$ (Daughter, 50%); $Y$-sperm + $X$-ovum $\\to XY$ (Son, 50%). Since the father's sperm determines whether the zygote gets X or Y, the father plays the decisive role."
+      ],
+      "examinerTipBn": "দুটি অংশেই স্পষ্টভাবে P-জনু, গ্যামেট এবং চেকারবোর্ড এঁকে ফিনোটাইপের নাম ও অনুপাত লিখলে পূর্ণ ৫ নম্বর নিশ্চিত।",
+      "examinerTipEn": "Explicitly show P-generation, gametes, and Punnett squares with phenotype labels for both halves to earn full 5/5 marks.",
+      "repeatedYears": [
+        2018,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "$F_2$ চেকারবোর্ড (♀ \\ ♂)",
+          "$BR$",
+          "$Br$",
+          "$bR$",
+          "$br$"
+        ],
+        "rows": [
+          [
+            "$BR$",
+            "$BBRR$ (কালো-অমসৃণ)",
+            "$BBRr$ (কালো-অমসৃণ)",
+            "$BbRR$ (কালো-অমসৃণ)",
+            "$BbRr$ (কালো-অমসৃণ)"
+          ],
+          [
+            "$Br$",
+            "$BBRr$ (কালো-অমসৃণ)",
+            "$BBrr$ (কালো-মসৃণ)",
+            "$BbRr$ (কালো-অমসৃণ)",
+            "$Bbrr$ (কালো-মসৃণ)"
+          ],
+          [
+            "$bR$",
+            "$BbRR$ (কালো-অমসৃণ)",
+            "$BbRr$ (কালো-অমসৃণ)",
+            "$bbRR$ (সাদা-অমসৃণ)",
+            "$bbRr$ (সাদা-অমসৃণ)"
+          ],
+          [
+            "$br$",
+            "$BbRr$ (কালো-অমসৃণ)",
+            "$Bbrr$ (কালো-মসৃণ)",
+            "$bbRr$ (সাদা-অমসৃণ)",
+            "$bbrr$ (সাদা-মসৃণ)"
+          ]
+        ],
+        "caption": "গিনিপিগের দ্বিসংকর জননের $F_2$ চেকারবোর্ড ($BbRr \\times BbRr$) — ফিনোটাইপ অনুপাত $9 : 3 : 3 : 1$"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.3-or",
+      "qNo": "4.3 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "বংশগতি এবং কয়েকটি সাধারণ জিনগত রোগ",
+      "topicEn": "Heredity and Some Common Genetic Diseases",
+      "questionBn": "মেন্ডেলের সাফল্যের তিনটি কারণ লেখো। উপযুক্ত উদাহরণসহ ফিনোটাইপ ও জিনোটাইপের মধ্যে সম্পর্ক প্রতিষ্ঠা করো। (৩ + ২ = ৫)",
+      "questionEn": "Write three reasons for Mendel's success. Establish the relationship between phenotype and genotype with a suitable example. (3 + 2 = 5)",
+      "answerBn": "মেন্ডেলের সাফল্যের মূল কারণ: (১) উপযুক্ত পরীক্ষামূলক উদ্ভিদ (মটরগাছ) নির্বাচন, (২) এক সময়ে এক বা দুই জোড়া বৈশিষ্ট্য নিয়ে পরীক্ষা, (৩) গাণিতিক ও পরিসংখ্যানগত বিশ্লেষণ। ফিনোটাইপ জিনোটাইপ দ্বারা নিয়ন্ত্রিত হয়; একটি ফিনোটাইপের একাধিক জিনোটাইপ থাকতে পারে কিন্তু প্রতিটি জিনোটাইপের একটিই নির্দিষ্ট ফিনোটাইপ হয়।",
+      "answerEn": "Mendel succeeded due to: (1) right choice of pea plant, (2) studying one or two contrasting traits at a time, and (3) rigorous statistical record-keeping. Genotype determines phenotype; one phenotype may correspond to multiple genotypes, but a specific genotype produces one specific phenotype under identical conditions.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "সাফল্যের কারণ ১ (উদ্ভিদ নির্বাচন): মটরগাছ একবর্ষজীবী, উভলিঙ্গ, স্বপরাগযোগী এবং ৭ জোড়া সুস্পষ্ট বিপরীতধর্মী বৈশিষ্ট্যযুক্ত হওয়ায় বিশুদ্ধ অপত্য ও নিয়ন্ত্রিত সংকরায়ণ সহজেই সম্ভব হয়েছিল।",
+        "সাফল্যের কারণ ২ (বৈশিষ্ট্য নির্বাচনের কৌশল): মেন্ডেল একসঙ্গে বহু বৈশিষ্ট্য না নিয়ে একবারে একজোড়া বা দুইজোড়া বিপরীতধর্মী বৈশিষ্ট্য পর্যবেক্ষণ করেন এবং $F_1, F_2, F_3$ পর্যন্ত একাধিক প্রজন্মের বিশুদ্ধ তথ্য রাখেন।",
+        "সাফল্যের কারণ ৩ (গাণিতিক বিশ্লেষণ ও লিঙ্কেজ অনুপস্থিতি): তিনি প্রাপ্ত অপত্যের সংখ্যার সঠিক গাণিতিক ও পরিসংখ্যানগত হিসাব রেখেছিলেন এবং নির্বাচিত ৭টি চরিত্রের জিনগুলি লিঙ্কেজ-মুক্ত ছিল।",
+        "ফিনোটাইপ ও জিনোটাইপের সম্পর্ক: জীবের জিনগত গঠন (জিনোটাইপ) তার বাহ্যিক প্রকাশ (ফিনোটাইপ) নির্ধারণ করে। উদাহরণস্বরূপ, মটরগাছের 'লম্বা' (ফিনোটাইপ) বৈশিষ্ট্যের দুটি জিনোটাইপ হতে পারে — বিশুদ্ধ লম্বা ($TT$) ও সংকর লম্বা ($Tt$); কিন্তু প্রচ্ছন্ন 'বেঁটে' ফিনোটাইপের একটিমাত্র জিনোটাইপ ($tt$) হয়। অর্থাৎ সম-ফিনোটাইপযুক্ত জীবের জিনোটাইপ ভিন্ন হতে পারে, কিন্তু সম-জিনোটাইপযুক্ত জীবের ফিনোটাইপ একই পরিবেশে অভিন্ন হয়।"
+      ],
+      "stepsEn": [
+        "Reason 1 (Ideal experimental material): Pea plants are annual, bisexual, naturally self-pollinating, easy to hybridize, and show 7 distinct pairs of contrasting characters.",
+        "Reason 2 (Systematic trait focus): Mendel studied one or two contrasting characters at a time across multiple generations ($F_1, F_2, F_3$) starting from pure-breeding parents.",
+        "Reason 3 (Quantitative analysis & absence of linkage): He applied accurate mathematical and statistical ratios to large sample sizes, and his chosen traits showed independent assortment without complicating linkage.",
+        "Relationship between phenotype and genotype: Genotype governs the observable phenotype. For instance, in pea plants the dominant 'Tall' phenotype can arise from two genotypes — homozygous $TT$ or heterozygous $Tt$ — whereas the recessive 'Dwarf' phenotype has only one genotype ($tt$). Thus, organisms with the same phenotype may have different genotypes, while identical genotypes yield the same phenotype in a uniform environment."
+      ],
+      "repeatedYears": [
+        2019,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-4.4",
+      "qNo": "4.4",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "জিরাফের গলা লম্বা হওয়ার ক্ষেত্রে ডারউইন-এর মতবাদ ব্যাখ্যা করো। 'হট ডাইলিউট স্যুপ' কী? (৩ + ২ = ৫)",
+      "questionEn": "Explain Darwin's theory regarding the elongation of the neck of giraffes. What is 'hot dilute soup'? (3 + 2 = 5)",
+      "answerBn": "ডারউইনের মতে আদি জিরাফদের মধ্যে গলার দৈর্ঘ্যের প্রকরণ ছিল; খাদ্যসংগ্রামে লম্বা গলাযুক্ত জিরাফেরা প্রাকৃতিক নির্বাচনের মাধ্যমে টিকে গিয়ে বংশবিস্তার করায় কালক্রমে লম্বা গলাযুক্ত জিরাফের উদ্ভব ঘটে। 'হট ডাইলিউট স্যুপ' হলো বিজ্ঞানী হ্যালডেনের মতে আদি সমুদ্রের উত্তপ্ত জল ও নানা জৈব যৌগের মিশ্রণ।",
+      "answerEn": "According to Darwin, ancestral giraffes exhibited variations in neck length; during food scarcity, longer-necked giraffes were naturally selected and reproduced, giving rise to modern long-necked giraffes. 'Hot dilute soup' (Haldane) was the warm primordial ocean water rich in dissolved organic compounds where life originated.",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "প্রকরণ (Variation): ডারউইনের মতে, আদি জিরাফ গোষ্ঠীর মধ্যে বংশগত প্রকরণের ফলে ছোটো, মাঝারি ও লম্বা — বিভিন্ন দৈর্ঘ্যের গ্রীবাযুক্ত জিরাফ ছিল।",
+        "অস্তিত্বের জন্য সংগ্রাম ও প্রাকৃতিক নির্বাচন: নিচু গাছপালা কমে গিয়ে খাদ্যের অভাব দেখা দিলে উঁচু গাছের পাতা খাওয়ার জন্য সংগ্রাম শুরু হয়। লম্বা গলাযুক্ত জিরাফেরা সহজেই খাদ্য সংগ্রহ করে টিকে থাকে (যোগ্যতমের উদ্‌বর্তন), কিন্তু ছোটো গলার জিরাফেরা খাদ্যাভাবে বিলুপ্ত হয়ে যায়।",
+        "নতুন প্রজাতির উৎপত্তি: লম্বা গ্রীবাযুক্ত নির্বাচিত জিরাফদের অনুকূল প্রকরণ বংশপরম্পরায় সঞ্চারিত হয়ে আধুনিক লম্বা গলার জিরাফ প্রজাতির সৃষ্টি হয়েছে।",
+        "'হট ডাইলিউট স্যুপ' (তপ্ত লঘু স্যুপ): বিজ্ঞানী জে. বি. এস. হ্যালডেনের মতে, আদি পৃথিবীতে বজ্রপাত ও অতিবেগুনি রশ্মির প্রভাবে বায়ুমণ্ডলীয় গ্যাসগুলি বিক্রিয়া করে শর্করা, অ্যামাইনো অ্যাসিড ও ফ্যাটি অ্যাসিডের মতো সরল জৈব যৌগ সৃষ্টি করে। বৃষ্টির জলে ধুয়ে এই যৌগগুলি আদি সমুদ্রের উত্তপ্ত জলে মিশে যে গাঢ় জৈব মিশ্রণ তৈরি করেছিল, তাকেই 'হট ডাইলিউট স্যুপ' বা প্রিবায়োটিক স্যুপ বলে।"
+      ],
+      "stepsEn": [
+        "Variation: Ancestral giraffe populations naturally showed heritable variations in neck length (short, medium, and long).",
+        "Struggle for existence & Natural selection: When low-lying foliage became scarce, giraffes competed for food. Longer-necked individuals reached higher tree leaves, survived ('survival of the fittest'), and reproduced, while shorter-necked ones starved and perished.",
+        "Origin of new species: Favourable long-neck variations were inherited across generations, gradually establishing the modern long-necked giraffe.",
+        "'Hot dilute soup': Coined by J. B. S. Haldane, it refers to the warm primordial ocean water containing accumulated simple organic molecules (amino acids, sugars, fatty acids, purines, pyrimidines) formed by lightning and UV radiation, serving as the cradle for the origin of life."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-4.4-or",
+      "qNo": "4.4 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "অভিব্যক্তি ও অভিযোজন",
+      "topicEn": "Evolution and Adaptation",
+      "questionBn": "একটি রেখাচিত্রের সাহায্যে জৈব অভিব্যক্তির মুখ্য ঘটনাবলির ক্রমটি নির্মাণ করো। শিম্পাঞ্জির সমস্যা সমাধান দক্ষতার দুটি উদাহরণ দাও। (৩ + ২ = ৫)",
+      "questionEn": "Construct the sequence of major events of organic evolution with the help of a flow diagram. Give two examples of problem-solving abilities in chimpanzees. (3 + 2 = 5)",
+      "answerBn": "জৈব অভিব্যক্তির মুখ্য ক্রম: পৃথিবীর সৃষ্টি → প্রাণের উৎপত্তি → এককোশী জীব → সালোকসংশ্লেষকারী ব্যাকটেরিয়া ও মুক্ত অক্সিজেন → বহুকোশী জীব → মাছসদৃশ মেরুদণ্ডী → স্থলজ উদ্ভিদ → চতুষ্পদী মেরুদণ্ডী (উভচর → সরীসৃপ → পক্ষী ও স্তন্যপায়ী)। শিম্পাঞ্জি কাঠি দিয়ে উইপোকা শিকার ও পাথরের সাহায্যে বাদাম ভাঙার মতো বুদ্ধিদীপ্ত আচরণ দেখায়।",
+      "answerEn": "Major evolutionary sequence: Origin of Earth → Origin of life → Unicellular organisms → Photosynthetic bacteria & free oxygen → Multicellular organisms → Fish-like vertebrates → Land plants → Tetrapods (amphibians → reptiles → birds & mammals). Chimpanzees fish termites with twigs and crack hard nuts using stone hammers and anvils.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "রেখাচিত্রের ক্রম: পৃথিবীর সৃষ্টি $\\to$ প্রাণের উৎপত্তি $\\to$ এককোশী জীবের উৎপত্তি $\\to$ সালোকসংশ্লেষকারী ব্যাকটেরিয়ার উদ্ভব ও মুক্ত $\\text{O}_2$ সৃষ্টি $\\to$ বহুকোশী জীবের উৎপত্তি $\\to$ মাছসদৃশ মেরুদণ্ডীর বিবর্তন $\\to$ ডাঙায় উদ্ভিদের বিবর্তন $\\to$ চারপেয়ে মেরুদণ্ডী প্রাণীর (উভচর, সরীসৃপ, পক্ষী, স্তন্যপায়ী) বিবর্তন।",
+        "শিম্পাঞ্জির দক্ষতা ১ (উইপোকা শিকার): শিম্পাঞ্জি গাছের সরু ডাল ভেঙে পাতা ছাড়িয়ে উইঢিবির গর্তে প্রবেশ করায়; উইপোকা কাঠির গায়ে জড়িয়ে এলে তা টেনে বের করে খায়।",
+        "শিম্পাঞ্জির দক্ষতা ২ (শক্ত বাদাম ভাঙা ও ভেষজ ব্যবহার): এরা একটি শক্ত পাথরের পাটাতনকে নেহাই এবং অন্য একটি পাথর বা শক্ত কাঠকে হাতুড়ি হিসেবে ব্যবহার করে বাদামের খোলা ভাঙে; এছাড়া পরজীবী সংক্রমণে ঔষধি গাছের পাতা চিবিয়ে খায়।"
+      ],
+      "stepsEn": [
+        "Flow sequence: Origin of Earth $\\to$ Origin of Life $\\to$ Unicellular Organisms $\\to$ Photosynthetic Bacteria & Free $\\text{O}_2$ $\\to$ Multicellular Organisms $\\to$ Fish-like Vertebrates $\\to$ Land Plants $\\to$ Tetrapod Vertebrates (Amphibians, Reptiles, Birds, Mammals).",
+        "Chimpanzee skill 1 (Termite fishing): Chimpanzees strip leaves from a slender twig, insert it into a termite mound, and pull it out to eat the clinging termites.",
+        "Chimpanzee skill 2 (Nut cracking & self-medication): They place hard nuts on a flat stone anvil and crack them open using a stone or wooden hammer; they also chew specific medicinal leaves to treat parasitic infections."
+      ],
+      "repeatedYears": [
+        2020,
+        2023,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "ক্রম (Stage)",
+          "জৈব অভিব্যক্তির মুখ্য ঘটনা (Major Evolutionary Event)"
+        ],
+        "rows": [
+          [
+            "১",
+            "পৃথিবীর সৃষ্টি (প্রায় ৪৬০ কোটি বছর আগে) (Origin of Earth)"
+          ],
+          [
+            "২",
+            "জীবনের রাসায়নিক উৎপত্তি ও প্রোটোসেল গঠন (Origin of Life — ~3.7 billion yrs ago)"
+          ],
+          [
+            "৩",
+            "এককোশী প্রোক্যারিওটিক জীবের উৎপত্তি (Origin of Unicellular Organisms)"
+          ],
+          [
+            "৪",
+            "সালোকসংশ্লেষকারী ব্যাকটেরিয়ার উদ্ভব ও বায়ুমণ্ডলে মুক্ত $\\text{O}_2$ নির্গমন (Photosynthetic Bacteria & Free $\\text{O}_2$)"
+          ],
+          [
+            "৫",
+            "বহুকোশী ইউক্যারিওটিক জীবের উৎপত্তি (Origin of Multicellular Organisms)"
+          ],
+          [
+            "৬",
+            "জলে মাছসদৃশ মেরুদণ্ডী প্রাণীর বিবর্তন (Evolution of Fish-like Vertebrates)"
+          ],
+          [
+            "৭",
+            "ডাঙায় বা স্থলে উদ্ভিদের আবির্ভাব ও বিস্তার (Origin of Land Plants)"
+          ],
+          [
+            "৮",
+            "চারপেয়ে মেরুদণ্ডী প্রাণীর (উভচর → সরীসৃপ → পক্ষী ও স্তন্যপায়ী) বিবর্তন (Evolution of Tetrapods)"
+          ]
+        ],
+        "caption": "জৈব অভিব্যক্তির মুখ্য ঘটনাবলির ধারাবাহিক ক্রম (Sequence of Major Events of Organic Evolution)"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.5",
+      "qNo": "4.5",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "ভাসমান ক্ষুদ্র কণা প্রশ্বাসের মাধ্যমে শ্বাসনালীতে প্রবেশ করলে সৃষ্টি হতে পারে এমন দুটি ব্যাধির একটি করে উপসর্গ লেখো। কৃষিক্ষেত্রের বর্জ্য জলাশয়ে মিশলে যে যে ঘটনাগুলো ঘটে তার ক্রম নির্মাণ করো। (২ + ৩ = ৫)",
+      "questionEn": "Write one symptom each of two diseases that may be caused when suspended particulate matter enters the respiratory tract through inhalation. Construct the sequence of events that occur when agricultural run-off mixes into a water body. (2 + 3 = 5)",
+      "answerBn": "ভাসমান কণা (SPM)-সৃষ্ট দুটি ব্যাধি: (১) অ্যাজমা/হাঁপানি — শ্বাসকষ্ট ও বুকের ভেতর সাঁইসাঁই শব্দ; (২) ব্রঙ্কাইটিস — ক্রমাগত কাশি ও ঘন শ্লেষ্মা/কফ নির্গমন। কৃষিক্ষেত্রের সারযুক্ত বর্জ্য জলাশয়ে মিশলে ইউট্রফিকেশন ও অ্যালগাল ব্লুম ঘটে এবং অক্সিজেনের অভাবে জলজ প্রাণী মারা যায়।",
+      "answerEn": "Two SPM-induced diseases: (1) Asthma — wheezing and shortness of breath; (2) Bronchitis — persistent cough with thick mucus. Agricultural run-off triggers eutrophication, algal bloom, oxygen depletion (high BOD), and death of aquatic fauna.",
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "stepsBn": [
+        "ব্যাধি ১ — অ্যাজমা বা হাঁপানি: উপসর্গ — শ্বাসনালীর সংকোচন ও অতিরিক্ত মিউকাস ক্ষরণের ফলে তীব্র শ্বাসকষ্ট এবং শ্বাস ছাড়ার সময় বাঁশির মতো (সাঁইসাঁই) শব্দ হওয়া।",
+        "ব্যাধি ২ — ব্রঙ্কাইটিস: উপসর্গ — ক্লোমশাখায় প্রদাহের ফলে দীর্ঘস্থায়ী কাশি এবং কফের সঙ্গে ঘন শ্লেষ্মা নির্গত হওয়া।",
+        "কৃষিবর্জ্য মিশলে ঘটনার ক্রম (ইউট্রফিকেশন): কৃষিক্ষেত্রের নাইট্রেট ও ফসফেট সার বৃষ্টির জলে ধুয়ে জলাশয়ে মেশে $\\to$ জলে পুষ্টি উপাদানের অতিবৃদ্ধি ঘটে (ইউট্রফিকেশন) $\\to$ শৈবাল ও জলজ উদ্ভিদের অস্বাভাবিক বৃদ্ধি ঘটে (অ্যালগাল ব্লুম) $\\to$ শৈবাল মরে পচতে শুরু করলে বিয়োজক ব্যাকটেরিয়ার সংখ্যা বাড়ে $\\to$ জলে দ্রবীভূত অক্সিজেনের (DO) পরিমাণ দ্রুত কমে যায় ও BOD বৃদ্ধি পায় $\\to$ অক্সিজেনের অভাবে মাছ ও অন্যান্য জলজ প্রাণী মারা যায়।"
+      ],
+      "stepsEn": [
+        "Disease 1 — Asthma: Symptom — Constriction of bronchioles and excess mucus secretion leading to wheezing and severe shortness of breath.",
+        "Disease 2 — Bronchitis: Symptom — Inflammation of bronchial lining causing chronic persistent cough accompanied by thick phlegm/mucus.",
+        "Sequence of events from agricultural run-off (Eutrophication): Nitrate and phosphate fertilizers wash into water bodies $\\to$ nutrient enrichment (eutrophication) $\\to$ rapid overgrowth of algae covering the surface (algal bloom) $\\to$ dead algae are decomposed by aerobic bacteria $\\to$ dissolved oxygen (DO) drops sharply and BOD rises $\\to$ fish and other aquatic animals suffocate and die."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-4.5-or",
+      "qNo": "4.5 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "জীববৈচিত্র্য হ্রাসের একটি অন্যতম কারণ হলো চোরাশিকার — এর ফলে যে সকল বন্যপ্রাণী আজ বিলুপ্তির পথে তাদের যে কোনো তিনটির একটি তালিকা তৈরি করো। জীববৈচিত্র্যের সংরক্ষণ পদ্ধতিগুলো একটি সারণির সাহায্যে দেখাও। (৩ + ২ = ৫)",
+      "questionEn": "One of the major causes of biodiversity loss is poaching — prepare a list of any three wild animals currently threatened with extinction due to it. Show the methods of biodiversity conservation with the help of a table. (3 + 2 = 5)",
+      "answerBn": "চোরাশিকারে বিপন্ন তিনটি প্রাণী: (১) একশৃঙ্গ গন্ডার (খড়্গের জন্য), (২) রয়্যাল বেঙ্গল টাইগার (চামড়া ও হাড়ের জন্য), (৩) এশীয় হাতি (দাঁতের জন্য) বা রেড পান্ডা / কস্তুরী মৃগ। জীববৈচিত্র্য সংরক্ষণের দুটি প্রধান পদ্ধতি হলো ইন-সিটু ও এক্স-সিটু সংরক্ষণ।",
+      "answerEn": "Three animals threatened by poaching: (1) One-horned rhinoceros (horn), (2) Royal Bengal tiger (skin and bones), (3) Asian elephant (ivory tusks) or Red panda / Musk deer. Conservation methods comprise In-situ and Ex-situ conservation.",
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "চোরাশিকারে বিপন্ন প্রাণী ১ — একশৃঙ্গ গন্ডার (Rhinoceros unicornis): ভ্রান্ত ঔষধি ধারণায় খড়্গ (শিং) সংগ্রহের জন্য ব্যাপক চোরাশিকারের ফলে এরা বিপন্ন।",
+        "চোরাশিকারে বিপন্ন প্রাণী ২ — রয়্যাল বেঙ্গল টাইগার (Panthera tigris): মূল্যবান চামড়া, নখ ও হাড়ের লোভে চোরাশিকার এদের অস্তিত্বকে বিপন্ন করেছে।",
+        "চোরাশিকারে বিপন্ন প্রাণী ৩ — এশীয় হাতি / কস্তুরী মৃগ / রেড পান্ডা: হাতির দাঁত (আইভরি), কস্তুরী মৃগের সুগন্ধি কস্তুরী গ্রন্থি এবং রেড পান্ডার লোমশ চামড়ার লোভে এরা অবৈধ শিকারের শিকার হচ্ছে।",
+        "সংরক্ষণ পদ্ধতি: উপরের সারণিতে ইন-সিটু ও এক্স-সিটু সংরক্ষণের শ্রেণিবিভাগ ও উদাহরণ দেখানো হয়েছে।"
+      ],
+      "stepsEn": [
+        "Threatened animal 1 — One-horned rhinoceros: Poached relentlessly for its horn due to superstitious medicinal beliefs.",
+        "Threatened animal 2 — Royal Bengal tiger: Poached illegally for its pelt (skin), claws, and bones.",
+        "Threatened animal 3 — Asian elephant / Musk deer / Red panda: Hunted illegally for ivory tusks, aromatic musk pods, and soft fur/tail respectively.",
+        "Conservation methods: In-situ and Ex-situ conservation categories with examples are presented in the table above."
+      ],
+      "repeatedYears": [
+        2018,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "সংরক্ষণ পদ্ধতি (Conservation Type)",
+          "সংজ্ঞা (Meaning)",
+          "প্রধান উদাহরণ (Key Examples)"
+        ],
+        "rows": [
+          [
+            "ইন-সিটু সংরক্ষণ (In-situ Conservation)",
+            "জীবকে তার নিজস্ব প্রাকৃতিক বাসস্থানে রেখে সংরক্ষণ করা।",
+            "জাতীয় উদ্যান (কাজিরাঙা, গরুমারা), অভয়ারণ্য (কুলিক, জলদাপাড়া), বায়োস্ফিয়ার রিজার্ভ (সুন্দরবন, নীলগিরি), সংরক্ষিত বনাঞ্চল।"
+          ],
+          [
+            "এক্স-সিটু সংরক্ষণ (Ex-situ Conservation)",
+            "জীবকে তার প্রাকৃতিক বাসস্থানের বাইরে কৃত্রিম সুরক্ষিত পরিবেশে সংরক্ষণ করা।",
+            "চিড়িয়াখানা (আলিপুর), বোটানিক্যাল গার্ডেন (শিবপুর), ক্রায়োসংরক্ষণ (তরল $\\text{N}_2$, $-196^\\circ\\text{C}$), জিন ব্যাঙ্ক, বীজ ব্যাঙ্ক।"
+          ]
+        ],
+        "caption": "জীববৈচিত্র্য সংরক্ষণের পদ্ধতিসমূহ (Methods of Biodiversity Conservation)"
+      }
+    },
+    {
+      "id": "pyq-ls-2023-4.6",
+      "qNo": "4.6",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "সুন্দরবনের তিনটি পরিবেশগত সমস্যা হলো — (i) খাদ্য-খাদকের সংখ্যার ভারসাম্যে ব্যাঘাত, (ii) নগরায়ণের জন্য লবণাম্বু উদ্ভিদ ধ্বংস, (iii) সমুদ্র জলের উচ্চতা বৃদ্ধি। সমস্যা তিনটির সম্ভাব্য ফলাফল বিশ্লেষণ করো। ভারত ও ভারতের বাইরে ভৌগোলিক অঞ্চলে ব্যাপ্ত এমন একটি জীববৈচিত্র্য হটস্পটের অবস্থান ও ওই হটস্পটের একটি বিপন্ন জীবের নাম লেখো। (৩ + ২ = ৫)",
+      "questionEn": "Three environmental problems of the Sundarbans are — (i) Imbalance in prey-predator numbers, (ii) Destruction of mangrove plants due to urbanization, (iii) Rise in sea level. Analyse the possible consequences of these three problems. State the location of a biodiversity hotspot extending across India and outside India and name one endangered organism found there. (3 + 2 = 5)",
+      "answerBn": "সুন্দরবনের তিনটি সমস্যার ফলে বাস্তুতান্ত্রিক ভারসাম্য নষ্ট, মানুষ-বাঘ সংঘাত, ভূমিক্ষয় ও দ্বীপভূমির নিমজ্জন ঘটে। ভারত ও ভারতের বাইরে ব্যাপ্ত হটস্পট হলো পূর্ব হিমালয় (অথবা ইন্দো-বার্মা / সুন্দাল্যান্ড / পশ্চিমঘাট ও শ্রীলঙ্কা), যার বিপন্ন প্রাণী রেড পান্ডা।",
+      "answerEn": "These three Sundarbans problems cause ecosystem disruption, human-tiger conflict, coastal erosion, and island submergence. A transboundary hotspot is the Eastern Himalaya (or Indo-Burma / Sundaland / Western Ghats & Sri Lanka), with Red panda as an endangered mammal.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "খাদ্য-খাদকের সংখ্যার ভারসাম্যে ব্যাঘাত: হরিণ ও বন্যশূকর কমে গেলে বাঘ খাদ্যের খোঁজে লোকালয়ে ঢুকে পড়ে (মানুষ-বাঘ সংঘাত); আবার বাঘ কমে গেলে তৃণভোজীর সংখ্যা বেড়ে বন ধ্বংস হয়।",
+        "নগরায়ণের জন্য লবণাম্বু উদ্ভিদ ধ্বংস: ম্যানগ্রোভ (সুন্দরী, গরান, গেঁওয়া) ধ্বংস হলে উপকূলের ভূমিক্ষয় বাড়ে, ঘূর্ণিঝড় ও জলোচ্ছ্বাসের প্রাকৃতিক ঢাল নষ্ট হয় এবং বহু জলজ ও স্থলজ প্রাণীর বাসস্থান লোপ পায়।",
+        "সমুদ্র জলের উচ্চতা বৃদ্ধি: বিশ্ব উষ্ণায়নের ফলে সমুদ্রতল উঠে আসায় লোহাচড়া, ঘোড়ামারা ও নিউমুরের মতো দ্বীপগুলি ডুবে যাচ্ছে, কৃষিজমিতে লবণাক্ততা বেড়ে ফসল নষ্ট হচ্ছে এবং পরিবেশগত উদ্বাস্তু সমস্যা বাড়ছে।",
+        "হটস্পটের অবস্থান ও বিপন্ন জীব: পূর্ব হিমালয় হটস্পট (অবস্থান: ভারতের সিকিম, উত্তরবঙ্গের দার্জিলিং, অরুণাচল প্রদেশ এবং ভারতের বাইরে নেপাল ও ভুটান পর্যন্ত বিস্তৃত) — বিপন্ন জীব: রেড পান্ডা (অথবা ইন্দো-বার্মা হটস্পট: উত্তর-পূর্ব ভারত, মায়ানমার ও থাইল্যান্ড — বিপন্ন জীব: এশীয় হাতি / উল্লুক)।"
+      ],
+      "stepsEn": [
+        "Prey-predator imbalance: Decline in deer and wild boar forces Royal Bengal tigers to stray into villages (human-wildlife conflict), whereas fewer predators cause herbivore overpopulation and vegetation loss.",
+        "Destruction of mangroves due to urbanization: Clearing Sundari, Goran, and Gnewa accelerates coastal soil erosion, removes the natural storm-surge barrier against cyclones, and destroys wildlife habitats.",
+        "Rise in sea level: Global warming submerges low-lying islands (such as Lohachara and Ghoramara), increases soil salinity ruining agriculture, and displaces local populations.",
+        "Transboundary hotspot & endangered species: Eastern Himalaya Hotspot (Location: Sikkim, Darjeeling, Arunachal Pradesh in India extending into Nepal and Bhutan) — Endangered organism: Red panda (or Western Ghats & Sri Lanka — Lion-tailed macaque)."
+      ],
+      "repeatedYears": [
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-ls-2023-4.6-or",
+      "qNo": "4.6 (অথবা / OR)",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — দীর্ঘ উত্তরভিত্তিক ও চিত্রাঙ্কন প্রশ্ন (LA)",
+      "groupTitleEn": "Group D — Long Answer & Diagram Questions (LA)",
+      "marks": 5,
+      "type": "long",
+      "topicBn": "পরিবেশ, তার সম্পদ এবং তাদের সংরক্ষণ",
+      "topicEn": "Environment, its Resources and their Conservation",
+      "questionBn": "শব্দচিত্রের মাধ্যমে নাইট্রোজেন চক্রটি বর্ণনা করো। নাইট্রোজেন চক্রটি ব্যাহত হলে যে যে সমস্যা সৃষ্টি হতে পারে তার দুটি বিশ্লেষণ করো। (৩ + ২ = ৫)",
+      "questionEn": "Describe the nitrogen cycle with the help of a word diagram. Analyse any two problems that may arise if the nitrogen cycle is disrupted. (3 + 2 = 5)",
+      "answerBn": "নাইট্রোজেন চক্রের ৪টি ধাপ — নাইট্রোজেন স্থিতিকরণ $\\to$ অ্যামোনিফিকেশন $\\to$ নাইট্রিফিকেশন $\\to$ ডিনাইট্রিফিকেশন। এটি ব্যাহত হলে বিশ্ব উষ্ণায়ন, অম্লবৃষ্টি, ইউট্রফিকেশন ও মাটির উর্বরতা হ্রাসের মতো পরিবেশগত সমস্যা দেখা দেয়।",
+      "answerEn": "The nitrogen cycle operates via 4 steps — Nitrogen fixation $\\to$ Ammonification $\\to$ Nitrification $\\to$ Denitrification. Its disruption triggers global warming, acid rain, eutrophication, and declining soil fertility.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "stepsBn": [
+        "শব্দচিত্র: বায়ুমণ্ডলীয় $\\text{N}_2$ —(স্থিতিকরণ)→ মাটির নাইট্রেট ($\\text{NO}_3^-$) —(উদ্ভিদ ও প্রাণী)→ জীবদেহের প্রোটিন —(অ্যামোনিফিকেশন)→ অ্যামোনিয়া ($\\text{NH}_3$) —(নাইট্রিফিকেশন)→ নাইট্রাইট ($\\text{NO}_2^-$) → নাইট্রেট ($\\text{NO}_3^-$) —(ডিনাইট্রিফিকেশন)→ বায়ুমণ্ডলীয় $\\text{N}_2$।",
+        "সমস্যা ১ (বিশ্ব উষ্ণায়ন ও অম্লবৃষ্টি): জীবাশ্ম জ্বালানি দহন ও অতিরিক্ত নাইট্রোজেন সার প্রয়োগে বায়ুতে $\\text{N}_2\\text{O}$ (গ্রিনহাউস গ্যাস) ও $\\text{NO}_2$ বৃদ্ধি পায়। $\\text{N}_2\\text{O}$ বিশ্ব উষ্ণায়ন ঘটায় এবং $\\text{NO}_2$ বৃষ্টির জলের সঙ্গে মিশে নাইট্রিক অ্যাসিড ($\\text{HNO}_3$) তৈরি করে অম্লবৃষ্টি সৃষ্টি করে।",
+        "সমস্যা ২ (ইউট্রফিকেশন ও মাটির অম্লত্ব বৃদ্ধি): অতিরিক্ত নাইট্রেট সার জলাশয়ে মিশে অ্যালগাল ব্লুম ও জলজ প্রাণীর মৃত্যু (ইউট্রফিকেশন) ঘটায় এবং মাটিতে অম্লতা বাড়িয়ে ফসলের উৎপাদনশীলতা নষ্ট করে।"
+      ],
+      "stepsEn": [
+        "Word diagram flow: Atmospheric $\\text{N}_2 \\xrightarrow{\\text{Fixation}}$ Soil nitrates ($\\text{NO}_3^-$) $\\xrightarrow{\\text{Assimilation}}$ Plant & Animal proteins $\\xrightarrow{\\text{Ammonification}}$ Ammonia ($\\text{NH}_3$) $\\xrightarrow{\\text{Nitrification}}$ Nitrites ($\\text{NO}_2^-$) $\\to$ Nitrates ($\\text{NO}_3^-$) $\\xrightarrow{\\text{Denitrification}}$ Atmospheric $\\text{N}_2$.",
+        "Problem 1 (Global warming & Acid rain): Excess fertilizers and fossil fuel burning elevate $\\text{N}_2\\text{O}$ (a potent greenhouse gas causing global warming) and $\\text{NO}_2$ (forming $\\text{HNO}_3$ in rainwater, causing acid rain).",
+        "Problem 2 (Eutrophication & Soil acidification): Excess nitrates leaching into ponds cause algal blooms and oxygen depletion (eutrophication), while soil acidification reduces agricultural fertility."
+      ],
+      "repeatedYears": [
+        2017,
+        2020,
+        2023,
+        2025,
+        2026
+      ],
+      "tableData": {
+        "headers": [
+          "ধাপ (Stage)",
+          "রাসায়নিক রূপান্তর (Transformation)",
+          "সংশ্লিষ্ট মাধ্যম / জীবাণু (Agents / Microbes)"
+        ],
+        "rows": [
+          [
+            "১. নাইট্রোজেন স্থিতিকরণ (Nitrogen Fixation)",
+            "বায়ুমণ্ডলীয় $\\text{N}_2 \\to \\text{NH}_3 / \\text{NO}_3^-$",
+            "বজ্রপাত (প্রাকৃতিক), রাইজোবিয়াম, অ্যাজোটোব্যাক্টর, অ্যানাবিনা (জৈবিক), সার কারখানা (শিল্পজ)।"
+          ],
+          [
+            "২. অ্যামোনিফিকেশন (Ammonification)",
+            "মৃত জীবদেহ ও বর্জ্যের প্রোটিন $\\to$ অ্যামোনিয়া ($\\text{NH}_3$)",
+            "ব্যাসিলাস মাইকয়েডিস, ব্যাসিলাস র‍্যামোসাস (অ্যামোনিফাইং ব্যাকটেরিয়া)।"
+          ],
+          [
+            "৩. নাইট্রিফিকেশন (Nitrification)",
+            "$\\text{NH}_3 \\to \\text{NO}_2^-$ (নাইট্রাইট) $\\to \\text{NO}_3^-$ (নাইট্রেট)",
+            "নাইট্রোসোমোনাস (নাইট্রাইট গঠন) ও নাইট্রোব্যাক্টর (নাইট্রেট গঠন)।"
+          ],
+          [
+            "৪. ডিনাইট্রিফিকেশন (Denitrification)",
+            "মাটির $\\text{NO}_3^- \\to$ বায়ুমণ্ডলীয় মুক্ত $\\text{N}_2$",
+            "সিউডোমোনাস, থায়োব্যাসিলাস ডিনাইট্রিফিক্যান্স।"
+          ]
+        ],
+        "caption": "নাইট্রোজেন চক্রের ধারাবাহিক শব্দচিত্র (Word Diagram of Nitrogen Cycle)"
+      }
+    }
+  ]
+}

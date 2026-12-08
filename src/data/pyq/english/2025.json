@@ -1,0 +1,1441 @@
+{
+  "subjectId": "english",
+  "year": 2025,
+  "titleBn": "মাধ্যমিক ২০২৫ — ইংরেজি (দ্বিতীয় ভাষা) প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2025 — English (Second Language) Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত প্রকৃত বোর্ড প্রশ্নপত্রের সম্পূর্ণ ও যাচাইকৃত সমাধান।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik board question paper.",
+  "sections": [
+    {
+      "id": "A-Seen",
+      "titleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "titleEn": "Section A — Reading Comprehension (Seen)",
+      "instructionBn": "প্রদত্ত পাঠ্যবইয়ের (Bliss) গদ্যাংশ ও কবিতাটি মনোযোগ সহকারে পড়ে নিচের প্রশ্নগুলির উত্তর দাও।",
+      "instructionEn": "Read the seen prose passage and poem carefully and answer the questions that follow.",
+      "marksInfoBn": "১২ + ৮ = ২০",
+      "marksInfoEn": "12 + 8 = 20"
+    },
+    {
+      "id": "A-Unseen",
+      "titleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "titleEn": "Section A — Reading Comprehension (Unseen)",
+      "instructionBn": "প্রদত্ত অপঠিত অনুচ্ছেদটি মনোযোগ দিয়ে পড়ে MCQ, সত্য/মিথ্যা (সহায়ক বাক্যসহ) এবং সংক্ষিপ্ত প্রশ্নগুলির উত্তর দাও।",
+      "instructionEn": "Read the unseen passage carefully and answer the MCQs, True/False with supporting statements, and short questions.",
+      "marksInfoBn": "৬ + ৬ + ৮ = ২০",
+      "marksInfoEn": "6 + 6 + 8 = 20"
+    },
+    {
+      "id": "B",
+      "titleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "titleEn": "Section B — Grammar & Vocabulary",
+      "instructionBn": "ক্রিয়ার সঠিক রূপ, Article ও Preposition, নির্দেশানুযায়ী পরিবর্তন (Do as directed), Phrasal Verb এবং অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ খুঁজে লেখো।",
+      "instructionEn": "Fill in proper forms of verbs, articles & prepositions, transform sentences as directed, replace with phrasal verbs, and find words from the unseen passage (Q3).",
+      "marksInfoBn": "৩ + ৯ + ৮ = ২০",
+      "marksInfoEn": "3 + 9 + 8 = 20"
+    },
+    {
+      "id": "C",
+      "titleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "titleEn": "Section C — Writing Skills",
+      "instructionBn": "প্রদত্ত সংকেত ও পর্ষদ-স্বীকৃত নিয়ম মেনে প্রতিটি লিখন প্রায় ১০০ শব্দের মধ্যে লেখো।",
+      "instructionEn": "Write each composition in about 100 words following the given hints and official WBBSE format.",
+      "marksInfoBn": "১০ × ৩ = ৩০",
+      "marksInfoEn": "10 × 3 = 30"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-en-2025-1a-a",
+      "qNo": "1A(a)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "passage": "1. Read the passage carefully and answer the questions that follow:\n[From 'The Cat' (Unit 2) — Andrew Barton Paterson]\n\nWhen the family sits down to tea, the cat puts in an appearance to get his share. He purrs noisily and rubs himself against the legs of the family members. If there is a guest at the table the cat is particularly civil to him, because the guest is likely to have the best of what is offered. Sometimes, instead of giving him something to eat, the guest stoops down and strokes the cat, and says, \"Poor pussy!\" The cat soon tires of that. He puts up his claw and quietly but firmly rakes the guest in the leg. \"Ow!\" says the guest, \"The cat stuck his claws into me!\" The delighted family remarks, \"Isn't it sweet of him? Isn't he intelligent? He wants you to give him something to eat.\"\n\nThe guest dares not do what he would like to do — kick the cat out of the window. So, with tears of rage and pain in his eyes, he affects to be very much amused, and sorts out a bit of fish from his plate and hands it down. The cat gingerly receives it, with a look in his eyes that says, \"Another time, my friend, you won't be so slow to understand.\" He purrs as he retires to a safe distance from the guest's boot before eating his food.",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The cat is particularly civil to the — (বিড়ালটি বিশেষভাবে কার প্রতি ভদ্র আচরণ করে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: The cat is particularly civil to the —",
+      "optionsBn": [
+        "(i) children (শিশুদের প্রতি)",
+        "(ii) family members (পরিবারের সদস্যদের প্রতি)",
+        "(iii) strangers (অপরিচিতদের প্রতি)",
+        "(iv) guest of the family (পরিবারের অতিথির প্রতি)"
+      ],
+      "optionsEn": [
+        "(i) children",
+        "(ii) family members",
+        "(iii) strangers",
+        "(iv) guest of the family"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) guest of the family (পরিবারের অতিথির প্রতি) — কারণ অতিথির থালাতেই সবচেয়ে ভালো খাবার থাকার সম্ভাবনা বেশি।",
+      "answerEn": "(iv) guest of the family",
+      "stepsBn": [
+        "অনুচ্ছেদে আছে: 'If there is a guest at the table the cat is particularly civil to him...'"
+      ],
+      "stepsEn": [
+        "Sentence 3 states: 'If there is a guest at the table the cat is particularly civil to him...'"
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1a-b",
+      "qNo": "1A(b)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: At tea-time the cat puts in an appearance to — (চায়ের সময় বিড়ালটি কীসের জন্য হাজির হয়?)",
+      "questionEn": "Write the correct alternative to complete the sentence: At tea-time the cat puts in an appearance to —",
+      "optionsBn": [
+        "(i) see if there is anyone new (নতুন কেউ এসেছে কি না দেখতে)",
+        "(ii) disturb the family members (পরিবারের সদস্যদের বিরক্ত করতে)",
+        "(iii) get his share of food (নিজের খাবারের ভাগ পেতে)",
+        "(iv) rake the legs of the guest (অতিথির পা আঁচড়াতে)"
+      ],
+      "optionsEn": [
+        "(i) see if there is anyone new",
+        "(ii) disturb the family members",
+        "(iii) get his share of food",
+        "(iv) rake the legs of the guest"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) get his share of food (নিজের খাবারের ভাগ পেতে)",
+      "answerEn": "(iii) get his share of food",
+      "stepsBn": [
+        "প্রথম বাক্যেই স্পষ্ট আছে: 'When the family sits down to tea, the cat puts in an appearance to get his share.'"
+      ],
+      "stepsEn": [
+        "Line 1 explicitly states: 'the cat puts in an appearance to get his share.'"
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1a-c",
+      "qNo": "1A(c)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: Sometimes, the guest stoops down and strokes the cat instead of — (মাঝে মাঝে অতিথি কী করার পরিবর্তে ঝুঁকে পড়ে বিড়ালটিকে আদর করে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: Sometimes, the guest stoops down and strokes the cat instead of —",
+      "optionsBn": [
+        "(i) offering food (খাবার দেওয়া)",
+        "(ii) kicking it (তাকে লাথি মারা)",
+        "(iii) ignoring it (তাকে উপেক্ষা করা)",
+        "(iv) having food (নিজে খাবার খাওয়া)"
+      ],
+      "optionsEn": [
+        "(i) offering food",
+        "(ii) kicking it",
+        "(iii) ignoring it",
+        "(iv) having food"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) offering food (খাবার দেওয়ার পরিবর্তে)",
+      "answerEn": "(i) offering food",
+      "stepsBn": [
+        "পাঠ্যাংশে আছে: 'Sometimes, instead of giving him something to eat, the guest stoops down and strokes the cat...'"
+      ],
+      "stepsEn": [
+        "The text says: 'instead of giving him something to eat, the guest stoops down and strokes the cat.'"
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1a-d",
+      "qNo": "1A(d)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The purring cat rubs himself against the legs of the — (গরগর শব্দ করতে করতে বিড়ালটি কাদের পায়ে গা ঘষে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: The purring cat rubs himself against the legs of the —",
+      "optionsBn": [
+        "(i) guest of the family (পরিবারের অতিথি)",
+        "(ii) members of the family (পরিবারের সদস্যরা)",
+        "(iii) guest and family members (অতিথি ও পরিবারের সদস্যরা)",
+        "(iv) people outside the house (বাড়ির বাইরের লোকজন)"
+      ],
+      "optionsEn": [
+        "(i) guest of the family",
+        "(ii) members of the family",
+        "(iii) guest and family members",
+        "(iv) people outside the house"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) members of the family (পরিবারের সদস্যদের পায়ে) — পাঠ্যাংশের দ্বিতীয় বাক্য: 'He purrs noisily and rubs himself against the legs of the family members.' (অতিথির পায়ে সে গা ঘষে না, বরং নখ দিয়ে আঁচড়ে দেয়!)",
+      "answerEn": "(ii) members of the family",
+      "stepsBn": [
+        "পাঠ্যাংশের দ্বিতীয় বাক্য হুবহু পড়ো: 'He purrs noisily and rubs himself against the legs of the family members.' এখানে অতিথির পায়ে গা ঘষার কোনো কথা নেই।"
+      ],
+      "stepsEn": [
+        "Sentence 2 literally says: 'He purrs noisily and rubs himself against the legs of the family members.' It never mentions rubbing against the guest's legs."
+      ],
+      "examinerTipBn": "সতর্কতা: অনেক গাইড ও ওয়েবসাইটে ভুল করে '(iii) guest and family members' লেখা আছে; কিন্তু মূল পাঠ্যাংশে স্পষ্ট 'legs of the family members' বলা হয়েছে!",
+      "examinerTipEn": "Check the text carefully: the cat rubs against 'the legs of the family members' (NOT the guest, whom he rakes with his claw).",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1a-e",
+      "qNo": "1A(e)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: With tears of rage and pain in eyes, the guest affects to be very much — (চোখে রাগ ও যন্ত্রণার অশ্রু নিয়েও অতিথি অত্যন্ত কী হওয়ার ভান করে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: With tears of rage and pain in eyes, the guest affects to be very much —",
+      "optionsBn": [
+        "(i) angry (রাগান্বিত)",
+        "(ii) amused (আমোদিত / আনন্দিত)",
+        "(iii) honoured (সম্মানিত)",
+        "(iv) unhappy (অসুখী)"
+      ],
+      "optionsEn": [
+        "(i) angry",
+        "(ii) amused",
+        "(iii) honoured",
+        "(iv) unhappy"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) amused (আনন্দিত / আমোদিত হওয়ার ভান করে) — 'affects to be' অর্থ ভান করা (pretends to be)।",
+      "answerEn": "(ii) amused",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে স্পষ্ট লেখা আছে: 'So, with tears of rage and pain in his eyes, he affects to be very much amused...'"
+      ],
+      "stepsEn": [
+        "Paragraph 2 states verbatim: 'with tears of rage and pain in his eyes, he affects to be very much amused'."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1b-i",
+      "qNo": "1B(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: The guest wishes to ________________________________________.",
+      "questionEn": "Complete the following sentence with information from the text: The guest wishes to ________________________________________.",
+      "answerBn": "kick the cat out of the window. (অতিথি বিড়ালটিকে লাথি মেরে জানলা দিয়ে বাইরে ফেলে দিতে চায়।)",
+      "answerEn": "kick the cat out of the window.",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদের প্রথম বাক্য: 'The guest dares not do what he would like to do — kick the cat out of the window.'"
+      ],
+      "stepsEn": [
+        "Directly from paragraph 2 sentence 1: 'kick the cat out of the window.'"
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1b-ii",
+      "qNo": "1B(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: Putting up his claw the cat ________________________________________.",
+      "questionEn": "Complete the following sentence with information from the text: Putting up his claw the cat ________________________________________.",
+      "answerBn": "quietly but firmly rakes the guest in the leg. (নখ তুলে বিড়ালটি নিঃশব্দে অথচ শক্তভাবে অতিথির পায়ে আঁচড় কাটে।)",
+      "answerEn": "quietly but firmly rakes the guest in the leg.",
+      "stepsBn": [
+        "প্রথম অনুচ্ছেদে আছে: 'He puts up his claw and quietly but firmly rakes the guest in the leg.'"
+      ],
+      "stepsEn": [
+        "Match the verb form in Simple Present: 'quietly but firmly rakes the guest in the leg.'"
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1b-iii",
+      "qNo": "1B(iii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "fill",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "পাঠ্যাংশ থেকে তথ্য নিয়ে বাক্যটি সম্পূর্ণ করো: The cat retires to a safe distance to ________________________________________.",
+      "questionEn": "Complete the following sentence with information from the text: The cat retires to a safe distance to ________________________________________.",
+      "answerBn": "eat his food safely away from the guest's boot. (অতিথির বুটজুতোর নাগালের বাইরে নিরাপদ দূরত্বে গিয়ে নিজের খাবার খেতে বিড়ালটি সরে যায়।)",
+      "answerEn": "eat his food away from the guest's boot.",
+      "stepsBn": [
+        "শেষ বাক্যে আছে: 'He purrs as he retires to a safe distance from the guest's boot before eating his food.' — শূন্যস্থানের আগে 'to' থাকায় V1 ('eat') দিয়ে বাক্যটি সম্পূর্ণ করো।"
+      ],
+      "stepsEn": [
+        "Follow 'to' with base verb 'eat': 'eat his food away from the guest's boot.'"
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1c-i",
+      "qNo": "1C(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং পাঠ্যাংশ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nThe guest was amused when the cat raked him in the leg. (বিড়ালটি অতিথির পায়ে আঁচড় দিলে অতিথি আনন্দিত হয়েছিল।)",
+      "questionEn": "State whether the statement is True (T) or False (F) and provide a supporting sentence/phrase from the text:\nThe guest was amused when the cat raked him in the leg.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"So, with tears of rage and pain in his eyes, he affects to be very much amused.\"\n\nবাংলা ব্যাখ্যা: অতিথি মোটেই সত্যিকারের আনন্দিত ছিল না; বরং রাগ ও ব্যথায় তার চোখে জল এসে গিয়েছিল এবং সে কেবল আনন্দিত হওয়ার ভান ('affects to be') করছিল!",
+      "answerEn": "F (False)\nSupporting Statement: \"So, with tears of rage and pain in his eyes, he affects to be very much amused.\"",
+      "stepsBn": [
+        "'was amused' (সত্যিই আনন্দিত ছিল) বনাম 'affects to be very much amused' (আনন্দিত হওয়ার ভান করে) — এই পার্থক্যের কারণে বিবৃতিটি False (F)।"
+      ],
+      "stepsEn": [
+        "The guest was actually filled with rage and pain and only pretended ('affects') to be amused -> False (F)."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-1c-ii",
+      "qNo": "1C(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "পঠিত গদ্য — The Cat",
+      "topicEn": "Seen Prose — The Cat",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং পাঠ্যাংশ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nThe family members were not ashamed of the behaviour of the cat. (বিড়ালটির আচরণে পরিবারের সদস্যরা মোটেই লজ্জিত ছিল না।)",
+      "questionEn": "State whether the statement is True (T) or False (F) and provide a supporting sentence/phrase from the text:\nThe family members were not ashamed of the behaviour of the cat.",
+      "answerBn": "উত্তর: T (সত্য)\nSupporting Statement: \"The delighted family remarks, 'Isn't it sweet of him? Isn't he intelligent? He wants you to give him something to eat.'\"\n\nবাংলা ব্যাখ্যা: পরিবারের সদস্যরা লজ্জিত হওয়া তো দূরের কথা, বরং বিড়ালের আচরণে অত্যন্ত খুশি ('delighted') হয়ে তার বুদ্ধিমত্তার প্রশংসা করেছিল।",
+      "answerEn": "T (True)\nSupporting Statement: \"The delighted family remarks, 'Isn't it sweet of him? Isn't he intelligent? He wants you to give him something to eat.'\"",
+      "stepsBn": [
+        "পরিবার লজ্জিত ছিল না ('not ashamed'), বরং আনন্দিত ('delighted') ছিল — তাই বিবৃতিটি True (T)।"
+      ],
+      "stepsEn": [
+        "Far from being ashamed, the family was 'delighted' and praised the cat as 'sweet' and 'intelligent' -> True (T)."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2a-a",
+      "qNo": "2A(a)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "passage": "2. Read the following poem and answer the questions that follow:\n[From 'Sea Fever' — John Masefield]\n\nI must go down to the seas again, to the lonely sea and the sky,\nAnd all I ask is a tall ship and a star to steer her by;\nAnd the wheel's kick and the wind's song and the white sail's shaking,\nAnd a grey mist on the sea's face, and a grey dawn breaking.\n\nI must go down to the seas again, for the call of the running tide\nIs a wild call and a clear call that may not be denied;\nAnd all I ask is a windy day with the white clouds flying,\nAnd the flung spray and the blown spume, and the sea-gulls crying.\n\nI must go down to the seas again, to the vagrant gypsy life,\nTo the gull's way and the whale's way where the wind's like a whetted knife;\nAnd all I ask is a merry yarn from a laughing fellow-rover,\nAnd quiet sleep and a sweet dream when the long trick's over.",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: During his journey the poet's ship will be guided by — (যাত্রাকালে কবির জাহাজটি কিসের দ্বারা পরিচালিত হবে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: During his journey the poet's ship will be guided by —",
+      "optionsBn": [
+        "(i) the sail (পাল)",
+        "(ii) the wind (বাতাস)",
+        "(iii) the star (নক্ষত্র / তারা)",
+        "(iv) the whale (তিমি)"
+      ],
+      "optionsEn": [
+        "(i) the sail",
+        "(ii) the wind",
+        "(iii) the star",
+        "(iv) the whale"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(iii) the star (নক্ষত্রের দ্বারা) — 'a tall ship and a star to steer her by'।",
+      "answerEn": "(iii) the star",
+      "stepsBn": [
+        "কবিতার দ্বিতীয় লাইনে আছে: 'And all I ask is a tall ship and a star to steer her by;' — 'steer' অর্থ দিকনির্দেশ/পরিচালনা করা।"
+      ],
+      "stepsEn": [
+        "Line 2 states: 'a tall ship and a star to steer her by' ('steer' = guide)."
+      ],
+      "importanceScore": 88,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2a-b",
+      "qNo": "2A(b)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: \"I must go down...\" — এই লাইনটি কবির কী প্রকাশ করে?",
+      "questionEn": "Write the correct alternative to complete the sentence: \"I must go down...\" — this line expresses the poet's —",
+      "optionsBn": [
+        "(i) frustration about sea voyage (সমুদ্রযাত্রা নিয়ে হতাশা)",
+        "(ii) determination to go on sea voyages (সমুদ্রযাত্রায় যাওয়ার দৃঢ় সংকল্প)",
+        "(iii) anxiety about hardships of sea voyage (সমুদ্রযাত্রার কষ্ট নিয়ে উদ্বেগ)",
+        "(iv) depression for not being able to go on a voyage (যাত্রায় যেতে না পারার বিষণ্ণতা)"
+      ],
+      "optionsEn": [
+        "(i) frustration about sea voyage",
+        "(ii) determination to go on sea voyages",
+        "(iii) anxiety about hardships of sea voyage",
+        "(iv) depression for not being able to go on a voyage"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(ii) determination to go on sea voyages (সমুদ্রযাত্রায় যাওয়ার দৃঢ় সংকল্প)",
+      "answerEn": "(ii) determination to go on sea voyages",
+      "stepsBn": [
+        "'must' এবং বারবার এই লাইনের পুনরাবৃত্তি কবির অদম্য ইচ্ছা ও দৃঢ় সংকল্প (determination) প্রকাশ করে।"
+      ],
+      "stepsEn": [
+        "The emphatic modal 'must' repeated in every stanza conveys strong determination to return to the sea."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2a-c",
+      "qNo": "2A(c)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The living creatures mentioned in the poem are — (কবিতায় কোন কোন প্রাণীর উল্লেখ রয়েছে?)",
+      "questionEn": "Write the correct alternative to complete the sentence: The living creatures mentioned in the poem are —",
+      "optionsBn": [
+        "(i) gulls and whales (গাংচিল ও তিমি)",
+        "(ii) mariners, gulls and whales (নাবিক, গাংচিল ও তিমি)",
+        "(iii) fellow rovers and whales (সহ-নাবিক ও তিমি)",
+        "(iv) the poet and fellow rovers (কবি ও সহ-নাবিকেরা)"
+      ],
+      "optionsEn": [
+        "(i) gulls and whales",
+        "(ii) mariners, gulls and whales",
+        "(iii) fellow rovers and whales",
+        "(iv) the poet and fellow rovers"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(i) gulls and whales (গাংচিল ও তিমি) — কবিতায় 'sea-gulls crying' এবং 'To the gull's way and the whale's way' উল্লিখিত আছে।",
+      "answerEn": "(i) gulls and whales",
+      "stepsBn": [
+        "কবিতায় 'mariners' শব্দটি কোথাও নেই এবং ইংরেজিতে 'living creatures' বলতে কবিতায় উল্লিখিত পাখি ও সামুদ্রিক প্রাণী—gulls ও whales-কে বোঝানো হয়েছে।"
+      ],
+      "stepsEn": [
+        "The poem specifically names sea-gulls and whales ('gull's way and the whale's way'); the word 'mariners' never appears in the text."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2a-d",
+      "qNo": "2A(d)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "questionBn": "সঠিক বিকল্প বেছে বাক্যটি সম্পূর্ণ করো: The poet desires his fellow rover to be in a — (কবি তাঁর সহ-নাবিককে কেমন মেজাজে চান?)",
+      "questionEn": "Write the correct alternative to complete the sentence: The poet desires his fellow rover to be in a —",
+      "optionsBn": [
+        "(i) gloomy mood (বিষাদময় মেজাজ)",
+        "(ii) pensive mood (চিন্তাশীল মেজাজ)",
+        "(iii) reckless mood (বেপরোয়া মেজাজ)",
+        "(iv) joyous mood (আনন্দময় মেজাজ)"
+      ],
+      "optionsEn": [
+        "(i) gloomy mood",
+        "(ii) pensive mood",
+        "(iii) reckless mood",
+        "(iv) joyous mood"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(iv) joyous mood (আনন্দময় / হাসিখুশি মেজাজে) — 'a merry yarn from a laughing fellow-rover'।",
+      "answerEn": "(iv) joyous mood",
+      "stepsBn": [
+        "কবিতার একাদশ লাইনে আছে 'a merry yarn from a laughing fellow-rover' — 'laughing' ও 'merry' আনন্দময় মেজাজ (joyous mood) নির্দেশ করে।"
+      ],
+      "stepsEn": [
+        "'a merry yarn from a laughing fellow-rover' clearly expresses a cheerful, joyous mood."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2b-i",
+      "qNo": "2B(i)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "questionBn": "প্রশ্নটির উত্তর দাও: Why does the poet compare the life of a mariner with the life of gypsies? (কবি কেন একজন নাবিকের জীবনকে যাযাবরদের জীবনের সঙ্গে তুলনা করেছেন?)",
+      "questionEn": "Answer the following question: Why does the poet compare the life of a mariner with the life of gypsies?",
+      "answerBn": "ইংরেজি উত্তর: The poet compares the life of a mariner with the life of gypsies because, just like gypsies who lead a free, wandering, nomadic life moving from place to place without settling down permanently, a mariner roams freely across the vast, restless seas.\n\nবাংলা ব্যাখ্যা: যাযাবরেরা যেমন কোনো এক স্থানে স্থায়ীভাবে না থেকে মুক্তভাবে এক জায়গা থেকে অন্য জায়গায় ঘুরে বেড়ায়, একজন নাবিকও তেমনি অসীম সাগরে মুক্ত ও ভ্রমণশীল জীবন যাপন করে। তাই কবি নাবিকের জীবনকে 'vagrant gypsy life'-এর সঙ্গে তুলনা করেছেন।",
+      "answerEn": "The poet compares the life of a mariner with the life of gypsies because, just like gypsies who lead a free, wandering, nomadic life moving from place to place without settling down permanently, a mariner roams freely across the vast, restless seas.",
+      "stepsBn": [
+        "দুটি মূল সাদৃশ্য উল্লেখ করো: (১) স্থায়ী ঠিকানাহীন ভ্রমণশীল জীবন (wandering/nomadic life), এবং (২) অবাধ স্বাধীনতা ও রোমাঞ্চ (freedom and adventure)।"
+      ],
+      "stepsEn": [
+        "Highlight the shared traits: a free, restless, wandering life with no permanent home."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-2b-ii",
+      "qNo": "2B(ii)",
+      "group": "A-Seen",
+      "groupTitleBn": "Section A — পঠিত অনুচ্ছেদ ও কবিতা (Reading Comprehension: Seen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Seen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "পঠিত কবিতা — Sea Fever",
+      "topicEn": "Seen Poem — Sea Fever",
+      "questionBn": "প্রশ্নটির উত্তর দাও: What does the poet ask for at the end of a voyage? (সমুদ্রযাত্রার শেষে কবি কী চান?)",
+      "questionEn": "Answer the following question: What does the poet ask for at the end of a voyage?",
+      "answerBn": "ইংরেজি উত্তর: At the end of a voyage (\"when the long trick's over\"), the poet asks for \"quiet sleep and a sweet dream\", symbolizing deep peace and rest after his long journey.\n\nবাংলা ব্যাখ্যা: দীর্ঘ সমুদ্রযাত্রা শেষে কবি শান্ত ঘুম ('quiet sleep') এবং একটি মধুর স্বপ্ন ('a sweet dream') চান।",
+      "answerEn": "At the end of a voyage (\"when the long trick's over\"), the poet asks for \"quiet sleep and a sweet dream\", symbolizing deep peace and rest after his long journey.",
+      "stepsBn": [
+        "কবিতার শেষ লাইন 'And quiet sleep and a sweet dream when the long trick's over' থেকে উত্তরটি লেখো (এই প্রশ্নটি ২০২৩ সালেও এসেছিল!)।"
+      ],
+      "stepsEn": [
+        "Quote/paraphrase the closing line: 'quiet sleep and a sweet dream' once the long voyage ('long trick') ends."
+      ],
+      "examinerTipBn": "২০২৩ ও ২০২৫—দুই বছরই এই প্রশ্নটি এসেছে! 'quiet' বানানটি (q-u-i-e-t) নির্ভুলভাবে লিখবে।",
+      "examinerTipEn": "Direct repeat from Madhyamik 2023 Q2B(ii)! Spell 'quiet' accurately.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-3a-i",
+      "qNo": "3A(i)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "passage": "3. Read the following extract carefully and answer the questions given below:\n\nIt was back in 1975 that India launched its Crocodile Conservation Project in Odisha's Bhitarkanika National Park, the former hunting grounds of kings from the Kanika princely state.\n\nToday there are 1811 saltwater crocodiles in Bhitarkanika, a vast tract of forest and saltwater swamp, but back in 1975 the number of saltwater crocodiles was only 74. In 1975, barely three years after the passage of the Wild Life Protection Act, 1972, crocodiles were very much threatened and were on the verge of extinction in India due to indiscriminate killing for commercial purposes and severe loss of natural habitat. \"The main objective of the crocodile conservation project was to protect the animal's natural habitat and revive the population through captive breeding,\" said Mr. Sudhakar Kar, Odisha's 'Crocodile Man'.\n\nKar, after his retirement as senior scientist, has been imparting technical expertise and methodology on the conservation of these saltwater monsters. He added, \"The conservation of crocodiles is not a passing fad for me, but a mission.\"\n[Adapted from an article published in The Hindu dated 17th June 2024]",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: India launched its Crocodile Conservation Project in — (ভারত কবে কুমির সংরক্ষণ প্রকল্প চালু করেছিল?)",
+      "questionEn": "Tick the right answer: India launched its Crocodile Conservation Project in —",
+      "optionsBn": [
+        "(a) 1978 (১৯৭৮)",
+        "(b) 2024 (২০২৪)",
+        "(c) 1975 (১৯৭৫)",
+        "(d) 1974 (১৯৭৪)"
+      ],
+      "optionsEn": [
+        "(a) 1978",
+        "(b) 2024",
+        "(c) 1975",
+        "(d) 1974"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(c) 1975 (১৯৭৫ সালে)",
+      "answerEn": "(c) 1975",
+      "stepsBn": [
+        "প্রথম বাক্যেই স্পষ্ট আছে: 'It was back in 1975 that India launched its Crocodile Conservation Project...'"
+      ],
+      "stepsEn": [
+        "Sentence 1 directly states the launch year as 1975."
+      ],
+      "importanceScore": 80,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3a-ii",
+      "qNo": "3A(ii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: Currently in Bhitarkanika National Park the number of crocodiles is — (বর্তমানে ভিতরকণিকা জাতীয় উদ্যানে কুমিরের সংখ্যা কত?)",
+      "questionEn": "Tick the right answer: Currently in Bhitarkanika National Park the number of crocodiles is —",
+      "optionsBn": [
+        "(a) About three thousand (প্রায় তিন হাজার)",
+        "(b) More than two thousand (দুই হাজারের বেশি)",
+        "(c) About two thousand (প্রায় দুই হাজার)",
+        "(d) Less than thousand (এক হাজারের কম)"
+      ],
+      "optionsEn": [
+        "(a) About three thousand",
+        "(b) More than two thousand",
+        "(c) About two thousand",
+        "(d) Less than thousand"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(c) About two thousand (প্রায় দুই হাজার) — অনুচ্ছেদ অনুযায়ী সংখ্যাটি ১,৮১১, যা প্রায় দুই হাজারের কাছাকাছি।",
+      "answerEn": "(c) About two thousand",
+      "stepsBn": [
+        "অনুচ্ছেদে আছে: 'Today there are 1811 saltwater crocodiles in Bhitarkanika' — ১,৮১১ সংখ্যাটি ২,০০০-এর কাছাকাছি ('About two thousand')।"
+      ],
+      "stepsEn": [
+        "1,811 is just under 2,000, so 'About two thousand' is the only accurate choice."
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3a-iii",
+      "qNo": "3A(iii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: The number of crocodiles in India has increased due to — (ভারতে কুমিরের সংখ্যা কিসের ফলে বৃদ্ধি পেয়েছে?)",
+      "questionEn": "Tick the right answer: The number of crocodiles in India has increased due to —",
+      "optionsBn": [
+        "(a) Forced breeding (জোরপূর্বক প্রজনন)",
+        "(b) Captive breeding (সংরক্ষিত পরিবেশে প্রজনন)",
+        "(c) Natural breeding (প্রাকৃতিক প্রজনন)",
+        "(d) Segregated breeding (বিচ্ছিন্ন প্রজনন)"
+      ],
+      "optionsEn": [
+        "(a) Forced breeding",
+        "(b) Captive breeding",
+        "(c) Natural breeding",
+        "(d) Segregated breeding"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(b) Captive breeding (সংরক্ষিত পরিবেশে প্রজনন / Captive breeding)",
+      "answerEn": "(b) Captive breeding",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে সুধাকর কর বলেছেন: 'revive the population through captive breeding'."
+      ],
+      "stepsEn": [
+        "Mr. Kar explicitly states the goal was to 'revive the population through captive breeding'."
+      ],
+      "importanceScore": 81,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3a-iv",
+      "qNo": "3A(iv)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: The year 1972 is significant for wild life enthusiasts in India because this year — (ভারতের বন্যপ্রাণী প্রেমীদের কাছে ১৯৭২ সাল গুরুত্বপূর্ণ কারণ ওই বছর —)",
+      "questionEn": "Tick the right answer: The year 1972 is significant for wild life enthusiasts in India because this year —",
+      "optionsBn": [
+        "(a) The Wild Life Protection Act was passed in India (ভারতে বন্যপ্রাণী সংরক্ষণ আইন পাস হয়েছিল)",
+        "(b) The Crocodile Conservation Project was launched in India (ভারতে কুমির সংরক্ষণ প্রকল্প চালু হয়েছিল)",
+        "(c) Bhitarkanika was declared a national park by Indian government (ভিতরকণিকাকে জাতীয় উদ্যান ঘোষণা করা হয়েছিল)",
+        "(d) The Crocodile Man of Odisha started working as a senior scientist (ওড়িশার ক্রোকোডাইল ম্যান সিনিয়র বিজ্ঞানী হিসেবে কাজ শুরু করেন)"
+      ],
+      "optionsEn": [
+        "(a) The Wild Life Protection Act was passed in India",
+        "(b) The Crocodile Conservation Project was launched in India",
+        "(c) Bhitarkanika was declared a national park by Indian government",
+        "(d) The Crocodile Man of Odisha started working as a senior scientist"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(a) The Wild Life Protection Act was passed in India (ভারতে বন্যপ্রাণী সংরক্ষণ আইন পাস হয়েছিল)",
+      "answerEn": "(a) The Wild Life Protection Act was passed in India",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে আছে: 'barely three years after the passage of the Wild Life Protection Act, 1972'."
+      ],
+      "stepsEn": [
+        "Paragraph 2 explicitly refers to 'the passage of the Wild Life Protection Act, 1972'."
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3a-v",
+      "qNo": "3A(v)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: \"Conservation of these saltwater monsters\" refers to conservation of — ('লবণাক্ত জলের দানবদের সংরক্ষণ' বলতে কাদের সংরক্ষণকে বোঝানো হয়েছে?)",
+      "questionEn": "Tick the right answer: \"Conservation of these saltwater monsters\" refers to conservation of —",
+      "optionsBn": [
+        "(a) Monsters living in saltwater (লবণাক্ত জলের দানব)",
+        "(b) Wild animals living in Bhitarkanika (ভিতরকণিকার বন্যপ্রাণী)",
+        "(c) Crocodiles living in saltwater (লবণাক্ত জলের কুমির)",
+        "(d) Animals living in saltwater (লবণাক্ত জলের প্রাণী)"
+      ],
+      "optionsEn": [
+        "(a) Monsters living in saltwater",
+        "(b) Wild animals living in Bhitarkanika",
+        "(c) Crocodiles living in saltwater",
+        "(d) Animals living in saltwater"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(c) Crocodiles living in saltwater (লবণাক্ত জলে বসবাসকারী কুমির)",
+      "answerEn": "(c) Crocodiles living in saltwater",
+      "stepsBn": [
+        "পুরো অনুচ্ছেদটিই লবণাক্ত জলের কুমির ('saltwater crocodiles') নিয়ে; শেষ অনুচ্ছেদে রূপকভাবে এদের 'saltwater monsters' বলা হয়েছে।"
+      ],
+      "stepsEn": [
+        "'saltwater monsters' metaphorically refers to the saltwater crocodiles discussed throughout the extract."
+      ],
+      "importanceScore": 83,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3a-vi",
+      "qNo": "3A(vi)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অপঠিত অনুচ্ছেদ — ভিতরকণিকায় কুমির সংরক্ষণ প্রকল্প",
+      "topicEn": "Unseen Passage — India's Crocodile Conservation Project",
+      "questionBn": "সঠিক উত্তরটি বেছে নাও: An appropriate title for the passage would be — (অনুচ্ছেদটির উপযুক্ত শিরোনাম কী হবে?)",
+      "questionEn": "Tick the right answer: An appropriate title for the passage would be —",
+      "optionsBn": [
+        "(a) An endeavour to protect crocodiles (কুমির রক্ষার এক প্রচেষ্টা)",
+        "(b) Ways to conserve wild animals of India (ভারতের বন্যপ্রাণী সংরক্ষণের উপায়)",
+        "(c) 50th year of India's Crocodile Conservation (ভারতের কুমির সংরক্ষণের ৫০তম বর্ষ)",
+        "(d) The visionary scientist – Mr. Sudhakar Kar (দূরদর্শী বিজ্ঞানী শ্রী সুধাকর কর)"
+      ],
+      "optionsEn": [
+        "(a) An endeavour to protect crocodiles",
+        "(b) Ways to conserve wild animals of India",
+        "(c) 50th year of India's Crocodile Conservation",
+        "(d) The visionary scientist – Mr. Sudhakar Kar"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(a) An endeavour to protect crocodiles (কুমির রক্ষার এক প্রচেষ্টা)",
+      "answerEn": "(a) An endeavour to protect crocodiles",
+      "stepsBn": [
+        "পুরো অনুচ্ছেদে কুমিরদের বিলুপ্তির হাত থেকে রক্ষা ও সংখ্যা বৃদ্ধির প্রচেষ্টার কথা বলা হয়েছে (অনুচ্ছেদে ৫০তম বর্ষের কোনো উল্লেখ নেই), তাই (a) সবচেয়ে যথার্থ।"
+      ],
+      "stepsEn": [
+        "The extract focuses on India's conservation initiative to save and revive crocodiles from extinction, making (a) the most accurate title."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3b-i",
+      "qNo": "3B(i)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nSince 1975 the number of crocodiles in India has decreased drastically. (১৯৭৫ সাল থেকে ভারতে কুমিরের সংখ্যা ব্যাপকভাবে কমে গেছে।)",
+      "questionEn": "State whether the statement is True (T) or False (F) and pick out a suitable supporting line/phrase from the passage:\nSince 1975 the number of crocodiles in India has decreased drastically.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"Today there are 1811 saltwater crocodiles in Bhitarkanika, a vast tract of forest and saltwater swamp, but back in 1975 the number of saltwater crocodiles was only 74.\"\n\nবাংলা ব্যাখ্যা: কুমিরের সংখ্যা কমেনি, বরং ১৯৭৫-এ ৭৪টি থেকে বেড়ে বর্তমানে ১,৮১১টি হয়েছে — তাই বিবৃতিটি মিথ্যা (F)।",
+      "answerEn": "F (False)\nSupporting Statement: \"Today there are 1811 saltwater crocodiles in Bhitarkanika, a vast tract of forest and saltwater swamp, but back in 1975 the number of saltwater crocodiles was only 74.\"",
+      "stepsBn": [
+        "৭৪ থেকে বেড়ে ১,৮১১ হওয়া মানে সংখ্যা ব্যাপক বৃদ্ধি পেয়েছে, হ্রাস পায়নি ('decreased' ভুল) -> False (F)।"
+      ],
+      "stepsEn": [
+        "Numbers rose sharply from 74 in 1975 to 1,811 today—the opposite of 'decreased drastically' -> False (F)."
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3b-ii",
+      "qNo": "3B(ii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nThe Bhitarkanika National Park used to be the hunting grounds of kings from Kanika princely state. (ভিতরকণিকা জাতীয় উদ্যান একসময় কণিকা দেশীয় রাজ্যের রাজাদের শিকারক্ষেত্র ছিল।)",
+      "questionEn": "State whether the statement is True (T) or False (F) and pick out a suitable supporting line/phrase from the passage:\nThe Bhitarkanika National Park used to be the hunting grounds of kings from Kanika princely state.",
+      "answerBn": "উত্তর: T (সত্য)\nSupporting Statement: \"...in Odisha's Bhitarkanika National Park, the former hunting grounds of kings from the Kanika princely state.\"\n\nবাংলা ব্যাখ্যা: প্রথম বাক্যেই 'former hunting grounds' উল্লেখ রয়েছে, তাই বিবৃতিটি সত্য (T)।",
+      "answerEn": "T (True)\nSupporting Statement: \"...in Odisha's Bhitarkanika National Park, the former hunting grounds of kings from the Kanika princely state.\"",
+      "stepsBn": [
+        "'used to be' = 'former'; প্রথম অনুচ্ছেদের তথ্য হুবহু মিলে যাচ্ছে -> True (T)।"
+      ],
+      "stepsEn": [
+        "'former hunting grounds of kings from the Kanika princely state' directly confirms the statement -> True (T)."
+      ],
+      "importanceScore": 80,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3b-iii",
+      "qNo": "3B(iii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "tf",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সত্য/মিথ্যা ও সহায়ক বাক্য",
+      "topicEn": "Unseen Passage — True/False with Supporting Statement",
+      "questionBn": "বিবৃতিটি সত্য ('T') না মিথ্যা ('F') লেখো এবং অনুচ্ছেদ থেকে সহায়ক বাক্য উদ্ধৃত করো:\nAfter retirement Mr. Sudhakar Kar is no longer associated with crocodile conservation. (অবসর গ্রহণের পর শ্রী সুধাকর কর আর কুমির সংরক্ষণের সঙ্গে যুক্ত নন।)",
+      "questionEn": "State whether the statement is True (T) or False (F) and pick out a suitable supporting line/phrase from the passage:\nAfter retirement Mr. Sudhakar Kar is no longer associated with crocodile conservation.",
+      "answerBn": "উত্তর: F (মিথ্যা)\nSupporting Statement: \"Kar, after his retirement as senior scientist, has been imparting technical expertise and methodology on the conservation of these saltwater monsters.\"\n\nবাংলা ব্যাখ্যা: অবসরের পরেও তিনি কুমির সংরক্ষণে কারিগরি দক্ষতা ও পদ্ধতি প্রদান করে চলেছেন, তাই বিবৃতিটি মিথ্যা (F)।",
+      "answerEn": "F (False)\nSupporting Statement: \"Kar, after his retirement as senior scientist, has been imparting technical expertise and methodology on the conservation of these saltwater monsters.\"",
+      "stepsBn": [
+        "শেষ অনুচ্ছেদে 'has been imparting' (Present Perfect Continuous) প্রমাণ করে অবসরের পরেও তিনি সক্রিয়ভাবে যুক্ত আছেন -> False (F)।"
+      ],
+      "stepsEn": [
+        "Paragraph 3 states that even after retirement, Kar 'has been imparting technical expertise and methodology' -> False (F)."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3c-i",
+      "qNo": "3C(i)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: What were the main objectives of the crocodile conservation project? (কুমির সংরক্ষণ প্রকল্পের মূল উদ্দেশ্যগুলি কী কী ছিল?)",
+      "questionEn": "Answer the following question: What were the main objectives of the crocodile conservation project?",
+      "answerBn": "ইংরেজি উত্তর: The main objectives of the Crocodile Conservation Project were to protect the animal's natural habitat and to revive the crocodile population through captive breeding.\n\nবাংলা ব্যাখ্যা: প্রকল্পটির প্রধান দুটি উদ্দেশ্য ছিল: (১) কুমিরের প্রাকৃতিক আবাসস্থল রক্ষা করা, এবং (২) সংরক্ষিত পরিবেশে প্রজননের (captive breeding) মাধ্যমে কুমিরের সংখ্যা পুনরুজ্জীবিত করা।",
+      "answerEn": "The main objectives of the Crocodile Conservation Project were to protect the animal's natural habitat and to revive the crocodile population through captive breeding.",
+      "stepsBn": [
+        "দুটি মূল উদ্দেশ্যই ('protect the animal's natural habitat' ও 'revive the population through captive breeding') স্পষ্টভাবে লেখো।"
+      ],
+      "stepsEn": [
+        "State both objectives clearly from Mr. Kar's quote: protecting natural habitat + reviving population through captive breeding."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3c-ii",
+      "qNo": "3C(ii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: Why were the saltwater crocodiles on the verge of extinction in 1975? (১৯৭৫ সালে লবণাক্ত জলের কুমিরেরা কেন বিলুপ্তির দ্বারপ্রান্তে পৌঁছে গিয়েছিল?)",
+      "questionEn": "Answer the following question: Why were the saltwater crocodiles on the verge of extinction in 1975?",
+      "answerBn": "ইংরেজি উত্তর: In 1975, saltwater crocodiles were on the verge of extinction in India due to indiscriminate killing for commercial purposes and severe loss of their natural habitat.\n\nবাংলা ব্যাখ্যা: বাণিজ্যিক উদ্দেশ্যে নির্বিচারে হত্যা (indiscriminate killing) এবং প্রাকৃতিক আবাসস্থলের মারাত্মক ক্ষতির (severe loss of natural habitat) কারণে ১৯৭৫ সালে এরা বিলুপ্তির পথে পৌঁছে গিয়েছিল।",
+      "answerEn": "In 1975, saltwater crocodiles were on the verge of extinction in India due to indiscriminate killing for commercial purposes and severe loss of their natural habitat.",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদ থেকে উভয় কারণ (১ + ১ = ২ নম্বর) নির্ভুলভাবে উল্লেখ করো।"
+      ],
+      "stepsEn": [
+        "Include both causes verbatim: (1) indiscriminate killing for commercial purposes, and (2) severe loss of natural habitat."
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3c-iii",
+      "qNo": "3C(iii)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: Who is referred to as Odisha's 'Crocodile Man'? Which post did he retire from? (ওড়িশার 'ক্রোকোডাইল ম্যান' নামে কে পরিচিত? তিনি কোন পদ থেকে অবসর গ্রহণ করেন?)",
+      "questionEn": "Answer the following question: Who is referred to as Odisha's 'Crocodile Man'? Which post did he retire from?",
+      "answerBn": "ইংরেজি উত্তর: Mr. Sudhakar Kar is referred to as Odisha's 'Crocodile Man'. He retired from the post of a senior scientist.\n\nবাংলা ব্যাখ্যা: শ্রী সুধাকর কর ওড়িশার 'ক্রোকোডাইল ম্যান' নামে পরিচিত। তিনি 'সিনিয়র বিজ্ঞানী' (senior scientist) পদ থেকে অবসর নিয়েছেন।",
+      "answerEn": "Mr. Sudhakar Kar is referred to as Odisha's 'Crocodile Man'. He retired from the post of a senior scientist.",
+      "stepsBn": [
+        "অংশ ১ (১ নম্বর): Mr. Sudhakar Kar। অংশ ২ (১ নম্বর): senior scientist।"
+      ],
+      "stepsEn": [
+        "Part 1 (1 mark): Mr. Sudhakar Kar. Part 2 (1 mark): Senior scientist."
+      ],
+      "importanceScore": 82,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-3c-iv",
+      "qNo": "3C(iv)",
+      "group": "A-Unseen",
+      "groupTitleBn": "Section A — অপঠিত অনুচ্ছেদ (Reading Comprehension: Unseen)",
+      "groupTitleEn": "Section A — Reading Comprehension (Unseen)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অপঠিত অনুচ্ছেদ — সংক্ষিপ্ত প্রশ্নোত্তর",
+      "topicEn": "Unseen Passage — Short Questions",
+      "questionBn": "নিচের প্রশ্নটির উত্তর দাও: How does Mr. Kar contribute to the crocodile conservation project even after his retirement? (অবসর গ্রহণের পরেও শ্রী কর কুমির সংরক্ষণ প্রকল্পে কীভাবে অবদান রাখছেন?)",
+      "questionEn": "Answer the following question: How does Mr. Kar contribute to the crocodile conservation project even after his retirement?",
+      "answerBn": "ইংরেজি উত্তর: Even after his retirement as a senior scientist, Mr. Kar contributes to the crocodile conservation project by imparting technical expertise and methodology on the conservation of saltwater crocodiles.\n\nবাংলা ব্যাখ্যা: অবসরের পরেও শ্রী কর লবণাক্ত জলের কুমির সংরক্ষণের বিষয়ে কারিগরি দক্ষতা (technical expertise) ও কর্মপদ্ধতি (methodology) প্রদান করে অবদান রেখে চলেছেন।",
+      "answerEn": "Even after his retirement as a senior scientist, Mr. Kar contributes to the crocodile conservation project by imparting technical expertise and methodology on the conservation of saltwater crocodiles.",
+      "stepsBn": [
+        "তৃতীয় অনুচ্ছেদের প্রথম বাক্য থেকে 'imparting technical expertise and methodology on the conservation of these saltwater crocodiles' গুছিয়ে লেখো।"
+      ],
+      "stepsEn": [
+        "Use paragraph 3: 'by imparting technical expertise and methodology on the conservation of saltwater crocodiles.'"
+      ],
+      "importanceScore": 84,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-4",
+      "qNo": "4",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 3,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — ক্রিয়ার সঠিক রূপ (Tense / Verb Forms)",
+      "topicEn": "Grammar — Proper Forms of Verbs",
+      "questionBn": "বন্ধনীর বিকল্পগুলি থেকে সঠিক ক্রিয়াপদ বেছে শূন্যস্থান পূরণ করো (১×৩ = ৩):\nIt __________ (was drizzling/had been drizzling/is drizzling) continually for hours together from morning. But in the afternoon, the wind __________ (grew up/grows up/growing up). Then __________ (comes/came/had come) the storm with heavy gust.",
+      "questionEn": "Write the correct alternatives to fill in the blanks (1×3 = 3):\nIt __________ (was drizzling/had been drizzling/is drizzling) continually for hours together from morning. But in the afternoon, the wind __________ (grew up/grows up/growing up). Then __________ (comes/came/had come) the storm with heavy gust.",
+      "answerBn": "সঠিক উত্তর: (1) had been drizzling, (2) grew up, (3) came\n\nসম্পূর্ণ অনুচ্ছেদ: It **had been drizzling** continually for hours together from morning. But in the afternoon, the wind **grew up**. Then **came** the storm with heavy gust.",
+      "answerEn": "(1) had been drizzling, (2) grew up, (3) came\n\nCompleted passage: It had been drizzling continually for hours together from morning. But in the afternoon, the wind grew up. Then came the storm with heavy gust.",
+      "stepsBn": [
+        "প্রথম শূন্যস্থান — 'had been drizzling': 'for hours together from morning' (অতীতে দীর্ঘ সময় ধরে চলছিল) এবং পরবর্তী বিকেলের অতীত ঘটনার আগে পর্যন্ত চলমান থাকায় Past Perfect Continuous ('had been drizzling') বসবে।",
+        "দ্বিতীয় শূন্যস্থান — 'grew up': বিকেলে ঘটে যাওয়া অতীত ঘটনার জন্য Simple Past ('grew up')।",
+        "তৃতীয় শূন্যস্থান — 'came': 'Then'-এর পরে subject-verb inversion সহ পরপর ঘটা অতীত ঘটনা হিসেবে Simple Past ('came') বসবে।"
+      ],
+      "stepsEn": [
+        "Blank 1 — 'had been drizzling': Past Perfect Continuous for a continuous duration ('for hours together from morning') leading up to a past event.",
+        "Blank 2 — 'grew up': Simple Past for the subsequent afternoon event.",
+        "Blank 3 — 'came': Simple Past with narrative inversion after 'Then'."
+      ],
+      "examinerTipBn": "যখনই অতীতের কোনো অনুচ্ছেদে 'for hours / since morning' সময়সীমা দেখবে, তখনই Past Continuous ('was drizzling') নয়, Past Perfect Continuous ('had been drizzling') বেছে নেবে!",
+      "examinerTipEn": "Whenever a past narrative includes a duration phrase like 'for hours together from morning', choose Past Perfect Continuous ('had been drizzling') over Past Continuous.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5a",
+      "qNo": "5A",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 3,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Articles ও Prepositions",
+      "topicEn": "Grammar — Articles and Prepositions",
+      "questionBn": "উপযুক্ত Article ও Preposition বসিয়ে শূন্যস্থান পূরণ করো (১×৩ = ৩):\nLast year we visited Haridwar __________ summer. We stayed in a hotel __________ the river. Though __________ hotel was a bit expensive, it was very nice.",
+      "questionEn": "Fill in the blanks with appropriate articles and prepositions (1×3 = 3):\nLast year we visited Haridwar __________ summer. We stayed in a hotel __________ the river. Though __________ hotel was a bit expensive, it was very nice.",
+      "answerBn": "সঠিক উত্তর: (1) in, (2) by (অথবা beside / near), (3) the\n\nসম্পূর্ণ অনুচ্ছেদ: Last year we visited Haridwar **in** summer. We stayed in a hotel **by** the river. Though **the** hotel was a bit expensive, it was very nice.",
+      "answerEn": "(1) in, (2) by (also accepted: beside / near), (3) the\n\nCompleted passage: Last year we visited Haridwar in summer. We stayed in a hotel by the river. Though the hotel was a bit expensive, it was very nice.",
+      "stepsBn": [
+        "প্রথম শূন্যস্থান — 'in': ঋতুর নামের আগে (in summer, in winter) সবসময় Preposition 'in' বসে।",
+        "দ্বিতীয় শূন্যস্থান — 'by': নদীর ধারে/পাশে অর্থে 'by the river' (অথবা 'beside/near the river') বসে।",
+        "তৃতীয় শূন্যস্থান — 'the': আগের বাক্যে 'a hotel' উল্লেখ হয়ে যাওয়ায়, দ্বিতীয়বার সেই নির্দিষ্ট হোটেলটিকে বোঝাতে Definite Article 'the' বসে।"
+      ],
+      "stepsEn": [
+        "Blank 1 — 'in': Seasons take preposition 'in' ('in summer').",
+        "Blank 2 — 'by': 'by the river' (meaning alongside/beside the river).",
+        "Blank 3 — 'the': Second mention of an already introduced noun ('a hotel' -> 'the hotel') requires definite article 'the'."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5b-i",
+      "qNo": "5B(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Voice Change (বাচ্য পরিবর্তন)",
+      "topicEn": "Grammar — Voice Change",
+      "questionBn": "নির্দেশানুযায়ী বাক্যটি রূপান্তর করো:\nWe patched the kite up with a letter. (Change the voice / বাচ্য পরিবর্তন করো)",
+      "questionEn": "Rewrite the following sentence according to the instruction given in brackets:\nWe patched the kite up with a letter. (Change the voice)",
+      "answerBn": "ইংরেজি উত্তর: The kite was patched up with a letter by us.\n\nবাংলা ব্যাখ্যা: এটি Simple Past Tense এবং 'patch up' একটি Phrasal Verb! Passive করার সময় 'patched up'-এর 'up' অংশটি অবশ্যই মূল ক্রিয়ার সাথে থাকবে: Object (The kite) + was + patched up + with a letter + by us।",
+      "answerEn": "The kite was patched up with a letter by us.",
+      "stepsBn": [
+        "Object = 'the kite' (একবচন), Verb = 'patched... up' (Simple Past Phrasal Verb), Subject = 'We' -> 'us'।",
+        "Passive গঠন: 'The kite was patched up with a letter by us.' ('up' বাদ দিলে ভুল হবে!)।"
+      ],
+      "stepsEn": [
+        "Keep the particle 'up' attached to the verb in passive voice: 'The kite was patched up with a letter by us.'"
+      ],
+      "examinerTipBn": "পাঠ্যবইয়ের 'Our Runaway Kite' গল্প থেকে নেওয়া বাক্য! Phrasal Verb ('patch up')-এর Passive-এ 'up' রাখতে ভুলো না।",
+      "examinerTipEn": "Sentence lifted from 'Our Runaway Kite'—retain the verb particle 'up' right after 'patched'.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5b-ii",
+      "qNo": "5B(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Narration Change (Yes/No Interrogative)",
+      "topicEn": "Grammar — Narration Change (Yes/No Question)",
+      "questionBn": "নির্দেশানুযায়ী বাক্যটি রূপান্তর করো:\nFather asked him, \"Have you no school today?\" (Change into indirect speech / পরোক্ষ উক্তিতে পরিবর্তন করো)",
+      "questionEn": "Rewrite the following sentence according to the instruction given in brackets:\nFather asked him, \"Have you no school today?\" (Change into indirect speech)",
+      "answerBn": "ইংরেজি উত্তর: Father asked him if he had no school that day. (অথবা: Father asked him whether he had no school that day.)\n\nবাংলা ব্যাখ্যা: Auxiliary verb ('Have') দিয়ে শুরু হওয়া Yes/No প্রশ্নে Linker হিসেবে 'if' বা 'whether' বসে। 'you' -> 'he', 'have' -> 'had' (Simple Past), এবং 'today' -> 'that day' হয়।",
+      "answerEn": "Father asked him if he had no school that day. (Alternative: Father asked him whether he had no school that day.)",
+      "stepsBn": [
+        "Yes/No প্রশ্নে 'if' বা 'whether' linker বসাও ('that' বসবে না)।",
+        "সর্বনাম ও কাল পরিবর্তন: 'you' -> 'he' (object 'him' অনুসারে), 'have' -> 'had', এবং সময়বাচক শব্দ 'today' -> 'that day'।",
+        "Assertive গঠন রাখো এবং শেষে পূর্ণচ্ছেদ (.) দাও।"
+      ],
+      "stepsEn": [
+        "Use 'if' or 'whether' for a Yes/No question; shift 'you' -> 'he', 'have' -> 'had', and 'today' -> 'that day', ending with a period."
+      ],
+      "examinerTipBn": "'today' -> 'that day' পরিবর্তন করতে অনেকে ভুলে যায়! এবং শেষে প্রশ্নচিহ্ন (?) তুলে দিয়ে অবশ্যই full stop (.) দেবে।",
+      "examinerTipEn": "Don't forget time-word conversion ('today' -> 'that day') and removing the question mark.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5b-iii",
+      "qNo": "5B(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — বাক্য সংযোজন (Joining into Simple Sentence)",
+      "topicEn": "Grammar — Joining into a Simple Sentence (Too...to)",
+      "questionBn": "নির্দেশানুযায়ী বাক্য দুটিকে একটি সরল বাক্যে যুক্ত করো:\nThe people were very much stunned. They could not speak in the beginning. (Join the sentences into a simple sentence)",
+      "questionEn": "Rewrite the following sentences according to the instruction given in brackets:\nThe people were very much stunned. They could not speak in the beginning. (Join the sentences into a simple sentence)",
+      "answerBn": "ইংরেজি উত্তর: The people were too stunned to speak in the beginning.\n\nবাংলা ব্যাখ্যা: 'very much + adjective' + 'cannot/could not + verb' যুক্ত দুটি বাক্যকে সরল বাক্যে যুক্ত করার আদর্শ নিয়ম হলো 'too + adjective + to + verb' ('too stunned to speak')।",
+      "answerEn": "The people were too stunned to speak in the beginning.",
+      "stepsBn": [
+        "'very much' বদলে 'too' বসাও: 'The people were too stunned...'",
+        "দ্বিতীয় বাক্যের 'They could not' বাদ দিয়ে 'to + V1' ('to speak in the beginning') যুক্ত করো।"
+      ],
+      "stepsEn": [
+        "Replace 'very much' with 'too' and condense 'They could not speak...' into the infinitive phrase 'to speak in the beginning'."
+      ],
+      "examinerTipBn": "'The Passing Away of Bapu' অধ্যায় থেকে নেওয়া বাক্য! 'too...to' গঠনটি ২০২৪ ও ২০২৫ উভয় বছরেই এসেছে।",
+      "examinerTipEn": "Classic WBBSE 'too + adj + to-infinitive' simple-sentence joining—adapted from 'The Passing Away of Bapu'.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5c-i",
+      "qNo": "5C(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [call up, cut off, call for, cut down] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nThe officer **demanded** his explanation for the work.",
+      "questionEn": "Choose the correct phrasal verb from the list [call up, cut off, call for, cut down] to replace the underlined/bold word (changing form where necessary):\nThe officer **demanded** his explanation for the work.",
+      "answerBn": "সঠিক উত্তর: called for\n\nবাংলা ব্যাখ্যা: 'call for' অর্থ দাবি করা বা তলব করা (demand/require)। মূল ক্রিয়া 'demanded' Past Tense-এ থাকায় সঠিক রূপ 'called for'।",
+      "answerEn": "called for",
+      "stepsBn": [
+        "অর্থ: call for = demand (দাবি করা)।",
+        "Tense: 'demanded' (Past Tense) -> 'called for'।"
+      ],
+      "stepsEn": [
+        "'call for' = demand/require; match Past Tense of 'demanded' -> 'called for'."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5c-ii",
+      "qNo": "5C(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [call up, cut off, call for, cut down] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nWe must **reduce** our daily expenses.",
+      "questionEn": "Choose the correct phrasal verb from the list [call up, cut off, call for, cut down] to replace the underlined/bold word (changing form where necessary):\nWe must **reduce** our daily expenses.",
+      "answerBn": "সঠিক উত্তর: cut down\n\nবাংলা ব্যাখ্যা: 'cut down' অর্থ কমানো বা হ্রাস করা (reduce)। Modal 'must'-এর পর মূল ক্রিয়া বসে, তাই 'cut down' অপরিবর্তিত থাকবে।",
+      "answerEn": "cut down",
+      "stepsBn": [
+        "অর্থ: cut down = reduce (কমানো)। (অতিরিক্ত 'cut off' অর্থ বিচ্ছিন্ন করা)।",
+        "Modal 'must'-এর পরে base form 'cut down' বসবে।"
+      ],
+      "stepsEn": [
+        "'cut down' = reduce (whereas 'cut off' means disconnect); keep base form after 'must'."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-5c-iii",
+      "qNo": "5C(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 1,
+      "type": "grammar",
+      "topicBn": "ব্যাকরণ — Phrasal Verbs",
+      "topicEn": "Grammar — Phrasal Verbs",
+      "questionBn": "প্রদত্ত তালিকা [call up, cut off, call for, cut down] থেকে সঠিক Phrasal Verb বেছে নিম্নরেখ শব্দের পরিবর্তে বসাও (প্রয়োজনে Tense পরিবর্তন করো):\nI cannot **remember** his name.",
+      "questionEn": "Choose the correct phrasal verb from the list [call up, cut off, call for, cut down] to replace the underlined/bold word (changing form where necessary):\nI cannot **remember** his name.",
+      "answerBn": "সঠিক উত্তর: call up\n\nবাংলা ব্যাখ্যা: 'call up' অর্থ মনে করা বা স্মরণ করা (remember/recall)। 'cannot'-এর পরে V1 (base form) 'call up' বসবে।",
+      "answerEn": "call up",
+      "stepsBn": [
+        "অর্থ: call up = remember / recall (স্মরণ করা)।",
+        "Modal 'cannot'-এর পরে base form 'call up' বসবে।"
+      ],
+      "stepsEn": [
+        "'call up' = remember/recall; keep base form after 'cannot'."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2020,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-6-i",
+      "qNo": "6(i)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(i) the natural home or environment of an animal (কোনো প্রাণীর প্রাকৃতিক আবাসস্থল)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(i) the natural home or environment of an animal",
+      "answerBn": "সঠিক উত্তর: habitat (প্রাকৃতিক আবাসস্থল) — অনুচ্ছেদের বাক্যাংশ: 'severe loss of natural habitat'.",
+      "answerEn": "habitat",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে 'natural habitat' শব্দটি আছে। 'habitat' শব্দটি ২০২৫ ও ২০২৬—পরপর দুই বছর Q6-এ এসেছে!"
+      ],
+      "stepsEn": [
+        "Paragraph 2 states 'severe loss of natural habitat'; note that 'habitat' was asked again in Madhyamik 2026 Q6(i)!"
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-en-2025-6-ii",
+      "qNo": "6(ii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(ii) to bring something back to life (পুনরুজ্জীবিত করা / পুনর্জীবন দেওয়া)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(ii) to bring something back to life",
+      "answerBn": "সঠিক উত্তর: revive (পুনরুজ্জীবিত করা) — অনুচ্ছেদের বাক্যাংশ: 'revive the population through captive breeding'.",
+      "answerEn": "revive",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদে আছে: '...and revive the population through captive breeding'."
+      ],
+      "stepsEn": [
+        "Paragraph 2 uses 'revive the population' — 'revive' means to bring back to life/strength."
+      ],
+      "importanceScore": 86,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-6-iii",
+      "qNo": "6(iii)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(iii) important assignment or vocation (গুরুত্বপূর্ণ ব্রত বা লক্ষ্য)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(iii) important assignment or vocation",
+      "answerBn": "সঠিক উত্তর: mission (জীবনের ব্রত / গুরুত্বপূর্ণ লক্ষ্য) — অনুচ্ছেদের শেষ বাক্য: 'not a passing fad for me, but a mission'.",
+      "answerEn": "mission",
+      "stepsBn": [
+        "শেষ বাক্যে আছে: 'but a mission' — 'mission' অর্থ গুরুত্বপূর্ণ ব্রত বা দায়িত্ব।"
+      ],
+      "stepsEn": [
+        "The closing sentence states: 'not a passing fad for me, but a mission.'"
+      ],
+      "importanceScore": 85,
+      "importanceTier": "High Priority"
+    },
+    {
+      "id": "pyq-en-2025-6-iv",
+      "qNo": "6(iv)",
+      "group": "B",
+      "groupTitleBn": "Section B — ব্যাকরণ ও শব্দভাণ্ডার (Grammar & Vocabulary)",
+      "groupTitleEn": "Section B — Grammar & Vocabulary",
+      "marks": 2,
+      "type": "vsa",
+      "topicBn": "শব্দভাণ্ডার — অপঠিত অনুচ্ছেদ থেকে সমার্থক শব্দ",
+      "topicEn": "Vocabulary — Words from Unseen Passage (Q3)",
+      "questionBn": "৩ নম্বর প্রশ্নের অপঠিত অনুচ্ছেদ থেকে নিচের অর্থটির সমার্থক শব্দটি খুঁজে লেখো:\n(iv) target (লক্ষ্য / উদ্দেশ্য)",
+      "questionEn": "Find out the word from the unseen passage in Question No. 3 matching the given meaning:\n(iv) target",
+      "answerBn": "সঠিক উত্তর: objective (লক্ষ্য / উদ্দেশ্য) — অনুচ্ছেদের বাক্যাংশ: 'The main objective of the crocodile conservation project...'. (সতর্কতা: অনেক অনলাইন সাইটে ভুল করে 'Goal' লেখা হয়েছে, কিন্তু 'goal' শব্দটি অনুচ্ছেদেই নেই!)",
+      "answerEn": "objective",
+      "stepsBn": [
+        "দ্বিতীয় অনুচ্ছেদ পড়ো: 'The main objective of the crocodile conservation project was to protect...'",
+        "'target' (লক্ষ্য)-এর সমার্থক শব্দ যা অনুচ্ছেদে হুবহু আছে তা হলো 'objective' ('goal' শব্দটি অনুচ্ছেদে কোথাও নেই!)।"
+      ],
+      "stepsEn": [
+        "Paragraph 2 literally contains 'objective' ('The main objective of the crocodile conservation project...'); the word 'goal' does NOT exist anywhere in Q3."
+      ],
+      "examinerTipBn": "বড় ভুল এড়াও: Q6-এর উত্তর কখনোই নিজের মন থেকে (যেমন 'goal') লিখবে না—অবশ্যই Q3 অনুচ্ছেদে থাকা প্রকৃত শব্দ ('objective') খুঁজে লিখতে হবে!",
+      "examinerTipEn": "Correction alert: 'goal' does not appear in Q3 at all—the authentic passage word for 'target' is 'objective'.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic"
+    },
+    {
+      "id": "pyq-en-2025-7",
+      "qNo": "7",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — সম্পাদকীয় পত্র (Editorial Letter)",
+      "topicEn": "Writing Skills — Letter to the Editor",
+      "questionBn": "বাজি পোড়ানোর ফলে সৃষ্ট দূষণের অভিযোগ জানিয়ে একটি ইংরেজি দৈনিক পত্রিকার সম্পাদকের কাছে চিঠি (প্রায় ১০০ শব্দের মধ্যে) লেখো। নিচের সংকেতগুলি অবশ্যই অন্তর্ভুক্ত করবে:\n[Air and sound pollution — health hazards — suffering of children and aged people]",
+      "questionEn": "Write a letter to the editor of an English daily complaining about the pollution caused by firecrackers (in about 100 words). Your letter should include the following points:\n[Air and sound pollution — health hazards — suffering of children and aged people]",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো (WBBSE Editorial Letter Format):\n• প্রাপক: অবশ্যই একটি **ইংরেজি দৈনিক** (যেমন The Statesman বা The Telegraph — আনন্দবাজার নয়!)।\n• তিনটি সংকেতই স্পষ্টভাবে যোগ করো: (১) বায়ু ও শব্দদূষণ (toxic smoke, deafening explosions), (২) স্বাস্থ্যঝুঁকি (asthma, breathing trouble, hearing impairment), (৩) শিশু ও বয়স্কদের চরম ভোগান্তি।\n• সমাপনী অনুচ্ছেদে প্রশাসনের কড়া পদক্ষেপ ও পরিবেশবান্ধব উৎসবের আবেদন জানাও।\n\nআদর্শ ইংরেজি উত্তর (Model Editorial Letter):\nTo\nThe Editor\nThe Statesman\n4, Chowringhee Square\nKolkata – 700001\n\nSubject: Menace of air and sound pollution caused by firecrackers\n\nSir,\n\nThrough the columns of your esteemed daily, I wish to express my grave concern over the severe air and sound pollution caused by the reckless bursting of firecrackers during festivals and celebrations. Thick, toxic smoke laced with harmful chemicals turns the air suffocating, while deafening explosions continue well past midnight. This poses serious health hazards such as asthma, breathing trouble, hearing impairment, and high blood pressure. Infants, schoolchildren, heart patients, elderly citizens, and pet animals suffer the worst ordeal.\n\nI therefore urge the administration and pollution control authorities to enforce strict bans on high-decibel crackers and promote eco-friendly celebrations through public awareness campaigns.\n\nThanking you,\n\nYours faithfully,\nSoumyajit Roy\nBandel, Hooghly – 712103\nDate: 15th February, 2025",
+      "answerEn": "To\nThe Editor\nThe Statesman\n4, Chowringhee Square\nKolkata – 700001\n\nSubject: Menace of air and sound pollution caused by firecrackers\n\nSir,\n\nThrough the columns of your esteemed daily, I wish to express my grave concern over the severe air and sound pollution caused by the reckless bursting of firecrackers during festivals and celebrations. Thick, toxic smoke laced with harmful chemicals turns the air suffocating, while deafening explosions continue well past midnight. This poses serious health hazards such as asthma, breathing trouble, hearing impairment, and high blood pressure. Infants, schoolchildren, heart patients, elderly citizens, and pet animals suffer the worst ordeal.\n\nI therefore urge the administration and pollution control authorities to enforce strict bans on high-decibel crackers and promote eco-friendly celebrations through public awareness campaigns.\n\nThanking you,\n\nYours faithfully,\nSoumyajit Roy\nBandel, Hooghly – 712103\nDate: 15th February, 2025",
+      "stepsBn": [
+        "ইংরেজি দৈনিক (The Statesman) ও কলকাতার ঠিকানা লিখে স্পষ্ট Subject Line দাও।",
+        "প্রথম অনুচ্ছেদে তিনটি প্রদত্ত পয়েন্ট—বায়ু ও শব্দদূষণ, স্বাস্থ্যসমস্যা এবং শিশু ও প্রবীণদের কষ্ট—সুন্দরভাবে উপস্থাপন করো।",
+        "দ্বিতীয় অনুচ্ছেদে প্রশাসনের কঠোর নজরদারি ও জনসচেতনতার আবেদন জানিয়ে 'Yours faithfully,' সহ নাম, ঠিকানা ও তারিখ লেখো।"
+      ],
+      "stepsEn": [
+        "Address an authentic English daily (e.g., The Statesman), give a crisp subject line, and weave all three hints cleanly into the body.",
+        "Conclude with a constructive appeal to civic authorities and standard formal subscription + sender details."
+      ],
+      "examinerTipBn": "প্রশ্নে 'English daily' বলা থাকলে কখনোই বাংলা সংবাদপত্রের নাম লিখবে না; The Statesman / The Telegraph / The Times of India লিখবে।",
+      "examinerTipEn": "Always name a genuine English daily (The Statesman / The Telegraph) when prompted for 'an English daily'.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-8",
+      "qNo": "8",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — অনুচ্ছেদ রচনা (Paragraph)",
+      "topicEn": "Writing Skills — Paragraph Writing",
+      "questionBn": "প্রদত্ত সংকেতগুলি ব্যবহার করে 'প্রাতঃভ্রমণের উপকারিতা' (Advantages of Morning Walk) বিষয়ে একটি অনুচ্ছেদ (প্রায় ১০০ শব্দের মধ্যে) লেখো:\n[Introduction — easiest form of exercise — early start for the day's work — increase energy and prevent weight gain — improve memory — fresh air freshens mind — lower risk of heart disease — conclusion]",
+      "questionEn": "Write a paragraph (within 100 words) about the advantages of morning walk. You may use the following points:\n[Introduction — easiest form of exercise — early start for the day's work — increase energy and prevent weight gain — improve memory — fresh air freshens mind — lower risk of heart disease — conclusion]",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো:\n• শিরোনাম (Title): Advantages of Morning Walk।\n• কাল (Tense): চিরন্তন সত্য ও নিয়মিত অভ্যাসের বিবরণ হওয়ায় সম্পূর্ণ অনুচ্ছেদ **Simple Present Tense**-এ লিখতে হবে (is, gives, boosts, refreshes, lower)।\n• প্রদত্ত ৮টি পয়েন্টের কোনোটি যেন বাদ না যায়—একটি মাত্র সুসংবদ্ধ অনুচ্ছেদে সব পয়েন্ট সাজিয়ে লেখো।\n\nআদর্শ ইংরেজি উত্তর (Model Paragraph):\nAdvantages of Morning Walk\n\nA morning walk is undoubtedly the simplest, easiest, and most effective form of physical exercise suitable for people of all ages. Rising early for a brisk walk gives us a refreshing head start for the day's work. It boosts our physical energy, keeps our muscles active, and helps prevent unwanted weight gain. Walking amidst greenery and breathing pure, pollution-free morning air refreshes our mind, reduces mental stress, and sharpens memory and concentration. Medical experts confirm that regular morning walks improve blood circulation and significantly lower the risk of heart disease, diabetes, and high blood pressure. In short, cultivating this cost-free daily habit is the golden key to a healthy body and a cheerful mind.",
+      "answerEn": "Advantages of Morning Walk\n\nA morning walk is undoubtedly the simplest, easiest, and most effective form of physical exercise suitable for people of all ages. Rising early for a brisk walk gives us a refreshing head start for the day's work. It boosts our physical energy, keeps our muscles active, and helps prevent unwanted weight gain. Walking amidst greenery and breathing pure, pollution-free morning air refreshes our mind, reduces mental stress, and sharpens memory and concentration. Medical experts confirm that regular morning walks improve blood circulation and significantly lower the risk of heart disease, diabetes, and high blood pressure. In short, cultivating this cost-free daily habit is the golden key to a healthy body and a cheerful mind.",
+      "stepsBn": [
+        "সূচনা বাক্যে প্রাতঃভ্রমণকে সবচেয়ে সহজ ও কার্যকর ব্যায়াম হিসেবে উল্লেখ করো।",
+        "পরপর পয়েন্টগুলি যুক্ত করো: দিনের কাজের সুন্দর শুরু -> শক্তি বৃদ্ধি ও ওজন নিয়ন্ত্রণ -> নির্মল বাতাসে মন সতেজ হওয়া ও স্মৃতিশক্তি বৃদ্ধি -> হৃদরোগের ঝুঁকি কমানো।",
+        "শেষ বাক্যে সুস্থ দেহ ও প্রফুল্ল মনের চাবিকাঠি হিসেবে সুন্দর উপসংহার টানো।"
+      ],
+      "stepsEn": [
+        "Write as ONE unified paragraph in Simple Present tense covering all eight provided points smoothly without repetition."
+      ],
+      "examinerTipBn": "সব কটি প্রদত্ত পয়েন্ট ক্রমানুসারে ব্যবহার করলে Content-এ পূর্ণ নম্বর নিশ্চিত হয়।",
+      "examinerTipEn": "Weave every single hint naturally in order inside one cohesive paragraph (~105 words).",
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2020,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-en-2025-9",
+      "qNo": "9",
+      "group": "C",
+      "groupTitleBn": "Section C — লিখন দক্ষতা (Writing Skills)",
+      "groupTitleEn": "Section C — Writing Skills",
+      "marks": 10,
+      "type": "writing",
+      "topicBn": "লিখন দক্ষতা — সংবাদপত্রের প্রতিবেদন (Newspaper Report)",
+      "topicEn": "Writing Skills — Newspaper Report",
+      "questionBn": "নিচের সংকেতগুলি ব্যবহার করে তোমার এলাকায় ঘটে যাওয়া একটি ডাকাতির ঘটনার ওপর সংবাদপত্রের প্রতিবেদন (প্রায় ১০০ শব্দের মধ্যে) লেখো:\n[Locality and place of occurrence — date and time — valuables looted — number of dacoits — impact — steps taken]",
+      "questionEn": "Write a newspaper report (in about 100 words) on a dacoity in your area. You may use the following points:\n[Locality and place of occurrence — date and time — valuables looted — number of dacoits — impact — steps taken]",
+      "answerBn": "বাংলা নির্দেশিকা ও কাঠামো (WBBSE Newspaper Report Format):\n• Headline: সংক্ষিপ্ত ও আকর্ষণীয় (Daring Armed Dacoity in Chinsurah; Valuables Worth Lakhs Looted)।\n• Byline: 'By a Staff Reporter'। Place & Date: 'Chinsurah, February 15, 2025:'।\n• প্রতিটি সংকেত স্পষ্টভাবে লিখবে: স্থান (Khadina More, Chinsurah), তারিখ ও সময় (10:30 p.m. on Friday night), ডাকাতদের সংখ্যা (seven masked dacoits), লুণ্ঠিত মূল্যবান সামগ্রী (cash & gold ornaments), এলাকায় আতঙ্কের প্রভাব (panic) এবং পুলিশের পদক্ষেপ (sniffer dogs, CCTV check, night patrolling)।\n\nআদর্শ ইংরেজি উত্তর (Model Newspaper Report):\nDaring Armed Dacoity in Chinsurah; Valuables Worth Lakhs Looted\nBy a Staff Reporter\n\nChinsurah, February 15, 2025: A sensational armed dacoity took place at a residential house in Khadina More, Chinsurah, around 10:30 p.m. on Friday night, triggering panic across the locality. According to police sources, a gang of seven masked dacoits armed with pistols and sharp weapons broke into the residence of retired teacher Mr. Subir Ghosh. Holding the terrified family members at gunpoint and tying them up, the miscreants ransacked the almirahs and decamped with cash worth ₹2 lakh and gold ornaments valued at nearly ₹6 lakh within twenty minutes. Hearing the family's cries after the gang fled, neighbours rushed to rescue them and alerted the Chinsurah Police Station. Police arrived with sniffer dogs, examined CCTV footage, and launched an intensive search operation while stepping up night patrolling in the area.",
+      "answerEn": "Daring Armed Dacoity in Chinsurah; Valuables Worth Lakhs Looted\nBy a Staff Reporter\n\nChinsurah, February 15, 2025: A sensational armed dacoity took place at a residential house in Khadina More, Chinsurah, around 10:30 p.m. on Friday night, triggering panic across the locality. According to police sources, a gang of seven masked dacoits armed with pistols and sharp weapons broke into the residence of retired teacher Mr. Subir Ghosh. Holding the terrified family members at gunpoint and tying them up, the miscreants ransacked the almirahs and decamped with cash worth ₹2 lakh and gold ornaments valued at nearly ₹6 lakh within twenty minutes. Hearing the family's cries after the gang fled, neighbours rushed to rescue them and alerted the Chinsurah Police Station. Police arrived with sniffer dogs, examined CCTV footage, and launched an intensive search operation while stepping up night patrolling in the area.",
+      "stepsBn": [
+        "Headline + 'By a Staff Reporter' + Place ও Date দিয়ে প্রতিবেদন শুরু করো।",
+        "প্রথম বাক্যেই ঘটনা, স্থান, সময় ও এলাকার আতঙ্কের কথা উল্লেখ করো।",
+        "ডাকাতদের সংখ্যা (7 masked dacoits), অস্ত্র, লুট হওয়া নগদ টাকা ও সোনার গয়নার বিবরণ এবং পুলিশের তদন্ত ও রাত্রিকালীন টহলদারি বৃদ্ধির কথা দিয়ে শেষ করো।"
+      ],
+      "stepsEn": [
+        "Include Headline, 'By a Staff Reporter', and Dateline, followed by all six hints in crisp journalistic Past Tense."
+      ],
+      "examinerTipBn": "সংবাদ প্রতিবেদনে কখনোই প্রথম পুরুষ ('I', 'our area') ব্যবহার করবে না; সর্বদা নিরপেক্ষ তৃতীয় পুরুষে (third person) বস্তুনিষ্ঠ ভাষায় লিখবে।",
+      "examinerTipEn": "Maintain objective third-person journalistic tone throughout—never write 'in my area' or 'I saw' in a newspaper report.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2020,
+        2024,
+        2025
+      ]
+    }
+  ]
+}

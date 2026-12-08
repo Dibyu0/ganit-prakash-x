@@ -1,0 +1,2378 @@
+{
+  "subjectId": "history",
+  "year": 2019,
+  "titleBn": "মাধ্যমিক ২০১৯ — ইতিহাস ও পরিবেশ প্রশ্নপত্র ও সমাধান",
+  "titleEn": "Madhyamik 2019 — History & Environment Question Paper & Solutions",
+  "fullMarks": 90,
+  "durationBn": "৩ ঘণ্টা ১৫ মিনিট",
+  "durationEn": "3 Hours 15 Minutes",
+  "boardNoteBn": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদ (WBBSE) পরিচালিত মাধ্যমিক ২০১৯ ইতিহাস ও পরিবেশ প্রকৃত বোর্ড প্রশ্নপত্রের সম্পূর্ণ ও যাচাইকৃত সমাধান (মানচিত্র চিহ্নিতকরণসহ)।",
+  "boardNoteEn": "Complete verified solutions to the official WBBSE Madhyamik 2019 History & Environment board question paper (including interactive India map pointing).",
+  "sections": [
+    {
+      "id": "A",
+      "titleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "titleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "instructionBn": "সঠিক উত্তরটি নির্বাচন করে লেখো।",
+      "instructionEn": "Choose the correct alternative.",
+      "marksInfoBn": "১ × ২০ = ২০",
+      "marksInfoEn": "1 × 20 = 20"
+    },
+    {
+      "id": "B",
+      "titleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "titleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "instructionBn": "প্রতিটি উপবিভাগ থেকে অন্তত ১টি করে মোট ১৬টি প্রশ্নের উত্তর দাও (এখানে ৫টি উপবিভাগের সবকটি প্রশ্নের সম্পূর্ণ সমাধান দেওয়া হলো)।",
+      "instructionEn": "Answer 16 questions taking at least 1 from each sub-group (all questions across all 5 sub-groups are completely solved here).",
+      "marksInfoBn": "১ × ১৬ = ১৬",
+      "marksInfoEn": "1 × 16 = 16"
+    },
+    {
+      "id": "C",
+      "titleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "titleEn": "Group C — Short Answer Questions (2 Marks)",
+      "instructionBn": "দুটি অথবা তিনটি বাক্যে যে-কোনো ১১টি প্রশ্নের উত্তর দাও (এখানে সবকটি ১৬টি বোর্ড প্রশ্নের সমাধান দেওয়া হলো)।",
+      "instructionEn": "Answer any 11 questions in two or three sentences (all 16 official board questions are solved here).",
+      "marksInfoBn": "২ × ১১ = ২২",
+      "marksInfoEn": "2 × 11 = 22"
+    },
+    {
+      "id": "D",
+      "titleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "titleEn": "Group D — Analytical Questions (4 Marks)",
+      "instructionBn": "সাত বা আটটি বাক্যে প্রতিটি উপবিভাগ থেকে অন্তত ১টি করে মোট ৬টি প্রশ্নের উত্তর দাও (এখানে সবকটি ৮টি বোর্ড প্রশ্নের সমাধান দেওয়া হলো)।",
+      "instructionEn": "Answer 6 questions in seven or eight sentences taking at least 1 from each sub-group (all 8 official board questions are solved here).",
+      "marksInfoBn": "৪ × ৬ = ২৪",
+      "marksInfoEn": "4 × 6 = 24"
+    },
+    {
+      "id": "E",
+      "titleBn": "বিভাগ 'ঙ' — রচনাধর্মী প্রশ্ন (৮ নম্বর)",
+      "titleEn": "Group E — Essay Questions (8 Marks)",
+      "instructionBn": "পনেরো বা ষোলোটি বাক্যে যে-কোনো ১টি প্রশ্নের উত্তর দাও (এখানে সবকটি ৩টি রচনাধর্মী প্রশ্নের সম্পূর্ণ সমাধান দেওয়া হলো)।",
+      "instructionEn": "Answer any 1 question in fifteen or sixteen sentences (all 3 official essay questions are completely solved here).",
+      "marksInfoBn": "৮ × ১ = ৮",
+      "marksInfoEn": "8 × 1 = 8"
+    }
+  ],
+  "questions": [
+    {
+      "id": "pyq-hist-2019-q1.1",
+      "qNo": "1.1",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "মোহনবাগান ক্লাব আই.এফ.এ. শিল্ড জয় করেছিল —",
+      "questionEn": "Mohun Bagan Club won the IFA Shield in —",
+      "optionsBn": [
+        "১৮৯০ খ্রি.",
+        "১৯০৫ খ্রি.",
+        "১৯১১ খ্রি.",
+        "১৯১৭ খ্রি."
+      ],
+      "optionsEn": [
+        "1890 CE",
+        "1905 CE",
+        "1911 CE",
+        "1917 CE"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) ১৯১১ খ্রি.",
+      "answerEn": "(C) 1911 CE",
+      "stepsBn": [
+        "১৯১১ খ্রিস্টাব্দের ২৯ জুলাই শিবদাস ভাদুড়ীর নেতৃত্বে মোহনবাগান ক্লাব খালি পায়ে খেলে ব্রিটিশ 'ইস্ট ইয়র্কশায়ার রেজিমেন্ট'-কে ২–১ গোলে হারিয়ে প্রথম ভারতীয় দল হিসেবে আই.এফ.এ. শিল্ড জয় করে।"
+      ],
+      "stepsEn": [
+        "On 29 July 1911, captained by Shibdas Bhaduri, Mohun Bagan played barefoot to defeat the British East Yorkshire Regiment 2–1, becoming the first Indian club to win the IFA Shield."
+      ],
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.2",
+      "qNo": "1.2",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "দাদাসাহেব ফালকে যুক্ত ছিলেন —",
+      "questionEn": "Dadasaheb Phalke was associated with —",
+      "optionsBn": [
+        "চলচ্চিত্রের সঙ্গে",
+        "ক্রীড়া জগতের সঙ্গে",
+        "স্থানীয় ইতিহাসচর্চার সঙ্গে",
+        "পরিবেশের ইতিহাসচর্চার সঙ্গে"
+      ],
+      "optionsEn": [
+        "Cinema (Film)",
+        "World of Sports",
+        "Local History",
+        "Environmental History"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(ক) চলচ্চিত্রের সঙ্গে",
+      "answerEn": "(A) Cinema (Film)",
+      "stepsBn": [
+        "ধুণ্ডিরাজ গোবিন্দ ফালকে (দাদাসাহেব ফালকে)-কে 'ভারতীয় চলচ্চিত্রের জনক' বলা হয়; তিনি ১৯১৩ খ্রিস্টাব্দে ভারতের প্রথম পূর্ণদৈর্ঘ্যের নির্বাক চলচ্চিত্র 'রাজা হরিশ্চন্দ্র' নির্মাণ করেন।"
+      ],
+      "stepsEn": [
+        "Known as the 'Father of Indian Cinema', Dadasaheb Phalke directed India's first full-length silent feature film 'Raja Harishchandra' in 1913."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.3",
+      "qNo": "1.3",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "'গ্রামবার্তা প্রকাশিকা' প্রকাশিত হত —",
+      "questionEn": "'Grambarta Prakashika' was published from —",
+      "optionsBn": [
+        "যশোর থেকে",
+        "রানাঘাট থেকে",
+        "কুষ্টিয়া থেকে",
+        "বারাসত থেকে"
+      ],
+      "optionsEn": [
+        "Jessore",
+        "Ranaghat",
+        "Kushtia",
+        "Barasat"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) কুষ্টিয়া থেকে",
+      "answerEn": "(C) Kushtia",
+      "stepsBn": [
+        "১৮৬৩ খ্রিস্টাব্দে কাঙাল হরিনাথ (হরিনাথ মজুমদার) অবিভক্ত বাংলার কুষ্টিয়া জেলার (তৎকালীন নদিয়া, বর্তমান বাংলাদেশ) কুমারখালী গ্রাম থেকে 'গ্রামবার্তা প্রকাশিকা' প্রকাশ করেন।"
+      ],
+      "stepsEn": [
+        "Launched in 1863 by Kangal Harinath (Harinath Majumdar), 'Grambarta Prakashika' was published from Kumarkhali village in Kushtia (now Bangladesh)."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.4",
+      "qNo": "1.4",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "কলকাতা বিশ্ববিদ্যালয়ের প্রথম বি.এ. পরীক্ষা অনুষ্ঠিত হয় —",
+      "questionEn": "The first B.A. examination of the University of Calcutta was held in —",
+      "optionsBn": [
+        "১৮৫৭ খ্রিস্টাব্দে",
+        "১৮৫৮ খ্রিস্টাব্দে",
+        "১৮৫৯ খ্রিস্টাব্দে",
+        "১৮৬০ খ্রিস্টাব্দে"
+      ],
+      "optionsEn": [
+        "1857 CE",
+        "1858 CE",
+        "1859 CE",
+        "1860 CE"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(খ) ১৮৫৮ খ্রিস্টাব্দে",
+      "answerEn": "(B) 1858 CE",
+      "stepsBn": [
+        "১৮৫৭ সালের ২৪ জানুয়ারি কলকাতা বিশ্ববিদ্যালয় প্রতিষ্ঠিত হওয়ার পরের বছর ১৮৫৮ খ্রিস্টাব্দে প্রথম বি.এ. পরীক্ষা অনুষ্ঠিত হয় এবং বঙ্কিমচন্দ্র চট্টোপাধ্যায় ও যদুনাথ বসু প্রথম স্নাতক হন।"
+      ],
+      "stepsEn": [
+        "Founded in January 1857, the University of Calcutta held its first B.A. examination in 1858 CE, with Bankimchandra Chattopadhyay and Jadunath Bose as its first graduates."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.5",
+      "qNo": "1.5",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "কলকাতা মেডিক্যাল কলেজের প্রথম অধ্যক্ষ ছিলেন —",
+      "questionEn": "The first Principal (Superintendent) of Calcutta Medical College was —",
+      "optionsBn": [
+        "ডা. এম. জে. ব্রামলি",
+        "ডা. এইচ. এইচ. গুডিভ",
+        "ডা. এন. ওয়ালিশ",
+        "ডা. জে. গ্রান্ট"
+      ],
+      "optionsEn": [
+        "Dr. M. J. Bramley",
+        "Dr. H. H. Goodeve",
+        "Dr. N. Wallich",
+        "Dr. J. Grant"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(ক) ডা. এম. জে. ব্রামলি",
+      "answerEn": "(A) Dr. M. J. Bramley",
+      "stepsBn": [
+        "১৮৩৫ খ্রিস্টাব্দে কলকাতা মেডিক্যাল কলেজ প্রতিষ্ঠিত হলে এর প্রথম অধ্যক্ষ (সুপারিন্টেনডেন্ট) নিযুক্ত হন ডা. মাউন্টফোর্ড জোসেফ ব্রামলি (Dr. M. J. Bramley)।"
+      ],
+      "stepsEn": [
+        "When Calcutta Medical College opened in 1835, Dr. Mountford Joseph Bramley was appointed its first Principal (Superintendent)."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.6",
+      "qNo": "1.6",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৩: প্রতিরোধ ও বিদ্রোহ: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 3: Resistance and Rebellion: Characteristics and Analyses",
+      "questionBn": "তিতুমিরের প্রকৃত নাম ছিল —",
+      "questionEn": "The real name of Titumir was —",
+      "optionsBn": [
+        "চিরাগ আলি",
+        "হায়দার আলি",
+        "মির নিশার আলি",
+        "তোরাপ আলি"
+      ],
+      "optionsEn": [
+        "Chirag Ali",
+        "Hyder Ali",
+        "Mir Nisar Ali",
+        "Torap Ali"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) মির নিশার আলি",
+      "answerEn": "(C) Mir Nisar Ali",
+      "stepsBn": [
+        "বাংলায় ওয়াহাবি আন্দোলন ও বারাসত বিদ্রোহের (১৮৩১, নারকেলবেড়িয়ার বাঁশের কেল্লা) মহান নেতা তিতুমিরের প্রকৃত নাম ছিল সৈয়দ মির নিশার আলি।"
+      ],
+      "stepsEn": [
+        "The real name of Titumir, leader of the Bengal Wahabi movement and Barasat Rebellion (1831, bamboo fort at Narkelberia), was Syed Mir Nisar Ali."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.7",
+      "qNo": "1.7",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৩: প্রতিরোধ ও বিদ্রোহ: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 3: Resistance and Rebellion: Characteristics and Analyses",
+      "questionBn": "সন্ন্যাসী-ফকির বিদ্রোহের অন্যতম নেতা ছিলেন —",
+      "questionEn": "One of the prominent leaders of the Sannyasi–Fakir Rebellion was —",
+      "optionsBn": [
+        "রানি কর্ণাবতী",
+        "রানি শিরোমণি",
+        "দেবী চৌধুরানী",
+        "রানি দুর্গাবতী"
+      ],
+      "optionsEn": [
+        "Rani Karnavati",
+        "Rani Shiromani",
+        "Devi Chaudhurani",
+        "Rani Durgavati"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) দেবী চৌধুরানী",
+      "answerEn": "(C) Devi Chaudhurani",
+      "stepsBn": [
+        "সন্ন্যাসী-ফকির বিদ্রোহের (১৭৬৩–১৮০০) অন্যতম প্রধান নেত্রী ছিলেন দেবী চৌধুরানী (অন্যান্য নেতা: ভবানী পাঠক, মজনু শাহ, চিরাগ আলি, মুসা শাহ); রানি শিরোমণি ছিলেন চুয়াড় বিদ্রোহের নেত্রী।"
+      ],
+      "stepsEn": [
+        "Devi Chaudhurani (alongside Bhawani Pathak, Majnu Shah, and Chirag Ali) was a prominent leader of the Sannyasi–Fakir Rebellion (1763–1800); Rani Shiromani led the Chuar Rebellion."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.8",
+      "qNo": "1.8",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "'বন্দেমাতরম' সংগীতটি রচিত হয় —",
+      "questionEn": "The song 'Vande Mataram' was composed in —",
+      "optionsBn": [
+        "১৮৭০ খ্রিস্টাব্দে",
+        "১৮৭২ খ্রিস্টাব্দে",
+        "১৮৭৫ খ্রিস্টাব্দে",
+        "১৮৭৬ খ্রিস্টাব্দে"
+      ],
+      "optionsEn": [
+        "1870 CE",
+        "1872 CE",
+        "1875 CE",
+        "1876 CE"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) ১৮৭৫ খ্রিস্টাব্দে",
+      "answerEn": "(C) 1875 CE",
+      "stepsBn": [
+        "সাহিত্যসম্রাট বঙ্কিমচন্দ্র চট্টোপাধ্যায় ১৮৭৫ খ্রিস্টাব্দের ৭ নভেম্বর (অক্ষয় নবমী) 'বন্দেমাতরম' সংগীতটি রচনা করেন এবং পরে ১৮৮২ খ্রিস্টাব্দে তাঁর 'আনন্দমঠ' উপন্যাসে এটি অন্তর্ভুক্ত করেন।"
+      ],
+      "stepsEn": [
+        "Bankimchandra Chattopadhyay composed 'Vande Mataram' in 1875 CE (7 November) and later incorporated it into his celebrated novel 'Anandamath' (1882)."
+      ],
+      "examinerTipBn": "সতর্ক থেকো! রচনাকাল ১৮৭৫ খ্রিস্টাব্দ ('আনন্দমঠ' গ্রন্থাকারে প্রকাশ ১৮৮২ খ্রি. এবং ১৮৯৬ কলকাতা কংগ্রেসে প্রথম রবীন্দ্রনাথের কণ্ঠে গীত)।",
+      "examinerTipEn": "Note the distinction: Composed in 1875 CE, included in 'Anandamath' (1882), and first sung publicly by Rabindranath Tagore at the 1896 Calcutta Congress.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.9",
+      "qNo": "1.9",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "'বর্তমান ভারত' গ্রন্থটি রচনা করেন —",
+      "questionEn": "The book 'Bartaman Bharat' was authored by —",
+      "optionsBn": [
+        "অক্ষয়কুমার দত্ত",
+        "রাজনারায়ণ বসু",
+        "স্বামী বিবেকানন্দ",
+        "রমেশচন্দ্র মজুমদার"
+      ],
+      "optionsEn": [
+        "Akshay Kumar Dutta",
+        "Rajnarayan Basu",
+        "Swami Vivekananda",
+        "Ramesh Chandra Majumdar"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) স্বামী বিবেকানন্দ",
+      "answerEn": "(C) Swami Vivekananda",
+      "stepsBn": [
+        "স্বামী বিবেকানন্দ 'উদ্বোধন' পত্রিকায় (১৮৯৯) ধারাবাহিকভাবে 'বর্তমান ভারত' প্রবন্ধটি রচনা করেন (১৯০৫-এ গ্রন্থাকারে প্রকাশিত), যেখানে তিনি শূদ্র-জাগরণ ও স্বদেশপ্রেমের বাণী প্রচার করেন।"
+      ],
+      "stepsEn": [
+        "Swami Vivekananda wrote 'Bartaman Bharat' (originally serialized in 'Udbodhan' in 1899; book form 1905), inspiring patriotism and highlighting the rise of the working masses."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.10",
+      "qNo": "1.10",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "গগনেন্দ্রনাথ ঠাকুর ছিলেন —",
+      "questionEn": "Gaganendranath Tagore was a —",
+      "optionsBn": [
+        "সংগীত শিল্পী",
+        "নাট্যকার",
+        "কবি",
+        "ব্যঙ্গচিত্র শিল্পী"
+      ],
+      "optionsEn": [
+        "Musician",
+        "Playwright",
+        "Poet",
+        "Cartoonist (Caricaturist)"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(ঘ) ব্যঙ্গচিত্র শিল্পী",
+      "answerEn": "(D) Cartoonist (Caricaturist)",
+      "stepsBn": [
+        "জোড়াসাঁকো ঠাকুরবাড়ির প্রখ্যাত চিত্রশিল্পী গগনেন্দ্রনাথ ঠাকুর ছিলেন বাংলার আধুনিক ব্যঙ্গচিত্র শিল্পের অন্যতম পথিকৃৎ ('বিরূপ বজ্র', 'অদ্ভুতলোক', 'নব হুল্লোড়' তাঁর বিখ্যাত ব্যঙ্গচিত্র সংকলন)।"
+      ],
+      "stepsEn": [
+        "Gaganendranath Tagore of Jorasanko was a pioneering Indian cartoonist and modern painter, celebrated for satirical albums like 'Birup Bajra', 'Adbhut Lok', and 'Naba Hullor'."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.11",
+      "qNo": "1.11",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "'বর্ণপরিচয়' প্রকাশিত হয়েছিল —",
+      "questionEn": "'Barnaparichay' was published in —",
+      "optionsBn": [
+        "১৮৪৫ খ্রিস্টাব্দে",
+        "১৮৫০ খ্রিস্টাব্দে",
+        "১৮৫৫ খ্রিস্টাব্দে",
+        "১৮৬০ খ্রিস্টাব্দে"
+      ],
+      "optionsEn": [
+        "1845 CE",
+        "1850 CE",
+        "1855 CE",
+        "1860 CE"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) ১৮৫৫ খ্রিস্টাব্দে",
+      "answerEn": "(C) 1855 CE",
+      "stepsBn": [
+        "পণ্ডিত ঈশ্বরচন্দ্র বিদ্যাসাগর রচিত আধুনিক বাংলা শিশুশিক্ষার ভিত্তিপ্রস্তর 'বর্ণপরিচয়' (প্রথম ও দ্বিতীয় ভাগ) ১৮৫৫ খ্রিস্টাব্দে সংস্কৃত প্রেস থেকে প্রকাশিত হয়।"
+      ],
+      "stepsEn": [
+        "Ishwar Chandra Vidyasagar's landmark Bengali primer 'Barnaparichay' (Parts I & II) was published in 1855 CE from the Sanskrit Press."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.12",
+      "qNo": "1.12",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "বেঙ্গল টেকনিক্যাল ইনস্টিটিউট প্রতিষ্ঠিত হয় —",
+      "questionEn": "The Bengal Technical Institute was established in —",
+      "optionsBn": [
+        "১৯০৫ খ্রি.",
+        "১৯০৬ খ্রি.",
+        "১৯১১ খ্রি.",
+        "১৯১২ খ্রি."
+      ],
+      "optionsEn": [
+        "1905 CE",
+        "1906 CE",
+        "1911 CE",
+        "1912 CE"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(খ) ১৯০৬ খ্রি.",
+      "answerEn": "(B) 1906 CE",
+      "stepsBn": [
+        "স্বদেশি আন্দোলনের যুগে তারকনাথ পালিতের অর্থানুকূল্যে ১৯০৬ খ্রিস্টাব্দের ২৫ জুলাই 'বেঙ্গল টেকনিক্যাল ইনস্টিটিউট' (প্রথম অধ্যক্ষ প্রমথনাথ বসু) প্রতিষ্ঠিত হয়।"
+      ],
+      "stepsEn": [
+        "Funded by Taraknath Palit during the Swadeshi era, the Bengal Technical Institute (first Principal Pramathanath Bose) was founded on 25 July 1906."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.13",
+      "qNo": "1.13",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "সর্বভারতীয় কিষাণ সভার প্রথম সভাপতি ছিলেন —",
+      "questionEn": "The first President of the All India Kisan Sabha was —",
+      "optionsBn": [
+        "এন. জি. রঙ্গ",
+        "স্বামী সহজানন্দ সরস্বতী",
+        "বাবা রামচন্দ্র",
+        "লালা লাজপত রায়"
+      ],
+      "optionsEn": [
+        "N. G. Ranga",
+        "Swami Sahajanand Saraswati",
+        "Baba Ramchandra",
+        "Lala Lajpat Rai"
+      ],
+      "correctOptionIndex": 1,
+      "answerBn": "(খ) স্বামী সহজানন্দ সরস্বতী",
+      "answerEn": "(B) Swami Sahajanand Saraswati",
+      "stepsBn": [
+        "১৯৩৬ খ্রিস্টাব্দের ১১ এপ্রিল লখনউয়ে প্রতিষ্ঠিত 'সর্বভারতীয় কিষাণ সভা' (AIKS)-র প্রথম সভাপতি ছিলেন বিহারের প্রখ্যাত কৃষকনেতা স্বামী সহজানন্দ সরস্বতী এবং প্রথম সাধারণ সম্পাদক ছিলেন এন. জি. রঙ্গ।"
+      ],
+      "stepsEn": [
+        "Founded in Lucknow on 11 April 1936, the All India Kisan Sabha (AIKS) elected Swami Sahajanand Saraswati as its first President and N. G. Ranga as its first General Secretary."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.14",
+      "qNo": "1.14",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "কংগ্রেস সমাজতন্ত্রী দল প্রতিষ্ঠিত হয়েছিল —",
+      "questionEn": "The Congress Socialist Party was founded in —",
+      "optionsBn": [
+        "কলকাতায়",
+        "দিল্লিতে",
+        "বোম্বাইতে",
+        "মাদ্রাজে"
+      ],
+      "optionsEn": [
+        "Kolkata",
+        "Delhi",
+        "Bombay",
+        "Madras"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) বোম্বাইতে",
+      "answerEn": "(C) Bombay",
+      "stepsBn": [
+        "১৯৩৪ খ্রিস্টাব্দের অক্টোবর মাসে (পাটনায় প্রাথমিক সম্মেলনের পর আনুষ্ঠানিক প্রতিষ্ঠা) বোম্বাই শহরে আচার্য নরেন্দ্র দেব, জয়প্রকাশ নারায়ণ, মিনু মাসানি ও অচ্যুত পটবর্ধনের উদ্যোগে 'কংগ্রেস সমাজতন্ত্রী দল' (CSP) প্রতিষ্ঠিত হয়।"
+      ],
+      "stepsEn": [
+        "Formally founded in Bombay in October 1934 (following the May 1934 Patna convention) by Jayaprakash Narayan, Acharya Narendra Dev, and Minoo Masani."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.15",
+      "qNo": "1.15",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "'ওয়ার্কার্স অ্যান্ড পেজেন্টস পার্টি' যুক্ত ছিল —",
+      "questionEn": "The 'Workers and Peasants Party' was associated with the —",
+      "optionsBn": [
+        "রাওলাট সত্যাগ্রহে",
+        "অসহযোগ আন্দোলনে",
+        "বারদৌলি সত্যাগ্রহে",
+        "সাইমন কমিশন বিরোধী আন্দোলনে"
+      ],
+      "optionsEn": [
+        "Rowlatt Satyagraha",
+        "Non-Cooperation Movement",
+        "Bardoli Satyagraha",
+        "Anti-Simon Commission Movement"
+      ],
+      "correctOptionIndex": 3,
+      "answerBn": "(ঘ) সাইমন কমিশন বিরোধী আন্দোলনে",
+      "answerEn": "(D) Anti-Simon Commission Movement",
+      "stepsBn": [
+        "১৯২৮ খ্রিস্টাব্দে সাইমন কমিশন ভারতে এলে 'ওয়ার্কার্স অ্যান্ড পেজেন্টস পার্টি' (WPP) কলকাতা, বোম্বাই ও শিল্পাঞ্চলগুলিতে ব্যাপক শ্রমিক ধর্মঘট ও সাইমন কমিশন-বিরোধী বিক্ষোভে অগ্রণী ভূমিকা নিয়েছিল।"
+      ],
+      "stepsEn": [
+        "During 1928, the Workers and Peasants Party (WPP) actively led massive worker strikes and demonstrations across Kolkata and Bombay in the Anti-Simon Commission Movement."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2017,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.16",
+      "qNo": "1.16",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "বাংলার গভর্নর স্ট্যানলি জ্যাকসনকে হত্যা করার চেষ্টা করেন —",
+      "questionEn": "Who attempted to assassinate Bengal Governor Stanley Jackson?",
+      "optionsBn": [
+        "বীণা দাস",
+        "কল্পনা দত্ত",
+        "প্রীতিলতা ওয়াদ্দেদার",
+        "সুনীতি চৌধুরী"
+      ],
+      "optionsEn": [
+        "Bina Das",
+        "Kalpana Dutta",
+        "Pritilata Waddedar",
+        "Suniti Choudhury"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(ক) বীণা দাস",
+      "answerEn": "(A) Bina Das",
+      "stepsBn": [
+        "১৯৩২ খ্রিস্টাব্দের ৬ ফেব্রুয়ারি কলকাতা বিশ্ববিদ্যালয়ের সমাবর্তন অনুষ্ঠানে (সিনেট হল) ছাত্রীসংঘের বিপ্লবী নেত্রী বীণা দাস বাংলার গভর্নর স্যার স্ট্যানলি জ্যাকসনকে লক্ষ্য করে পরপর পাঁচ রাউন্ড গুলি চালান।"
+      ],
+      "stepsEn": [
+        "On 6 February 1932, revolutionary student leader Bina Das fired at Bengal Governor Sir Stanley Jackson during the Convocation ceremony of Calcutta University."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.17",
+      "qNo": "1.17",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "অ্যান্টি সার্কুলার সোসাইটির সম্পাদক ছিলেন —",
+      "questionEn": "The Secretary of the 'Anti-Circular Society' was —",
+      "optionsBn": [
+        "শচীন্দ্রপ্রসাদ বসু",
+        "কৃষ্ণকুমার মিত্র",
+        "চিত্তরঞ্জন দাশ",
+        "আনন্দমোহন বসু"
+      ],
+      "optionsEn": [
+        "Sachindraprasad Basu",
+        "Krishna Kumar Mitra",
+        "Chittaranjan Das",
+        "Anandamohan Bose"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(ক) শচীন্দ্রপ্রসাদ বসু",
+      "answerEn": "(A) Sachindraprasad Basu",
+      "stepsBn": [
+        "কার্লাইল সার্কুলারের প্রতিবাদে ১৯০৫ সালের ৪ নভেম্বর প্রতিষ্ঠিত 'অ্যান্টি সার্কুলার সোসাইটি'-র প্রতিষ্ঠাতা ও সম্পাদক (Secretary) ছিলেন ছাত্রনেতা শচীন্দ্রপ্রসাদ বসু এবং সভাপতি (President) ছিলেন কৃষ্ণকুমার মিত্র।"
+      ],
+      "stepsEn": [
+        "Founded on 4 November 1905 to protest the Carlyle Circular, the Anti-Circular Society had Sachindraprasad Basu as its founder-Secretary and Krishna Kumar Mitra as its President."
+      ],
+      "examinerTipBn": "ভুল কোরো না! অ্যান্টি সার্কুলার সোসাইটির সম্পাদক = শচীন্দ্রপ্রসাদ বসু, আর সভাপতি = কৃষ্ণকুমার মিত্র। বহু অযাচাইকৃত গাইডে ভুল উত্তর দেওয়া থাকে।",
+      "examinerTipEn": "Do not confuse positions! Secretary = Sachindraprasad Basu; President = Krishna Kumar Mitra.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.18",
+      "qNo": "1.18",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "ভাইকম সত্যাগ্রহ অনুষ্ঠিত হয়েছিল —",
+      "questionEn": "The Vaikom Satyagraha took place in —",
+      "optionsBn": [
+        "মালাবারে",
+        "মাদ্রাজে",
+        "মহারাষ্ট্রে",
+        "গোদাবরী উপত্যকায়"
+      ],
+      "optionsEn": [
+        "Malabar",
+        "Madras",
+        "Maharashtra",
+        "Godavari valley"
+      ],
+      "correctOptionIndex": 0,
+      "answerBn": "(ক) মালাবারে",
+      "answerEn": "(A) Malabar",
+      "stepsBn": [
+        "১৯২৪–১৯২৫ খ্রিস্টাব্দে কেরলের ত্রিবাঙ্কুর (মালাবার অঞ্চল)-এর ভাইকম শিবমন্দিরের রাস্তায় দলিত ও এজাভাদের চলাচলের অধিকারের দাবিতে টি. কে. মাধবন, কে. কেলপ্পন, শ্রীনারায়ণ গুরু ও পেরিয়ার রামস্বামী নাইকারের নেতৃত্বে ঐতিহাসিক 'ভাইকম সত্যাগ্রহ' অনুষ্ঠিত হয়।"
+      ],
+      "stepsEn": [
+        "The historic Vaikom Satyagraha (1924–25) took place in Travancore/Malabar (Kerala) demanding temple-road access for untouchable Ezhava and Pulaya communities."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.19",
+      "qNo": "1.19",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "যে দেশীয় রাজ্যটি গণভোটের মাধ্যমে ভারতীয় ইউনিয়নের অন্তর্ভুক্ত হয় —",
+      "questionEn": "The princely state that joined the Indian Union through a plebiscite was —",
+      "optionsBn": [
+        "কাশ্মীর",
+        "হায়দরাবাদ",
+        "জুনাগড়",
+        "জয়পুর"
+      ],
+      "optionsEn": [
+        "Kashmir",
+        "Hyderabad",
+        "Junagadh",
+        "Jaipur"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) জুনাগড়",
+      "answerEn": "(C) Junagadh",
+      "stepsBn": [
+        "১৯৪৮ খ্রিস্টাব্দের ২০ ফেব্রুয়ারি অনুষ্ঠিত গণভোটে (Plebiscite) গুজরাটের সৌরাষ্ট্র অঞ্চলের দেশীয় রাজ্য জুনাগড়ের ৯৯%-এর বেশি অধিবাসী ভারতে যোগদানের পক্ষে ভোট দেয়।"
+      ],
+      "stepsEn": [
+        "In the plebiscite held on 20 February 1948, over 99% of the people of the princely state of Junagadh (Saurashtra, Gujarat) voted in favour of joining India."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2020,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q1.20",
+      "qNo": "1.20",
+      "group": "A",
+      "groupTitleBn": "বিভাগ 'ক' — বহুবিকল্পীয় প্রশ্ন (MCQ)",
+      "groupTitleEn": "Group A — Multiple Choice Questions (MCQ)",
+      "marks": 1,
+      "type": "mcq",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "ভাষাভিত্তিক গুজরাট রাজ্যটি গঠিত হয় —",
+      "questionEn": "The linguistic state of Gujarat was formed in —",
+      "optionsBn": [
+        "১৯৫৩ খ্রিস্টাব্দে",
+        "১৯৫৬ খ্রিস্টাব্দে",
+        "১৯৬০ খ্রিস্টাব্দে",
+        "১৯৬৫ খ্রিস্টাব্দে"
+      ],
+      "optionsEn": [
+        "1953 CE",
+        "1956 CE",
+        "1960 CE",
+        "1965 CE"
+      ],
+      "correctOptionIndex": 2,
+      "answerBn": "(গ) ১৯৬০ খ্রিস্টাব্দে",
+      "answerEn": "(C) 1960 CE",
+      "stepsBn": [
+        "'মহাগুজরাট' ও 'সংযুক্ত মহারাষ্ট্র' আন্দোলনের ফলে ১৯৬০ খ্রিস্টাব্দের ১ মে দ্বিভাষী বোম্বে রাজ্য ভেঙে ভাষার ভিত্তিতে পৃথক 'গুজরাট' ও 'মহারাষ্ট্র' রাজ্য গঠিত হয়।"
+      ],
+      "stepsEn": [
+        "On 1 May 1960, bilingual Bombay State was bifurcated on linguistic lines to form the separate states of Gujarat and Maharashtra."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2020,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.1.1",
+      "qNo": "2.1.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "'গোরা' উপন্যাসটি কে রচনা করেন?",
+      "questionEn": "Who wrote the novel 'Gora'?",
+      "answerBn": "'গোরা' উপন্যাসটি বিশ্বকবি রবীন্দ্রনাথ ঠাকুর রচনা করেন।",
+      "answerEn": "Rabindranath Tagore wrote the novel 'Gora'.",
+      "stepsBn": [
+        "১৯০৭–১৯০৯ সালে 'প্রবাসী' পত্রিকায় ধারাবাহিক প্রকাশের পর ১৯১০ খ্রিস্টাব্দে 'গোরা' গ্রন্থাকারে প্রকাশিত হয়; এতে অসাম্প্রদায়িক, মানবতাবাদী ভারতবর্ষীয় জাতীয়তাবাদের আদর্শ ফুটে উঠেছে।"
+      ],
+      "stepsEn": [
+        "Serialized in 'Prabasi' (1907–09) and published as a book in 1910, 'Gora' articulates Tagore's vision of inclusive, humanist Indian nationalism."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.1.2",
+      "qNo": "2.1.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "বাংলা ভাষায় প্রকাশিত প্রথম চিত্রিত গ্রন্থের নাম লেখো।",
+      "questionEn": "Name the first illustrated book published in the Bengali language.",
+      "answerBn": "বাংলা ভাষায় প্রকাশিত প্রথম চিত্রিত গ্রন্থের নাম ভারতচন্দ্র রায়গুণাকরের 'অন্নদামঙ্গল' (১৮১৬ খ্রি., প্রকাশক গঙ্গাকিশোর ভট্টাচার্য)।",
+      "answerEn": "The first illustrated book published in Bengali was Bharatchandra's 'Annadamangal' (1816, published by Gangakishore Bhattacharya).",
+      "stepsBn": [
+        "১৮১৬ খ্রিস্টাব্দে ফেরিস অ্যান্ড কোম্পানি প্রেস থেকে গঙ্গাকিশোর ভট্টাচার্য এটি প্রকাশ করেন; এতে শিল্পী রামচাঁদ রায়ের আঁকা ছটি খোদাই চিত্র ছিল।"
+      ],
+      "stepsEn": [
+        "Published by Gangakishore Bhattacharya at Ferris & Co. in 1816, it contained six engraved illustrations by artist Ramchand Roy."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.1.3",
+      "qNo": "2.1.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "কোন্ বছর শ্রীরামপুর মিশন প্রেস প্রতিষ্ঠিত হয়?",
+      "questionEn": "In which year was the Serampore Mission Press established?",
+      "answerBn": "১৮০০ খ্রিস্টাব্দে শ্রীরামপুর মিশন প্রেস প্রতিষ্ঠিত হয়।",
+      "answerEn": "The Serampore Mission Press was established in 1800 CE.",
+      "stepsBn": [
+        "ব্যাপ্টিস্ট মিশনারি উইলিয়াম কেরি, জোশুয়া মার্শম্যান ও উইলিয়াম ওয়ার্ড ১৮০০ খ্রিস্টাব্দে হুগলির শ্রীরামপুরে এই ঐতিহাসিক ছাপাখানা প্রতিষ্ঠা করেন।"
+      ],
+      "stepsEn": [
+        "Baptist missionaries William Carey, Joshua Marshman, and William Ward established this landmark press at Serampore (Hooghly) in 1800 CE."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.1.4",
+      "qNo": "2.1.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "ঊষা মেহতা কোন্ আন্দোলনের সঙ্গে যুক্ত ছিলেন?",
+      "questionEn": "With which movement was Usha Mehta associated?",
+      "answerBn": "ঊষা মেহতা ১৯৪২ খ্রিস্টাব্দের 'ভারত ছাড়ো আন্দোলন'-এর সঙ্গে যুক্ত ছিলেন।",
+      "answerEn": "Usha Mehta was associated with the Quit India Movement (1942).",
+      "stepsBn": [
+        "১৯৪২ সালের আগস্ট আন্দোলনে বোম্বাই শহরে তিনি গোপন 'কংগ্রেস রেডিও' (ভয়েস অব ফ্রিডম) পরিচালনা করে স্বাধীনতার বার্তা প্রচার করেছিলেন।"
+      ],
+      "stepsEn": [
+        "During the 1942 Quit India Movement, she operated the underground 'Congress Radio' in Bombay to broadcast nationalist news."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.2.1",
+      "qNo": "2.2.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "ঠিক বা ভুল নির্ণয় করো: 'সোমপ্রকাশ' পত্রিকার সম্পাদক ছিলেন দ্বারকানাথ বিদ্যাভূষণ।",
+      "questionEn": "Determine True or False: Dwarkanath Vidyabhushan was the editor of the newspaper 'Somprakash'.",
+      "answerBn": "ঠিক।",
+      "answerEn": "True.",
+      "stepsBn": [
+        "ঠিক — ১৮৫৮ খ্রিস্টাব্দে বিদ্যাসাগরের অনুপ্রেরণায় পণ্ডিত দ্বারকানাথ বিদ্যাভূষণ সাপ্তাহিক 'সোমপ্রকাশ' পত্রিকা সম্পাদনা ও প্রকাশ করেন।"
+      ],
+      "stepsEn": [
+        "True — Inspired by Vidyasagar, Pandit Dwarkanath Vidyabhushan edited and published the Bengali weekly 'Somprakash' from 1858."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.2.2",
+      "qNo": "2.2.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "ঠিক বা ভুল নির্ণয় করো: কলকাতা বিশ্ববিদ্যালয়ের প্রথম মহিলা এম.এ. ছিলেন কাদম্বিনী বসু (গাঙ্গুলি)।",
+      "questionEn": "Determine True or False: Kadambini Bose (Ganguly) was the first woman M.A. of the University of Calcutta.",
+      "answerBn": "ভুল।",
+      "answerEn": "False.",
+      "stepsBn": [
+        "ভুল — কলকাতা বিশ্ববিদ্যালয়ের প্রথম মহিলা এম.এ. ছিলেন চন্দ্রমুখী বসু (১৮৮৪ খ্রি., ইংরেজিতে)। কাদম্বিনী বসু (গাঙ্গুলি) চন্দ্রমুখী বসুর সঙ্গে প্রথম মহিলা বি.এ. (১৮৮৩) এবং পরে প্রথম মহিলা চিকিৎসক (১৮৮৬) হন।"
+      ],
+      "stepsEn": [
+        "False — The first woman M.A. of Calcutta University was Chandramukhi Basu (1884, in English). Kadambini Bose (Ganguly) was co-first woman B.A. (1883) and became a pioneering physician (1886)."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.2.3",
+      "qNo": "2.2.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "ঠিক বা ভুল নির্ণয় করো: বাংলায় সশস্ত্র বিপ্লবী আন্দোলনের অন্যতম নেত্রী ছিলেন বাসন্তী দেবী।",
+      "questionEn": "Determine True or False: Basanti Devi was a prominent leader of the armed revolutionary movement in Bengal.",
+      "answerBn": "ভুল।",
+      "answerEn": "False.",
+      "stepsBn": [
+        "ভুল — দেশবন্ধু চিত্তরঞ্জন দাশের পত্নী বাসন্তী দেবী সশস্ত্র বিপ্লবী আন্দোলনের নেত্রী ছিলেন না; তিনি গান্ধিবাদী অহিংস অসহযোগ আন্দোলনে (১৯২১) খদ্দর বিক্রি ও পিকেটিং করে বাংলায় প্রথম কারাবরণকারী নারী নেত্রী ছিলেন।"
+      ],
+      "stepsEn": [
+        "False — Basanti Devi (wife of C. R. Das) was not an armed revolutionary; she led non-violent Gandhian Non-Cooperation protests (1921) and was among the first Bengali women arrested for picketing."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.2.4",
+      "qNo": "2.2.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "tf",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "ঠিক বা ভুল নির্ণয় করো: দীপালি সংঘ প্রতিষ্ঠা করেন কল্পনা দত্ত।",
+      "questionEn": "Determine True or False: Kalpana Dutta founded 'Dipali Sangha'.",
+      "answerBn": "ভুল।",
+      "answerEn": "False.",
+      "stepsBn": [
+        "ভুল — ১৯২৩ খ্রিস্টাব্দে ঢাকায় 'দীপালি সংঘ' প্রতিষ্ঠা করেন বিপ্লবী লীলা নাগ (লীলা রায়); কল্পনা দত্ত ছিলেন মাস্টারদা সূর্য সেনের চট্টগ্রাম বিপ্লবী দলের সদস্যা।"
+      ],
+      "stepsEn": [
+        "False — 'Dipali Sangha' was founded in Dhaka (1923) by Leela Nag (Roy); Kalpana Dutta was a member of Surya Sen's Chittagong revolutionary group."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.3",
+      "qNo": "2.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 4,
+      "type": "match",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "উপবিভাগ ২.৩: 'ক' স্তম্ভের সঙ্গে 'খ' স্তম্ভ মেলাও (১ × ৪ = ৪)",
+      "questionEn": "Sub-group 2.3: Match Column A with Column B (1 × 4 = 4)",
+      "answerBn": "২.৩.১ বঙ্কিমচন্দ্র চট্টোপাধ্যায় — (৪) বঙ্গদর্শন\n২.৩.২ নবগোপাল মিত্র — (৩) হিন্দুমেলা\n২.৩.৩ বীরেন্দ্রনাথ শাসমল — (২) কৃষক আন্দোলন\n২.৩.৪ ড্রিঙ্কওয়াটার বেথুন — (১) হিন্দু বালিকা বিদ্যালয়",
+      "answerEn": "2.3.1 Bankimchandra Chattopadhyay — (4) Bangadarshan\n2.3.2 Nabagopal Mitra — (3) Hindu Mela\n2.3.3 Birendranath Sasmal — (2) Peasant Movement\n2.3.4 Drinkwater Bethune — (1) Hindu Balika Vidyalaya",
+      "stepsBn": [
+        "বঙ্কিমচন্দ্র চট্টোপাধ্যায় → (৪) বঙ্গদর্শন: ১৮৭২ খ্রিস্টাব্দে তিনি প্রখ্যাত সাহিত্য ও সংস্কৃতিবিষয়ক মাসিক পত্রিকা 'বঙ্গদর্শন' প্রকাশ ও সম্পাদনা করেন।",
+        "নবগোপাল মিত্র → (৩) হিন্দুমেলা: ১৮৬৭ খ্রিস্টাব্দে চৈত্র সংক্রান্তিতে 'হিন্দুমেলা' প্রতিষ্ঠার অন্যতম প্রাণপুরুষ।",
+        "বীরেন্দ্রনাথ শাসমল → (২) কৃষক আন্দোলন: ১৯২১ সালে অসহযোগ আন্দোলনে মেদিনীপুরে ইউনিয়ন বোর্ড-বিরোধী সফল কৃষক আন্দোলনে নেতৃত্ব দেন ('দেশপ্রাণ')।",
+        "ড্রিঙ্কওয়াটার বেথুন → (১) হিন্দু বালিকা বিদ্যালয়: ১৮৪৯ সালের ৭ মে কলকাতায় প্রথম ধর্মনিরপেক্ষ বালিকা বিদ্যালয় 'হিন্দু ফিমেল স্কুল' (হিন্দু বালিকা বিদ্যালয় / বেথুন স্কুল) প্রতিষ্ঠা করেন।"
+      ],
+      "stepsEn": [
+        "Bankimchandra Chattopadhyay → (4) Bangadarshan: Founded and edited the landmark literary monthly 'Bangadarshan' in 1872.",
+        "Nabagopal Mitra → (3) Hindu Mela: Chief organizer of the Hindu Mela founded in 1867.",
+        "Birendranath Sasmal → (2) Peasant Movement: Led the 1921 anti-Union Board peasant agitation in Medinipur ('Deshpran').",
+        "Drinkwater Bethune → (1) Hindu Balika Vidyalaya: Founded the first secular girls' school in Kolkata on 7 May 1849 (later Bethune School)."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "'ক' স্তম্ভ (Column A)",
+          "'খ' স্তম্ভ (Column B)"
+        ],
+        "rows": [
+          [
+            "২.৩.১ বঙ্কিমচন্দ্র চট্টোপাধ্যায় (Bankimchandra Chattopadhyay)",
+            "(১) হিন্দু বালিকা বিদ্যালয় (Hindu Balika Vidyalaya)"
+          ],
+          [
+            "২.৩.২ নবগোপাল মিত্র (Nabagopal Mitra)",
+            "(২) কৃষক আন্দোলন (Peasant Movement)"
+          ],
+          [
+            "২.৩.৩ বীরেন্দ্রনাথ শাসমল (Birendranath Sasmal)",
+            "(৩) হিন্দুমেলা (Hindu Mela)"
+          ],
+          [
+            "২.৩.৪ ড্রিঙ্কওয়াটার বেথুন (Drinkwater Bethune)",
+            "(৪) বঙ্গদর্শন (Bangadarshan)"
+          ]
+        ],
+        "caption": "মাধ্যমিক ২০১৯ বিভাগ 'খ' উপবিভাগ ২.৩ — মূল বোর্ড প্রশ্ন সারণি (সঠিক জোড় নিচে দেখো)"
+      }
+    },
+    {
+      "id": "pyq-hist-2019-q2.4",
+      "qNo": "2.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 4,
+      "type": "map",
+      "topicBn": "অধ্যায় ৩: প্রতিরোধ ও বিদ্রোহ: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 3: Resistance and Rebellion: Characteristics and Analyses",
+      "questionBn": "উপবিভাগ ২.৪: প্রদত্ত ভারতবর্ষের রেখা মানচিত্রে নিম্নলিখিত স্থানগুলি চিহ্নিত করো ও নামাঙ্কিত করো:\n(২.৪.১) সাঁওতাল বিদ্রোহের (১৮৫৫) এলাকা\n(২.৪.২) বারাসত বিদ্রোহের এলাকা\n(২.৪.৩) নীল বিদ্রোহের অন্যতম কেন্দ্র: যশোর\n(২.৪.৪) দেশীয় রাজ্য হায়দরাবাদ",
+      "questionEn": "Sub-group 2.4: Locate and label the following places on the given outline map of India:\n(2.4.1) Area of the Santal Rebellion (1855)\n(2.4.2) Area of the Barasat Rebellion\n(2.4.3) An important centre of the Indigo Revolt: Jessore\n(2.4.4) Princely State of Hyderabad",
+      "answerBn": "চারটি ঐতিহাসিক স্থান/অঞ্চল ভারতের রেখা মানচিত্রে প্রকৃত অক্ষাংশ ও দ্রাঘিমাংশ অনুযায়ী চিহ্নিত করা হলো: সাঁওতাল পরগনা/দামিন-ই-কোহ (ঝাড়খণ্ড–বিহার সীমান্ত), বারাসত (উত্তর ২৪ পরগনা, পশ্চিমবঙ্গ), যশোর (অবিভক্ত বাংলা / বর্তমান বাংলাদেশ সীমান্ত সংলগ্ন) এবং দেশীয় রাজ্য হায়দরাবাদ (দাক্ষিণাত্য)।",
+      "answerEn": "All 4 historical places/regions are plotted at their true geographic coordinates on the India map: Santal Parganas/Damin-i-Koh, Barasat (North 24 Parganas, West Bengal), Jessore (undivided Bengal, just east of West Bengal border), and Princely State of Hyderabad (Deccan).",
+      "stepsBn": [
+        "২.৪.১ সাঁওতাল বিদ্রোহের এলাকা (প্রায় 24.6°N, 87.3°E): রাজমহল পাহাড় সংলগ্ন দামিন-ই-কোহ বা সাঁওতাল পরগনা (ঝাড়খণ্ড–বিহার সীমান্ত), ১৮৫৫ সালের সিধু-কানহুর 'হুল'-এর ক্ষেত্র।",
+        "২.৪.২ বারাসত বিদ্রোহের এলাকা (22.72°N, 88.48°E): পশ্চিমবঙ্গের উত্তর ২৪ পরগনায় কলকাতার উত্তর-পূর্বে বারাসত ও নারকেলবেড়িয়া অঞ্চল — ১৮৩১ সালে তিতুমিরের বিদ্রোহের কেন্দ্র।",
+        "২.৪.৩ নীল বিদ্রোহের অন্যতম কেন্দ্র যশোর (23.17°N, 89.21°E): অবিভক্ত বাংলার যশোর (বারাসত ও নদিয়া সীমান্তের ঠিক পূর্বে বর্তমান দক্ষিণ-পশ্চিম বাংলাদেশে) — ১৮৫৯–৬০-এর নীল বিদ্রোহের অন্যতম প্রাণকেন্দ্র।",
+        "২.৪.৪ দেশীয় রাজ্য হায়দরাবাদ (কেন্দ্র প্রায় 17.38°N, 78.48°E): দাক্ষিণাত্যের বৃহত্তম দেশীয় রাজ্য, ১৯৪৮ সালে 'অপারেশন পোলো'-র মাধ্যমে ভারতভুক্ত হয়।"
+      ],
+      "stepsEn": [
+        "2.4.1 Santal Rebellion Area (~24.6°N, 87.3°E): Damin-i-Koh / Santal Parganas near Rajmahal Hills (Jharkhand–Bihar border), site of the 1855 Hul.",
+        "2.4.2 Barasat Rebellion Area (22.72°N, 88.48°E): Barasat–Narkelberia in North 24 Parganas, West Bengal, centre of Titumir's 1831 uprising.",
+        "2.4.3 Indigo Revolt Centre — Jessore (23.17°N, 89.21°E): Located in undivided Bengal (immediately east of North 24 Parganas/Nadia, in present southwest Bangladesh), a major stronghold of the 1859–60 Indigo Revolt.",
+        "2.4.4 Princely State of Hyderabad (centre ~17.38°N, 78.48°E): Largest Deccan princely state, integrated in September 1948 via Operation Polo."
+      ],
+      "examinerTipBn": "বারাসত পশ্চিমবঙ্গের উত্তর ২৪ পরগনায় এবং যশোর পশ্চিমবঙ্গ-বাংলাদেশ সীমান্তের ঠিক পূর্ব দিকে — পরীক্ষার মানচিত্রে এই দুটি কাছাকাছি অবস্থান স্পষ্ট তীরচিহ্ন দিয়ে আলাদাভাবে নামাঙ্কিত করবে।",
+      "examinerTipEn": "Barasat lies in North 24 Parganas (West Bengal) while Jessore lies just across the eastern border in Bangladesh; label both with neat leader arrows so they don't overlap.",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2020,
+        2023
+      ],
+      "diagram": {
+        "type": "map-india",
+        "title": "মাধ্যমিক ২০১৯ ইতিহাস — মানচিত্র চিহ্নিতকরণ (উপবিভাগ ২.৪)",
+        "caption": "সাঁওতাল বিদ্রোহের এলাকা, দেশীয় রাজ্য হায়দরাবাদ, বারাসত ও যশোরের প্রকৃত ভৌগোলিক অবস্থান।",
+        "regions": [
+          {
+            "id": "santal-2019",
+            "coords": [
+              [
+                86.7,
+                25.1
+              ],
+              [
+                87.8,
+                25.2
+              ],
+              [
+                87.8,
+                24.1
+              ],
+              [
+                86.8,
+                24.1
+              ]
+            ],
+            "labelBn": "(২.৪.১) সাঁওতাল বিদ্রোহের এলাকা (১৮৫৫)",
+            "labelEn": "(2.4.1) Santal Rebellion Area (1855)",
+            "color": "#d97706",
+            "fill": "#f59e0b"
+          },
+          {
+            "id": "hyderabad-2019",
+            "coords": [
+              [
+                76.4,
+                19.2
+              ],
+              [
+                79.8,
+                19.1
+              ],
+              [
+                80.3,
+                17.0
+              ],
+              [
+                77.7,
+                15.9
+              ],
+              [
+                76.2,
+                17.2
+              ]
+            ],
+            "labelBn": "(২.৪.৪) দেশীয় রাজ্য হায়দরাবাদ",
+            "labelEn": "(2.4.4) Princely State of Hyderabad",
+            "color": "#0f766e",
+            "fill": "#14b8a6"
+          }
+        ],
+        "points": [
+          {
+            "id": "barasat-2019",
+            "lon": 88.48,
+            "lat": 22.72,
+            "labelBn": "(২.৪.২) বারাসত — তিতুমিরের বিদ্রোহের এলাকা",
+            "labelEn": "(2.4.2) Barasat — Barasat Rebellion Area",
+            "kind": "revolt",
+            "color": "#7c3aed"
+          },
+          {
+            "id": "jessore-2019",
+            "lon": 89.21,
+            "lat": 23.17,
+            "labelBn": "(২.৪.৩) যশোর — নীল বিদ্রোহের অন্যতম কেন্দ্র",
+            "labelEn": "(2.4.3) Jessore — Indigo Revolt Centre",
+            "kind": "revolt",
+            "color": "#be123c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pyq-hist-2019-q2.5.1",
+      "qNo": "2.5.1",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "সঠিক ব্যাখ্যাটি নির্বাচন করো:\nবিবৃতি: রামমোহন রায় লর্ড আমহার্স্টকে চিঠি লিখেছিলেন (১৮২৩ খ্রিস্টাব্দ)।\nব্যাখ্যা ১: সতীদাহপ্রথা বন্ধের অনুরোধ জানিয়ে।\nব্যাখ্যা ২: ভারতে পাশ্চাত্য শিক্ষাবিস্তারের আবেদন জানিয়ে।\nব্যাখ্যা ৩: ভারতে সংস্কৃত শিক্ষাবিস্তারের আবেদন জানিয়ে।",
+      "questionEn": "Select the correct interpretation:\nStatement: Rammohan Roy wrote a letter to Lord Amherst in 1823 CE.\nInterpretation 1: Requesting the abolition of Sati.\nInterpretation 2: Appealing for the spread of Western education in India.\nInterpretation 3: Appealing for the spread of Sanskrit education in India.",
+      "answerBn": "ব্যাখ্যা ২: ভারতে পাশ্চাত্য শিক্ষাবিস্তারের আবেদন জানিয়ে।",
+      "answerEn": "Interpretation 2: Appealing for the spread of Western education in India.",
+      "stepsBn": [
+        "১৮২৩ সালের ১১ ডিসেম্বর লর্ড আমহার্স্টকে লেখা ঐতিহাসিক পত্রে রামমোহন রায় সংস্কৃত কলেজের পরিবর্তে গণিত, রসায়ন, পদার্থবিদ্যা ও অ্যানাটমি-সহ আধুনিক পাশ্চাত্য বিজ্ঞানশিক্ষার প্রবর্তনের আবেদন জানান।"
+      ],
+      "stepsEn": [
+        "In his famous letter of 11 December 1823 to Lord Amherst, Rammohan urged investing public education funds in Western sciences (mathematics, chemistry, anatomy) rather than a traditional Sanskrit College."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.5.2",
+      "qNo": "2.5.2",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "সঠিক ব্যাখ্যাটি নির্বাচন করো:\nবিবৃতি: স্বামী বিবেকানন্দ 'বর্তমান ভারত' গ্রন্থটি রচনা করেন।\nব্যাখ্যা ১: তাঁর উদ্দেশ্য ছিল আধুনিক ভারতের ইতিহাস প্রণয়ন করা।\nব্যাখ্যা ২: তাঁর উদ্দেশ্য ছিল নব্য হিন্দুধর্ম প্রচার করা।\nব্যাখ্যা ৩: তাঁর উদ্দেশ্য ছিল স্বাদেশিকতা প্রচার করা।",
+      "questionEn": "Select the correct interpretation:\nStatement: Swami Vivekananda wrote the book 'Bartaman Bharat'.\nInterpretation 1: His aim was to write a history of modern India.\nInterpretation 2: His aim was to preach Neo-Hinduism.\nInterpretation 3: His aim was to propagate patriotism (Swadeshikata).",
+      "answerBn": "ব্যাখ্যা ৩: তাঁর উদ্দেশ্য ছিল স্বাদেশিকতা প্রচার করা।",
+      "answerEn": "Interpretation 3: His aim was to propagate patriotism (Swadeshikata).",
+      "stepsBn": [
+        "'বর্তমান ভারত' গ্রন্থের শেষে স্বামী বিবেকানন্দ দেশবাসীর প্রতি 'স্বদেশমন্ত্র' উচ্চারণ করে দরিদ্র, মূর্খ ও চণ্ডাল-সহ সকল ভারতবাসীকে ভ্রাতৃজ্ঞানে ভালোবাসা এবং স্বাদেশিকতা ও জাতীয়তাবাদ প্রচারের আহ্বান জানান।"
+      ],
+      "stepsEn": [
+        "Concluding 'Bartaman Bharat' with his stirring 'Swadesh Mantra', Vivekananda aimed to awaken patriotic devotion and national solidarity embracing all Indians regardless of caste."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.5.3",
+      "qNo": "2.5.3",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "সঠিক ব্যাখ্যাটি নির্বাচন করো:\nবিবৃতি: বঙ্গভঙ্গ-বিরোধী আন্দোলনে শ্রমিক-কৃষকদের জন্য কোনো কর্মসূচি গ্রহণ করা হয়নি।\nব্যাখ্যা ১: শ্রমিক-কৃষকরা এই আন্দোলনের বিরোধী ছিল।\nব্যাখ্যা ২: ব্রিটিশ সরকার শ্রমিক-কৃষকদের আন্দোলনের ওপর নিষেধাজ্ঞা জারি করেছিল।\nব্যাখ্যা ৩: বঙ্গভঙ্গ-বিরোধী আন্দোলন ছিল মূলত মধ্যবিত্ত শ্রেণির আন্দোলন।",
+      "questionEn": "Select the correct interpretation:\nStatement: No specific programme was adopted for workers and peasants in the Anti-Partition Movement of Bengal.\nInterpretation 1: Workers and peasants opposed the movement.\nInterpretation 2: The British government banned workers' and peasants' agitations.\nInterpretation 3: The Anti-Partition Movement was primarily a middle-class movement.",
+      "answerBn": "ব্যাখ্যা ৩: বঙ্গভঙ্গ-বিরোধী আন্দোলন ছিল মূলত মধ্যবিত্ত শ্রেণির আন্দোলন।",
+      "answerEn": "Interpretation 3: The Anti-Partition Movement was primarily a middle-class movement.",
+      "stepsBn": [
+        "১৯০৫ সালের বঙ্গভঙ্গ-বিরোধী আন্দোলনের নেতৃত্ব ছিল জমিদার ও শিক্ষিত মধ্যবিত্ত ভদ্রলোক শ্রেণির হাতে; ফলে জমিদারি শোষণ ও খাজনা হ্রাসের মতো কৃষক-শ্রমিকের শ্রেণিগত দাবি কর্মসূচিতে স্থান পায়নি।"
+      ],
+      "stepsEn": [
+        "Led largely by urban middle-class professionals and zamindars, the 1905 Anti-Partition Movement did not incorporate agrarian rent-reduction or distinct class programmes for peasants and workers."
+      ],
+      "importanceScore": 89,
+      "importanceTier": "High Priority",
+      "repeatedYears": [
+        2019,
+        2020
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q2.5.4",
+      "qNo": "2.5.4",
+      "group": "B",
+      "groupTitleBn": "বিভাগ 'খ' — অতিসংক্ষিপ্ত প্রশ্ন, স্তম্ভ মেলানো, মানচিত্র ও বিবৃতি-ব্যাখ্যা",
+      "groupTitleEn": "Group B — VSA, True/False, Matching, Map Pointing & Statement-Explanation",
+      "marks": 1,
+      "type": "vsa",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "সঠিক ব্যাখ্যাটি নির্বাচন করো:\nবিবৃতি: গান্ধিজি জমিদারদের বিরুদ্ধে কৃষক আন্দোলন সমর্থন করেননি।\nব্যাখ্যা ১: গান্ধিজি ছিলেন জমিদারশ্রেণির প্রতিনিধি।\nব্যাখ্যা ২: গান্ধিজি হিংসাত্মক আন্দোলনের বিরোধী ছিলেন।\nব্যাখ্যা ৩: গান্ধিজি শ্রেণিসংগ্রামের পরিবর্তে শ্রেণিসমন্বয়ে বিশ্বাসী ছিলেন।",
+      "questionEn": "Select the correct interpretation:\nStatement: Gandhiji did not support peasant movements directed against Indian zamindars.\nInterpretation 1: Gandhiji was a representative of the zamindar class.\nInterpretation 2: Gandhiji opposed violent movements.\nInterpretation 3: Gandhiji believed in class harmony rather than class struggle.",
+      "answerBn": "ব্যাখ্যা ৩: গান্ধিজি শ্রেণিসংগ্রামের পরিবর্তে শ্রেণিসমন্বয়ে বিশ্বাসী ছিলেন।",
+      "answerEn": "Interpretation 3: Gandhiji believed in class harmony rather than class struggle.",
+      "stepsBn": [
+        "গান্ধিজি 'অছি তত্ত্ব' (Trusteeship) ও শ্রেণিসমন্বয়ে বিশ্বাসী ছিলেন; ব্রিটিশ সাম্রাজ্যবাদের বিরুদ্ধে জাতীয় ঐক্য অটুট রাখতে তিনি ভারতীয় জমিদার ও কৃষকদের মধ্যে শ্রেণিসংগ্রাম এড়াতে চেয়েছিলেন।"
+      ],
+      "stepsEn": [
+        "Guided by his doctrine of Trusteeship and class harmony, Gandhiji discouraged class conflict between Indian landlords and tenants so as to preserve a united front against British rule."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.1",
+      "qNo": "3.1",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "আঞ্চলিক ইতিহাসচর্চা গুরুত্বপূর্ণ কেন?",
+      "questionEn": "Why is the study of Local (Regional) History important?",
+      "answerBn": "কোনো নির্দিষ্ট অঞ্চল, জেলা বা জনপদের (যেমন নদিয়া, মেদিনীপুর বা হুগলি) ভৌগোলিক বৈশিষ্ট্য, অর্থনীতি, লোকসংস্কৃতি, স্থাপত্য ও সাধারণ মানুষের ঐতিহাসিক বিবর্তন নিয়ে যে ইতিহাস রচিত হয়, তা-ই আঞ্চলিক ইতিহাস। এর গুরুত্ব হলো: (১) জাতীয় ইতিহাসের যেসব সূক্ষ্ম ও অজানা দিক বৃহৎ আখ্যানে বাদ পড়ে, তা আঞ্চলিক ইতিহাস থেকে জানা যায় (যেমন কুমুদনাথ মল্লিকের 'নদীয়া কাহিনী' বা রাজহংস/যোগেশচন্দ্র বসুর 'মেদিনীপুরের ইতিহাস'), এবং (২) আঞ্চলিক ঐতিহ্য ও উপাদান বিশ্লেষণ করে সমগ্র দেশের জাতীয় ইতিহাসকে আরও সমৃদ্ধ ও নির্ভুল করা সম্ভব হয়।",
+      "answerEn": "Local or Regional History examines the society, economy, folk culture, and lived past of a specific district or locality (such as Kumudnath Mallik's 'Nadia Kahini' or 'Medinipurer Itihas'). It is important because it uncovers grassroots historical details omitted in macro-national narratives and enriches national historiography with authentic regional evidence.",
+      "stepsBn": [
+        "জাতীয় ইতিহাসের পরিপূরক: স্থানীয় জনজীবন, আঞ্চলিক কৃষক বিদ্রোহ, লোকউৎসব ও অর্থনৈতিক পরিবর্তনের নিখুঁত চিত্র তুলে ধরে জাতীয় ইতিহাসের শূন্যস্থান পূরণ করে।",
+        "স্থানীয় ঐতিহ্য সংরক্ষণ: বিলুপ্তপ্রায় স্থাপত্য, জনশ্রুতি, মন্দির-মসজিদ ও আঞ্চলিক নথিপত্র সংরক্ষণে সাহায্য করে।"
+      ],
+      "stepsEn": [
+        "Complements National History: Fills gaps in macro-history by documenting local agrarian struggles, crafts, and community life.",
+        "Preserves Regional Heritage: Safeguards local monuments, folklore, oral traditions, and district archives."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.2",
+      "qNo": "3.2",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "'সরকারি নথিপত্র' বলতে কী বোঝায়?",
+      "questionEn": "What is meant by 'Government Documents' (Official Records)?",
+      "answerBn": "ঔপনিবেশিক ব্রিটিশ শাসনকালে পুলিশ, গোয়েন্দা (IB), জেলাশাসক, সেনা-আধিকারিক ও বিভিন্ন সরকারি কমিশনের তৈরি প্রতিবেদন, নির্দেশনামা, গোপন ফাইল ও দাপ্তরিক চিঠিপত্রগুলিকে 'সরকারি নথিপত্র' বলা হয়। এগুলি জাতীয় ও রাজ্য মহাফেজখানায় সংরক্ষিত থাকে এবং আধুনিক ভারতের ইতিহাসচর্চার অন্যতম প্রাথমিক উপাদান।",
+      "answerEn": "'Government Documents' are official reports, confidential police and intelligence (IB) files, inquiry commission records, and administrative correspondence produced by colonial officials and departments. Preserved in National and State Archives, they form primary sources for modern Indian history.",
+      "stepsBn": [
+        "উপাদানসমূহ: ব্রিটিশ পুলিশ ও গোয়েন্দা রিপোর্ট, প্রশাসনিক গেজেটিয়ার, আদমশুমারি ও সরকারি চিঠিপত্র।",
+        "সংরক্ষণ ও ব্যবহার: দিল্লির জাতীয় মহাফেজখানা ও রাজ্য মহাফেজখানায় সংরক্ষিত এই নথিগুলি থেকে বিদ্রোহ, আইন-কানুন ও প্রশাসনের প্রত্যক্ষ তথ্য মেলে (যদিও শাসকের দৃষ্টিভঙ্গি যাচাই করে নিতে হয়)।"
+      ],
+      "stepsEn": [
+        "Types of Records: Police and Intelligence Bureau files, census reports, gazetteers, and official dispatches.",
+        "Preservation & Caution: Stored in National/State Archives, providing direct administrative data that historians critically cross-check for colonial bias."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2020,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.3",
+      "qNo": "3.3",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ১: ইতিহাসের ধারণা",
+      "topicEn": "Ch 1: Ideas of History",
+      "questionBn": "সংবাদপত্র এবং সাময়িকপত্রের মধ্যে পার্থক্য কী?",
+      "questionEn": "What is the difference between a Newspaper and a Periodical?",
+      "answerBn": "সংবাদপত্র এবং সাময়িকপত্রের মধ্যে দুটি মৌলিক পার্থক্য হলো: (১) প্রকাশকাল — সংবাদপত্র সাধারণত প্রতিদিন (দৈনিক) বা স্বল্প ব্যবধানে প্রকাশিত হয় এবং এতে সাম্প্রতিক রোজকার খবরাখবর প্রধান হয়; অন্যদিকে সাময়িকপত্র একটি নির্দিষ্ট সময় অন্তর (সাপ্তাহিক, পাক্ষিক, মাসিক বা ত্রৈমাসিক) প্রকাশিত হয় এবং এতে সাহিত্য, বিজ্ঞান, সমাজ ও দর্শনবিষয়ক বিশ্লেষণধর্মী প্রবন্ধ গুরুত্ব পায়। (২) আকার ও বাঁধাই — সংবাদপত্রের পৃষ্ঠা বড় ও খোলা থাকে, আর সাময়িকপত্রের পৃষ্ঠা অপেক্ষাকৃত ছোট ও বইয়ের মতো বাঁধানো থাকে।",
+      "answerEn": "Two key differences between a newspaper and a periodical are: (1) Frequency & Content — newspapers are usually published daily focusing on current daily news and events, whereas periodicals appear at fixed intervals (weekly, monthly, quarterly) emphasizing in-depth essays on literature, society, and science; (2) Format — newspapers use large unbound broadsheets, while periodicals are compact and bound like books.",
+      "stepsBn": [
+        "বিষয়বস্তু ও সময়কাল: সংবাদপত্রে ('অমৃতবাজার পত্রিকা', 'বেঙ্গলি') প্রতিদিনের তাজা সংবাদ থাকে; সাময়িকপত্রে ('তত্ত্ববোধিনী', 'বঙ্গদর্শন', 'বামাবোধিনী') মননশীল প্রবন্ধ, গল্প ও দীর্ঘস্থায়ী বিশ্লেষণ থাকে।",
+        "গঠন ও সংরক্ষণ: সংবাদপত্র বড় খোলা কাগজে ছাপা হয়; সাময়িকপত্র ছোট আকারের বাঁধানো পুস্তিকার মতো হওয়ায় দীর্ঘদিন সংরক্ষণযোগ্য।"
+      ],
+      "stepsEn": [
+        "Content & Frequency: Newspapers focus on daily current events; periodicals ('Bangadarshan', 'Bamabodhini') publish analytical essays, literature, and thematic commentary at regular intervals.",
+        "Physical Format: Newspapers are printed on large unbound sheets; periodicals are bound in smaller booklet form for lasting reference."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ],
+      "tableData": {
+        "headers": [
+          "বিষয় (Basis)",
+          "সংবাদপত্র (Newspaper)",
+          "সাময়িকপত্র (Periodical)"
+        ],
+        "rows": [
+          [
+            "প্রকাশকাল ও বিষয়বস্তু (Frequency & Focus)",
+            "সাধারণত দৈনিক; প্রতিদিনের সাম্প্রতিক সংবাদ প্রধান (Daily current events)",
+            "নির্দিষ্ট সময় অন্তর (মাসিক/পাক্ষিক); সাহিত্য, সমাজ ও বিশ্লেষণধর্মী প্রবন্ধ (Fixed intervals; analytical essays)"
+          ],
+          [
+            "আকার ও উদাহরণ (Format & Examples)",
+            "বড় খোলা পাতা; যেমন — 'সংবাদ প্রভাকর', 'অমৃতবাজার পত্রিকা'",
+            "ছোট বাঁধানো বইয়ের মতো; যেমন — 'বঙ্গদর্শন', 'বামাবোধিনী', 'তত্ত্ববোধিনী'"
+          ]
+        ],
+        "caption": "সংবাদপত্র বনাম সাময়িকপত্র — মৌলিক পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-hist-2019-q3.4",
+      "qNo": "3.4",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "মধুসূদন গুপ্ত কে ছিলেন?",
+      "questionEn": "Who was Madhusudan Gupta?",
+      "answerBn": "পণ্ডিত মধুসূদন গুপ্ত (১৮০০–১৮৫৬) ছিলেন বাংলার একজন প্রখ্যাত আয়ুর্বেদ চিকিৎসক, অনুবাদক ও কলকাতা মেডিক্যাল কলেজের ছাত্র এবং পরবর্তীতে অধ্যাপক। ১৮৩৬ খ্রিস্টাব্দের ১০ জানুয়ারি তিনি প্রাচীন হিন্দু সমাজের ধর্মীয় সংস্কার ও গোঁড়ামি ভেঙে ভারতে প্রথম ভারতীয় হিসেবে প্রকাশ্যে মানব মৃতদেহ (শব) ব্যবচ্ছেদ করে আধুনিক শল্যচিকিৎসা ও চিকিৎসাবিজ্ঞানের ইতিহাসে যুগান্তকারী নজির স্থাপন করেন।",
+      "answerEn": "Pandit Madhusudan Gupta (1800–1856) was an eminent Bengali Ayurvedic scholar, translator, and student-turned-demonstrator at Calcutta Medical College. On 10 January 1836, he defied centuries-old orthodox taboos to become the first Indian to perform a modern human anatomical dissection, marking a historic milestone in Indian medical science.",
+      "stepsBn": [
+        "ঐতিহাসিক শব-ব্যবচ্ছেদ (১০ জানুয়ারি, ১৮৩৬): ডা. গুডিভের তত্ত্বাবধানে চার সহযোগী ছাত্রসহ প্রথম মানব শবব্যবচ্ছেদ করেন, যার সম্মানে ফোর্ট উইলিয়াম থেকে ৫০ বার তোপধ্বনি করা হয়।",
+        "চিকিৎসাশাস্ত্র অনুবাদ ও অধ্যাপনা: তিনি 'অ্যানাটমি' ও 'ফার্মাকোপিয়া' বাংলা ও সংস্কৃতে অনুবাদ করেন এবং ১৮৪০ সালে ডাক্তারি উত্তীর্ণ হয়ে কলকাতা মেডিক্যাল কলেজে অধ্যাপনা করেন।"
+      ],
+      "stepsEn": [
+        "Landmark Dissection (10 Jan 1836): Performed the first modern human dissection by an Indian under Dr. Goodeve, honoured with a 50-gun salute from Fort William.",
+        "Medical Educator & Translator: Translated Western anatomy/medical texts into Bengali and Sanskrit and later taught at Calcutta Medical College."
+      ],
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.5",
+      "qNo": "3.5",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৩: প্রতিরোধ ও বিদ্রোহ: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 3: Resistance and Rebellion: Characteristics and Analyses",
+      "questionBn": "সন্ন্যাসী-ফকির বিদ্রোহ ব্যর্থ হল কেন?",
+      "questionEn": "Why did the Sannyasi–Fakir Rebellion fail?",
+      "answerBn": "১৭৬৩ থেকে ১৮০০ খ্রিস্টাব্দ পর্যন্ত দীর্ঘ ৩৭ বছর চলার পরেও সন্ন্যাসী-ফকির বিদ্রোহ শেষ পর্যন্ত ব্যর্থ হয় মূলত তিনটি কারণে: (১) আধুনিক আগ্নেয়াস্ত্র ও সুশিক্ষিত ব্রিটিশ সেনাবাহিনীর বিরুদ্ধে বিদ্রোহীদের পুরোনো অস্ত্র ও যোগাযোগ ব্যবস্থার অপ্রতুলতা, (২) মজনু শাহ (১৭৮৭) ও ভবানী পাঠকের মতো সুযোগ্য নেতাদের মৃত্যুর পর কেন্দ্রীয় ঐক্যবদ্ধ নেতৃত্ব ও সুনির্দিষ্ট রাজনৈতিক পরিকল্পনার অভাব, এবং (৩) বিদ্রোহের শেষপর্বে সন্ন্যাসী ও ফকির গোষ্ঠীর মধ্যে আভ্যন্তরীণ অনৈক্য ও গভর্নর-জেনারেল ওয়ারেন হেস্টিংসের কঠোর দমননীতি।",
+      "answerEn": "Despite lasting nearly 37 years (1763–1800), the Sannyasi–Fakir Rebellion ultimately failed due to: (1) inferior traditional weapons and poor coordination against well-armed British regular troops; (2) absence of centralized leadership and unified political strategy after the deaths of Majnu Shah (1787) and Bhawani Pathak; and (3) internal disunity in later phases combined with Governor-General Warren Hastings' ruthless suppression.",
+      "stepsBn": [
+        "সাংগঠনিক দুর্বলতা ও নেতৃত্ব সংকট: বিচ্ছিন্ন আঞ্চলিক আক্রমণ, আধুনিক অস্ত্রের অভাব এবং মজনু শাহের মৃত্যুর পর সুযোগ্য নেতৃত্বের শূন্যতা।",
+        "কঠোর ব্রিটিশ দমননীতি: ওয়ারেন হেস্টিংস ও লর্ড কর্নওয়ালিশের সুসংগঠিত সেনা অভিযান এবং সন্ন্যাসী-ফকিরদের শেষপর্বের মতবিরোধ বিদ্রোহকে স্তব্ধ করে দেয়।"
+      ],
+      "stepsEn": [
+        "Organizational & Weapon Deficit: Scattered bands lacked modern firearms, communication, and unified command after Majnu Shah's death.",
+        "British Suppression & Internal Rift: Sustained military campaigns under Warren Hastings and later factions' disunity ended the uprising."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.6",
+      "qNo": "3.6",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৩: প্রতিরোধ ও বিদ্রোহ: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 3: Resistance and Rebellion: Characteristics and Analyses",
+      "questionBn": "নীল বিদ্রোহে খ্রিস্টান মিশনারিদের ভূমিকা কীরূপ ছিল?",
+      "questionEn": "What was the role of Christian missionaries in the Indigo Revolt?",
+      "answerBn": "১৮৫৯–১৮৬০ খ্রিস্টাব্দের নীল বিদ্রোহে বাংলায় কর্মরত ইউরোপীয় খ্রিস্টান মিশনারিরা (বিশেষত রেভারেন্ড জেমস লঙ, সি. এইচ. বামগার্টনার, জর্জ লিনিক ও ব্লুমহার্ট) মানবিক দৃষ্টিকোণ থেকে নীলচাষিদের পাশে দাঁড়িয়েছিলেন। তাঁরা নীলকরদের নির্মম অত্যাচারের বিরুদ্ধে ব্রিটিশ সরকার ও নীল কমিশনের (১৮৬০) সামনে সাক্ষ্য দেন, এবং রেভা: জেমস লঙ 'নীলদর্পণ' নাটকের ইংরেজি অনুবাদ প্রকাশ করে (১৮৬১) এক মাসের কারাদণ্ড ও ১,০০০ টাকা জরিমানা বরণ করে নীলচাষিদের পক্ষে বিশ্বজনমত গড়ে তোলেন।",
+      "answerEn": "During the Indigo Revolt (1859–60), several Christian missionaries in Bengal—notably Rev. James Long, C. H. Bomwetsch, and Lincke—sympathized deeply with oppressed ryots. They exposed planters' cruelty in letters and testimonies before the Indigo Commission (1860), and Rev. James Long published the English translation of 'Nil Darpan' (1861), enduring imprisonment and a Rs. 1,000 fine to awaken British public conscience.",
+      "stepsBn": [
+        "রেভা: জেমস লঙের ঐতিহাসিক ভূমিকা: মাইকেল মধুসূদন দত্ত অনূদিত 'নীলদর্পণ' ইংরেজিতে প্রকাশ করায় নীলকরদের মানহানির মামলায় তিনি কারাদণ্ড ও জরিমানা ভোগ করেন।",
+        "নীল কমিশনে সাক্ষ্য ও গণসচেতনতা: বামগার্টনার, শুর্ (Schurr) প্রমুখ মিশনারি নীলকরদের অত্যাচার খ্রিস্টধর্ম প্রচারেরও অন্তরায় বলে চিহ্নিত করেন এবং নীল কমিশনে চাষিদের পক্ষে প্রামাণ্য সাক্ষ্য দেন।"
+      ],
+      "stepsEn": [
+        "Rev. James Long's Stand: Published the English edition of 'Nil Darpan' (1861) and suffered a libel conviction, jail term, and Rs. 1,000 fine.",
+        "Testimony & Advocacy: Missionaries like Schurr and Bomwetsch testified in favour of ryots before the 1860 Indigo Commission and petitioned colonial authorities."
+      ],
+      "importanceScore": 90,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.7",
+      "qNo": "3.7",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "জমিদার সভা ও ভারতসভার মধ্যে দুটি পার্থক্য লেখো।",
+      "questionEn": "Write two differences between the Landholders' Society (Zamindar Sabha) and the Indian Association (Bharat Sabha).",
+      "answerBn": "জমিদার সভা (১৮৩৮) ও ভারতসভার (১৮৭৬) মধ্যে দুটি মৌলিক পার্থক্য হলো: (১) সামাজিক ভিত্তি — জমিদার সভা ছিল কেবল উচ্চবিত্ত জমিদার ও ভূস্বামীদের সংকীর্ণ সংগঠন (বার্ষিক চাঁদা বেশি হওয়ায় সাধারণ মানুষের প্রবেশাধিকার ছিল না); পক্ষান্তরে ভারতসভা ছিল শিক্ষিত মধ্যবিত্ত ও সাধারণ নাগরিকদের সর্বভারতীয় গণসংগঠন (বার্ষিক চাঁদা মাত্র ৫ টাকা)। (২) লক্ষ্য ও আদর্শ — জমিদার সভার লক্ষ্য ছিল বাংলা-বিহার-ওড়িশার জমিদারদের শ্রেণিস্বার্থ ও চিরস্থায়ী বন্দোবস্ত রক্ষা করা; অন্যদিকে ভারতসভার লক্ষ্য ছিল সর্বভারতীয় রাজনৈতিক ঐক্য, সিভিল সার্ভিস সংস্কার ও গণতান্ত্রিক অধিকার প্রতিষ্ঠা।",
+      "answerEn": "Two fundamental differences between the Landholders' Society (1838) and the Indian Association (1876) are: (1) Social Base — the Landholders' Society was restricted to wealthy zamindars, whereas the Indian Association was a broad middle-class public body (with a low Rs. 5 annual fee); (2) Objectives — the former safeguarded zamindari privileges under the Permanent Settlement, whereas the latter campaigned for pan-Indian political unity and civil rights.",
+      "stepsBn": [
+        "শ্রেণি-ভিত্তি: জমিদার সভা (১৮৩৮, রাজা রাধাকান্ত দেব ও দ্বারকানাথ ঠাকুর) ছিল অভিজাত জমিদার-নির্ভর; ভারতসভা (১৮৭৬, সুরেন্দ্রনাথ বন্দ্যোপাধ্যায় ও আনন্দমোহন বসু) ছিল মধ্যবিত্ত গণভিত্তিক।",
+        "কর্মসূচি ও ব্যাপ্তি: জমিদার সভা নিষ্কর ভূমি ও জমিদারি স্বার্থরক্ষায় সীমাবদ্ধ ছিল; ভারতসভা আই.সি.এস. বয়সসীমা, দেশীয় সংবাদপত্র আইন ও ইলবার্ট বিল প্রশ্নে সর্বভারতীয় আন্দোলন পরিচালনা করে।"
+      ],
+      "stepsEn": [
+        "Class Character: Landholders' Society (1838) represented aristocratic landlords; Indian Association (1876) represented the educated middle class and wider public.",
+        "Scope & Campaigns: Landholders' Society focused on zamindari tax rights; Indian Association led all-India agitations on ICS age limits, Vernacular Press Act, and Ilbert Bill."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023
+      ],
+      "tableData": {
+        "headers": [
+          "তুলনার বিষয় (Basis)",
+          "জমিদার সভা (Landholders' Society, 1838)",
+          "ভারতসভা (Indian Association, 1876)"
+        ],
+        "rows": [
+          [
+            "সদস্য ও সামাজিক ভিত্তি (Social Base)",
+            "ধনী জমিদার ও ভূস্বামীদের সীমিত সংগঠন (Elite zamindars only)",
+            "শিক্ষিত মধ্যবিত্ত ও সাধারণ মানুষের গণসংগঠন (Educated middle class & citizens)"
+          ],
+          [
+            "মূল উদ্দেশ্য (Core Goal)",
+            "জমিদারদের শ্রেণিস্বার্থ ও চিরস্থায়ী বন্দোবস্ত রক্ষা (Protect zamindari interests)",
+            "সর্বভারতীয় জাতীয় ঐক্য ও নাগরিক অধিকার আদায় (All-India unity & political rights)"
+          ]
+        ],
+        "caption": "জমিদার সভা বনাম ভারতসভা — দুটি প্রধান পার্থক্য"
+      }
+    },
+    {
+      "id": "pyq-hist-2019-q3.8",
+      "qNo": "3.8",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "উনিশ শতকে (বা স্বদেশি যুগে) জাতীয়তাবাদের উন্মেষে 'ভারতমাতা' চিত্রটির কীরূপ ভূমিকা ছিল?",
+      "questionEn": "What role did the painting 'Bharat Mata' play in the rise of nationalism?",
+      "answerBn": "১৯০৫ খ্রিস্টাব্দে বঙ্গভঙ্গ-বিরোধী স্বদেশি আন্দোলনের সময় অবনীন্দ্রনাথ ঠাকুর অঙ্কিত 'ভারতমাতা' চিত্রটি ভারতীয় জাতীয়তাবাদের এক শক্তিশালী দৃশ্যপ্রতীকে পরিণত হয়েছিল। চতুর্ভুজা গেরুয়াধারিণী সন্যাসিনীর হাতে অন্ন (ধানের শীষ), বস্ত্র, বিদ্যা (পুঁথি) ও দীক্ষা (জপমালা) দেখে ভারতবাসী দেশকে জীবন্ত মাতৃমূর্তিরূপে উপলব্ধি করে এবং ভগিনী নিবেদিতার ভাষায় এই চিত্র স্বদেশি মিছিল ও জনমানসে গভীর দেশপ্রেম ও সাম্প্রদায়িক সম্প্রীতির চেতনা সঞ্চার করে।",
+      "answerEn": "Painted by Abanindranath Tagore in 1905 during the Swadeshi Movement, 'Bharat Mata' became a powerful visual emblem of Indian nationalism. Depicting a serene saffron-clad four-armed ascetic Mother offering food (paddy), cloth, learning (manuscript), and spiritual strength (rosary)—without weapons—it inspired deep patriotic devotion and was carried in Swadeshi processions.",
+      "stepsBn": [
+        "দেশমাতৃকার শান্ত-সৌম্য মূর্তি: কোনো অস্ত্রের বদলে অন্ন-বস্ত্র-বিদ্যা-দীক্ষার প্রতীক তুলে ধরে তিনি ভারতীয় জাতীয়তাবাদকে শান্তিপূর্ণ ও আধ্যাত্মিক মহিমা দান করেন।",
+        "স্বদেশি আন্দোলনে প্রেরণা: ভগিনী নিবেদিতা এর ভূয়সী প্রশংসা করেন এবং স্বদেশি মিছিলে এর ব্যানার ব্যবহৃত হয়ে সাধারণ মানুষের মনে দেশপ্রেম জাগিয়ে তোলে।"
+      ],
+      "stepsEn": [
+        "Peaceful National Symbol: By portraying food, cloth, knowledge, and spiritual discipline instead of weapons, it dignified Indian nationalism.",
+        "Swadeshi Mobilization: Acclaimed by Sister Nivedita and reproduced on banners in Swadeshi rallies, it stirred mass patriotic emotion."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.9",
+      "qNo": "3.9",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "চার্লস উইলকিনস কে ছিলেন?",
+      "questionEn": "Who was Charles Wilkins?",
+      "answerBn": "স্যার চার্লস উইলকিনস (১৭৪৯–১৮৩৬) ছিলেন ইস্ট ইন্ডিয়া কোম্পানির একজন দক্ষ ইংরেজ আধিকারিক, প্রাচ্যবিদ পণ্ডিত, এশিয়াটিক সোসাইটির অন্যতম প্রতিষ্ঠাতা সদস্য এবং বাংলা মুদ্রণশিল্পের জনক। তিনি ১৭৭৮ খ্রিস্টাব্দে পঞ্চানন কর্মকারের সহযোগিতায় প্রথম সচল ধাতব বাংলা হরফ তৈরি করে হ্যালহেডের বাংলা ব্যাকরণ মুদ্রণ করেন (তাই তাঁকে 'বাংলার গুটেনবার্গ' বা 'বাংলার ক্যাক্সটন' বলা হয়) এবং ১৭৮৫ সালে 'ভগবদ্গীতা'-র প্রথম ইংরেজি অনুবাদ করেন।",
+      "answerEn": "Sir Charles Wilkins (1749–1836) was an English Orientalist, co-founder of the Asiatic Society, and the pioneer of Bengali typography—often hailed as the 'Caxton/Gutenberg of Bengal'. Assisted by Panchanan Karmakar, he cut the first movable Bengali metal types to print Halhed's Grammar (1778) and published the first English translation of the Bhagavad Gita (1785).",
+      "stepsBn": [
+        "বাংলা মুদ্রণের পথিকৃৎ ('বাংলার ক্যাক্সটন'): ১৭৭৮ সালে হুগলিতে হ্যালহেডের ব্যাকরণের জন্য বাংলা ধাতব হরফ নির্মাণ ও ১৭৮১ সালে কলকাতায় কোম্পানির ছাপাখানা স্থাপন করেন।",
+        "প্রাচ্যবিদ্যা চর্চা: উইলিয়াম জোন্সের সঙ্গে এশিয়াটিক সোসাইটি (১৭৮৪) স্থাপনে যুক্ত ছিলেন এবং ভগবদ্গীতা (১৭৮৫) ও হিতোপদেশ (১৭৮৭) ইংরেজিতে অনুবাদ করেন।"
+      ],
+      "stepsEn": [
+        "Father of Bengali Typography: Created the first Bengali metal types (1778) and headed the Honourable Company's Press in Kolkata (1781).",
+        "Orientalist Scholar: Co-founded the Asiatic Society (1784) and translated the Bhagavad Gita (1785) and Hitopadesha (1787) into English."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.10",
+      "qNo": "3.10",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "বাংলায় লাইনোটাইপ প্রবর্তনের গুরুত্ব কী?",
+      "questionEn": "What is the importance of introducing Linotype in Bengal?",
+      "answerBn": "১৯৩৫ খ্রিস্টাব্দে আনন্দবাজার পত্রিকার অন্যতম প্রতিষ্ঠাতা সুরেশচন্দ্র মজুমদার (রাজশেখর বসু ও যতীন্দ্রকুমার সেনের সহযোগিতায়) বাংলা মুদ্রণশিল্পে 'লাইনোটাইপ' (Linotype) যন্ত্রের প্রবর্তন করেন। এর গুরুত্ব হলো: (১) হাতে একটি একটি হরফ সাজানোর (হ্যান্ড-কম্পোজিং) পরিবর্তে যন্ত্রের মাধ্যমে অত্যন্ত দ্রুত ও নিখুঁতভাবে সম্পূর্ণ পঙ্ক্তি ঢালাই করে ছাপা সম্ভব হয়, এবং (২) এর ফলে বাংলা দৈনিক সংবাদপত্র ও বইয়ের মুদ্রণব্যয় অনেক কমে যায়, ছাপার মান ও হরফের সৌন্দর্য বাড়ে এবং গণপ্রকাশনার ব্যাপক প্রসার ঘটে।",
+      "answerEn": "Introduced in 1935 by Suresh Chandra Majumdar (with Rajsekhar Basu), Bengali Linotype revolutionized print production in Bengal. It replaced slow manual hand-composing with rapid mechanized line-casting, dramatically increasing printing speed, lowering costs, improving typographic clarity, and enabling mass-circulation Bengali dailies and books.",
+      "stepsBn": [
+        "দ্রুত ও সুলভ মুদ্রণ: হাতে হরফ সাজানোর সময়সাপেক্ষ পদ্ধতি দূর করে প্রতি ঘণ্টায় কয়েক গুণ দ্রুত বই ও দৈনিক সংবাদপত্র ('আনন্দবাজার পত্রিকা') ছাপা সম্ভব হয়।",
+        "লিপির সৌন্দর্য ও বানান-শৃঙ্খলা: মাত্রাযুক্ত ও যুক্তাক্ষরের সুষম ছাঁচ তৈরি হওয়ায় বাংলা ছাপার নান্দনিক মান ও প্রকাশনা ব্যবসার প্রভূত উন্নতি ঘটে।"
+      ],
+      "stepsEn": [
+        "High Speed & Low Cost: Mechanized line-casting multiplied printing speed and made daily newspapers ('Anandabazar Patrika') and books far cheaper.",
+        "Typographic Excellence: Produced uniform, aesthetically clean Bengali types and expanded Bengal's commercial publishing industry."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2022,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.11",
+      "qNo": "3.11",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "কৃষক আন্দোলনে বাবা রামচন্দ্রের কীরূপ ভূমিকা ছিল?",
+      "questionEn": "What was the role of Baba Ramchandra in the peasant movement?",
+      "answerBn": "ফিজি-ফেরত চুক্তিবদ্ধ শ্রমিক ও সন্ন্যাসী বাবা রামচন্দ্র (শ্রীধর বলবন্ত যোধপুরকর) ১৯২০–১৯২১ খ্রিস্টাব্দে যুক্তপ্রদেশের (বর্তমান উত্তরপ্রদেশ) প্রতাপগড় ও অযোধ্যা অঞ্চলে কৃষক আন্দোলনের অন্যতম প্রধান নেতা ছিলেন। তিনি তুলসীদাসের রামচরিতমানস পাঠ ও পদযাত্রার মাধ্যমে কৃষকদের জাগ্রত করেন, ১৯২০ সালের অক্টোবরে জওহরলাল নেহরু ও গৌরীশঙ্কর মিশ্রের সহযোগিতায় 'অযোধ্যা কিষাণ সভা' গঠন করেন এবং তালুকদারদের বেদখল, নজরানা ও বেগার শ্রমের বিরুদ্ধে জোরালো আন্দোলন গড়ে তোলেন।",
+      "answerEn": "Former indentured labourer in Fiji, Baba Ramchandra spearheaded the 1920–21 peasant movement in Pratapgarh and Awadh (United Provinces). Using Tulsidas's Ramcharitmanas to mobilize villages, he co-founded the Awadh Kisan Sabha (October 1920) with Jawaharlal Nehru and led strong protests against talukdars' evictions, illegal cesses (nazrana), and forced labour (begar).",
+      "stepsBn": [
+        "অযোধ্যা কিষাণ সভা গঠন (১৯২০): জওহরলাল নেহরুকে অযোধ্যার কৃষকদের দুর্দশা দেখিয়ে যুক্তপ্রদেশে ৩০০-র বেশি কিষাণ সভা শাখা গড়ে তোলেন।",
+        "কৃষকদের দাবি ও সামাজিক বয়কট: বেগার বন্ধ, বেদখলি জমিতে চাষ না করা ও অত্যাচারী জমিদারদের 'নাই-ধোবি বন্ধ' (নাপিত-ধোপা বয়কট) কর্মসূচির মাধ্যমে অসহযোগ আন্দোলনে কৃষকদের যুক্ত করেন।"
+      ],
+      "stepsEn": [
+        "Awadh Kisan Sabha (Oct 1920): Brought Jawaharlal Nehru into rural Awadh and organized over 300 local Kisan Sabha branches.",
+        "Peasant Mobilization: Organized 'Nai-Dhobi Bandh' (social boycott of oppressive landlords), opposed begar and evictions, and linked peasants to Non-Cooperation."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.12",
+      "qNo": "3.12",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৬: বিশ শতকের ভারতে কৃষক, শ্রমিক ও বামপন্থী আন্দোলন",
+      "topicEn": "Ch 6: Peasant, Working Class and Left Movements in 20th Century India",
+      "questionBn": "মাদারি পাসি কে ছিলেন?",
+      "questionEn": "Who was Madari Pasi?",
+      "answerBn": "মাদারি পাসি ছিলেন অসহযোগ আন্দোলন পর্বে (১৯২১–১৯২২) যুক্তপ্রদেশের (উত্তরপ্রদেশ) নিম্নবর্ণের পাসি সম্প্রদায়ভুক্ত একজন প্রখ্যাত ও সাহসী কৃষক নেতা। তিনি হরদই, বারাবাঁকি, সীতাপুর ও বাহরাইচ জেলার শোষিত হিন্দু ও মুসলিম কৃষকদের ঐক্যবদ্ধ করে তালুকদারদের ৫০% অতিরিক্ত কর আদায় ও বেগার শ্রমের বিরুদ্ধে ঐতিহাসিক 'একা' (একতা) আন্দোলনের নেতৃত্ব দেন।",
+      "answerEn": "Madari Pasi was a courageous lower-caste peasant leader from the Pasi community in United Provinces (Uttar Pradesh) during 1921–1922. He united Hindu and Muslim peasants across Hardoi, Barabanki, Sitapur, and Bahraich to lead the historic 'Eka' (Unity) Movement against 50% excess rent extraction and forced labour.",
+      "stepsBn": [
+        "'একা' আন্দোলনের নেতা (১৯২১–২২): ধর্মীয় রীতিতে কৃষকদের শপথবাক্য পাঠ করিয়ে কেবল ন্যায্য খাজনা প্রদান, বেগার বর্জন ও সাম্প্রদায়িক ঐক্য রক্ষার ডাক দেন।",
+        "ব্রিটিশ প্রতিরোধ: কংগ্রেস ও খিলাফত নেতৃত্ব সরে গেলেও তিনি তৃণমূল স্তরে জমিদার-ব্রিটিশ আঁতাতের বিরুদ্ধে কৃষক প্রতিরোধ চালিয়ে যান।"
+      ],
+      "stepsEn": [
+        "Leader of the Eka Movement (1921–22): Administered unity vows to peasants to pay only recorded rent, refuse begar, and uphold Hindu–Muslim solidarity.",
+        "Grassroots Leadership: Sustained peasant resistance even after moderate Congress leaders distanced themselves from militant agrarian protest."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2018,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.13",
+      "qNo": "3.13",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "মাতঙ্গিনী হাজরা স্মরণীয় কেন?",
+      "questionEn": "Why is Matangini Hazra memorable?",
+      "answerBn": "মেদিনীপুরের তমলুকের অকুতোভয় গান্ধিবাদী স্বাধীনতা সংগ্রামী 'গান্ধিবুড়ি' মাতঙ্গিনী হাজরা (১৮৬৯–১৯৪২) ভারতের স্বাধীনতা আন্দোলনে নারীসমাজের সর্বোচ্চ আত্মত্যাগের প্রতীক হিসেবে চিরস্মরণীয়। ১৯৪২ খ্রিস্টাব্দের ২৯ সেপ্টেম্বর ৭৩ বছর বয়সে ভারত ছাড়ো আন্দোলনে তমলুক থানা ও আদালত দখলের বিশাল মিছিলে নেতৃত্ব দিতে গিয়ে পুলিশের গুলিতে ঝাঁজরা হয়েও তিনি জাতীয় পতাকা মাটিতে পড়তে দেননি এবং 'বন্দেমাতরম' ধ্বনি দিতে দিতে শহিদ হন।",
+      "answerEn": "Fearless Gandhian freedom fighter Matangini Hazra (1869–1942) of Tamluk, Medinipur—affectionately called 'Gandhi Buri'—is immortalized for her supreme martyrdom during the Quit India Movement. On 29 September 1942, aged 73, she led a huge procession to capture Tamluk police station, continuing to hold the Tricolour aloft and chant 'Vande Mataram' even after being shot thrice by British police.",
+      "stepsBn": [
+        "আইন অমান্য ও ভারত ছাড়ো আন্দোলনে নেতৃত্ব: ১৯৩০ সালে লবণ সত্যাগ্রহ ও ১৯৩২-এ চৌকিদারি কর বন্ধ আন্দোলনে কারাবরণ করেন এবং ১৯৪২ সালে তমলুকে বিশাল মিছিলের নেতৃত্ব দেন।",
+        "বীরত্বপূর্ণ শহিদত্ব (২৯ সেপ্টেম্বর, ১৯৪২): ৭৩ বছর বয়সে পুলিশের গুলিতে হাত ও কপালে বিদ্ধ হয়েও ভারতের তেরঙ্গা পতাকা উঁচিয়ে রেখে প্রাণ বিসর্জন দেন।"
+      ],
+      "stepsEn": [
+        "Lifelong Satyagrahi: Participated in the 1930 Salt Satyagraha and 1932 Civil Disobedience before leading the 1942 Quit India march in Tamluk.",
+        "Heroic Martyrdom (29 Sept 1942): Aged 73, kept the Indian flag upright despite multiple police bullets, dying with 'Vande Mataram' on her lips."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.14",
+      "qNo": "3.14",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "দলিত কাদের বলা হয়?",
+      "questionEn": "Who are called 'Dalits'?",
+      "answerBn": "'দলিত' শব্দের অর্থ 'পদদলিত', 'নিষ্পেষিত' বা 'নিপীড়িত'। ভারতের বর্ণভিত্তিক হিন্দু সমাজব্যবস্থায় যেসকল নিম্নবর্ণের ও অস্পৃশ্য মানুষ যুগ যুগ ধরে সামাজিক মর্যাদা, শিক্ষা, মন্দির-প্রবেশ ও অর্থনৈতিক অধিকার থেকে বঞ্চিত হয়েছে (যেমন বাংলায় নমঃশূদ্র, মহারাষ্ট্রে মাহার, কেরলে এজাভা), জ্যোতিবা ফুলে ও ড. বি. আর. আম্বেদকরের আন্দোলনের ধারায় ১৯৩০-এর দশক থেকে তারাই নিজেদের 'দলিত' বলে অভিহিত করে।",
+      "answerEn": "'Dalit' literally means 'broken', 'crushed', or 'oppressed'. It refers to India's historically untouchable and marginalized lower-caste communities (such as Namasudras, Mahars, and Ezhavas) subjected to social exclusion and caste discrimination, who adopted this self-respecting identity from the 1930s under the inspiration of Jyotiba Phule and Dr. B. R. Ambedkar.",
+      "stepsBn": [
+        "সামাজিক অবস্থান: বর্ণব্যবস্থার সর্বনিম্ন স্তরে অবস্থানকারী অস্পৃশ্য ও প্রান্তিক জনগোষ্ঠী, যারা উচ্চবর্ণের সামাজিক ও অর্থনৈতিক বঞ্চনার শিকার হতো।",
+        "রাজনৈতিক চেতনা: গান্ধিজি এদের 'হরিজন' বললেও ড. আম্বেদকর ও দলিত সংগঠনগুলি আত্মমর্যাদা ও সাংবিধানিক অধিকারের প্রতীক হিসেবে 'দলিত' শব্দটি গ্রহণ করে।"
+      ],
+      "stepsEn": [
+        "Social Exclusion: Historically marginalized castes subjected to untouchability and denial of civic, educational, and religious equality.",
+        "Political Assertion: While Gandhi termed them 'Harijans', Dr. Ambedkar and caste-emancipation movements embraced 'Dalit' to assert rights and dignity."
+      ],
+      "importanceScore": 91,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.15",
+      "qNo": "3.15",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "দার কমিশন (১৯৪৮ খ্রিস্টাব্দ) কেন গঠিত হয়েছিল?",
+      "questionEn": "Why was the Dhar Commission (1948 CE) constituted?",
+      "answerBn": "১৯৪৭ খ্রিস্টাব্দে ভারতের স্বাধীনতা লাভের পর বিভিন্ন অঞ্চল (বিশেষত দক্ষিণ ভারত ও মহারাষ্ট্র) থেকে ভাষার ভিত্তিতে প্রদেশ বা অঙ্গরাজ্য পুনর্গঠনের তীব্র দাবি উঠতে থাকে। ভাষার ভিত্তিতে রাজ্য পুনর্গঠন করা কতটা যুক্তিযুক্ত ও প্রশাসনিকভাবে সম্ভব — তা পরীক্ষা করে সুপারিশ দেওয়ার জন্য গণপরিষদের সভাপতি ড. রাজেন্দ্র প্রসাদ ১৯৪৮ খ্রিস্টাব্দের জুন মাসে এলাহাবাদ হাইকোর্টের অবসরপ্রাপ্ত বিচারপতি এস. কে. দার (ধর)-এর নেতৃত্বে 'ভাষাভিত্তিক প্রদেশ কমিশন' বা 'দার কমিশন' গঠন করেন।",
+      "answerEn": "Following Independence in 1947, strong demands arose across India (especially in southern and western regions) for redrawing provincial boundaries on linguistic lines. To examine the feasibility and desirability of linguistic provinces, Constituent Assembly President Dr. Rajendra Prasad appointed the Linguistic Provinces Commission—known as the 'Dhar Commission'—in June 1948 under Justice S. K. Dhar.",
+      "stepsBn": [
+        "গঠনের উদ্দেশ্য: স্বাধীনতা-উত্তর ভারতে ভাষার ভিত্তিতে অঙ্গরাজ্য পুনর্গঠনের যৌক্তিকতা, প্রশাসনিক সুবিধা ও জাতীয় সংহতির ওপর এর প্রভাব খতিয়ে দেখা।",
+        "সুপারিশ (ডিসেম্বর, ১৯৪৮): দেশভাগ-পরবর্তী পরিস্থিতিতে জাতীয় ঐক্য বিপন্ন হতে পারে এই আশঙ্কায় দার কমিশন ভাষার বদলে প্রশাসনিক সুবিধার ভিত্তিতে রাজ্য পুনর্গঠনের সুপারিশ করে।"
+      ],
+      "stepsEn": [
+        "Mandate: To evaluate whether creating linguistic states was viable and consistent with post-Partition national unity.",
+        "Recommendation (Dec 1948): Recommended against linguistic states at that moment, prioritizing administrative convenience and national security instead."
+      ],
+      "importanceScore": 92,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q3.16",
+      "qNo": "3.16",
+      "group": "C",
+      "groupTitleBn": "বিভাগ 'গ' — সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (২ নম্বর)",
+      "groupTitleEn": "Group C — Short Answer Questions (2 Marks)",
+      "marks": 2,
+      "type": "short",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "পোত্তি শ্রীরামালু কে ছিলেন?",
+      "questionEn": "Who was Potti Sriramulu?",
+      "answerBn": "পোত্তি শ্রীরামালু (১৯০১–১৯৫২) ছিলেন দক্ষিণ ভারতের একজন নিষ্ঠাবান গান্ধিবাদী নেতা ও স্বাধীনতা সংগ্রামী, যিনি মাদ্রাজ প্রদেশের তেলুগু ভাষাভাষী অঞ্চলগুলি নিয়ে পৃথক 'অন্ধ্র' রাজ্য গঠনের দাবিতে ১৯৫২ খ্রিস্টাব্দের ১৯ অক্টোবর থেকে আমরণ অনশন শুরু করেন। টানা ৫৬–৫৮ দিন অনশনের পর ১৯৫২ সালের ১৫ ডিসেম্বর তাঁর মৃত্যু ঘটলে অন্ধ্র জুড়ে তীব্র গণবিক্ষোভ ছড়িয়ে পড়ে এবং বাধ্য হয়ে ভারত সরকার ১৯৫৩ সালের ১ অক্টোবর ভারতের প্রথম ভাষাভিত্তিক রাজ্য 'অন্ধ্র' গঠন করে।",
+      "answerEn": "Potti Sriramulu (1901–1952) was a devoted Gandhian activist from South India who began a fast unto death on 19 October 1952 demanding a separate Telugu-speaking state of Andhra carved out of Madras Presidency. His death on 15 December 1952 (after 56–58 days of fasting) triggered massive protests that compelled the Indian government to create India's first linguistic state—Andhra—on 1 October 1953.",
+      "stepsBn": [
+        "আমরণ অনশন ও আত্মবলিদান (১৯৫২): তেলুগুভাষী মানুষের জন্য পৃথক অন্ধ্র রাজ্যের দাবিতে ৫৬–৫৮ দিন অনশন করে ১৫ ডিসেম্বর ১৯৫২ প্রাণ বিসর্জন দেন ('অমরজীবী')।",
+        "ঐতিহাসিক ফল: তাঁর আত্মত্যাগের ফলেই ১৯৫৩ সালের ১ অক্টোবর অন্ধ্র রাজ্য এবং পরবর্তীকালে 'রাজ্য পুনর্গঠন কমিশন' (১৯৫৩) গঠনের পথ প্রশস্ত হয়।"
+      ],
+      "stepsEn": [
+        "Fast Unto Death (1952): Fasted for 56–58 days for a separate Telugu state, passing away on 15 December 1952 (revered as 'Amarajeevi').",
+        "Historic Impact: His sacrifice directly led to the creation of Andhra State (1 Oct 1953) and the appointment of the States Reorganisation Commission."
+      ],
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.1",
+      "qNo": "4.1",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "উপবিভাগ ঘ.১: 'নীলদর্পণ' নাটক থেকে উনিশ শতকের বাংলার সমাজের কীরূপ প্রতিফলন পাওয়া যায়?",
+      "questionEn": "Sub-group D.1: How is 19th-century Bengali society reflected in the play 'Nil Darpan'?",
+      "answerBn": "১৮৬০ খ্রিস্টাব্দে ঢাকা থেকে প্রকাশিত দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকটি কেবল একটি সাহিত্যকর্ম নয়, বরং উনিশ শতকের গ্রামবাংলার নীলচাষিদের করুণ জীবনযাত্রা, ইউরোপীয় নীলকরদের বর্বর অত্যাচার, ঔপনিবেশিক বিচারব্যবস্থার প্রহসন এবং সাধারণ কৃষকদের হিন্দু-মুসলিম ঐক্যবদ্ধ প্রতিরোধের এক জীবন্ত ঐতিহাসিক দর্পণ।",
+      "answerEn": "Published from Dhaka in 1860, Dinabandhu Mitra's play 'Nil Darpan' is a powerful socio-historical mirror of 19th-century rural Bengal, vividly portraying European planters' brutality, the breakdown of peasant families, colonial judicial bias, and Hindu–Muslim grassroots resistance.",
+      "stepsBn": [
+        "নীলকর সাহেবদের অমানবিক অত্যাচার: উড ও রোগ সাহেবের চরিত্রের মাধ্যমে নীলকরদের জোরপূর্বক 'দাদন' চাপানো, নীলকুঠির গুদামে বন্দি রেখে 'শ্যামচাঁদ' চাবুকে প্রহার, ক্ষেত্রমণির মতো কৃষক-বধূর ওপর পাশবিক লাঞ্ছনা এবং গৃহে অগ্নিসংযোগের মর্মস্পর্শী চিত্র ধরা পড়েছে।",
+        "সম্ভ্রান্ত গ্রামীণ মধ্যবিত্ত পরিবারের বিপর্যয়: সচ্ছল ও সম্ভ্রান্ত গোলকচন্দ্র বসুর পরিবার কীভাবে নীলকরদের ষড়যন্ত্র ও মিথ্যা মামলায় সর্বস্বান্ত হয়ে ধ্বংস হয়ে যায় (গোলকচন্দ্রের কারাগারে আত্মহত্যা, সাবিত্রী ও নবীনমাধবের মৃত্যু), তার মাধ্যমে নীলচাষের সর্বগ্রাসী ধ্বংসলীলা ফুটে উঠেছে।",
+        "ঔপনিবেশিক আদালত ও আমলাতন্ত্রের পক্ষপাতিত্ব: ব্রিটিশ ম্যাজিস্ট্রেট, পুলিশ ও দেশীয় দালাল গোপীনাথ দেওয়ানের যোগসাজশে কীভাবে অসহায় রায়তরা ন্যায্য বিচার থেকে বঞ্চিত হতো, নাটকে তা তীব্রভাবে প্রকাশিত হয়েছে।",
+        "হিন্দু-মুসলিম কৃষকের ঐক্য ও প্রতিরোধ: তোরাপ (মুসলিম কৃষক) এবং নবীনমাধব ও সাধুচরণের (হিন্দু পরিবার) অকৃত্রিম সৌভ্রাতৃত্ব ও সাহসী প্রতিরোধের মাধ্যমে উনিশ শতকের নীল বিদ্রোহের ধর্মনিরপেক্ষ ও সাম্প্রদায়িক সম্প্রীতির চেহারা স্পষ্ট হয়েছে।",
+        "নারীজীবনের দুর্দশা ও আত্মমর্যাদা: সাবিত্রী, সরলতা, আদুরী ও ক্ষেত্রমণির চরিত্রে তৎকালীন গ্রামবাংলার নারীদের অসহায়তা, পতিভক্তি ও সম্ভ্রমরক্ষার করুণ সংগ্রাম প্রতিফলিত হয়েছে।",
+        "ঐতিহাসিক প্রভাব ও মূল্যায়ন: রেভা: জেমস লঙ প্রকাশিত ইংরেজি অনুবাদের (অনুবাদক মধুসূদন দত্ত) মাধ্যমে নাটকটি বাংলার শিক্ষিত মধ্যবিত্ত সমাজ ও ইংল্যান্ডে নীলকরদের বিরুদ্ধে প্রবল জনমত গড়ে তোলে।"
+      ],
+      "stepsEn": [
+        "Brutality of European Planters: Through villains Wood and Rogue, it depicts forced 'dadan', whipping with 'Shyamchand', detention in factory godowns, and assaults on peasant women like Kshetramani.",
+        "Ruin of Rural Gentry & Peasants: Traces the total destruction of Golokchandra Basu's respectable rural household through false cases, imprisonment, and tragedy.",
+        "Colonial Judicial Bias: Exposes collusion between British magistrates, police, and native middlemen (Gopinath Dewan) that denied ryots justice.",
+        "Hindu–Muslim Peasant Solidarity: The heroic bond between Muslim ryot Torap and Hindu Nabinchandra/Sadhucharan reflects the secular unity of the Indigo Revolt.",
+        "Plight of Rural Women: Through Sabitri, Saralata, and Kshetramani, it highlights women's vulnerability and dignity under colonial exploitation.",
+        "Historical Impact: Translated by Michael Madhusudan Dutt and published by Rev. James Long (1861), it electrified Bengali intellectuals and exposed planters' crimes in Britain."
+      ],
+      "examinerTipBn": "নাটকের প্রধান চরিত্রগুলির নাম (গোলকচন্দ্র বসু, নবীনমাধব, তোরাপ, ক্ষেত্রমণি, উড ও রোগ সাহেব) এবং ১৮৬০ ঢাকা প্রকাশনার উল্লেখ করলে পরীক্ষক নিঃসন্দেহে ৪/৪ দেবেন।",
+      "examinerTipEn": "Reference specific characters (Golokchandra Basu, Nabinmadhab, Torap, Kshetramani, Wood, Rogue) and its 1860 Dhaka publication for 4/4.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.2",
+      "qNo": "4.2",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "উপবিভাগ ঘ.১: উনিশ শতকে নারীশিক্ষা বিস্তারে ড্রিঙ্কওয়াটার বেথুন কী ভূমিকা গ্রহণ করেছিলেন?",
+      "questionEn": "Sub-group D.1: What role did Drinkwater Bethune play in the spread of women's education in 19th-century Bengal?",
+      "answerBn": "উনিশ শতকে বাংলায় প্রাতিষ্ঠানিক ও ধর্মনিরপেক্ষ আধুনিক নারীশিক্ষার প্রসারে বড়লাটের শাসন পরিষদের আইনসদস্য ও বাংলার শিক্ষা সংসদের সভাপতি জন এলিয়ট ড্রিঙ্কওয়াটার বেথুন (১৮০১–১৮৫১)-এর অবদান ছিল যুগান্তকারী। ১৮৪৯ খ্রিস্টাব্দে তাঁর প্রতিষ্ঠিত 'হিন্দু ফিমেল স্কুল' (পরবর্তীতে বেথুন স্কুল ও কলেজ) ভারতে আধুনিক নারীশিক্ষার নবযুগ সূচনা করে।",
+      "answerEn": "As Law Member of the Governor-General's Council and President of the Council of Education, John Elliot Drinkwater Bethune (1801–1851) ushered in a new era of secular, modern female education in India by founding the Hindu Female School in Kolkata on 7 May 1849 (later Bethune School and College).",
+      "stepsBn": [
+        "হিন্দু ফিমেল স্কুল প্রতিষ্ঠা (৭ মে, ১৮৪৯): দক্ষিণারঞ্জন মুখোপাধ্যায়ের দান করা জমিতে এবং ঈশ্বরচন্দ্র বিদ্যাসাগর, মদনমোহন তর্কালঙ্কার ও রামগোপাল ঘোষের সক্রিয় সহযোগিতায় বেথুন সাহেব কলকাতায় ২১ জন ছাত্রী নিয়ে প্রথম ধর্মনিরপেক্ষ বালিকা বিদ্যালয় 'হিন্দু ফিমেল স্কুল' (হিন্দু বালিকা বিদ্যালয়) প্রতিষ্ঠা করেন।",
+        "ধর্মনিরপেক্ষ ও মাতৃভাষানির্ভর পাঠক্রম: এর আগে মিশনারি স্কুলগুলিতে ধর্মান্তরণের আশঙ্কায় সম্ভ্রান্ত হিন্দু পরিবার মেয়েদের পাঠাত না। বেথুন সাহেব ধর্মশিক্ষা সম্পূর্ণ বাদ দিয়ে বাংলা ভাষার মাধ্যমে আধুনিক সাহিত্য, গণিত, ভূগোল, সূচিশিল্প ও অঙ্কন শিক্ষাদানের ব্যবস্থা করেন।",
+        "বিদ্যাসাগরের সঙ্গে সমন্বয় ও ব্যক্তিগত ত্যাগ: তিনি ঈশ্বরচন্দ্র বিদ্যাসাগরকে এই বিদ্যালয়ের প্রথম সম্পাদক (১৮৫০) নিযুক্ত করেন এবং বিদ্যালয় পরিচালনার জন্য নিজের মাসিক বেতনের বড় অংশ ও সমস্ত স্থাবর-অস্থাবর সম্পত্তি দান করে যান।",
+        "মদনমোহন তর্কালঙ্কারের কন্যাদের ভর্তি ও সামাজিক বাধা জয়: রক্ষণশীল সমাজের বিদ্রূপ উপেক্ষা করে মদনমোহন তর্কালঙ্কার তাঁর দুই কন্যা ভুবনমালা ও কুন্দমালাকে ভর্তি করেন এবং বেথুন সাহেব ছাত্রীদের যাতায়াতের জন্য ঢাকা-গাড়ির ('কন্যা প্যেবং পালনীয়া শিক্ষণীয়াতিযত্নতঃ' শ্লোক লেখা) ব্যবস্থা করেন।",
+        "মফস্বলে নারীশিক্ষা ও প্রকাশনায় উৎসাহ: তিনি জেলায় জেলায় বালিকা বিদ্যালয় স্থাপনে উৎসাহ দেন এবং রাধাকান্ত দেব-সমর্থিত 'স্ত্রীশিক্ষা বিধায়ক' গ্রন্থের নতুন সংস্করণ নিজ ব্যয়ে ছাপিয়ে বিতরণ করেন।",
+        "উত্তরাধিকার — বেথুন কলেজ (১৮৭৯): বেথুন সাহেবের মৃত্যুর (১৮৫১) পর লর্ড ডালহৌসি বিদ্যালয়টির দায়িত্ব নেন এবং ১৮৭৯ খ্রিস্টাব্দে এটি ভারত তথা এশিয়ার প্রথম মহিলা কলেজ 'বেথুন কলেজ'-এ উন্নীত হয় (কাদম্বিনী গঙ্গোপাধ্যায় ও চন্দ্রমুখী বসু এখান থেকেই স্নাতক হন)।"
+      ],
+      "stepsEn": [
+        "Founding of Hindu Female School (7 May 1849): With land from Dakshinaranjan Mukherjee and support from Vidyasagar, Madanmohan Tarkalankar, and Ramgopal Ghosh, Bethune opened Kolkata's first secular girls' school with 21 students.",
+        "Secular & Vernacular Curriculum: Eliminating Christian proselytization won orthodox families' trust; he emphasized Bengali-medium education in literature, arithmetic, geography, and needlework.",
+        "Partnership with Vidyasagar & Personal Generosity: Appointed Vidyasagar as Honorary Secretary (1850) and donated his personal income and entire estate to sustain the school.",
+        "Overcoming Social Taboos: Provided covered carriages inscribed with Sanskrit verses supporting girls' education; Tarkalankar set an example by enrolling his daughters Bhubanmala and Kundamala.",
+        "Broader Advocacy: Promoted girls' schools in mofussil towns and financed reprints of 'Strishiksha Bidhayak'.",
+        "Enduring Legacy — Bethune College (1879): Taken over by Lord Dalhousie after Bethune's death (1851), it evolved in 1879 into Asia's first women's college."
+      ],
+      "examinerTipBn": "৭ মে ১৮৪৯, দক্ষিণারঞ্জন মুখোপাধ্যায়, বিদ্যাসাগর (সম্পাদক), মদনমোহন তর্কালঙ্কারের দুই কন্যা, ধর্মনিরপেক্ষ পাঠক্রম এবং ১৮৭৯ বেথুন কলেজ — এই তথ্যগুলি উত্তরকে সম্পূর্ণ করবে।",
+      "examinerTipEn": "Cite 7 May 1849, Dakshinaranjan Mukherjee, Vidyasagar as Secretary, secular vernacular curriculum, and evolution into Bethune College (1879).",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.3",
+      "qNo": "4.3",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "উপবিভাগ ঘ.২: হিন্দুমেলা প্রতিষ্ঠার উদ্দেশ্য কী ছিল?",
+      "questionEn": "Sub-group D.2: What were the objectives of establishing the 'Hindu Mela'?",
+      "answerBn": "উনিশ শতকের দ্বিতীয়ার্ধে পাশ্চাত্য অন্ধানুকরণ রোধ করে বাঙালি তথা ভারতীয়দের মধ্যে স্বদেশপ্রেম, আত্মনির্ভরতা ও প্রাচীন ঐতিহ্যের গৌরব জাগ্রত করার উদ্দেশ্যে ১৮৬৭ খ্রিস্টাব্দের ১২ এপ্রিল (চৈত্র সংক্রান্তি) নবগোপাল মিত্র, রাজনারায়ণ বসু ও জোড়াসাঁকো ঠাকুরবাড়ির (গণেন্দ্রনাথ, দ্বিজেন্দ্রনাথ ও সত্যেন্দ্রনাথ ঠাকুর) উদ্যোগে কলকাতায় 'হিন্দুমেলা' (প্রথমে 'চৈত্রমেলা') প্রতিষ্ঠিত হয়।",
+      "answerEn": "Founded on 12 April 1867 (Chaitra Sankranti) in Kolkata by Nabagopal Mitra, Rajnarayan Basu, and members of the Tagore family (Ganendranath, Dwijendranath, and Satyendranath Tagore), the 'Hindu Mela' (initially Chaitra Mela) aimed to counter blind Western imitation and foster patriotism, self-reliance, and national pride.",
+      "stepsBn": [
+        "স্বদেশপ্রেম ও জাতীয় ঐক্য জাগ্রত করা: সম্পাদক গণেন্দ্রনাথ ঠাকুরের ভাষায়, এই মিলন কোনো সংকীর্ণ ধর্মকর্ম বা আমোদ-প্রমোদের জন্য নয় — 'এটি স্বদেশের জন্য, ভারতভূমির জন্য'। দেশবাসীর মধ্যে ঐক্য ও দেশাত্মবোধ গড়ে তোলাই ছিল মূল লক্ষ্য।",
+        "অতীত ঐতিহ্য ও সংস্কৃতির পুনরুজ্জীবন: প্রাচীন ভারতের গৌরবময় সাহিত্য, দর্শন, শিল্পকলা ও বিজ্ঞানচর্চার ইতিহাস যুবসমাজের সামনে তুলে ধরে পাশ্চাত্য সভ্যতার অন্ধ অনুকরণ প্রতিরোধ করা।",
+        "মাতৃভাষা ও স্বদেশি সাহিত্যের প্রসার: ইংরেজির বদলে বাংলা ভাষার উৎকর্ষ সাধন এবং দেশাত্মবোধক গান ও কবিতা রচনায় উৎসাহ দান — সত্যেন্দ্রনাথ ঠাকুরের 'মিলে সবে ভারত সন্তান' (ভারতের প্রথম জাতীয় সংগীতরূপে পরিচিত) এবং কিশোর রবীন্দ্রনাথের 'হিন্দুমেলার উপহার' এখানেই পরিবেশিত হয়।",
+        "স্বদেশি শিল্প ও অর্থনৈতিক আত্মনির্ভরতা: মেলার প্রদর্শনীতে দেশীয় তাঁতবস্ত্র, কারুশিল্প, কৃষি ও যন্ত্রপাতি প্রদর্শন ও পুরস্কারের ব্যবস্থা করে ব্রিটিশ পণ্যের ওপর নির্ভরতা কমিয়ে আত্মনির্ভর অর্থনীতি গড়ে তোলা।",
+        "শারীরিক সক্ষমতা ও পৌরুষের বিকাশ: বাঙালি যুবকদের 'ভীরু' অপবাদ ঘোচাতে লাঠিখেলা, কুস্তি, অসিচালনা, অশ্বারোহণ ও ব্যায়ামচর্চার (ন্যাশনাল জিমনাসিয়াম) আয়োজন করা।",
+        "মূল্যায়ন: যদিও 'হিন্দু' নামকরণ ও মুসলিম অংশগ্রহণের অভাবে এর কিছু সীমাবদ্ধতা ছিল, তবুও প্রত্যক্ষ রাজনীতির বাইরে থেকেও 'হিন্দুমেলা' ও তার মুখপত্র 'ন্যাশনাল পেপার' বাংলায় সাংস্কৃতিক জাতীয়তাবাদের বীজ বপন করেছিল।"
+      ],
+      "stepsEn": [
+        "Awakening Patriotism & Unity: As first Secretary Ganendranath Tagore declared, the gathering was not for amusement or narrow ritual, but 'for the motherland, for India'.",
+        "Reviving Indigenous Heritage: Countered blind Westernization by celebrating India's classical heritage in arts, philosophy, and science.",
+        "Promoting Mother Tongue & Patriotic Literature: Encouraged Bengali prose, poetry, and national songs—including Satyendranath Tagore's 'Mile Sabe Bharat Santan' and young Rabindranath's 'Hindu Melar Upahar'.",
+        "Swadeshi Crafts & Self-Reliance: Held annual exhibitions and awarded prizes for Indian handlooms, handicrafts, and indigenous manufactures.",
+        "Physical Regeneration: Promoted wrestling, lathi play, fencing, horse riding, and gymnastics to build physical courage among Bengali youth.",
+        "Assessment: Despite the limiting 'Hindu' nomenclature, the Hindu Mela (and Nabagopal's 'National Paper') planted the vital cultural seeds of early Indian nationalism."
+      ],
+      "examinerTipBn": "প্রতিষ্ঠা ১২ এপ্রিল ১৮৬৭, চৈত্রমেলা → ১৮৭০-এ হিন্দুমেলা, প্রথম সম্পাদক গণেন্দ্রনাথ ঠাকুর, 'ন্যাশনাল পেপার', 'মিলে সবে ভারত সন্তান' ও 'হিন্দুমেলার উপহার' — এই তথ্যগুলি দিলে ৪/৪ নিশ্চিত।",
+      "examinerTipEn": "Include 12 April 1867, Ganendranath Tagore as Secretary, 'National Paper', Satyendranath's song, and Rabindranath's poem for 4/4.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.4",
+      "qNo": "4.4",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৪: সংঘবদ্ধতার গোড়ার কথা: বৈশিষ্ট্য ও বিশ্লেষণ",
+      "topicEn": "Ch 4: Early Stages of Collective Action: Characteristics and Analyses",
+      "questionBn": "উপবিভাগ ঘ.২: 'বঙ্গভাষা প্রকাশিকা সভা'-কে প্রথম রাজনৈতিক প্রতিষ্ঠান বলা হয় কেন?",
+      "questionEn": "Sub-group D.2: Why is the 'Bangabhasha Prakashika Sabha' called the first political organization?",
+      "answerBn": "১৮৩৬ খ্রিস্টাব্দের ৮ ডিসেম্বর কলকাতায় কালীনাথ রায়চৌধুরী, প্রসন্নকুমার ঠাকুর, দ্বারকানাথ ঠাকুর ও গৌরীশঙ্কর তর্কবাগীশের উদ্যোগে প্রতিষ্ঠিত 'বঙ্গভাষা প্রকাশিকা সভা'-কে ঈশ্বরচন্দ্র গুপ্ত ('সংবাদ প্রভাকর') এবং আধুনিক ঐতিহাসিক যোগেশচন্দ্র বাগল 'ভারতের প্রথম রাজনৈতিক প্রতিষ্ঠান' বলে অভিহিত করেছেন — কারণ এটিই প্রথম ধর্মীয় আলোচনা বর্জন করে নিয়মতান্ত্রিকভাবে সরকারি নীতি ও জনস্বার্থের রাজনৈতিক পর্যালোচনা শুরু করে।",
+      "answerEn": "Founded on 8 December 1836 in Kolkata by Kalinath Raychaudhuri, Prasanna Kumar Tagore, Dwarkanath Tagore, and Gourishankar Tarkabagish, the 'Bangabhasha Prakashika Sabha' was hailed by Ishwar Gupta ('Sambad Prabhakar') and historian Jogesh Chandra Bagal as India's first political organization because it excluded religious debates and pioneered organized constitutional critique of colonial policies.",
+      "stepsBn": [
+        "প্রতিষ্ঠা ও নেতৃত্ব (১৮৩৬): টাকির জমিদার কালীনাথ রায়চৌধুরী ও রামমোহন-অনুগামীদের উদ্যোগে ১৮৩৬ সালের ৮ ডিসেম্বর এটি গঠিত হয়; প্রথম সভাপতি ছিলেন গৌরীশঙ্কর তর্কবাগীশ এবং সম্পাদক ছিলেন দুর্গাপ্রসাদ তর্কপঞ্চানন।",
+        "রাজনৈতিক আলোচনার প্রাধান্য ও ধর্মবর্জন: এর পূর্ববর্তী 'আত্মীয় সভা' বা 'ধর্মসভা' ছিল ধর্মীয়-সামাজিক সংগঠন; কিন্তু বঙ্গভাষা প্রকাশিকা সভায় ধর্মীয় বিতর্ক নিষিদ্ধ করে ঘোষণা করা হয় যে এখানে কেবল ব্রিটিশ সরকারের নীতি ও ভারতবাসীর মঙ্গল-অমঙ্গলকারী রাজনৈতিক বিষয় আলোচিত হবে।",
+        "সরকারি কর-নীতির বিরুদ্ধে প্রথম সংগঠিত প্রতিবাদ: ১৮২৮ সালের ৩ নং রেগুলেশন অনুযায়ী ব্রিটিশ সরকার নিষ্কর (লাখেরাজ) ভূমির ওপর কর ধার্য করলে এই সভা তীব্র প্রতিবাদ জানায় এবং সরকারের কাছে স্মারকলিপি পাঠানোর সিদ্ধান্ত নেয়।",
+        "নিয়মতান্ত্রিক আন্দোলনের সূচনা: সশস্ত্র বিদ্রোহের পরিবর্তে জনসভা, বিতর্ক, আবেদনপত্র ও জনমত গঠনের মাধ্যমে সরকারের ওপর চাপ সৃষ্টির আধুনিক রাজনৈতিক পদ্ধতির সূচনা এই সভা থেকেই হয়।",
+        "সমকালীন স্বীকৃতি ও ঐতিহাসিক প্রমাণ: ঈশ্বরচন্দ্র গুপ্ত তাঁর 'সংবাদ প্রভাকর' পত্রিকায় (১৮৫২) লেখেন — 'রাজকীয় বিষয়ের বিবেচনার জন্য... বঙ্গভাষা প্রকাশিকা সভাকেই প্রথম বলিতে হইবেক'। গবেষক যোগেশচন্দ্র বাগলও একে ভারতের সর্বপ্রথম রাজনৈতিক প্রতিষ্ঠান বলেছেন।",
+        "মূল্যায়ন: আভ্যন্তরীণ মতভেদে অল্প দিনেই এর কার্যক্রম থেমে গেলেও এটি ১৮৩৮ সালের 'জমিদার সভা' (ল্যান্ডহোল্ডার্স সোসাইটি) এবং ভারতের পরবর্তী সমস্ত রাজনৈতিক সংগঠনের পথপ্রদর্শক ছিল।"
+      ],
+      "stepsEn": [
+        "Foundation & Leadership (8 Dec 1836): Initiated by Kalinath Raychaudhuri and associates of Rammohan; Gourishankar Tarkabagish was President and Durgaprasad Tarkapanchanan Secretary.",
+        "Secular Political Focus: Unlike earlier religious bodies (Atmiya Sabha, Dharma Sabha), it barred religious controversy and focused strictly on colonial governance and public welfare.",
+        "Organized Protest on Revenue Policy: Protested the Company's Regulation III (1828) taxing rent-free (lakhiraj) lands and resolved to petition the government.",
+        "Birth of Constitutional Agitation: Pioneered modern political methods of meetings, public debate, and formal petitions.",
+        "Contemporary & Historical Recognition: Ishwar Chandra Gupta in 'Sambad Prabhakar' (1852) and scholar Jogesh Chandra Bagal explicitly identified it as India's first political institution.",
+        "Legacy: Though short-lived, it directly paved the way for the Landholders' Society (1838) and subsequent nationalist organizations."
+      ],
+      "examinerTipBn": "৮ ডিসেম্বর ১৮৩৬, সভাপতি গৌরীশঙ্কর তর্কবাগীশ, নিষ্কর ভূমির ওপর কর-বিরোধী প্রতিবাদ, ঈশ্বরচন্দ্র গুপ্তের 'সংবাদ প্রভাকর' ও যোগেশচন্দ্র বাগলের উদ্ধৃতি দিলে ৪/৪ নিশ্চিত।",
+      "examinerTipEn": "Cite 8 Dec 1836, President Gourishankar Tarkabagish, protest against lakhiraj land tax, 'Sambad Prabhakar', and Jogesh Chandra Bagal for 4/4.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.5",
+      "qNo": "4.5",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "উপবিভাগ ঘ.৩: ছাপা বই-এর সঙ্গে শিক্ষাবিস্তারের সম্পর্ক বিশ্লেষণ করো।",
+      "questionEn": "Sub-group D.3: Analyze the relationship between printed books and the spread of education.",
+      "answerBn": "উনিশ শতকের বাংলায় ছাপাখানার প্রসার ও আধুনিক শিক্ষাবিস্তার একে অপরের পরিপূরক শক্তি হিসেবে কাজ করেছিল। রেভারেন্ড জেমস লঙের ভাষায়, মুদ্রণ ও শিক্ষাবিস্তার পরস্পর অবিচ্ছেদ্য — ছাপা বই জ্ঞানকে অভিজাতদের একচেটিয়া গণ্ডি থেকে মুক্ত করে সাধারণ মানুষের মধ্যে গণশিক্ষার জোয়ার এনেছিল।",
+      "answerEn": "In 19th-century Bengal, printed books and the expansion of education were mutually reinforcing forces. As Rev. James Long observed, printing and education were inseparable—affordable printed books broke elite monopolies over manuscripts and fueled mass literacy across Bengal.",
+      "stepsBn": [
+        "বইয়ের সহজলভ্যতা ও গণশিক্ষা: ছাপাখানার আগে হাতে লেখা তালপাতা বা তুলোট কাগজের পুঁথি ছিল দুষ্প্রাপ্য ও ব্যয়বহুল; সচল হরফে ছাপা বই সস্তা ও বিপুল সংখ্যায় পাওয়ায় দরিদ্র শিক্ষার্থীরাও পড়ার সুযোগ পায়।",
+        "শ্রীরামপুর মিশন প্রেস (১৮০০) ও ফোর্ট উইলিয়াম কলেজ: উইলিয়াম কেরি, মার্শম্যান ও ওয়ার্ড বাংলা, সংস্কৃত-সহ ৪০টি ভাষায় ব্যাকরণ, অভিধান, মহাকাব্য ও পাঠ্যপুস্তক প্রকাশ করে আধুনিক বাংলা গদ্য ও শিক্ষার ভিত্তি স্থাপন করেন।",
+        "ক্যালকাটা স্কুল বুক সোসাইটি (১৮১৭): ডেভিড হেয়ার ও রাধাকান্ত দেবের উদ্যোগে গঠিত এই সংস্থা বিনামূল্যে বা স্বল্পমূল্যে ইতিহাস, ভূগোল, গণিত ও নীতিকথার স্কুলপাঠ্য বই সরবরাহ করে প্রাথমিক ও মাধ্যমিক বিদ্যালয়গুলিকে সমৃদ্ধ করে।",
+        "আদর্শ শিশুপাঠ্য গ্রন্থের বিপ্লব: মদনমোহন তর্কালঙ্কারের 'শিশুশিক্ষা' (১৮৪৯), ঈশ্বরচন্দ্র বিদ্যাসাগরের 'বর্ণপরিচয়' (১৮৫৫), 'বোধোদয়' ও 'কথামালা' এবং রামসুন্দর বসাকের 'বাল্যশিক্ষা' মাতৃভাষায় শিশুশিক্ষাকে সুশৃঙ্খল ও সর্বজনীন করে তোলে।",
+        "সচিত্র পাঠ্যবই, বিজ্ঞান ও নারীশিক্ষা: মানচিত্র, সচিত্র পুস্তক, বিজ্ঞান-চিকিৎসার গ্রন্থ (যেমন ফেলিক্স কেরির 'বিদ্যাহারাবলী') এবং নারীশিক্ষামূলক বই-পত্রিকা ('বামাবোধিনী') ছাপা হওয়ায় সাধারণ পাঠক ও নারীদের মধ্যেও আধুনিক শিক্ষার প্রসার ঘটে।",
+        "পারস্পরিক সম্পর্ক ও মূল্যায়ন: একদিকে বিদ্যালয় ও শিক্ষার্থী বৃদ্ধির ফলে ছাপা বইয়ের বিশাল বাণিজ্যিক বাজার গড়ে ওঠে, অন্যদিকে সুলভ ছাপা বই বাংলায় নবজাগরণ ও গণসাক্ষরতার ভিত্তি দৃঢ় করে।"
+      ],
+      "stepsEn": [
+        "Affordable Mass Access: Printing ended manuscript scarcity, making standardized textbooks inexpensive and widely accessible.",
+        "Serampore Mission Press (1800) & Fort William College: Published textbooks, grammars, and dictionaries across 40 languages, nurturing modern Bengali prose.",
+        "Calcutta School Book Society (1817): Supplied free and subsidized schoolbooks in geography, arithmetic, and ethics to burgeoning schools.",
+        "Revolution in Primers: Madanmohan Tarkalankar's 'Shishushiksha' (1849), Vidyasagar's 'Barnaparichay' (1855), and Ramsundar Basak's 'Balyashiksha' transformed primary literacy.",
+        "Science, Maps & Women's Literacy: Printed maps, science manuals ('Vidyaharabali'), and women's periodicals ('Bamabodhini') widened intellectual access.",
+        "Reciprocal Impact: Expanding schools boosted the commercial book industry, while affordable books accelerated Bengal's educational awakening."
+      ],
+      "examinerTipBn": "রেভা: জেমস লঙের উক্তি, শ্রীরামপুর প্রেস (১৮০০), স্কুল বুক সোসাইটি (১৮১৭), 'শিশুশিক্ষা' (১৮৪৯) ও 'বর্ণপরিচয়' (১৮৫৫)-এর উল্লেখ করে ছাপা বই ও শিক্ষার দ্বিমুখী সম্পর্ক ব্যাখ্যা করবে।",
+      "examinerTipEn": "Highlight Rev. James Long's observation, Serampore Press (1800), School Book Society (1817), 'Shishushiksha', and 'Barnaparichay' (1855).",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2022,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.6",
+      "qNo": "4.6",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "উপবিভাগ ঘ.৩: বাংলায় বিজ্ঞানচর্চার বিকাশে ড. মহেন্দ্রলাল সরকারের কীরূপ অবদান ছিল?",
+      "questionEn": "Sub-group D.3: What was the contribution of Dr. Mahendralal Sircar to the development of science in Bengal?",
+      "answerBn": "ঔপনিবেশিক ব্রিটিশ শাসনের বৈষম্যমূলক শিক্ষানীতির বিপরীতে সম্পূর্ণ স্বদেশি উদ্যোগে ভারতে আধুনিক ও মৌলিক বিজ্ঞান গবেষণার প্রাতিষ্ঠানিক ভিত্তি স্থাপনের অগ্রদূত ছিলেন প্রখ্যাত চিকিৎসক ও বিজ্ঞানসাধক ডা. মহেন্দ্রলাল সরকার (১৮৩৩–১৯০৪)।",
+      "answerEn": "Defying colonial indifference toward indigenous scientific research, eminent physician and visionary Dr. Mahendralal Sircar (1833–1904) laid the institutional foundation of modern autonomous scientific inquiry in Bengal and India.",
+      "stepsBn": [
+        "বিজ্ঞানমনস্কতা ও যুক্তিবাদী দৃষ্টিভঙ্গি: কলকাতা মেডিক্যাল কলেজের দ্বিতীয় এম.ডি. চিকিৎসক মহেন্দ্রলাল সরকার উপলব্ধি করেছিলেন যে বিদেশি সরকারের মুখাপেক্ষী না থেকে ভারতীয়দের নিজস্ব উদ্যোগেই মৌলিক বিজ্ঞান গবেষণাগার গড়তে হবে।",
+        "ইন্ডিয়ান অ্যাসোসিয়েশন ফর দ্য কাল্টিভেশন অব সায়েন্স (IACS) প্রতিষ্ঠা (১৮৭৬): বিদ্যাসাগর, কেশবচন্দ্র সেন, বঙ্কিমচন্দ্র, ফাদার ইউজিন লাঁফো এবং বাংলার গভর্নর স্যার রিচার্ড টেম্পলের সহায়তায় ১৮৭৬ খ্রিস্টাব্দের ২৯ জুলাই তিনি কলকাতার ২১০ নং বৌবাজার স্ট্রিটে IACS প্রতিষ্ঠা করেন।",
+        "স্বদেশি অর্থসংগ্রহ ও জাতীয় চরিত্র: সম্পূর্ণ ভারতীয়দের দান ও পরিচালনায় গড়ে ওঠা এটি ছিল ভারতের প্রথম স্বায়ত্তশাসিত বিজ্ঞান গবেষণা প্রতিষ্ঠান — এখানে পদার্থবিদ্যা, রসায়ন, গণিত, ভূতত্ত্ব ও জীববিজ্ঞানের উন্নত পরীক্ষাগার ও বক্তৃতা-কক্ষ নির্মিত হয়।",
+        "দিকপাল বিজ্ঞানীদের সমাবেশ ও পাঠদান: IACS-এ ফাদার লাঁফো, মহেন্দ্রলাল সরকার স্বয়ং, জগদীশচন্দ্র বসু, আশুতোষ মুখোপাধ্যায়, প্রমথনাথ বসু ও নীলরতন সরকার নিয়মিত বিজ্ঞান বক্তৃতা ও গবেষণার মাধ্যমে ছাত্রদের বিজ্ঞানচর্চায় উদ্বুদ্ধ করেন।",
+        "আন্তর্জাতিক সাফল্য ও নোবেল পুরস্কার: মহেন্দ্রলাল সরকারের প্রতিষ্ঠিত এই IACS-এই পরবর্তীকালে স্যার সি. ভি. রমন গবেষণা করে ১৯২৮ সালে 'রমন ক্রিয়া' আবিষ্কার করেন এবং ১৯৩০ সালে পদার্থবিদ্যায় নোবেল পুরস্কার অর্জন করেন; কে. এস. কৃষ্ণন ও মেঘনাদ সাহাও এখানে গবেষণা করেন।",
+        "চিকিৎসাবিদ্যা ও বিজ্ঞান-পত্রিকা: 'ক্যালকাটা জার্নাল অব মেডিসিন' (১৮৬৮) প্রকাশ এবং হোমিওপ্যাথি ও আধুনিক চিকিৎসাবিজ্ঞানে যুক্তিবাদী গবেষণায় তাঁর অবদান অবিস্মরণীয়।"
+      ],
+      "stepsEn": [
+        "Vision of Indigenous Science: Second M.D. graduate of Calcutta Medical College, Dr. Sircar argued that Indians must build their own pure scientific research institutions free of colonial control.",
+        "Founding of IACS (29 July 1876): Backed by Vidyasagar, Bankimchandra, Father Eugene Lafont, and Sir Richard Temple, he established the Indian Association for the Cultivation of Science at 210 Bowbazar Street, Kolkata.",
+        "Self-Reliant Management: Funded entirely by Indian donations, it built modern laboratories and lecture halls for physics, chemistry, mathematics, geology, and biology.",
+        "Illustrious Faculty: Father Lafont, J. C. Bose, Ashutosh Mukhopadhyay, Pramathanath Bose, and Nilratan Sircar delivered lectures and mentored young researchers.",
+        "Global Legacy — Nobel Prize: C. V. Raman conducted his Nobel Prize–winning 'Raman Effect' research (1928; Nobel 1930) at IACS, alongside pioneers like K. S. Krishnan and Meghnad Saha.",
+        "Medical Journalism: Edited the 'Calcutta Journal of Medicine' (1868) and championed rational scientific temper."
+      ],
+      "examinerTipBn": "২৯ জুলাই ১৮৭৬, ২১০ নং বৌবাজার স্ট্রিট, ফাদার লাঁফো, IACS-এর স্বদেশি চরিত্র এবং সি. ভি. রমনের ১৯৩০ নোবেল পুরস্কার — এগুলি লিখলে ৪/৪ নম্বর নিশ্চিত।",
+      "examinerTipEn": "Cite 29 July 1876, Bowbazar Street, Father Lafont, indigenous management of IACS, and C. V. Raman's 1930 Nobel Prize for 4/4.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.7",
+      "qNo": "4.7",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "উপবিভাগ ঘ.৪: ভারত সরকার কীভাবে দেশীয় রাজ্যগুলিকে ভারতীয় ইউনিয়নে সংযুক্ত করার প্রশ্নটি সমাধান করেছিল?",
+      "questionEn": "Sub-group D.4: How did the Government of India solve the question of integrating the princely states into the Indian Union?",
+      "answerBn": "১৯৪৭ খ্রিস্টাব্দে ব্রিটিশ বিদায়ের সময় ভারতের ভূখণ্ডে ছড়িয়ে থাকা প্রায় ৫৬৫টি দেশীয় রাজ্যের ভারতভুক্তি ছিল নবগঠিত ভারতের অখণ্ডতা রক্ষার সবচেয়ে বড় চ্যালেঞ্জ। উপপ্রধানমন্ত্রী ও স্বরাষ্ট্রমন্ত্রী সর্দার বল্লভভাই প্যাটেল এবং সচিব ভি. পি. মেনন দূরদর্শী কূটনীতি, প্রজাদের গণআন্দোলন এবং প্রয়োজনে সামরিক দৃঢ়তার মাধ্যমে এই জটিল সমস্যার সফল সমাধান করেন।",
+      "answerEn": "At Independence in 1947, integrating roughly 565 princely states scattered across India was vital to prevent national fragmentation. Deputy PM Sardar Vallabhbhai Patel and States Department Secretary V. P. Menon resolved this colossal challenge through shrewd diplomacy, popular pressure, and decisive firmness.",
+      "stepsBn": [
+        "দেশীয় রাজ্য দপ্তর গঠন (জুন, ১৯৪৭): ব্রিটিশ শাসন অবসানের ফলে দেশীয় রাজ্যগুলির ওপর 'পরমসত্ত্বা' (Paramountcy) লুপ্ত হলে জওহরলাল নেহরু ও জাতীয় কংগ্রেস তাদের স্বাধীন অস্তিত্ব অস্বীকার করে এবং সর্দার প্যাটেলের অধীনে 'দেশীয় রাজ্য দপ্তর' (সচিব ভি. পি. মেনন) গঠন করে।",
+        "'ভারতভুক্তির দলিল' (Instrument of Accession) ও কূটনৈতিক প্রয়াস: প্যাটেল ও লর্ড মাউন্টব্যাটেন দেশীয় রাজাদের বোঝান যে কেবল প্রতিরক্ষা, পররাষ্ট্র ও যোগাযোগ — এই তিনটি বিষয় ভারত সরকারের হাতে অর্পণ করলেই চলবে। বিনিময়ে রাজাদের খেতাব, অভ্যন্তরীণ স্বায়ত্তশাসন ও বার্ষিক রাজন্যভাতা (Privy Purse)-র প্রতিশ্রুতি দেওয়া হয়।",
+        "অধিকাংশ রাজ্যের শান্তিপূর্ণ সংযুক্তি: প্যাটেলের কূটনৈতিক বিচক্ষণতা, প্রজামণ্ডল আন্দোলনের চাপ ও দৃঢ় অবস্থানের ফলে ১৯৪৭ সালের ১৫ আগস্টের আগেই জুনাগড়, হায়দরাবাদ ও কাশ্মীর বাদে প্রায় সব দেশীয় রাজ্য (ত্রিবাঙ্কুর, যোধপুর, ভোপাল-সহ) ভারতভুক্তির দলিলে স্বাক্ষর করে।",
+        "জুনাগড়ের সংযুক্তি (গণভোট): গুজরাটের জুনাগড়ের নবাব পাকিস্তানে যোগ দেওয়ার চেষ্টা করলে তীব্র প্রজাবিদ্রোহ ঘটে; ভারতীয় সেনা শৃঙ্খলা ফেরানোর পর ১৯৪৮ সালের ফেব্রুয়ারিতে গণভোটের মাধ্যমে জুনাগড় ভারতভুক্ত হয়।",
+        "হায়দরাবাদের সংযুক্তি ('অপারেশন পোলো'): নিজামের একগুঁয়েমি ও রাজাকার বাহিনীর অত্যাচারের অবসান ঘটাতে ১৯৪৮ সালের ১৩–১৭ সেপ্টেম্বর মেজর জেনারেল জয়ন্তনাথ চৌধুরীর নেতৃত্বে 'অপারেশন পোলো' অভিযানে হায়দরাবাদ ভারতভুক্ত হয়।",
+        "কাশ্মীরের সংযুক্তি (২৬ অক্টোবর, ১৯৪৭): পাক-হানাদার বাহিনীর আক্রমণের মুখে রাজা হরি সিং ১৯৪৭ সালের ২৬ অক্টোবর ভারতভুক্তির দলিলে স্বাক্ষর করলে জম্মু ও কাশ্মীর ভারতের অঙ্গরাজ্য হয়। এভাবেই প্যাটেল অখণ্ড ভারত গড়ে তোলেন।"
+      ],
+      "stepsEn": [
+        "States Department (June 1947): Rejecting princely claims to separate sovereignty after the lapse of British Paramountcy, India created the States Department headed by Sardar Patel with V. P. Menon as Secretary.",
+        "Instrument of Accession & Diplomacy: Patel and Mountbatten persuaded rulers to cede only Defence, External Affairs, and Communications in return for titles, internal autonomy, and Privy Purses.",
+        "Peaceful Accession of the Vast Majority: Combining diplomacy with Praja Mandal popular pressure, Patel brought nearly all 565 states (including Travancore, Bhopal, Jodhpur) into India before 15 August 1947.",
+        "Junagadh (Plebiscite): After the Nawab fled amid popular revolt against his pro-Pakistan move, a February 1948 plebiscite overwhelmingly integrated Junagadh into India.",
+        "Hyderabad (Operation Polo): Following Breakdown of talks and Razakar violence, a swift five-day military action (13–17 Sept 1948) secured Hyderabad's accession.",
+        "Kashmir (26 Oct 1947): Facing Pakistani tribal invasion, Maharaja Hari Singh signed the Instrument of Accession on 26 October 1947, completing the territorial unification of India."
+      ],
+      "examinerTipBn": "দেশীয় রাজ্য দপ্তর (সর্দার প্যাটেল + ভি. পি. মেনন), 'Instrument of Accession' (৩টি বিষয় + রাজন্যভাতা) এবং তিনটি জটিল রাজ্যের সমাধান — জুনাগড় (গণভোট), হায়দরাবাদ (অপারেশন পোলো) ও কাশ্মীর (২৬ অক্টোবর ১৯৪৭) — সুস্পষ্টভাবে লিখলে ৪/৪ নিশ্চিত।",
+      "examinerTipEn": "Cover the States Department (Patel + V. P. Menon), Instrument of Accession, and the three holdouts—Junagadh (plebiscite), Hyderabad (Operation Polo), and Kashmir (26 Oct 1947).",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q4.8",
+      "qNo": "4.8",
+      "group": "D",
+      "groupTitleBn": "বিভাগ 'ঘ' — বিশ্লেষণধর্মী প্রশ্ন (৪ নম্বর)",
+      "groupTitleEn": "Group D — Analytical Questions (4 Marks)",
+      "marks": 4,
+      "type": "long",
+      "topicBn": "অধ্যায় ৮: উত্তর-ঔপনিবেশিক ভারত (১৯৪৭–১৯৬৪)",
+      "topicEn": "Ch 8: Post-Colonial India (1947–1964)",
+      "questionBn": "উপবিভাগ ঘ.৪: কীভাবে কাশ্মীর সমস্যার সৃষ্টি হয়?",
+      "questionEn": "Sub-group D.4: How did the Kashmir Problem originate?",
+      "answerBn": "১৯৪৭ খ্রিস্টাব্দে ভারতের স্বাধীনতা ও দেশভাগের সময় জম্মু ও কাশ্মীরের মহারাজা হরি সিংয়ের দোলাচল এবং পাকিস্তানের সামরিক আগ্রাসনের ফলেই দক্ষিণ এশিয়ার অন্যতম জটিল ভূ-রাজনৈতিক সংকট 'কাশ্মীর সমস্যা'-র সৃষ্টি হয়।",
+      "answerEn": "The Kashmir Problem originated in 1947 from Maharaja Hari Singh's indecision over accession at Independence, followed by Pakistan's armed tribal invasion in October 1947, leading to Kashmir's legal accession to India and the first Indo–Pak conflict.",
+      "stepsBn": [
+        "ভৌগোলিক গুরুত্ব ও জনবিন্যাস: ভারত, পাকিস্তান, চিন ও তিব্বতের সীমান্তবর্তী কৌশলগত অঞ্চল জম্মু ও কাশ্মীরের শাসক ছিলেন হিন্দু রাজা হরি সিং, কিন্তু জনসংখ্যার প্রায় ৭৭% ছিল মুসলিম (শেখ আবদুল্লাহর নেতৃত্বাধীন ধর্মনিরপেক্ষ 'ন্যাশনাল কনফারেন্স' ছিল সর্বাধিক জনপ্রিয় দল)।",
+        "মহারাজা হরি সিংয়ের স্বাধীন থাকার ইচ্ছা: ১৯৪৭ সালের ১৫ আগস্ট হরি সিং ভারত বা পাকিস্তান কোনো রাষ্ট্রেই যোগ না দিয়ে স্বাধীন থাকার চেষ্টা করেন এবং পাকিস্তানের সঙ্গে 'স্থিতাবস্থা চুক্তি' স্বাক্ষর করেন।",
+        "পাকিস্তানি হানাদার বাহিনীর আক্রমণ (২২ অক্টোবর, ১৯৪৭): কাশ্মীর বলপূর্বক দখলের লক্ষ্যে পাকিস্তান অর্থনৈতিক অবরোধ সৃষ্টি করে এবং ২২ অক্টোবর ১৯৪৭ পাকিস্তানি সেনার মদতপুষ্ট হাজার হাজার সশস্ত্র পাঠান কাবাইলি হানাদার কাশ্মীর আক্রমণ করে বারামুলা ধ্বংস করে শ্রীনগরের দিকে অগ্রসর হয়।",
+        "ভারতভুক্তির দলিল স্বাক্ষর (২৬ অক্টোবর, ১৯৪৭): অসহায় রাজা হরি সিং ভারতের সামরিক সাহায্য চাইলে লর্ড মাউন্টব্যাটেন ও নেহরু আইনত ভারতভুক্তির শর্ত দেন; ফলে ২৬ অক্টোবর ১৯৪৭ হরি সিং 'ভারতভুক্তির দলিলে' স্বাক্ষর করলে জম্মু ও কাশ্মীর বৈধভাবে ভারতের অন্তর্ভুক্ত হয়।",
+        "ভারতীয় সেনা অভিযান ও জরুরি সরকার: ২৭ অক্টোবর ভারতীয় সেনা বিমানযোগে শ্রীনগরে অবতরণ করে হানাদারদের পিছু হটিয়ে কাশ্মীরের দুই-তৃতীয়াংশ মুক্ত করে এবং শেখ আবদুল্লাহর নেতৃত্বে জরুরি প্রশাসন গঠিত হয়।",
+        "রাষ্ট্রসংঘে উত্থাপন ও যুদ্ধবিরতি (১৯৪৮–৪৯): প্রধানমন্ত্রী নেহরু ১ জানুয়ারি ১৯৪৮ বিষয়টি রাষ্ট্রসংঘের নিরাপত্তা পরিষদে নিয়ে যান। ১৯৪৯ সালের ১ জানুয়ারি যুদ্ধবিরতি কার্যকর হলেও উত্তর-পশ্চিমের এক-তৃতীয়াংশ পাকিস্তানের দখলে (পাক-অধিকৃত কাশ্মীর / 'আজাদ কাশ্মীর') থেকে যায় — এভাবেই স্থায়ী কাশ্মীর সমস্যার উদ্ভব হয়।"
+      ],
+      "stepsEn": [
+        "Strategic Location & Demography: Bordering India, Pakistan, and China, Jammu & Kashmir had a Hindu ruler (Maharaja Hari Singh) and a ~77% Muslim population largely backing Sheikh Abdullah's secular National Conference.",
+        "Hari Singh's Indecision: In August 1947, Hari Singh sought independence and signed a Standstill Agreement with Pakistan.",
+        "Pakistani Tribal Invasion (22 Oct 1947): Seeking annexation by force, Pakistan backed thousands of armed Pathan tribesmen who invaded Kashmir on 22 October, sacking Baramulla and threatening Srinagar.",
+        "Instrument of Accession (26 Oct 1947): India made formal accession a precondition for military aid; Hari Singh signed the legal Instrument of Accession on 26 October 1947.",
+        "Indian Airlift & Administration: Indian troops landed in Srinagar on 27 October 1947, clearing invaders from two-thirds of the state while Sheikh Abdullah led the emergency administration.",
+        "UN Reference & Ceasefire (1948–49): PM Nehru approached the UN Security Council (1 Jan 1948). The UN ceasefire (1 Jan 1949) left one-third under Pakistani occupation (PoK), institutionalizing the Kashmir dispute."
+      ],
+      "examinerTipBn": "২২ অক্টোবর ১৯৪৭ (হানাদার আক্রমণ), ২৬ অক্টোবর (ভারতভুক্তির দলিল), ২৭ অক্টোবর (ভারতীয় সেনা অবতরণ), শেখ আবদুল্লাহ ও রাষ্ট্রসংঘের যুদ্ধবিরতি (১৯৪৮–৪৯) — এই তারিখ-নির্ভর ধাপগুলি দিলে ৪/৪ নিশ্চিত।",
+      "examinerTipEn": "Include the exact dates: 22 Oct 1947 (invasion), 26 Oct (accession), 27 Oct (Indian troops), Sheikh Abdullah, and 1948–49 UN ceasefire.",
+      "importanceScore": 94,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2018,
+        2019,
+        2023,
+        2025
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q5.1",
+      "qNo": "5.1",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — রচনাধর্মী প্রশ্ন (৮ নম্বর)",
+      "groupTitleEn": "Group E — Essay Questions (8 Marks)",
+      "marks": 8,
+      "type": "long",
+      "topicBn": "অধ্যায় ২: সংস্কার: বৈশিষ্ট্য ও পর্যালোচনা",
+      "topicEn": "Ch 2: Reform: Characteristics and Observations",
+      "questionBn": "বিদ্যাসাগরের নেতৃত্বে বিধবাবিবাহ আন্দোলনের সংক্ষিপ্ত বিবরণ দাও। বিদ্যাসাগর কতটা সাফল্য অর্জন করেছিলেন? (৫ + ৩ = ৮)",
+      "questionEn": "Give a brief account of the Widow Remarriage Movement led by Vidyasagar. How far did Vidyasagar succeed? (5 + 3 = 8)",
+      "answerBn": "উনিশ শতকে বাংলায় অসহায় হিন্দু বাল্যবিধবাদের করুণ যন্ত্রণা মোচনের জন্য পণ্ডিত ঈশ্বরচন্দ্র বিদ্যাসাগর (১৮২০–১৮৯১) শাস্ত্রীয় যুক্তি, গণ-আবেদন ও অদম্য ব্যক্তিগত ত্যাগের মাধ্যমে যে ঐতিহাসিক আন্দোলন গড়ে তোলেন, তার ফলে ১৮৫৬ খ্রিস্টাব্দের ২৬ জুলাই বিধবাবিবাহ আইনসিদ্ধ হয়। আইনি সাফল্য ও সামাজিক সচেতনতা সৃষ্টিতে তিনি অসামান্য সফল হলেও রক্ষণশীল সমাজের তীব্র বিরোধিতায় এর ব্যাপক সামাজিক প্রসার সীমিত ছিল।",
+      "answerEn": "In 19th-century Bengal, Pandit Ishwar Chandra Vidyasagar (1820–1891) waged a monumental scriptural, legal, and moral crusade to end the misery of Hindu child widows, resulting in the Hindu Widows' Remarriage Act of 26 July 1856. While achieving historic legal victory and social awakening, entrenched orthodoxy limited its widespread practical adoption.",
+      "stepsBn": [
+        "【প্রথম অংশ: বিদ্যাসাগরের নেতৃত্বে বিধবাবিবাহ আন্দোলনের বিবরণ (৫ নম্বর)】\n১. পটভূমি ও মানবিক তাগিদ: ১৮২৯ সালে সতীদাহপ্রথা রদ হলেও হিন্দু সমাজে অসংখ্য বাল্যবিধবার জীবন ছিল চরম বঞ্চনা, বৈধব্যের কঠোর অনুশাসন ও নিগ্রহের শিকার। বাল্যকালে প্রতিবেশিনী বাল্যবিধবা ও মাতা ভগবতী দেবীর অনুপ্রেরণায় বিদ্যাসাগর এই প্রথার বিরুদ্ধে সংগ্রামে নামেন।",
+        "২. শাস্ত্রীয় প্রমাণ ও 'পরাশর সংহিতা': রক্ষণশীলদের মুখ বন্ধ করতে বিদ্যাসাগর ১৮৫৪ সালে 'তত্ত্ববোধিনী পত্রিকা'-য় প্রবন্ধ লেখেন এবং ১৮৫৫ সালের জানুয়ারিতে 'বিধবাবিবাহ প্রচলিত হওয়া উচিত কিনা এতদ্বিষয়ক প্রস্তাব' পুস্তিকায় 'পরাশর সংহিতা'-র শ্লোক উদ্ধৃত করে প্রমাণ করেন যে কলিকালে বিধবাবিবাহ সম্পূর্ণ শাস্ত্রসম্মত।",
+        "৩. রক্ষণশীলদের তীব্র বিরোধিতা ও দ্বিতীয় পুস্তিকা: রাজা রাধাকান্ত দেবের 'ধর্মসভা' ও গোঁড়া পণ্ডিতরা বিদ্যাসাগরের বিরুদ্ধে ৩০টির বেশি পুস্তিকা ও ৩৬,৭৬৩ জনের স্বাক্ষরিত বিরোধী আবেদনপত্র সরকারের কাছে পাঠায়। ১৮৫৫ সালের অক্টোবরে বিদ্যাসাগর দ্বিতীয় পুস্তিকায় সমস্ত আপত্তি খণ্ডন করেন এবং ৯৮৭ জন বিশিষ্ট নাগরিকের স্বাক্ষর-সহ আইন প্রণয়নের আবেদনপত্র আইনসভায় পেশ করেন।",
+        "৪. বিধবাবিবাহ আইন পাস (২৬ জুলাই, ১৮৫৬): বিদ্যাসাগরের যুক্তিপূর্ণ আবেদনের ভিত্তিতে লর্ড ডালহৌসির আমলে জে. পি. গ্রান্ট বিলটি উত্থাপন করেন এবং গভর্নর-জেনারেল লর্ড ক্যানিং ১৮৫৬ খ্রিস্টাব্দের ২৬ জুলাই '১৫ নং রেগুলেশন' (Hindu Widows' Remarriage Act XV of 1856) পাস করে বিধবাবিবাহকে আইনসিদ্ধ ঘোষণা করেন।",
+        "৫. বাস্তব রূপায়ণ ও প্রথম বিধবাবিবাহ (৭ ডিসেম্বর, ১৮৫৬): কেবল আইন পাস করেই বিদ্যাসাগর ক্ষান্ত হননি — ১৮৫৬ সালের ৭ ডিসেম্বর কলকাতার সুকিয়া স্ট্রিটে (রাজকৃষ্ণ বন্দ্যোপাধ্যায়ের বাড়িতে) সংস্কৃত কলেজের অধ্যাপক শ্রীশচন্দ্র বিদ্যারত্নের সঙ্গে বর্ধমানের বাল্যবিধবা কালীমতী দেবীর প্রথম আইনসম্মত বিধবাবিবাহ সম্পন্ন করেন।",
+        "【দ্বিতীয় অংশ: বিদ্যাসাগর কতটা সাফল্য অর্জন করেছিলেন? (৩ নম্বর)】\n৬. সাফল্যের দিকসমূহ: বিদ্যাসাগর নিজের অর্থে ঋণগ্রস্ত হয়েও প্রায় ৬০টি বিধবাবিবাহ দেন এবং ১৮৭০ সালে নিজ পুত্র নারায়ণচন্দ্রের সঙ্গে বিধবা ভবসুন্দরীর বিবাহ দিয়ে অনন্য দৃষ্টান্ত গড়েন। ১৮৭২ সালে 'হিন্দু ফ্যামিলি অ্যানুইটি ফান্ড' গড়েন। শান্তিপুরের তাঁতিরা শাড়ির পাড়ে তাঁর প্রশস্তি বোনে এবং দক্ষিণ ভারতে বীরেশলিঙ্গম পান্তুলু ('দক্ষিণ ভারতের বিদ্যাসাগর') ও পশ্চিম ভারতে মহাদেব গোবিন্দ রানাডে তাঁর আদর্শে অনুপ্রাণিত হন।",
+        "৭. সীমাবদ্ধতা ও রক্ষণশীল বাধা: ঐতিহাসিক বিনয় ঘোষ ও অশোক সেনের মতে, আইন পাস হলেও উনিশ শতকের রক্ষণশীল হিন্দু মধ্যবিত্ত সমাজে বিধবাবিবাহ ব্যাপক সামাজিক স্বীকৃতি পায়নি; আর্থিক লোভী বহু পাত্র বিবাহের পর স্ত্রীকে পরিত্যাগ করায় এবং অর্থকষ্টে বিদ্যাসাগর গভীর বেদনা অনুভব করেন।",
+        "【উপসংহার】 তাৎক্ষণিক সংখ্যার বিচারে সীমিত মনে হলেও বিদ্যাসাগরের বিধবাবিবাহ আন্দোলন ছিল ভারতের নারীমুক্তি ও মানবতাবাদী সমাজসংস্কারের এক অবিস্মরণীয় মাইলফলক।"
+      ],
+      "stepsEn": [
+        "Part I — Account of the Widow Remarriage Movement (5 Marks) — 1. Humanitarian Motivation: Even after Sati's abolition (1829), Hindu child widows endured harsh lifelong deprivation; moved by deep compassion, Vidyasagar took up their cause.",
+        "2. Scriptural Proof ('Parashara Samhita'): Publishing essays in 'Tattwabodhini' (1854) and his landmark tract in January 1855, he cited 'Parashara Samhita' to prove widow remarriage was sanctioned by Hindu scriptures.",
+        "3. Orthodox Backlash & Petitioning: Raja Radhakanta Deb's Dharma Sabha countered with 30+ pamphlets and a 36,763-signature counter-petition. Vidyasagar refuted all objections (Oct 1855) and submitted a 987-signature petition to the Legislative Council.",
+        "4. Enactment of Act XV (26 July 1856): Introduced by J. P. Grant under Dalhousie and enacted under Lord Canning on 26 July 1856, the Hindu Widows' Remarriage Act legalized widow remarriage.",
+        "5. First Legal Widow Remarriage (7 Dec 1856): Vidyasagar personally arranged the first legal widow marriage in Kolkata between Pandit Srishchandra Vidyaratna and child widow Kalimati Devi.",
+        "Part II — Assessment of Success (3 Marks) — 6. Achievements: Sponsored around 60 widow remarriages at great personal expense, married his own son Narayan Chandra to widow Bhabasundari (1870), founded the Hindu Family Annuity Fund (1872), and inspired reformers nationwide like Kandukuri Veeresalingam ('Vidyasagar of South India') and M. G. Ranade.",
+        "7. Limitations: Entrenched social orthodoxy prevented wide acceptance among upper-caste families, and opportunistic grooms caused Vidyasagar financial debt and personal anguish.",
+        "Conclusion: Despite limited numbers in his lifetime, Vidyasagar's legal victory and moral courage laid a permanent cornerstone of Indian women's emancipation."
+      ],
+      "examinerTipBn": "৫+৩ নম্বর বিভাজন মেনে লিখবে: 'পরাশর সংহিতা', ৯৮৭ বনাম ৩৬,৭৬৩ স্বাক্ষর, ২৬ জুলাই ১৮৫৬ (আইন ১৫), ৭ ডিসেম্বর ১৮৫৬ (শ্রীশচন্দ্র বিদ্যারত্ন ও কালীমতী দেবী), পুত্র নারায়ণচন্দ্রের বিবাহ, বীরেশলিঙ্গম পান্তুলু এবং শেষে ভারসাম্যপূর্ণ সীমাবদ্ধতা — এই সবকটি থাকলে ৭.৫–৮/৮ নিশ্চিত।",
+      "examinerTipEn": "Structure strictly 5+3: cite Parashara Samhita, 987 vs. 36,763 signatures, Act XV (26 July 1856), 7 Dec 1856 marriage (Srishchandra Vidyaratna & Kalimati Devi), son Narayan Chandra, Veeresalingam, and realistic limitations.",
+      "importanceScore": 96,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2019,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q5.2",
+      "qNo": "5.2",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — রচনাধর্মী প্রশ্ন (৮ নম্বর)",
+      "groupTitleEn": "Group E — Essay Questions (8 Marks)",
+      "marks": 8,
+      "type": "long",
+      "topicBn": "অধ্যায় ৫: বিকল্প চিন্তা ও উদ্যোগ",
+      "topicEn": "Ch 5: Alternative Ideas and Initiatives",
+      "questionBn": "বাংলায় কারিগরি শিক্ষার বিকাশের সংক্ষিপ্ত বিবরণ দাও। (৮)",
+      "questionEn": "Give a brief account of the development of technical education in Bengal. (8)",
+      "answerBn": "উনিশ শতকের মধ্যভাগ থেকে বিশ শতকের প্রথমার্ধ পর্যন্ত বাংলায় সরকারি প্রয়োজন ও স্বদেশি আত্মনির্ভরতার তাগিদে কারিগরি ও প্রকৌশল শিক্ষার উল্লেখযোগ্য বিকাশ ঘটে — যার সূচনা ১৮৫৬ সালে বেঙ্গল ইঞ্জিনিয়ারিং কলেজ থেকে এবং চূড়ান্ত সার্থকতা ১৯০৬ সালের বেঙ্গল টেকনিক্যাল ইনস্টিটিউট (বর্তমান যাদবপুর বিশ্ববিদ্যালয়) ও কলকাতা বিজ্ঞান কলেজ প্রতিষ্ঠার মধ্য দিয়ে।",
+      "answerEn": "From the mid-19th to early 20th century, technical and engineering education in Bengal evolved through both colonial public-works needs and Swadeshi self-reliance—progressing from Bengal Engineering College (1856) to the Bengal Technical Institute (1906, now Jadavpur University) and Calcutta University's Science College (1914).",
+      "stepsBn": [
+        "【ভূমিকা】 ঔপনিবেশিক শিক্ষাব্যবস্থা মূলত কেরানি তৈরির জন্য পুঁথিগত কলা-শিক্ষায় জোর দিলেও রেলপথ, টেলিগ্রাফ, পূর্তকার্য এবং পরবর্তীতে স্বদেশি শিল্পায়নের প্রয়োজনে বাংলায় কারিগরি শিক্ষার বিকাশ অনিবার্য হয়ে ওঠে।",
+        "১. বাঙালির প্রারম্ভিক কারিগরি প্রতিভা: ১৮২০ খ্রিস্টাব্দে শ্রীরামপুরের বাঙালি কারিগর গোলকচন্দ্র নন্দী কোনো বিদেশি সাহায্য ছাড়াই বাষ্পীয় ইঞ্জিন নির্মাণ করেন এবং ১৮৫২ সালে প্রথম ভারতীয় টেলিগ্রাফ ইঞ্জিনিয়ার শিবচন্দ্র নন্দী অল্প ব্যয়ে পদ্মার নিচ দিয়ে সাবমেরিন টেলিগ্রাফ তার পাতেন।",
+        "২. বেঙ্গল ইঞ্জিনিয়ারিং কলেজ, শিবপুর (১৮৫৬): লর্ড ডালহৌসির আমলে পূর্তবিভাগের দক্ষ প্রকৌশলী তৈরির লক্ষ্যে ১৮৫৬ সালের ২৪ নভেম্বর কলকাতার রাইটার্স বিল্ডিংয়ে 'ক্যালকাটা সিভিল ইঞ্জিনিয়ারিং কলেজ' প্রতিষ্ঠিত হয়; ১৮৮০ সালে এটি হাওড়ার শিবপুরে স্থানান্তরিত হয়ে 'বেঙ্গল ইঞ্জিনিয়ারিং কলেজ' (বর্তমান IIEST শিবপুর) নামে খ্যাতি লাভ করে।",
+        "৩. প্রমথনাথ বসু ও আচার্য প্রফুল্লচন্দ্র রায়ের উদ্যোগ: ভূতাত্ত্বিক প্রমথনাথ বসু ভারতে কারিগরি শিক্ষার প্রসারের জন্য 'ইন্ডিয়ান ইন্ডাস্ট্রিয়াল অ্যাসোসিয়েশন' (১৮৯১) গড়েন। আচার্য প্রফুল্লচন্দ্র রায় ১৯০১ সালে 'বেঙ্গল কেমিক্যাল অ্যান্ড ফার্মাসিউটিক্যাল ওয়ার্কস' প্রতিষ্ঠা করে ফলিত রসায়ন ও স্বদেশি শিল্পোদ্যোগে যুগান্তকারী দৃষ্টান্ত রাখেন।",
+        "৪. যোগেশচন্দ্র ঘোষ ও বিদেশে কারিগরি শিক্ষাবৃত্তি (১৯০৪): ১৯০৪ সালে যোগেশচন্দ্র ঘোষ 'অ্যাসোসিয়েশন ফর দ্য অ্যাডভান্সমেন্ট অব সায়েন্টিফিক অ্যান্ড ইন্ডাস্ট্রিয়াল এডুকেশন' গঠন করে মেধাবী বাঙালি ছাত্রদের জাপান, আমেরিকা ও ইউরোপে কারিগরি বিদ্যা শিখতে পাঠানোর ব্যবস্থা করেন।",
+        "৫. জাতীয় শিক্ষা পরিষদ (১৯০৬) ও বেঙ্গল টেকনিক্যাল ইনস্টিটিউট (BTI): বঙ্গভঙ্গ-বিরোধী আন্দোলনের পর্বে ১৯০৬ সালের ১১ মার্চ রাসবিহারী ঘোষের সভাপতিত্বে 'জাতীয় শিক্ষা পরিষদ' এবং ২৫ জুলাই তারকনাথ পালিতের অর্থানুকূল্যে 'বেঙ্গল টেকনিক্যাল ইনস্টিটিউট' (প্রথম অধ্যক্ষ প্রমথনাথ বসু) প্রতিষ্ঠিত হয়। ১৯১০ সালে বেঙ্গল ন্যাশনাল কলেজ BTI-এর সঙ্গে যুক্ত হয়; ১৯২১-এ প্রথম কেমিক্যাল ইঞ্জিনিয়ারিং চালু হয়, ১৯২৪-এ যাদবপুরে স্থানান্তরিত হয় এবং ১৯৫৫ সালে এটি 'যাদবপুর বিশ্ববিদ্যালয়'-এ রূপান্তরিত হয়।",
+        "৬. কলকাতা বিজ্ঞান কলেজ (১৯১৪) ও বসু বিজ্ঞান মন্দির (১৯১৭): স্যার তারকনাথ পালিত ও স্যার রাসবিহারী ঘোষের বিপুল অর্থদানে স্যার আশুতোষ মুখোপাধ্যায় ১৯১৪ সালে 'কলকাতা বিশ্ববিদ্যালয় বিজ্ঞান কলেজ' (রাজাবাজার সায়েন্স কলেজ) স্থাপন করেন, যেখানে ফলিত পদার্থবিদ্যা ও ফলিত রসায়নের পঠনপাঠন শুরু হয়। ১৯১৭ সালে জগদীশচন্দ্র বসু 'বসু বিজ্ঞান মন্দির' প্রতিষ্ঠা করেন।",
+        "৭. রবীন্দ্রনাথের শ্রীনিকেতন (১৯২২) ও কারিগরি শিল্প: ১৯২২ সালে রবীন্দ্রনাথ ঠাকুর শ্রীনিকেতনে গ্রামীণ বৃত্তি ও কুটিরশিল্প-নির্ভর ব্যবহারিক কারিগরি শিক্ষার প্রবর্তন করেন।",
+        "【উপসংহার】 সরকারি উদাসীনতা সত্ত্বেও বাংলার বিজ্ঞানসাধক ও দেশপ্রেমিক দানবীরদের প্রচেষ্টায় গড়ে ওঠা এই কারিগরি প্রতিষ্ঠানগুলিই স্বাধীন ভারতের শিল্পায়ন ও প্রযুক্তিগত অগ্রগতির মূল ভিত্তি স্থাপন করেছিল।"
+      ],
+      "stepsEn": [
+        "Introduction: While colonial education prioritized clerical arts degrees, public works expansion and later Swadeshi industrialization drove significant growth in Bengal's technical education.",
+        "1. Early Bengali Technical Pioneers: Golakchandra built an indigenous steam engine at Serampore (1820), and Sibchandra Nandi laid the first submarine telegraph cable across the Padma (1852).",
+        "2. Bengal Engineering College, Shibpur (1856): Founded on 24 Nov 1856 as Calcutta Civil Engineering College to train public-works engineers, shifting to Shibpur in 1880 (today IIEST Shibpur).",
+        "3. Pramathanath Bose & Acharya P. C. Ray: Geologist P. N. Bose founded the Indian Industrial Association (1891); Acharya P. C. Ray launched Bengal Chemical & Pharmaceutical Works (1901), inspiring applied industrial chemistry.",
+        "4. Overseas Technical Scholarships (1904): Jogesh Chandra Ghosh founded the Association for the Advancement of Scientific and Industrial Education (1904) to send Bengali students to Japan, the US, and Europe.",
+        "5. National Council of Education & Bengal Technical Institute (1906): Alongside NCE (11 March 1906), Taraknath Palit funded BTI (25 July 1906; Principal P. N. Bose). Absorbing Bengal National College (1910), it launched India's first Chemical Engineering course (1921), moved to Jadavpur (1924), and became Jadavpur University (1955).",
+        "6. University College of Science (1914) & Bose Institute (1917): Using endowments from Palit and Rashbehari Ghosh, Sir Ashutosh Mukherjee created Calcutta Science College (1914) for applied physics and chemistry; J. C. Bose founded Bose Institute (1917).",
+        "7. Sriniketan Vocational Crafts (1922): Tagore promoted rural craft, agricultural, and vocational technology at Sriniketan.",
+        "Conclusion: Built largely through Bengali philanthropic vision, these institutions laid the engineering and technological foundation of modern India."
+      ],
+      "examinerTipBn": "কালানুক্রমিক ধারাবাহিকতা বজায় রাখবে: গোলকচন্দ্র/শিবচন্দ্র নন্দী → ১৮৫৬ বেঙ্গল ইঞ্জিনিয়ারিং কলেজ → ১৯০১ বেঙ্গল কেমিক্যাল → ১৯০৪ যোগেশচন্দ্র ঘোষ → ১৯০৬ BTI (১৯৫৫ যাদবপুর বিশ্ববিদ্যালয়) → ১৯১৪ কলকাতা বিজ্ঞান কলেজ।",
+      "examinerTipEn": "Maintain chronological flow: Golakchandra/Sibchandra → 1856 BE College → 1901 Bengal Chemical → 1904 Jogesh Chandra Ghosh → 1906 BTI (Jadavpur Univ 1955) → 1914 Science College.",
+      "importanceScore": 93,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2024
+      ]
+    },
+    {
+      "id": "pyq-hist-2019-q5.3",
+      "qNo": "5.3",
+      "group": "E",
+      "groupTitleBn": "বিভাগ 'ঙ' — রচনাধর্মী প্রশ্ন (৮ নম্বর)",
+      "groupTitleEn": "Group E — Essay Questions (8 Marks)",
+      "marks": 8,
+      "type": "long",
+      "topicBn": "অধ্যায় ৭: বিশ শতকের ভারতে নারী, ছাত্র ও প্রান্তিক জনগোষ্ঠীর আন্দোলন",
+      "topicEn": "Ch 7: Women, Student and Marginal People's Movements in 20th Century India",
+      "questionBn": "বঙ্গভঙ্গ-বিরোধী আন্দোলনে নারীসমাজ কীভাবে অংশগ্রহণ করেছিল? তাদের আন্দোলনের সীমাবদ্ধতা কী? (৫ + ৩ = ৮)",
+      "questionEn": "How did women participate in the Anti-Partition Movement of Bengal? What were the limitations of their movement? (5 + 3 = 8)",
+      "answerBn": "১৯০৫ খ্রিস্টাব্দে লর্ড কার্জনের বঙ্গভঙ্গের প্রতিবাদে বাংলার অন্তঃপুরবাসিনী নারীসমাজ প্রথমবারের মতো বৃহৎ পরিসরে ভারতের জাতীয় আন্দোলনে অংশগ্রহণ করে — অরন্ধন, রাখীবন্ধন, বিদেশি পণ্য বর্জন, স্বদেশি ভাণ্ডার গঠন ও বিপ্লবীদের সহায়তার মাধ্যমে তাঁরা আন্দোলনে অভূতপূর্ব প্রাণসঞ্চার করেন। তবে মূলত শহুরে ও উচ্চবর্ণের হিন্দু পরিবারে সীমাবদ্ধ থাকা এবং স্বাধীন নেতৃত্বের অভাব ছিল এই অংশগ্রহণের প্রধান সীমাবদ্ধতা।",
+      "answerEn": "During the 1905 Anti-Partition Swadeshi Movement, Bengali women stepped out of domestic seclusion into the national struggle for the first time on a mass scale—observing Arandhan and Rakhibandhan, boycotting foreign goods, promoting Swadeshi stores, and aiding nationalists. Yet their participation remained largely urban, upper-caste Hindu, and subordinate to male leadership.",
+      "stepsBn": [
+        "【প্রথম অংশ: বঙ্গভঙ্গ-বিরোধী আন্দোলনে নারীসমাজের অংশগ্রহণ (৫ নম্বর)】\n১. অরন্ধন ও রাখীবন্ধন উৎসব (১৬ অক্টোবর, ১৯০৫): বঙ্গভঙ্গ কার্যকর হওয়ার দিন আচার্য রামেন্দ্রসুন্দর ত্রিবেদীর আহ্বানে ('বঙ্গলক্ষ্মীর ব্রতকথা') বাংলার ঘরে ঘরে মহিলারা উনুনে আগুন না জ্বালিয়ে 'অরন্ধন' পালন করেন এবং রবীন্দ্রনাথের আহ্বানে হিন্দু-মুসলিম ঐক্যের প্রতীক 'রাখীবন্ধন' উৎসবে শামিল হন।",
+        "২. বিদেশি পণ্য বর্জন ও স্বদেশি গ্রহণ: বাংলার গৃহবধূ ও ছাত্রীরা বিলাতি কাপড়, লবণ, চিনি ও কাচের চুড়ি ভেঙে বর্জন করেন এবং স্বদেশি খদ্দর ও চরকার ব্যবহার বাড়ান। লেডি অবলা বসুর উদ্যোগে মেরি কার্পেন্টার হলে প্রায় এক হাজার মহিলা স্বদেশি শপথ গ্রহণ করেন।",
+        "৩. নারী সংগঠন ও স্বদেশি শিল্পোদ্যোগ: সরলাদেবী চৌধুরানী স্বদেশি পণ্য বিক্রির জন্য 'লক্ষ্মীর ভাণ্ডার' স্থাপন করেন এবং 'বীরাষ্টমী' ও 'প্রতাপাদিত্য উৎসব' চালু করেন। স্বর্ণকুমারী দেবীর 'সখী সমিতি' ও হিরণ্ময়ী দেবীর 'মহিলা শিল্পাশ্রম' স্বদেশি হস্তশিল্প প্রসারে গুরুত্বপূর্ণ ভূমিকা নেয়।",
+        "৪. প্রচার, অর্থসংগ্রহ ও পত্রিকা সম্পাদনা: সরলাদেবী সম্পাদিত 'ভারতী', কুমুদিনী মিত্রের 'সুপ্রভাত' এবং মুর্শিদাবাদের গিরিজাসুন্দরী, বরিশালের সরোজিনী বসু, খুলনার লাবণ্যপ্রভা দত্ত ও ঢাকার ব্রহ্মময়ী সেন প্রমুখ স্বদেশি তহবিলে সোনার গহনা দান ও গণসচেতনতা প্রচার করেন। মুসলিম লেখিকা খায়রুন্নেসা 'নবনূর' পত্রিকায় 'স্বদেশানুরাগ' প্রবন্ধ লেখেন।",
+        "৫. বিপ্লবীদের গোপন সহায়তা ও 'ভগিনী নিবেদিতা': ভগিনী নিবেদিতা স্বদেশি ও অনুশীলন বিপ্লবীদের প্রেরণা জোগান; বীরভূমের দুকড়িবালা দেবী, ননীবালা দেবী ও সৌদামিনী দেবীর মতো নারীরা বিপ্লবীদের আশ্রয় ও অস্ত্র সংরক্ষণে সাহসী ভূমিকা নেন।",
+        "【দ্বিতীয় অংশ: আন্দোলনের সীমাবদ্ধতা (৩ নম্বর)】\n৬. শহুরে ও উচ্চবর্ণের হিন্দু পরিমণ্ডলে সীমাবদ্ধতা: অংশগ্রহণকারী নারীদের অধিকাংশই ছিলেন কলকাতা ও মফস্বল শহরের শিক্ষিত, সচ্ছল ও উচ্চবর্ণের হিন্দু পরিবারের সদস্যা; গ্রামবাংলার দরিদ্র কৃষক-শ্রমিক পরিবারের নারীরা এতে ব্যাপকভাবে যুক্ত হননি।",
+        "৭. মুসলিম ও নিম্নবর্ণের নারীদের অনুপস্থিতি: অরন্ধন, ব্রতকথা, গঙ্গাস্নান ও 'বন্দেমাতরম'-এর মতো হিন্দু ধর্মীয় প্রতীকের আধিক্যের ফলে মুসলিম সমাজের (খায়রুন্নেসা প্রমুখ অল্প ব্যতিক্রম বাদে) এবং নিম্নবর্ণের নারীদের অংশগ্রহণ ছিল নগণ্য।",
+        "৮. স্বাধীন নেতৃত্ব ও স্বতন্ত্র সংগঠনের অভাব: নারীরা মূলত পিতা, স্বামী বা পুত্রদের (পুরুষ নেতৃত্বের) নির্দেশিত গণ্ডি ও ঘরোয়া কর্মসূচির (অরন্ধন, চুড়ি ভাঙা) মধ্যেই কাজ করেছেন — রাস্তায় প্রত্যক্ষ পিকেটিং বা স্বাধীন রাজনৈতিক নেতৃত্ব তখনও গড়ে ওঠেনি।",
+        "【উপসংহার】 এসব সীমাবদ্ধতা সত্ত্বেও বঙ্গভঙ্গ-বিরোধী আন্দোলনই ভারতীয় নারীদের প্রথম রাজনৈতিক জাগরণের দরজা খুলে দিয়েছিল, যা পরবর্তীকালে অসহযোগ, আইন অমান্য ও ভারত ছাড়ো আন্দোলনে বিশাল রূপ ধারণ করে।"
+      ],
+      "stepsEn": [
+        "Part I — Women's Participation in the Anti-Partition Movement (5 Marks) — 1. Arandhan & Rakhibandhan (16 Oct 1905): Responding to Ramendrasundar Trivedi ('Bangalakshmir Bratakatha'), Bengali women kept kitchen hearths unlit ('Arandhan') and joined Tagore's Rakhibandhan for Hindu–Muslim solidarity.",
+        "2. Boycott & Swadeshi Vows: Women broke foreign glass bangles, boycotted British cloth and salt, and around 1,000 women took Swadeshi pledges at Mary Carpenter Hall under Lady Abala Bose.",
+        "3. Organizations & Swadeshi Stores: Sarala Devi Chaudhurani ran 'Lakshmir Bhandar' to market indigenous crafts and organized Birashtami festivals; Swarnakumari Devi's 'Sakhi Samiti' promoted women's artisanal goods.",
+        "4. Press, Fund-Raising & Mofussil Reach: Journals like 'Bharati' (Sarala Devi), 'Suprabhat' (Kumudini Mitra), and Muslim writer Khairunnessa ('Swadeshanurag' in 'Nabanoor') spread patriotism; women donated jewellery across Barisal, Dhaka, Khulna, and Murshidabad.",
+        "5. Support to Revolutionaries: Sister Nivedita inspired nationalists, while brave women like Dukoribala Devi and Nanibala Devi sheltered fugitives and hid arms.",
+        "Part II — Limitations (3 Marks) — 6. Urban & Upper-Caste Base: Participation remained confined mostly to educated, affluent, urban upper-caste Hindu households, bypassing rural peasant women.",
+        "7. Minimal Muslim & Lower-Caste Involvement: Heavy use of Hindu cultural symbols (Bratakatha, Ganga bath, Arandhan) alienated most Muslim and lower-caste women.",
+        "8. Lack of Autonomous Leadership: Women largely operated within domestic spaces under male family guidance rather than exercising independent public leadership or street picketing.",
+        "Conclusion: Despite these limits, the 1905 movement broke the barrier of seclusion and paved the path for mass women's leadership in later Gandhian and revolutionary struggles."
+      ],
+      "examinerTipBn": "৫+৩ কাঠামো অনুসরণ করো: প্রথম অংশে অরন্ধন (রামেন্দ্রসুন্দর ত্রিবেদী), রাখীবন্ধন, লক্ষ্মীর ভাণ্ডার, অবলা বসু, কুমুদিনী মিত্র ও খায়রুন্নেসা; দ্বিতীয় অংশে ৩টি সুস্পষ্ট সীমাবদ্ধতা (শহুরে-উচ্চবর্ণ, ধর্মীয় প্রতীকের ফলে মুসলিম নারীর অনুপস্থিতি, স্বাধীন নেতৃত্বের অভাব) লিখলে ৮/৮ পাবে।",
+      "examinerTipEn": "Follow a crisp 5+3 split: Part I covers Arandhan, Rakhibandhan, Lakshmir Bhandar, Abala Bose, and Khairunnessa; Part II lists three clear limitations (urban upper-caste base, religious symbolism, lack of independent leadership).",
+      "importanceScore": 95,
+      "importanceTier": "Must-Do Board Classic",
+      "repeatedYears": [
+        2017,
+        2019,
+        2020,
+        2025
+      ]
+    }
+  ]
+}

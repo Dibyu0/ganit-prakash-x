@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
-import { Maximize2, X, Compass, Box, Triangle, BarChart3, TrendingUp } from 'lucide-react';
+import { Maximize2, X, Compass, Box, Triangle, BarChart3, TrendingUp, MapPin, FlaskConical } from 'lucide-react';
 import type { DiagramSpec } from '../../types/book';
 import { GeometryDiagram } from './GeometryDiagram';
 import { Solid3DDiagram } from './Solid3DDiagram';
 import { HeightsDiagram } from './HeightsDiagram';
 import { StatisticsDiagram } from './StatisticsDiagram';
 import { ParabolaDiagram, ChartDiagram } from './ParabolaAndChartDiagram';
+import { IndiaMapDiagram } from './IndiaMapDiagram';
+import { ScienceDiagram } from './ScienceDiagram';
 import { MathText } from '../MathText';
 
 interface Props {
@@ -27,6 +29,10 @@ function getDiagramBadge(type: DiagramSpec['type']) {
       return { label: 'Quadratic Curve', icon: TrendingUp };
     case 'chart':
       return { label: 'Visual Model', icon: BarChart3 };
+    case 'map-india':
+      return { label: 'India Map Pointing', icon: MapPin };
+    case 'science':
+      return { label: 'Labeled Science Figure', icon: FlaskConical };
   }
 }
 
@@ -49,6 +55,10 @@ export const MathDiagram: React.FC<Props> = ({ spec, compact = false }) => {
         return <ParabolaDiagram spec={spec} />;
       case 'chart':
         return <ChartDiagram spec={spec} />;
+      case 'map-india':
+        return <IndiaMapDiagram spec={spec} />;
+      case 'science':
+        return <ScienceDiagram spec={spec} />;
     }
   };
 
@@ -70,11 +80,11 @@ export const MathDiagram: React.FC<Props> = ({ spec, compact = false }) => {
           <button
             type="button"
             onClick={() => setExpanded(true)}
-            className="p-1.5 rounded-lg text-[var(--ink-muted)] hover:text-[var(--ink-primary)] hover:bg-[var(--bg-surface-alt)] transition shrink-0 cursor-pointer"
+            className="w-10 h-10 rounded-xl text-[var(--ink-muted)] hover:text-[var(--ink-primary)] hover:bg-[var(--bg-surface-alt)] flex items-center justify-center transition shrink-0 cursor-pointer"
             title="Inspect diagram fullscreen"
             aria-label="Expand diagram"
           >
-            <Maximize2 className="w-3.5 h-3.5" />
+            <Maximize2 className="w-4 h-4" />
           </button>
         </div>
 

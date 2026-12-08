@@ -1,5 +1,5 @@
-/* Ganit Prakash X — offline service worker (active only on HTTPS / localhost). */
-const CACHE = 'gp10-v3';
+/* Madhyamik X / Ganit Prakash X — offline service worker (active only on HTTPS / localhost). */
+const CACHE = 'gp10-v4';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

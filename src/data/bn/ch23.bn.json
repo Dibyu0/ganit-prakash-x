@@ -1,0 +1,682 @@
+{
+  "chapterId": 23,
+  "overview": "মাধ্যমিক ত্রিকোণমিতির মূল ভিত্তি তিনটি অনুশীলনী জুড়ে বিস্তৃত: সমকোণী ত্রিভুজের বাহুগুলির সাহায্যে ছয়টি ত্রিকোণমিতিক অনুপাতের সংজ্ঞা (**কষে দেখি ২৩.১**), আদর্শ কোণসমূহ $0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$-এর প্রকৃত মান নির্ণয় ও প্রয়োগ (**কষে দেখি ২৩.২**), এবং তিনটি মৌলিক পিথাগোরীয় অভেদের সাহায্যে প্রমাণ ও $\\theta$ অপনয়ন (**কষে দেখি ২৩.৩**)।",
+  "madhyamikWeightage": "৬–৮ নম্বর",
+  "keyFormulas": [
+    {
+      "label": "সমকোণী ত্রিভুজের প্রাথমিক ত্রিকোণমিতিক অনুপাত",
+      "note": "বিপরীত বাহু $= P$ (লম্ব), সন্নিহিত বাহু $= B$ (ভূমি) এবং অতিভুজ $= H$।"
+    },
+    {
+      "label": "অনোন্যক ও ভাগফল সম্পর্ক",
+      "note": "এছাড়াও $\\sin\\theta\\csc\\theta = \\cos\\theta\\sec\\theta = \\tan\\theta\\cot\\theta = 1$।"
+    },
+    {
+      "label": "প্রথম মৌলিক ত্রিকোণমিতিক অভেদ",
+      "note": "পক্ষান্তর করে পাওয়া যায় $\\sin^2\\theta = 1 - \\cos^2\\theta$ এবং $\\cos^2\\theta = 1 - \\sin^2\\theta$।"
+    },
+    {
+      "label": "দ্বিতীয় মৌলিক ত্রিকোণমিতিক অভেদ",
+      "note": "অনুবন্ধী রাশির অঙ্ক এবং $x = a\\sec\\theta, y = b\\tan\\theta$ থেকে $\\theta$ অপনয়নের জন্য অত্যন্ত গুরুত্বপূর্ণ।"
+    },
+    {
+      "label": "তৃতীয় মৌলিক ত্রিকোণমিতিক অভেদ",
+      "note": "এর থেকে $(\\csc\\theta + \\cot\\theta)$ ও $(\\csc\\theta - \\cot\\theta)$ পরস্পরের অনোন্যক বলে প্রমাণিত হয়।"
+    },
+    {
+      "label": "আদর্শ কোণসমূহের ত্রিকোণমিতিক মান",
+      "note": "পাশাপাশি $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$।"
+    }
+  ],
+  "exercises": {
+    "23.1": {
+      "title": "কষে দেখি ২৩.১",
+      "topic": "সমকোণী ত্রিভুজ ও প্রদত্ত অনুপাত থেকে ছয়টি ত্রিকোণমিতিক অনুপাত নির্ণয় ও সীমা যাচাই (প্রশ্ন ১–৯)"
+    },
+    "23.2": {
+      "title": "কষে দেখি ২৩.২",
+      "topic": "আদর্শ কোণ ($0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$), মান নির্ণয়, প্রমাণ ও সমীকরণ সমাধান (প্রশ্ন ১–১১)"
+    },
+    "23.3": {
+      "title": "কষে দেখি ২৩.৩",
+      "topic": "মৌলিক ত্রিকোণমিতিক অভেদ, অনুবন্ধী রাশি, $\\theta$-অপনয়ন, প্রমাণ ও নৈর্ব্যক্তিক (প্রশ্ন ১–১০)"
+    }
+  },
+  "questions": {
+    "ch23-ex23_1-q1": {
+      "question": "একটি সমকোণী ত্রিভুজ $ABC$ এঁকেছি যার অতিভুজ $AB = 10$ সেমি., ভূমি $BC = 8$ সেমি. এবং লম্ব $AC = 6$ সেমি.। $\\angle ABC$-এর Sine এবং tangent-এর মান নির্ণয় করি।",
+      "given": "সমকোণী $\\triangle ABC$-এ ($\\angle C = 90^\\circ$) অতিভুজ $AB = 10$ সেমি., ভূমি $BC = 8$ সেমি. ও লম্ব $AC = 6$ সেমি.।",
+      "formulaUsed": "$\\sin\\theta =$ লম্ব $/$ অতিভুজ এবং $\\tan\\theta =$ লম্ব $/$ ভূমি।",
+      "steps": [
+        "অতিভুজ $AB = 10$ সেমি. হওয়ায় $\\angle C = 90^\\circ$ ($AC^2 + BC^2 = 6^2 + 8^2 = 100 = AB^2$)।",
+        "$\\angle ABC$-এর সাপেক্ষে লম্ব (বিপরীত বাহু) $= AC = 6$ সেমি., ভূমি $= BC = 8$ সেমি. ও অতিভুজ $= AB = 10$ সেমি.।",
+        "$$\\sin\\angle ABC = \\frac{AC}{AB} = \\frac{6}{10} = \\frac{3}{5}$$",
+        "$$\\tan\\angle ABC = \\frac{AC}{BC} = \\frac{6}{8} = \\frac{3}{4}$$"
+      ],
+      "finalAnswer": "$\\sin\\angle ABC = \\frac{3}{5}$ এবং $\\tan\\angle ABC = \\frac{3}{4}$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $ACB$ (অতিভুজ $AB = 10$ সেমি.)",
+      "diagramCaption": "$\\angle C = 90^\\circ$ সমকোণী ত্রিভুজে $\\angle ABC$-এর বিপরীত বাহু $AC = 6$ সেমি. এবং সন্নিহিত বাহু $BC = 8$ সেমি.।",
+      "agentConsensus": "কষে দেখি ২৩.১-এর ১ নম্বর ভিত্তিমূলক অঙ্ক; অতিভুজ $AB$ হওয়ায় সমকোণ $\\angle C$ — এই বিষয়টি খেয়াল রাখবে।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{3}{5}, \\frac{3}{4}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q2": {
+      "question": "সোমা একটি সমকোণী ত্রিভুজ $ABC$ এঁকেছে যার $\\angle ABC = 90^\\circ$, $AB = 24$ সেমি. এবং $BC = 7$ সেমি.। হিসাব করে $\\sin A$, $\\cos A$, $\\tan A$ ও $\\csc A$-এর মান লিখি।",
+      "given": "সমকোণী $\\triangle ABC$-এ $\\angle ABC = 90^\\circ$, $AB = 24$ সেমি. এবং $BC = 7$ সেমি.।",
+      "formulaUsed": "পিথাগোরাসের উপপাদ্য $AC = \\sqrt{AB^2 + BC^2}$; $\\angle A$-এর সাপেক্ষে লম্ব $= BC$ ও ভূমি $= AB$।",
+      "steps": [
+        "পিথাগোরাসের উপপাদ্য অনুসারে অতিভুজ $AC$ নির্ণয় করি:",
+        "$$AC = \\sqrt{AB^2 + BC^2} = \\sqrt{24^2 + 7^2} = \\sqrt{576 + 49} = \\sqrt{625} = 25$$",
+        "অর্থাৎ অতিভুজ $AC = 25$ সেমি.।",
+        "$\\angle A$-এর সাপেক্ষে লম্ব $= BC = 7$ সেমি., ভূমি $= AB = 24$ সেমি. ও অতিভুজ $= AC = 25$ সেমি.।",
+        "$$\\sin A = \\frac{7}{25},\\quad \\cos A = \\frac{24}{25},\\quad \\tan A = \\frac{7}{24},\\quad \\csc A = \\frac{25}{7}$$"
+      ],
+      "finalAnswer": "$\\sin A = \\frac{7}{25}$, $\\cos A = \\frac{24}{25}$, $\\tan A = \\frac{7}{24}$, $\\csc A = \\frac{25}{7}$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $ABC$ ($7$-$24$-$25$ ত্রয়ী, কোণ $\\angle A$-এর সাপেক্ষে)",
+      "diagramCaption": "$\\angle A$-এর বিপরীত বাহু $BC = 7$ সেমি. এবং সন্নিহিত বাহু $AB = 24$ সেমি.।",
+      "agentConsensus": "$\\angle A$-এর সাপেক্ষে বিপরীত বাহু $BC$-কে লম্ব ধরাই এখানে মূল বিষয়, $AB$-কে নয়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{7}{25}, \\frac{24}{25}, \\frac{7}{24}, \\frac{25}{7}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q3": {
+      "question": "যদি $ABC$ একটি সমকোণী ত্রিভুজের $\\angle C = 90^\\circ$, $BC = 21$ একক এবং $AB = 29$ একক হয়, তাহলে $\\sin A$, $\\cos A$, $\\sin B$ ও $\\cos B$-এর মান নির্ণয় করি।",
+      "given": "সমকোণী $\\triangle ABC$-এ $\\angle C = 90^\\circ$, অতিভুজ $AB = 29$ একক এবং $BC = 21$ একক।",
+      "formulaUsed": "$AC = \\sqrt{AB^2 - BC^2}$; উভয় সূক্ষ্মকোণ $A$ ও $B$-এর সাপেক্ষে অনুপাত।",
+      "steps": [
+        "$\\angle C = 90^\\circ$ হওয়ায় অতিভুজ $AB = 29$ একক। পিথাগোরাসের উপপাদ্য অনুসারে:",
+        "$$AC = \\sqrt{29^2 - 21^2} = \\sqrt{(29+21)(29-21)} = \\sqrt{50 \\times 8} = \\sqrt{400} = 20$$",
+        "অর্থাৎ $AC = 20$ একক।",
+        "$A$ কোণের সাপেক্ষে (লম্ব $= BC = 21$, ভূমি $= AC = 20$): $\\sin A = \\frac{21}{29}$ এবং $\\cos A = \\frac{20}{29}$।",
+        "$B$ কোণের সাপেক্ষে (লম্ব $= AC = 20$, ভূমি $= BC = 21$): $\\sin B = \\frac{20}{29}$ এবং $\\cos B = \\frac{21}{29}$।"
+      ],
+      "finalAnswer": "$\\sin A = \\frac{21}{29}$, $\\cos A = \\frac{20}{29}$, $\\sin B = \\frac{20}{29}$, $\\cos B = \\frac{21}{29}$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $ACB$ ($20$-$21$-$29$ ত্রয়ী)",
+      "diagramCaption": "$A + B = 90^\\circ$ হওয়ায় $\\sin A = \\cos B = \\frac{21}{29}$ এবং $\\cos A = \\sin B = \\frac{20}{29}$।",
+      "agentConsensus": "একই ত্রিভুজে দুটি সূক্ষ্মকোণের সাপেক্ষে লম্ব ও ভূমির বিনিময় যাচাই করে।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{21}{29}, \\frac{20}{29}, \\frac{20}{29}, \\frac{21}{29}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q4": {
+      "question": "যদি $\\cos\\theta = \\frac{7}{25}$ হয়, তাহলে $\\theta$ কোণের সকল ত্রিকোণমিতিক অনুপাতের মান নির্ণয় করি।",
+      "given": "$\\cos\\theta = \\frac{7}{25}$ ($\\theta$ ধনাত্মক সূক্ষ্মকোণ)।",
+      "formulaUsed": "$\\cos\\theta = \\frac{B}{H}$; অশূন্য ধ্রুবক $k > 0$ ধরে $P = \\sqrt{H^2 - B^2}$।",
+      "steps": [
+        "ধরি, সমকোণী ত্রিভুজের ভূমি $B = 7k$ এবং অতিভুজ $H = 25k$ ($k > 0$)।",
+        "পিথাগোরাসের উপপাদ্য অনুসারে লম্ব $P = \\sqrt{(25k)^2 - (7k)^2} = \\sqrt{576k^2} = 24k$।",
+        "অতএব অবশিষ্ট পাঁচটি ত্রিকোণমিতিক অনুপাত:",
+        "$$\\sin\\theta = \\frac{24}{25},\\quad \\tan\\theta = \\frac{24}{7},\\quad \\csc\\theta = \\frac{25}{24},\\quad \\sec\\theta = \\frac{25}{7},\\quad \\cot\\theta = \\frac{7}{24}$$"
+      ],
+      "finalAnswer": "$\\sin\\theta = \\frac{24}{25}$, $\\tan\\theta = \\frac{24}{7}$, $\\csc\\theta = \\frac{25}{24}$, $\\sec\\theta = \\frac{25}{7}$, $\\cot\\theta = \\frac{7}{24}$।",
+      "diagramTitle": "$\\cos\\theta = \\frac{7}{25}$-এর সমকোণী ত্রিভুজ ($7k$-$24k$-$25k$)",
+      "diagramCaption": "ভূমি $7k$ ও অতিভুজ $25k$ ধরলে লম্ব $24k$ পাওয়া যায়।",
+      "agentConsensus": "মাধ্যমিকে পূর্ণ নম্বর পেতে সরাসরি $7, 25$ না ধরে অবশ্যই আনুপাতিক ধ্রুবক $k > 0$ ধরে লিখবে।",
+      "auditNote": "পাঁচটি অনুপাতই মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q5": {
+      "question": "যদি $\\cot\\theta = 2$ হয়, তাহলে $\\tan\\theta$ ও $\\sec\\theta$-এর মান নির্ণয় করি এবং দেখাই যে, $1 + \\tan^2\\theta = \\sec^2\\theta$।",
+      "given": "$\\cot\\theta = 2 = \\frac{2}{1}$।",
+      "formulaUsed": "$\\cot\\theta = \\frac{B}{P}$, $\\tan\\theta = \\frac{P}{B}$, $\\sec\\theta = \\frac{H}{B}$।",
+      "steps": [
+        "ধরি, ভূমি $B = 2k$ এবং লম্ব $P = k$ ($k > 0$)।",
+        "পিথাগোরাসের উপপাদ্য অনুসারে অতিভুজ $H = \\sqrt{(2k)^2 + k^2} = \\sqrt{5}k$।",
+        "অতএব $\\tan\\theta = \\frac{1}{2}$ এবং $\\sec\\theta = \\frac{\\sqrt{5}}{2}$।",
+        "বামপক্ষ $= 1 + \\tan^2\\theta = 1 + \\left(\\frac{1}{2}\\right)^2 = \\frac{5}{4}$ এবং ডানপক্ষ $= \\sec^2\\theta = \\left(\\frac{\\sqrt{5}}{2}\\right)^2 = \\frac{5}{4}$।",
+        "সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "$\\tan\\theta = \\frac{1}{2}$, $\\sec\\theta = \\frac{\\sqrt{5}}{2}$ এবং $1 + \\tan^2\\theta = \\sec^2\\theta$ (প্রমাণিত)।",
+      "diagramTitle": "$\\cot\\theta = 2$-এর সমকোণী ত্রিভুজ ($k$-$2k$-$\\sqrt{5}k$)",
+      "diagramCaption": "ভূমি $2k$ ও লম্ব $k$ হলে অতিভুজ $\\sqrt{5}k$।",
+      "agentConsensus": "কষে দেখি ২৩.১-এর ৫ নম্বর প্রশ্ন, যা বাহু-অনুপাত থেকে $1 + \\tan^2\\theta = \\sec^2\\theta$ যাচাই করায়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\tan\\theta = \\frac{1}{2}, \\sec\\theta = \\frac{\\sqrt{5}}{2}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q6": {
+      "question": "$\\cos\\theta = 0.6$ হলে, দেখাই যে, $(5\\sin\\theta - 3\\tan\\theta) = 0$।",
+      "given": "$\\cos\\theta = 0.6 = \\frac{3}{5}$।",
+      "formulaUsed": "$\\cos\\theta = \\frac{B}{H}$, $P = \\sqrt{H^2 - B^2}$।",
+      "steps": [
+        "$\\cos\\theta = 0.6 = \\frac{6}{10} = \\frac{3}{5}$।",
+        "ধরি, ভূমি $B = 3k$ এবং অতিভুজ $H = 5k$ ($k > 0$)। তাহলে লম্ব $P = \\sqrt{25k^2 - 9k^2} = 4k$।",
+        "অতএব $\\sin\\theta = \\frac{4}{5}$ এবং $\\tan\\theta = \\frac{4}{3}$।",
+        "বামপক্ষ $= 5\\sin\\theta - 3\\tan\\theta = 5\\left(\\frac{4}{5}\\right) - 3\\left(\\frac{4}{3}\\right) = 4 - 4 = 0 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $5\\sin\\theta - 3\\tan\\theta = 0$।",
+      "diagramTitle": "$\\cos\\theta = 0.6$-এর সমকোণী ত্রিভুজ ($3k$-$4k$-$5k$)",
+      "diagramCaption": "$\\cos\\theta = \\frac{3}{5}$ থেকে লম্ব $4k$, ভূমি $3k$ ও অতিভুজ $5k$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪ (২ নম্বর)-এর পরিচিত অঙ্ক; $0.6 = \\frac{3}{5}$ থেকেই $3$-$4$-$5$ ত্রয়ী পাওয়া যায়।",
+      "auditNote": "নির্ভুল যাচাই: $5(\\frac{4}{5}) - 3(\\frac{4}{3}) = 0$।"
+    },
+    "ch23-ex23_1-q7": {
+      "question": "যদি $\\cot A = \\frac{4}{7.5}$ হয়, তাহলে $\\cos A$ এবং $\\csc A$-এর মান নির্ণয় করি এবং দেখাই যে, $1 + \\cot^2 A = \\csc^2 A$।",
+      "given": "$\\cot A = \\frac{4}{7.5}$।",
+      "formulaUsed": "$\\cot A = \\frac{8}{15}$; $H = \\sqrt{B^2 + P^2}$।",
+      "steps": [
+        "লব ও হরকে $2$ দিয়ে গুণ করে পাই: $\\cot A = \\frac{4}{7.5} = \\frac{8}{15}$।",
+        "ধরি, ভূমি $B = 8k$ এবং লম্ব $P = 15k$ ($k > 0$)। অতিভুজ $H = \\sqrt{64k^2 + 225k^2} = 17k$।",
+        "অতএব $\\cos A = \\frac{8}{17}$ এবং $\\csc A = \\frac{17}{15}$।",
+        "বামপক্ষ $= 1 + \\left(\\frac{8}{15}\\right)^2 = \\frac{289}{225}$ এবং ডানপক্ষ $= \\left(\\frac{17}{15}\\right)^2 = \\frac{289}{225}$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "$\\cos A = \\frac{8}{17}$, $\\csc A = \\frac{17}{15}$ এবং $1 + \\cot^2 A = \\csc^2 A$ (প্রমাণিত)।",
+      "diagramTitle": "$\\cot A = \\frac{8}{15}$-এর সমকোণী ত্রিভুজ ($8k$-$15k$-$17k$)",
+      "diagramCaption": "ভূমি $8k$ ও লম্ব $15k$ হলে অতিভুজ $17k$।",
+      "agentConsensus": "দশমিকযুক্ত অনুপাত $\\frac{4}{7.5}$-কে $\\frac{8}{15}$ করে $8$-$15$-$17$ ত্রয়ী তৈরি করাই এই অঙ্কের চাবিকাঠি।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\cos A = \\frac{8}{17}, \\csc A = \\frac{17}{15}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q8": {
+      "question": "যদি $\\sin C = \\frac{2}{3}$ হয়, তবে $\\cos C \\times \\csc C$-এর মান হিসাব করে লিখি।",
+      "given": "$\\sin C = \\frac{2}{3}$ ($C$ সূক্ষ্মকোণ)।",
+      "formulaUsed": "$B = \\sqrt{H^2 - P^2}$; $\\cos C = \\frac{B}{H}$, $\\csc C = \\frac{H}{P}$।",
+      "steps": [
+        "ধরি, লম্ব $P = 2k$ এবং অতিভুজ $H = 3k$ ($k > 0$)।",
+        "পিথাগোরাসের উপপাদ্য অনুসারে ভূমি $B = \\sqrt{9k^2 - 4k^2} = \\sqrt{5}k$।",
+        "অতএব $\\cos C = \\frac{\\sqrt{5}}{3}$ এবং $\\csc C = \\frac{3}{2}$।",
+        "$$\\cos C \\times \\csc C = \\frac{\\sqrt{5}}{3} \\times \\frac{3}{2} = \\frac{\\sqrt{5}}{2}$$"
+      ],
+      "finalAnswer": "$\\frac{\\sqrt{5}}{2}$।",
+      "diagramTitle": "$\\sin C = \\frac{2}{3}$-এর সমকোণী ত্রিভুজ ($2k$-$\\sqrt{5}k$-$3k$)",
+      "diagramCaption": "লম্ব $2k$ ও অতিভুজ $3k$ হলে ভূমি $\\sqrt{5}k$।",
+      "agentConsensus": "কষে দেখি ২৩.১-এর ৮ নম্বর অঙ্ক; $\\cos C \\times \\csc C = \\cot C$-এর মাধ্যমেও সহজেই উত্তর যাচাই করা যায়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{\\sqrt{5}}{2}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_1-q9a": {
+      "question": "**নীচের বিবৃতিগুলি সত্য না মিথ্যা তা যুক্তি সহকারে লিখি:**\n(i) $\\tan A$-এর মান সর্বদা $1$ অপেক্ষা বড়ো।\n(ii) $\\cot A$-এর মান সর্বদা $1$ অপেক্ষা ছোটো।\n(iii) একটি কোণ $\\theta$-এর জন্য $\\sin\\theta = \\frac{4}{3}$ হতে পারে।",
+      "given": "$\\tan A$, $\\cot A$ ও $\\sin\\theta$-এর মানের সীমা সংক্রান্ত তিনটি বিবৃতি।",
+      "formulaUsed": "সূক্ষ্মকোণের জন্য $\\tan A, \\cot A$-এর মান যেকোনো ধনাত্মক সংখ্যা হতে পারে; কিন্তু লম্ব $\\le$ অতিভুজ হওয়ায় $\\sin\\theta \\le 1$।",
+      "steps": [
+        "**(i) মিথ্যা:** $\\tan A = \\frac{P}{B}$। লম্ব $P <$ ভূমি $B$ হলে $\\tan A < 1$ হয় (যেমন $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}} < 1$)। তাই $\\tan A$ সর্বদা $1$-এর বেশি নয়।",
+        "**(ii) মিথ্যা:** $\\cot A = \\frac{B}{P}$। ভূমি $B >$ লম্ব $P$ হলে $\\cot A > 1$ হয় (যেমন $\\cot 30^\\circ = \\sqrt{3} > 1$)। তাই $\\cot A$ সর্বদা $1$-এর কম নয়।",
+        "**(iii) মিথ্যা:** সমকোণী ত্রিভুজের অতিভুজ বৃহত্তম বাহু হওয়ায় $\\sin\\theta = \\frac{P}{H} \\le 1$। যেহেতু $\\frac{4}{3} > 1$, তাই $\\sin\\theta = \\frac{4}{3}$ অসম্ভব।"
+      ],
+      "finalAnswer": "(i) **মিথ্যা**; (ii) **মিথ্যা**; (iii) **মিথ্যা**।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৩-এর অত্যন্ত গুরুত্বপূর্ণ ধারণাগত প্রশ্ন; $\\sin\\theta$ ও $\\cos\\theta$ কখনো $1$-এর বেশি হয় না।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে: (i) মিথ্যা, (ii) মিথ্যা, (iii) মিথ্যা।"
+    },
+    "ch23-ex23_1-q9b": {
+      "question": "**নীচের বিবৃতিগুলি সত্য না মিথ্যা তা যুক্তি সহকারে লিখি:**\n(iv) একটি কোণ $\\alpha$-এর জন্য $\\sec\\alpha = \\frac{12}{5}$ হতে পারে।\n(v) একটি কোণ $\\beta$ (Beta)-এর জন্য $\\csc\\beta = \\frac{5}{13}$ হতে পারে।\n(vi) একটি কোণ $\\theta$-এর জন্য $\\cos\\theta = \\frac{3}{5}$ হতে পারে।",
+      "given": "$\\sec\\alpha$, $\\csc\\beta$ ও $\\cos\\theta$-এর মানের সীমা সংক্রান্ত তিনটি বিবৃতি।",
+      "formulaUsed": "অতিভুজ বৃহত্তম বাহু হওয়ায় $\\sec\\alpha \\ge 1$, $\\csc\\beta \\ge 1$ এবং $0 \\le \\cos\\theta \\le 1$।",
+      "steps": [
+        "**(iv) সত্য:** $\\sec\\alpha = \\frac{H}{B} \\ge 1$ এবং $\\frac{12}{5} > 1$ হওয়ায় $\\sec\\alpha = \\frac{12}{5}$ সম্ভব।",
+        "**(v) মিথ্যা:** অতিভুজ লম্ব অপেক্ষা বড়ো হওয়ায় $\\csc\\beta = \\frac{H}{P} \\ge 1$। যেহেতু $\\frac{5}{13} < 1$, তাই $\\csc\\beta = \\frac{5}{13}$ সম্ভব নয়।",
+        "**(vi) সত্য:** $0 \\le \\cos\\theta = \\frac{B}{H} \\le 1$ এবং $0 < \\frac{3}{5} < 1$ হওয়ায় ($3$-$4$-$5$ সমকোণী ত্রিভুজে) $\\cos\\theta = \\frac{3}{5}$ সম্ভব।"
+      ],
+      "finalAnswer": "(iv) **সত্য**; (v) **মিথ্যা**; (vi) **সত্য**।",
+      "agentConsensus": "$\\sec\\theta \\ge 1$ এবং $\\csc\\theta \\ge 1$ নিয়মটি মনে রাখলে Q3-এর সত্য/মিথ্যা মুহূর্তেই সমাধান করা যায়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে: (iv) সত্য, (v) মিথ্যা, (vi) সত্য।"
+    },
+    "ch23-ex23_2-q1": {
+      "question": "আমাদের বাড়ির জানালায় একটি মই ভূমির সঙ্গে $60^\\circ$ কোণে রাখা আছে। মইটি $2\\sqrt{3}$ মিটার লম্বা হলে আমাদের ওই জানালাটি ভূমি থেকে কত উপরে আছে ছবি এঁকে হিসাব করে লিখি।",
+      "given": "মইয়ের দৈর্ঘ্য (অতিভুজ) $AC = 2\\sqrt{3}$ মিটার, ভূমির সঙ্গে কোণ $\\angle ACB = 60^\\circ$, $\\angle B = 90^\\circ$।",
+      "formulaUsed": "$\\sin 60^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$।",
+      "steps": [
+        "ধরি, ভূমি থেকে জানালার উচ্চতা $AB$, অনুভূমিক ভূমি $BC$ এবং মই $AC = 2\\sqrt{3}$ মিটার, যেখানে $\\angle ACB = 60^\\circ$ ও $\\angle ABC = 90^\\circ$।",
+        "সমকোণী $\\triangle ABC$ থেকে পাই:",
+        "$$\\sin 60^\\circ = \\frac{AB}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{AB}{2\\sqrt{3}}$$",
+        "সুতরাং $AB = 2\\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 3$ মিটার।"
+      ],
+      "finalAnswer": "জানালাটি ভূমি থেকে $3$ মিটার উপরে আছে।",
+      "diagramTitle": "জানালায় হেলানো মই ($60^\\circ$ কোণ)",
+      "diagramCaption": "মই $AC = 2\\sqrt{3}$ মিটার ও $\\angle ACB = 60^\\circ$ হলে জানালার উচ্চতা $AB = 3$ মিটার।",
+      "agentConsensus": "কষে দেখি ২৩.২-এর ১ নম্বর অঙ্ক, যা আদর্শ কোণ $\\sin 60^\\circ$-এর বাস্তব প্রয়োগ দেখায়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $3$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q2": {
+      "question": "$ABC$ সমকোণী ত্রিভুজের $\\angle B$ সমকোণ। $AB = 8\\sqrt{3}$ সেমি. এবং $BC = 8$ সেমি. হলে, $\\angle ACB$ ও $\\angle BAC$-এর মান হিসাব করে লিখি।",
+      "given": "সমকোণী $\\triangle ABC$-এ $\\angle B = 90^\\circ$, $AB = 8\\sqrt{3}$ সেমি. ও $BC = 8$ সেমি.।",
+      "formulaUsed": "$\\tan\\angle ACB = \\frac{AB}{BC}$; $\\tan 60^\\circ = \\sqrt{3}$; $\\angle ACB + \\angle BAC = 90^\\circ$।",
+      "steps": [
+        "সমকোণী $\\triangle ABC$-এ $\\angle ACB$-এর সাপেক্ষে লম্ব $AB = 8\\sqrt{3}$ সেমি. ও ভূমি $BC = 8$ সেমি.:",
+        "$$\\tan\\angle ACB = \\frac{AB}{BC} = \\frac{8\\sqrt{3}}{8} = \\sqrt{3} = \\tan 60^\\circ \\implies \\angle ACB = 60^\\circ$$",
+        "যেহেতু $\\angle B = 90^\\circ$, তাই অপর সূক্ষ্মকোণ:",
+        "$$\\angle BAC = 90^\\circ - 60^\\circ = 30^\\circ$$"
+      ],
+      "finalAnswer": "$\\angle ACB = 60^\\circ$ এবং $\\angle BAC = 30^\\circ$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $ABC$ ($AB = 8\\sqrt{3}$ সেমি., $BC = 8$ সেমি.)",
+      "diagramCaption": "$\\tan\\angle ACB = \\sqrt{3}$ থেকে $\\angle ACB = 60^\\circ$ ও $\\angle BAC = 30^\\circ$।",
+      "agentConsensus": "বাহুর অনুপাত থেকে সরাসরি আদর্শ কোণ নির্ণয়ের চমৎকার ২ নম্বরের প্রশ্ন।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\angle ACB = 60^\\circ, \\angle BAC = 30^\\circ$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q3": {
+      "question": "$ABC$ সমকোণী ত্রিভুজের $\\angle B = 90^\\circ$, $\\angle A = 30^\\circ$ এবং $AC = 20$ সেমি.। $BC$ এবং $AB$ বাহুদ্বয়ের দৈর্ঘ্য হিসাব করে লিখি।",
+      "given": "সমকোণী $\\triangle ABC$-এ $\\angle B = 90^\\circ$, $\\angle A = 30^\\circ$ এবং অতিভুজ $AC = 20$ সেমি.।",
+      "formulaUsed": "$\\sin 30^\\circ = \\frac{BC}{AC} = \\frac{1}{2}$ এবং $\\cos 30^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$।",
+      "steps": [
+        "$\\angle A = 30^\\circ$-এর সাপেক্ষে লম্ব $BC$, ভূমি $AB$ এবং অতিভুজ $AC = 20$ সেমি.।",
+        "$\\sin 30^\\circ = \\frac{BC}{20} \\implies \\frac{1}{2} = \\frac{BC}{20} \\implies BC = 10$ সেমি.।",
+        "$\\cos 30^\\circ = \\frac{AB}{20} \\implies \\frac{\\sqrt{3}}{2} = \\frac{AB}{20} \\implies AB = 10\\sqrt{3}$ সেমি.।"
+      ],
+      "finalAnswer": "$BC = 10$ সেমি. এবং $AB = 10\\sqrt{3}$ সেমি.।",
+      "diagramTitle": "$30^\\circ$-$60^\\circ$-$90^\\circ$ সমকোণী ত্রিভুজ $ABC$ ($AC = 20$ সেমি.)",
+      "diagramCaption": "$\\angle A = 30^\\circ$ ও অতিভুজ $20$ সেমি. থেকে $BC = 10$ সেমি. এবং $AB = 10\\sqrt{3}$ সেমি.।",
+      "agentConsensus": "$30^\\circ$-$60^\\circ$-$90^\\circ$ সমকোণী ত্রিভুজের বাহু নির্ণয়ের মৌলিক অনুশীলনী।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $BC = 10$ সেমি., $AB = 10\\sqrt{3}$ সেমি.-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q4": {
+      "question": "$PQR$ সমকোণী ত্রিভুজের $\\angle Q = 90^\\circ$, $\\angle R = 45^\\circ$; যদি $PR = 3\\sqrt{2}$ মিটার হয়, তাহলে $PQ$ ও $QR$ বাহুদ্বয়ের দৈর্ঘ্য নির্ণয় করি।",
+      "given": "সমকোণী $\\triangle PQR$-এ $\\angle Q = 90^\\circ$, $\\angle R = 45^\\circ$ এবং অতিভুজ $PR = 3\\sqrt{2}$ মিটার।",
+      "formulaUsed": "$\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$।",
+      "steps": [
+        "সমকোণী $\\triangle PQR$-এ $\\angle R = 45^\\circ$-এর সাপেক্ষে লম্ব $PQ$, ভূমি $QR$ ও অতিভুজ $PR = 3\\sqrt{2}$ মি.।",
+        "$$PQ = PR \\sin 45^\\circ = 3\\sqrt{2} \\times \\frac{1}{\\sqrt{2}} = 3$$",
+        "$$QR = PR \\cos 45^\\circ = 3\\sqrt{2} \\times \\frac{1}{\\sqrt{2}} = 3$$",
+        "অতএব $PQ = QR = 3$ মি.।"
+      ],
+      "finalAnswer": "$PQ = QR = 3$ মি.।",
+      "diagramTitle": "$45^\\circ$-$45^\\circ$-$90^\\circ$ সমকোণী ত্রিভুজ $PQR$ ($PR = 3\\sqrt{2}$ মি.)",
+      "diagramCaption": "$\\angle R = 45^\\circ$ ও অতিভুজ $3\\sqrt{2}$ মি. হলে $PQ = QR = 3$ মি.।",
+      "agentConsensus": "$45^\\circ$-$45^\\circ$-$90^\\circ$ সমকোণী সমদ্বিবাহু ত্রিভুজের বাহু নির্ণয়ের মৌলিক অঙ্ক।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $PQ = QR = 3$ মি.-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q5a": {
+      "question": "**মান নির্ণয় করি:**\n(i) $\\sin^2 45^\\circ - \\csc^2 60^\\circ + \\sec^2 30^\\circ$\n(ii) $\\sec^2 45^\\circ - \\cot^2 45^\\circ - \\sin^2 30^\\circ - \\sin^2 60^\\circ$\n(iii) $3\\tan^2 45^\\circ - \\sin^2 60^\\circ - \\frac{1}{3}\\cot^2 30^\\circ - \\frac{1}{8}\\sec^2 45^\\circ$",
+      "given": "আদর্শ কোণ $30^\\circ, 45^\\circ, 60^\\circ$-যুক্ত তিনটি ত্রিকোণমিতিক রাশিমালা।",
+      "formulaUsed": "আদর্শ কোণের সারণি থেকে প্রাপ্ত মানসমূহ বসিয়ে বর্গ ও সরলীকরণ।",
+      "steps": [
+        "**(i)** আদর্শ কোণের মান বসিয়ে পাই: $\\left(\\frac{1}{\\sqrt{2}}\\right)^2 - \\left(\\frac{2}{\\sqrt{3}}\\right)^2 + \\left(\\frac{2}{\\sqrt{3}}\\right)^2 = \\frac{1}{2} - \\frac{4}{3} + \\frac{4}{3} = \\frac{1}{2}$।",
+        "**(ii)** মান বসিয়ে সরল করি: $(\\sqrt{2})^2 - (1)^2 - \\left(\\frac{1}{2}\\right)^2 - \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = 2 - 1 - \\frac{1}{4} - \\frac{3}{4} = 1 - 1 = 0$।",
+        "**(iii)** মান বসিয়ে পাই: $3(1)^2 - \\left(\\frac{\\sqrt{3}}{2}\\right)^2 - \\frac{1}{3}(\\sqrt{3})^2 - \\frac{1}{8}(\\sqrt{2})^2 = 3 - \\frac{3}{4} - 1 - \\frac{1}{4} = 2 - 1 = 1$।"
+      ],
+      "finalAnswer": "(i) $\\frac{1}{2}$; (ii) $0$; (iii) $1$।",
+      "tableHeaders": [
+        "অনুপাত",
+        "$0^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "tableCaption": "পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদের আদর্শ কোণের ত্রিকোণমিতিক মানের সারণি ($0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$)।",
+      "agentConsensus": "আদর্শ কোণের মান বসানোর মূল অনুশীলনী; (iii)-এ $\\cot 30^\\circ = \\sqrt{3}$ মনে রাখবে।",
+      "auditNote": "তিনটি উত্তরই ($\\frac{1}{2}, 0, 1$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q5b": {
+      "question": "**মান নির্ণয় করি:**\n(iv) $\\frac{4}{3}\\cot^2 30^\\circ + 3\\sin^2 60^\\circ - 2\\csc^2 60^\\circ - \\frac{3}{4}\\tan^2 30^\\circ$\n(v) $\\frac{\\frac{1}{3}\\cos 30^\\circ}{\\frac{1}{2}\\sin 45^\\circ} + \\frac{\\tan 60^\\circ}{\\cos 30^\\circ}$\n(vi) $\\cot^2 30^\\circ - 2\\cos^2 60^\\circ - \\frac{3}{4}\\sec^2 45^\\circ - 4\\sin^2 30^\\circ$",
+      "given": "কষে দেখি ২৩.২-এর ৫(iv), ৫(v) ও ৫(vi) নং ত্রিকোণমিতিক রাশিমালা।",
+      "formulaUsed": "$30^\\circ, 45^\\circ, 60^\\circ$ কোণগুলির প্রকৃত ত্রিকোণমিতিক মান ও ভগ্নাংশের সরলীকরণ।",
+      "steps": [
+        "**(iv)** আদর্শ মান বসিয়ে পাই: $\\frac{4}{3}(\\sqrt{3})^2 + 3\\left(\\frac{\\sqrt{3}}{2}\\right)^2 - 2\\left(\\frac{2}{\\sqrt{3}}\\right)^2 - \\frac{3}{4}\\left(\\frac{1}{\\sqrt{3}}\\right)^2 = 4 + \\frac{9}{4} - \\frac{8}{3} - \\frac{1}{4} = 6 - \\frac{8}{3} = \\frac{10}{3} = 3\\frac{1}{3}$।",
+        "**(v)** ভগ্নাংশ দুটি সরল করে পাই: $\\frac{\\frac{1}{3} \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{1}{2} \\cdot \\frac{1}{\\sqrt{2}}} + \\frac{\\sqrt{3}}{\\frac{\\sqrt{3}}{2}} = \\frac{\\sqrt{3}}{6} \\times 2\\sqrt{2} + 2 = \\frac{\\sqrt{6}}{3} + 2 = \\frac{6 + \\sqrt{6}}{3}$।",
+        "**(vi)** মান বসিয়ে পাই: $(\\sqrt{3})^2 - 2\\left(\\frac{1}{2}\\right)^2 - \\frac{3}{4}(\\sqrt{2})^2 - 4\\left(\\frac{1}{2}\\right)^2 = 3 - \\frac{1}{2} - \\frac{3}{2} - 1 = 3 - 2 - 1 = 0$।"
+      ],
+      "finalAnswer": "(iv) $3\\frac{1}{3}$; (v) $\\frac{6 + \\sqrt{6}}{3}$; (vi) $0$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২ (৩ নম্বর)-এর অত্যন্ত জনপ্রিয় মান নির্ণয়; (v)-এ জটিল ভগ্নাংশটি ধাপে ধাপে উল্টে গুণ করলে ভুল হয় না।",
+      "auditNote": "তিনটি উত্তরই ($3\\frac{1}{3}, \\frac{6+\\sqrt{6}}{3}, 0$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q5c": {
+      "question": "**মান নির্ণয় করি:**\n(vii) $\\sec^2 60^\\circ - \\cot^2 30^\\circ - \\frac{2\\tan 30^\\circ \\csc 60^\\circ}{1 + \\tan^2 30^\\circ}$\n(viii) $\\frac{\\tan 60^\\circ - \\tan 30^\\circ}{1 + \\tan 60^\\circ \\tan 30^\\circ} + \\cos 60^\\circ \\cos 30^\\circ + \\sin 60^\\circ \\sin 30^\\circ$\n(ix) $\\frac{1 - \\sin^2 30^\\circ}{1 + \\sin^2 45^\\circ} \\times \\frac{\\cos^2 60^\\circ + \\cos^2 30^\\circ}{\\csc^2 90^\\circ - \\cot^2 90^\\circ} \\div (\\sin 60^\\circ \\tan 30^\\circ)$",
+      "given": "কষে দেখি ২৩.২-এর ৫(vii), ৫(viii) ও ৫(ix) নং রাশিমালা।",
+      "formulaUsed": "$30^\\circ, 45^\\circ, 60^\\circ$ ও $90^\\circ$ ($\\csc 90^\\circ = 1$, $\\cot 90^\\circ = 0$)-এর আদর্শ মান।",
+      "steps": [
+        "**(vii)** $(2)^2 - (\\sqrt{3})^2 - \\frac{2 \\cdot \\frac{1}{\\sqrt{3}} \\cdot \\frac{2}{\\sqrt{3}}}{1 + \\frac{1}{3}} = 4 - 3 - \\frac{4/3}{4/3} = 1 - 1 = 0$।",
+        "**(viii)** $\\frac{\\sqrt{3} - \\frac{1}{\\sqrt{3}}}{1 + 1} + \\frac{\\sqrt{3}}{4} + \\frac{\\sqrt{3}}{4} = \\frac{1}{\\sqrt{3}} + \\frac{\\sqrt{3}}{2} = \\frac{2 + 3}{2\\sqrt{3}} = \\frac{5}{2\\sqrt{3}}$ (করণী নিরসন করলে $\\frac{5\\sqrt{3}}{6}$)।",
+        "**(ix)** $\\frac{1 - \\frac{1}{4}}{1 + \\frac{1}{2}} \\times \\frac{\\frac{1}{4} + \\frac{3}{4}}{1 - 0} \\div \\left(\\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{\\sqrt{3}}\\right) = \\frac{3/4}{3/2} \\times 1 \\div \\frac{1}{2} = \\frac{1}{2} \\times 2 = 1$।"
+      ],
+      "finalAnswer": "(vii) $0$; (viii) $\\frac{5}{2\\sqrt{3}}$ (বা $\\frac{5\\sqrt{3}}{6}$); (ix) $1$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২ (৩ নম্বর)-এর অবশ্যপাঠ্য তিনটি অঙ্ক! (ix)-এ $\\csc 90^\\circ = 1$ ও $\\cot 90^\\circ = 0$ সঠিকভাবে বসাবে।",
+      "auditNote": "তিনটি উত্তরই ($0, \\frac{5}{2\\sqrt{3}}, 1$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q6a": {
+      "question": "**দেখাই যে:**\n(i) $\\sin^2 45^\\circ + \\cos^2 45^\\circ = 1$\n(ii) $\\cos 60^\\circ = \\cos^2 30^\\circ - \\sin^2 30^\\circ$\n(iii) $\\frac{2\\tan 30^\\circ}{1 - \\tan^2 30^\\circ} = \\sqrt{3}$\n(iv) $\\sqrt{\\frac{1 + \\cos 30^\\circ}{1 - \\cos 30^\\circ}} = \\sec 60^\\circ + \\tan 60^\\circ$",
+      "given": "কষে দেখি ২৩.২-এর ৬(i) থেকে ৬(iv) নং প্রমাণমূলক অভেদ।",
+      "formulaUsed": "$30^\\circ, 45^\\circ, 60^\\circ$ কোণের মান বসিয়ে বামপক্ষ $=$ ডানপক্ষ প্রমাণ।",
+      "steps": [
+        "**(i)** বামপক্ষ $= \\left(\\frac{1}{\\sqrt{2}}\\right)^2 + \\left(\\frac{1}{\\sqrt{2}}\\right)^2 = \\frac{1}{2} + \\frac{1}{2} = 1 =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(ii)** বামপক্ষ $= \\cos 60^\\circ = \\frac{1}{2}$; ডানপক্ষ $= \\left(\\frac{\\sqrt{3}}{2}\\right)^2 - \\left(\\frac{1}{2}\\right)^2 = \\frac{3}{4} - \\frac{1}{4} = \\frac{1}{2}$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।",
+        "**(iii)** বামপক্ষ $= \\frac{2 \\cdot \\frac{1}{\\sqrt{3}}}{1 - \\frac{1}{3}} = \\frac{2/\\sqrt{3}}{2/3} = \\frac{3}{\\sqrt{3}} = \\sqrt{3} =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(iv)** বামপক্ষ $= \\sqrt{\\frac{1 + \\frac{\\sqrt{3}}{2}}{1 - \\frac{\\sqrt{3}}{2}}} = \\sqrt{\\frac{2 + \\sqrt{3}}{2 - \\sqrt{3}}} = \\sqrt{\\frac{(2 + \\sqrt{3})^2}{4 - 3}} = 2 + \\sqrt{3}$ এবং ডানপক্ষ $= \\sec 60^\\circ + \\tan 60^\\circ = 2 + \\sqrt{3}$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "চারটি অভেদ (i)–(iv)-ই বামপক্ষ $=$ ডানপক্ষ রূপে প্রমাণিত হলো।",
+      "agentConsensus": "(iv) নম্বর অঙ্কে বর্গমূলের ভিতরে লব ও হরকে $(2 + \\sqrt{3})$ দিয়ে গুণ করে হরের করণী নিরসন করলে প্রমাণটি অত্যন্ত সহজ হয়।",
+      "auditNote": "পাইথনে চারটি অভেদেরই বামপক্ষ $=$ ডানপক্ষ যাচাইকৃত।"
+    },
+    "ch23-ex23_2-q6b": {
+      "question": "**দেখাই যে:**\n(v) $\\frac{2\\tan^2 30^\\circ}{1 - \\tan^2 30^\\circ} + \\sec^2 45^\\circ - \\cot^2 45^\\circ = \\sec 60^\\circ$\n(vi) $\\tan^2\\frac{\\pi}{4}\\sin\\frac{\\pi}{3}\\tan\\frac{\\pi}{6}\\tan^2\\frac{\\pi}{3} = 1\\frac{1}{2}$\n(vii) $\\sin\\frac{\\pi}{3}\\tan\\frac{\\pi}{6} + \\sin\\frac{\\pi}{2}\\cos\\frac{\\pi}{3} = 2\\sin^2\\frac{\\pi}{4}$",
+      "given": "ষষ্টিক ও বৃত্তীয় ($\\frac{\\pi}{6}=30^\\circ, \\frac{\\pi}{4}=45^\\circ, \\frac{\\pi}{3}=60^\\circ, \\frac{\\pi}{2}=90^\\circ$) কোণযুক্ত তিনটি অভেদ।",
+      "formulaUsed": "বৃত্তীয় কোণকে আদর্শ ডিগ্রিতে প্রকাশ করে বামপক্ষ $=$ ডানপক্ষ প্রমাণ।",
+      "steps": [
+        "**(v)** বামপক্ষ $= \\frac{2 \\cdot \\frac{1}{3}}{1 - \\frac{1}{3}} + (\\sqrt{2})^2 - 1^2 = \\frac{2/3}{2/3} + 2 - 1 = 2$ এবং ডানপক্ষ $= \\sec 60^\\circ = 2$। প্রমাণিত।",
+        "**(vi)** বামপক্ষ $= \\tan^2 45^\\circ \\sin 60^\\circ \\tan 30^\\circ \\tan^2 60^\\circ = 1^2 \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{\\sqrt{3}} \\cdot (\\sqrt{3})^2 = \\frac{3}{2} = 1\\frac{1}{2} =$ ডানপক্ষ। প্রমাণিত।",
+        "**(vii)** বামপক্ষ $= \\sin 60^\\circ \\tan 30^\\circ + \\sin 90^\\circ \\cos 60^\\circ = \\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{\\sqrt{3}} + 1\\cdot\\frac{1}{2} = \\frac{1}{2} + \\frac{1}{2} = 1$; ডানপক্ষ $= 2\\sin^2 45^\\circ = 2\\cdot\\frac{1}{2} = 1$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "তিনটি সম্পর্ক (v)–(vii)-ই প্রমাণিত হলো।",
+      "agentConsensus": "(vi) ও (vii)-এ রেডিয়ান কোণকে প্রথমে ডিগ্রিতে চিনে নিলে মান বসাতে কোনো ভুল হয় না।",
+      "auditNote": "পাইথনে তিনটি অভেদেরই বামপক্ষ $=$ ডানপক্ষ যাচাইকৃত।"
+    },
+    "ch23-ex23_2-q7": {
+      "question": "**নিম্নলিখিত সমীকরণগুলি থেকে $x$-এর মান নির্ণয় করি:**\n(i) $x\\sin 45^\\circ \\cos 45^\\circ \\tan 60^\\circ = \\tan^2 45^\\circ - \\cos 60^\\circ$\n(ii) $x\\sin 60^\\circ \\cos^2 30^\\circ = \\frac{\\tan^2 45^\\circ \\sec 60^\\circ}{\\csc 60^\\circ}$\n(iii) $x^2 = \\sin^2 30^\\circ + 4\\cot^2 45^\\circ - \\sec^2 60^\\circ$",
+      "given": "আদর্শ ত্রিকোণমিতিক কোণযুক্ত $x$-এর তিনটি সমীকরণ।",
+      "formulaUsed": "$30^\\circ, 45^\\circ, 60^\\circ$ কোণের প্রকৃত মান বসিয়ে সমীকরণ সমাধান।",
+      "steps": [
+        "**(i)** উভয় পক্ষে মান বসিয়ে পাই: $x \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{3} = 1^2 - \\frac{1}{2} \\implies \\frac{\\sqrt{3}}{2}x = \\frac{1}{2} \\implies x = \\frac{1}{\\sqrt{3}}$।",
+        "**(ii)** মান বসিয়ে সরল করি: $x \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = \\frac{1^2 \\cdot 2}{2/\\sqrt{3}} \\implies \\frac{3\\sqrt{3}}{8}x = \\sqrt{3} \\implies x = \\frac{8}{3} = 2\\frac{2}{3}$।",
+        "**(iii)** মান বসিয়ে পাই: $x^2 = \\left(\\frac{1}{2}\\right)^2 + 4(1)^2 - (2)^2 = \\frac{1}{4} + 4 - 4 = \\frac{1}{4} \\implies x = \\pm\\frac{1}{2}$।"
+      ],
+      "finalAnswer": "(i) $x = \\frac{1}{\\sqrt{3}}$; (ii) $x = 2\\frac{2}{3}$; (iii) $x = \\pm\\frac{1}{2}$।",
+      "agentConsensus": "মাধ্যমিকের অবশ্যপাঠ্য তিনটি সমীকরণ! (iii) নম্বরে $x^2 = \\frac{1}{4}$ থেকে অবশ্যই $\\pm\\frac{1}{2}$ লিখবে, কেবল $+\\frac{1}{2}$ লিখলে নম্বর কাটা যায়।",
+      "auditNote": "তিনটি উত্তরই ($\\frac{1}{\\sqrt{3}}, 2\\frac{2}{3}, \\pm\\frac{1}{2}$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q8": {
+      "question": "$x\\tan 30^\\circ + y\\cot 60^\\circ = 0$ এবং $2x - y\\tan 45^\\circ = 1$ হলে, $x$ ও $y$-এর মান হিসাব করে লিখি।",
+      "given": "$x\\tan 30^\\circ + y\\cot 60^\\circ = 0$ এবং $2x - y\\tan 45^\\circ = 1$।",
+      "formulaUsed": "$\\tan 30^\\circ = \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$।",
+      "steps": [
+        "প্রথম সমীকরণে মান বসিয়ে পাই: $\\frac{x}{\\sqrt{3}} + \\frac{y}{\\sqrt{3}} = 0 \\implies x + y = 0 \\implies y = -x$।",
+        "দ্বিতীয় সমীকরণে $\\tan 45^\\circ = 1$ বসিয়ে পাই: $2x - y = 1$।",
+        "$y = -x$ বসিয়ে পাই: $2x - (-x) = 1 \\implies 3x = 1 \\implies x = \\frac{1}{3}$।",
+        "অতএব $y = -\\frac{1}{3}$।"
+      ],
+      "finalAnswer": "$x = \\frac{1}{3}$ এবং $y = -\\frac{1}{3}$।",
+      "agentConsensus": "আদর্শ কোণের মান ও সহসমীকরণের যৌথ প্রয়োগ।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{1}{3}, -\\frac{1}{3}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_2-q9": {
+      "question": "যদি $A = B = 45^\\circ$ হয়, তবে যাচাই করি যে:\n(i) $\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B$\n(ii) $\\cos(A + B) = \\cos A \\cos B - \\sin A \\sin B$",
+      "given": "$A = B = 45^\\circ$, ফলে $A + B = 90^\\circ$।",
+      "formulaUsed": "$\\sin 90^\\circ = 1$, $\\cos 90^\\circ = 0$, $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$।",
+      "steps": [
+        "**(i)** বামপক্ষ $= \\sin(45^\\circ + 45^\\circ) = \\sin 90^\\circ = 1$। ডানপক্ষ $= \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} = \\frac{1}{2} + \\frac{1}{2} = 1$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (যাচাইকৃত)।",
+        "**(ii)** বামপক্ষ $= \\cos(45^\\circ + 45^\\circ) = \\cos 90^\\circ = 0$। ডানপক্ষ $= \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} - \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} = \\frac{1}{2} - \\frac{1}{2} = 0$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (যাচাইকৃত)।"
+      ],
+      "finalAnswer": "উভয় সম্পর্কই $A = B = 45^\\circ$-এর জন্য সত্য বলে যাচাইকৃত হলো।",
+      "agentConsensus": "যৌগিক কোণের সূত্র যাচাইয়ের সহজ ২ নম্বরের প্রশ্ন।",
+      "auditNote": "পাইথনে উভয় অভেদের বামপক্ষ $=$ ডানপক্ষ যাচাইকৃত।"
+    },
+    "ch23-ex23_2-q10": {
+      "question": "(i) $ABC$ সমবাহু ত্রিভুজের $BD$ একটি মধ্যমা। প্রমাণ করি যে, $\\tan\\angle ABD = \\cot\\angle BAD$।\n(ii) $ABC$ সমদ্বিবাহু ত্রিভুজের $AB = AC$ এবং $\\angle BAC = 90^\\circ$; $\\angle BAC$-এর সমদ্বিখণ্ডক $BC$ বাহুকে $D$ বিন্দুতে ছেদ করে। প্রমাণ করি যে, $\\frac{\\sec\\angle ACD}{\\sin\\angle CAD} = \\csc^2\\angle CAD$।",
+      "given": "(i) সমবাহু $\\triangle ABC$-এর মধ্যমা $BD$; (ii) সমদ্বিবাহু সমকোণী $\\triangle ABC$ ($AB=AC, \\angle BAC = 90^\\circ$)-এর সমদ্বিখণ্ডক $AD$।",
+      "formulaUsed": "সমবাহু ত্রিভুজের মধ্যমা শীর্ষকোণকে সমদ্বিখণ্ডিত করে ($30^\\circ$); সমকোণী সমদ্বিবাহু ত্রিভুজের সূক্ষ্মকোণ $45^\\circ$।",
+      "steps": [
+        "**(i)** সমবাহু $\\triangle ABC$-এর প্রতিটি কোণ $60^\\circ$, তাই $\\angle BAD = 60^\\circ$। সমবাহু ত্রিভুজের মধ্যমা $BD$ শীর্ষকোণ $\\angle ABC$-কে সমদ্বিখণ্ডিত করে, ফলে $\\angle ABD = 30^\\circ$।",
+        "বামপক্ষ $= \\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$ এবং ডানপক্ষ $= \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।",
+        "**(ii)** $AB = AC$ ও $\\angle BAC = 90^\\circ$ হওয়ায় $\\angle ACB = \\angle ACD = \\frac{180^\\circ - 90^\\circ}{2} = 45^\\circ$। আবার $AD$ হলো $\\angle BAC$-এর সমদ্বিখণ্ডক হওয়ায় $\\angle CAD = 45^\\circ$।",
+        "বামপক্ষ $= \\frac{\\sec 45^\\circ}{\\sin 45^\\circ} = \\frac{\\sqrt{2}}{1/\\sqrt{2}} = 2$ এবং ডানপক্ষ $= \\csc^2 45^\\circ = (\\sqrt{2})^2 = 2$। সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "উভয় জ্যামিতিক-ত্রিকোণমিতিক প্রমাণ (i) ও (ii) প্রমাণিত হলো।",
+      "agentConsensus": "জ্যামিতিক কোণের ধর্মের সাথে আদর্শ কোণের মানের সুন্দর মেলবন্ধন।",
+      "auditNote": "পাইথনে উভয় প্রমাণের সাংখ্যিক সমতা যাচাইকৃত।"
+    },
+    "ch23-ex23_2-q11": {
+      "question": "$\\theta$ ($0^\\circ \\le \\theta \\le 90^\\circ$)-এর কোন মান/মানগুলির জন্য $2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$ সত্য হবে নির্ণয় করি।",
+      "given": "$2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$, যেখানে $0^\\circ \\le \\theta \\le 90^\\circ$।",
+      "formulaUsed": "$\\cos\\theta$-এর দ্বিঘাত সমীকরণের উৎপাদকে বিশ্লেষণ; $\\cos 0^\\circ = 1, \\cos 60^\\circ = \\frac{1}{2}$।",
+      "steps": [
+        "মধ্যসহগ বিশ্লেষণ করে পাই:",
+        "$$2\\cos^2\\theta - 2\\cos\\theta - \\cos\\theta + 1 = 0 \\implies (2\\cos\\theta - 1)(\\cos\\theta - 1) = 0$$",
+        "হয় $2\\cos\\theta - 1 = 0 \\implies \\cos\\theta = \\frac{1}{2} = \\cos 60^\\circ \\implies \\theta = 60^\\circ$,",
+        "অথবা $\\cos\\theta - 1 = 0 \\implies \\cos\\theta = 1 = \\cos 0^\\circ \\implies \\theta = 0^\\circ$।",
+        "উভয় মানই $0^\\circ \\le \\theta \\le 90^\\circ$ সীমার মধ্যে অবস্থিত।"
+      ],
+      "finalAnswer": "$\\theta = 0^\\circ, 60^\\circ$।",
+      "agentConsensus": "কষে দেখি ২৩.২-এর ১১ নম্বর অবশ্যপাঠ্য দ্বিঘাত ত্রিকোণমিতিক সমীকরণ! প্রান্তীয় শর্ত $0^\\circ \\le \\theta \\le 90^\\circ$ থাকায় $0^\\circ$-ও গ্রাহ্য।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $0^\\circ, 60^\\circ$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q1": {
+      "question": "(i) $\\sin\\theta = \\frac{4}{5}$ হলে, $\\frac{\\csc\\theta}{1 + \\cot\\theta}$-এর মান নির্ণয় করে লিখি।\n(ii) যদি $\\tan\\theta = \\frac{3}{4}$ হয়, তবে দেখাই যে $\\sqrt{\\frac{1 - \\sin\\theta}{1 + \\sin\\theta}} = \\frac{1}{2}$।\n(iii) $\\tan\\theta = 1$ হলে, $\\frac{8\\sin\\theta + 5\\cos\\theta}{\\sin^3\\theta - 2\\cos^3\\theta + 7\\cos\\theta}$-এর মান নির্ণয় করি।",
+      "given": "সূক্ষ্মকোণ $\\theta$-এর জন্য (i) $\\sin\\theta = \\frac{4}{5}$, (ii) $\\tan\\theta = \\frac{3}{4}$, (iii) $\\tan\\theta = 1$।",
+      "formulaUsed": "$\\csc^2\\theta - \\cot^2\\theta = 1$, $\\sec^2\\theta = 1 + \\tan^2\\theta$, $\\tan 45^\\circ = 1$।",
+      "steps": [
+        "**(i)** $\\csc\\theta = \\frac{5}{4}$ এবং $\\cot\\theta = \\sqrt{\\csc^2\\theta - 1} = \\sqrt{\\frac{25}{16} - 1} = \\frac{3}{4}$। অতএব $\\frac{\\csc\\theta}{1 + \\cot\\theta} = \\frac{5/4}{1 + 3/4} = \\frac{5}{7}$।",
+        "**(ii)** $\\tan\\theta = \\frac{3}{4} \\implies \\sec\\theta = \\sqrt{1 + \\frac{9}{16}} = \\frac{5}{4} \\implies \\cos\\theta = \\frac{4}{5}$ ও $\\sin\\theta = \\frac{3}{5}$। বামপক্ষ $= \\sqrt{\\frac{1 - 3/5}{1 + 3/5}} = \\sqrt{\\frac{2}{8}} = \\frac{1}{2} =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(iii)** $\\tan\\theta = 1 \\implies \\theta = 45^\\circ$, ফলে $\\sin\\theta = \\cos\\theta = \\frac{1}{\\sqrt{2}}$। মান বসিয়ে পাই: $\\frac{\\frac{8}{\\sqrt{2}} + \\frac{5}{\\sqrt{2}}}{\\frac{1}{2\\sqrt{2}} - \\frac{2}{2\\sqrt{2}} + \\frac{7}{\\sqrt{2}}} = \\frac{13/\\sqrt{2}}{13/(2\\sqrt{2})} = 2$।"
+      ],
+      "finalAnswer": "(i) $\\frac{5}{7}$; (ii) প্রমাণিত ($\\frac{1}{2}$); (iii) $2$।",
+      "agentConsensus": "কষে দেখি ২৩.৩-এর ১ নম্বরের তিনটি গুরুত্বপূর্ণ অঙ্ক; (iii)-এ $\\theta = 45^\\circ$ বসালেই দ্রুত উত্তর $2$ আসে।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর (i) $\\frac{5}{7}$ ও (iii) $2$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q2": {
+      "question": "(i) $\\csc\\theta$ এবং $\\tan\\theta$-কে $\\sin\\theta$-এর মাধ্যমে প্রকাশ করি।\n(ii) $\\csc\\theta$ এবং $\\tan\\theta$-কে $\\cos\\theta$-এর মাধ্যমে লিখি।",
+      "given": "ধনাত্মক সূক্ষ্মকোণ $\\theta$ ($0^\\circ < \\theta < 90^\\circ$)।",
+      "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$, $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$।",
+      "steps": [
+        "**(i) $\\sin\\theta$-এর মাধ্যমে:** যেহেতু $\\cos\\theta = \\sqrt{1 - \\sin^2\\theta}$, তাই:",
+        "$$\\csc\\theta = \\frac{1}{\\sin\\theta}, \\qquad \\tan\\theta = \\frac{\\sin\\theta}{\\sqrt{1 - \\sin^2\\theta}}$$",
+        "**(ii) $\\cos\\theta$-এর মাধ্যমে:** যেহেতু $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta}$, তাই:",
+        "$$\\csc\\theta = \\frac{1}{\\sqrt{1 - \\cos^2\\theta}}, \\qquad \\tan\\theta = \\frac{\\sqrt{1 - \\cos^2\\theta}}{\\cos\\theta}$$"
+      ],
+      "finalAnswer": "(i) $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\tan\\theta = \\frac{\\sin\\theta}{\\sqrt{1 - \\sin^2\\theta}}$; (ii) $\\csc\\theta = \\frac{1}{\\sqrt{1 - \\cos^2\\theta}}$, $\\tan\\theta = \\frac{\\sqrt{1 - \\cos^2\\theta}}{\\cos\\theta}$।",
+      "agentConsensus": "এক ত্রিকোণমিতিক অনুপাতকে অন্য অনুপাতে প্রকাশ করার মৌলিক দক্ষতা।",
+      "auditNote": "উভয় সূত্রই মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q3a": {
+      "question": "(i) $\\sec\\theta + \\tan\\theta = 2$ হলে, $(\\sec\\theta - \\tan\\theta)$-এর মান নির্ণয় করি।\n(ii) $\\csc\\theta - \\cot\\theta = \\sqrt{2} - 1$ হলে, $(\\csc\\theta + \\cot\\theta)$-এর মান হিসাব করে লিখি।\n(iii) $\\sin\\theta + \\cos\\theta = 1$ হলে, $\\sin\\theta \\times \\cos\\theta$-এর মান নির্ণয় করি।\n(iv) $\\tan\\theta + \\cot\\theta = 2$ হলে, $(\\tan\\theta - \\cot\\theta)$-এর মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৩.৩-এর ৩(i) থেকে ৩(iv) নং ত্রিকোণমিতিক সম্পর্ক।",
+      "formulaUsed": "$\\sec^2\\theta - \\tan^2\\theta = 1$; $\\csc^2\\theta - \\cot^2\\theta = 1$; $(a-b)^2 = (a+b)^2 - 4ab$।",
+      "steps": [
+        "**(i)** $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1 \\implies 2(\\sec\\theta - \\tan\\theta) = 1 \\implies \\sec\\theta - \\tan\\theta = \\frac{1}{2}$।",
+        "**(ii)** $\\csc\\theta + \\cot\\theta = \\frac{1}{\\csc\\theta - \\cot\\theta} = \\frac{1}{\\sqrt{2} - 1} = \\frac{\\sqrt{2} + 1}{2 - 1} = \\sqrt{2} + 1$।",
+        "**(iii)** $\\sin\\theta + \\cos\\theta = 1$-এর উভয় পক্ষ বর্গ করে পাই: $1 + 2\\sin\\theta\\cos\\theta = 1 \\implies \\sin\\theta\\cos\\theta = 0$।",
+        "**(iv)** $(\\tan\\theta - \\cot\\theta)^2 = (\\tan\\theta + \\cot\\theta)^2 - 4\\tan\\theta\\cot\\theta = 2^2 - 4(1) = 0 \\implies \\tan\\theta - \\cot\\theta = 0$।"
+      ],
+      "finalAnswer": "(i) $\\frac{1}{2}$; (ii) $\\sqrt{2} + 1$; (iii) $0$; (iv) $0$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪ (২ নম্বর)-এর অতি গুরুত্বপূর্ণ অনুবন্ধী ও বীজগাণিতিক অভেদ প্রয়োগ।",
+      "auditNote": "চারটি উত্তরই ($\\frac{1}{2}, \\sqrt{2}+1, 0, 0$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q3b": {
+      "question": "(v) $\\sin\\theta - \\cos\\theta = \\frac{7}{13}$ হলে, $\\sin\\theta + \\cos\\theta$-এর মান নির্ণয় করি।\n(vi) $\\sin\\theta\\cos\\theta = \\frac{1}{2}$ হলে, $(\\sin\\theta + \\cos\\theta)$-এর মান হিসাব করে লিখি।\n(vii) $\\sec\\theta - \\tan\\theta = \\frac{1}{\\sqrt{3}}$ হলে, $\\sec\\theta$ এবং $\\tan\\theta$ উভয়ের মান নির্ণয় করি।\n(viii) $\\csc\\theta + \\cot\\theta = \\sqrt{3}$ হলে, $\\csc\\theta$ এবং $\\cot\\theta$ উভয়ের মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৩.৩-এর ৩(v) থেকে ৩(viii) নং প্রশ্ন।",
+      "formulaUsed": "$(\\sin\\theta+\\cos\\theta)^2 + (\\sin\\theta-\\cos\\theta)^2 = 2$; $\\sec^2\\theta - \\tan^2\\theta = 1$; $\\csc^2\\theta - \\cot^2\\theta = 1$।",
+      "steps": [
+        "**(v)** $(\\sin\\theta + \\cos\\theta)^2 = 2 - (\\sin\\theta - \\cos\\theta)^2 = 2 - \\frac{49}{169} = \\frac{289}{169} \\implies \\sin\\theta + \\cos\\theta = \\frac{17}{13}$ ($\\theta$ সূক্ষ্মকোণ)।",
+        "**(vi)** $(\\sin\\theta + \\cos\\theta)^2 = 1 + 2\\sin\\theta\\cos\\theta = 1 + 2\\left(\\frac{1}{2}\\right) = 2 \\implies \\sin\\theta + \\cos\\theta = \\sqrt{2}$।",
+        "**(vii)** $\\sec\\theta - \\tan\\theta = \\frac{1}{\\sqrt{3}} \\implies \\sec\\theta + \\tan\\theta = \\sqrt{3}$। যোগ করে $2\\sec\\theta = \\frac{4}{\\sqrt{3}} \\implies \\sec\\theta = \\frac{2}{\\sqrt{3}}$; বিয়োগ করে $2\\tan\\theta = \\frac{2}{\\sqrt{3}} \\implies \\tan\\theta = \\frac{1}{\\sqrt{3}}$।",
+        "**(viii)** $\\csc\\theta + \\cot\\theta = \\sqrt{3} \\implies \\csc\\theta - \\cot\\theta = \\frac{1}{\\sqrt{3}}$। যোগ করে $2\\csc\\theta = \\frac{4}{\\sqrt{3}} \\implies \\csc\\theta = \\frac{2}{\\sqrt{3}}$; বিয়োগ করে $2\\cot\\theta = \\frac{2}{\\sqrt{3}} \\implies \\cot\\theta = \\frac{1}{\\sqrt{3}}$।"
+      ],
+      "finalAnswer": "(v) $\\frac{17}{13}$; (vi) $\\sqrt{2}$; (vii) $\\sec\\theta = \\frac{2}{\\sqrt{3}}$ ও $\\tan\\theta = \\frac{1}{\\sqrt{3}}$; (viii) $\\csc\\theta = \\frac{2}{\\sqrt{3}}$ ও $\\cot\\theta = \\frac{1}{\\sqrt{3}}$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২ (৩ নম্বর)-এর অবশ্যপাঠ্য অঙ্কগুচ্ছ! (v) নম্বরে $\\frac{7}{13} \\to \\frac{17}{13}$ এবং (vii)-(viii) অনুবন্ধী যোগ-বিয়োগ বারবার আসে।",
+      "auditNote": "চারটি উত্তরই মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q3c": {
+      "question": "(ix) $\\frac{\\sin\\theta + \\cos\\theta}{\\sin\\theta - \\cos\\theta} = 7$ হলে, $\\tan\\theta$-এর মান হিসাব করে লিখি।\n(x) $\\frac{\\csc\\theta + \\sin\\theta}{\\csc\\theta - \\sin\\theta} = \\frac{5}{3}$ *(দ্রষ্টব্য: পাঠ্যবইয়ের ৩১১ পৃষ্ঠায় মুদ্রণত্রুটিবশত $\\frac{5}{2}$ ছাপা আছে, কিন্তু উত্তরমালায় $\\frac{5}{3}$-এর সাপেক্ষে উত্তর $\\frac{1}{2}$ দেওয়া আছে)* হলে, $\\sin\\theta$-এর মান হিসাব করে লিখি।\n(xi) $\\sec\\theta + \\cos\\theta = \\frac{5}{2}$ হলে, $(\\sec\\theta - \\cos\\theta)$-এর মান হিসাব করে লিখি।",
+      "given": "কষে দেখি ২৩.৩-এর ৩(ix), ৩(x) ও ৩(xi) নং সমীকরণ।",
+      "formulaUsed": "যোগভাগ প্রক্রিয়া; $\\csc\\theta = \\frac{1}{\\sin\\theta}$; $(\\sec\\theta - \\cos\\theta)^2 = (\\sec\\theta + \\cos\\theta)^2 - 4\\sec\\theta\\cos\\theta$।",
+      "steps": [
+        "**(ix)** যোগভাগ প্রক্রিয়া প্রয়োগ করে পাই: $\\frac{2\\sin\\theta}{2\\cos\\theta} = \\frac{7 + 1}{7 - 1} = \\frac{8}{6} = \\frac{4}{3} \\implies \\tan\\theta = \\frac{4}{3}$।",
+        "**(x)** সঠিক ডানপক্ষ $\\frac{5}{3}$ ধরে যোগভাগ প্রক্রিয়ায় পাই: $\\frac{\\csc\\theta}{\\sin\\theta} = \\frac{5 + 3}{5 - 3} = 4 \\implies \\frac{1}{\\sin^2\\theta} = 4 \\implies \\sin\\theta = \\frac{1}{2}$। *(মুদ্রিত $\\frac{5}{2}$ ধরলে $\\frac{1}{\\sin^2\\theta} = \\frac{7}{3} \\implies \\sin\\theta = \\sqrt{\\frac{3}{7}}$।)*",
+        "**(xi)** $(\\sec\\theta - \\cos\\theta)^2 = \\left(\\frac{5}{2}\\right)^2 - 4(1) = \\frac{25}{4} - 4 = \\frac{9}{4}$। যেহেতু $\\sec\\theta \\ge \\cos\\theta$, তাই $\\sec\\theta - \\cos\\theta = \\frac{3}{2}$।"
+      ],
+      "finalAnswer": "(ix) $\\frac{4}{3}$; (x) $\\frac{1}{2}$ (সঠিক প্রশ্ন $\\frac{5}{3}$ অনুযায়ী; মুদ্রিত $\\frac{5}{2}$ ধরলে $\\sqrt{\\frac{3}{7}}$); (xi) $\\frac{3}{2}$।",
+      "agentConsensus": "যোগভাগ প্রক্রিয়া প্রয়োগ করলে (ix) ও (x) মাত্র তিন লাইনে সমাধান হয়। (x) নম্বরে পাঠ্যবইয়ের মুদ্রণত্রুটিটি জেনে রাখা জরুরি।",
+      "auditNote": "তিনটি উত্তরই ($\\frac{4}{3}, \\frac{1}{2}, \\frac{3}{2}$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬) ও পাইথন যাচাইয়ে নির্ভুল।"
+    },
+    "ch23-ex23_3-q3d": {
+      "question": "(xii) $5\\sin^2\\theta + 4\\cos^2\\theta = \\frac{9}{2}$ সম্পর্কটি থেকে $\\tan\\theta$-এর মান নির্ণয় করি।\n(xiii) $\\tan^2\\theta + \\cot^2\\theta = \\frac{10}{3}$ হলে, $\\tan\\theta + \\cot\\theta$ এবং $\\tan\\theta - \\cot\\theta$-এর মান নির্ণয় করি এবং সেখান থেকে $\\tan\\theta$-এর মান হিসাব করে লিখি।\n(xiv) $\\sec^2\\theta + \\tan^2\\theta = \\frac{13}{12}$ হলে, $(\\sec^4\\theta - \\tan^4\\theta)$-এর মান হিসাব করে লিখি।",
+      "given": "কষে দেখি ২৩.৩-এর ৩(xii), ৩(xiii) ও ৩(xiv) নং প্রশ্ন।",
+      "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$; $(\\tan\\theta \\pm \\cot\\theta)^2 = \\tan^2\\theta + \\cot^2\\theta \\pm 2$; $\\sec^2\\theta - \\tan^2\\theta = 1$।",
+      "steps": [
+        "**(xii)** $\\sin^2\\theta + 4(\\sin^2\\theta + \\cos^2\\theta) = \\frac{9}{2} \\implies \\sin^2\\theta + 4 = \\frac{9}{2} \\implies \\sin^2\\theta = \\frac{1}{2}$। ফলে $\\cos^2\\theta = \\frac{1}{2} \\implies \\tan^2\\theta = 1 \\implies \\tan\\theta = 1$।",
+        "**(xiii)** $(\\tan\\theta + \\cot\\theta)^2 = \\frac{10}{3} + 2 = \\frac{16}{3} \\implies \\tan\\theta + \\cot\\theta = \\frac{4}{\\sqrt{3}}$ এবং $(\\tan\\theta - \\cot\\theta)^2 = \\frac{10}{3} - 2 = \\frac{4}{3} \\implies \\tan\\theta - \\cot\\theta = \\pm\\frac{2}{\\sqrt{3}}$।",
+        "ধনাত্মক চিহ্ন নিয়ে যোগ করলে $2\\tan\\theta = \\frac{6}{\\sqrt{3}} \\implies \\tan\\theta = \\sqrt{3}$; ঋণাত্মক চিহ্ন নিয়ে যোগ করলে $2\\tan\\theta = \\frac{2}{\\sqrt{3}} \\implies \\tan\\theta = \\frac{1}{\\sqrt{3}}$।",
+        "**(xiv)** $\\sec^4\\theta - \\tan^4\\theta = (\\sec^2\\theta + \\tan^2\\theta)(\\sec^2\\theta - \\tan^2\\theta) = \\frac{13}{12} \\times 1 = \\frac{13}{12}$।"
+      ],
+      "finalAnswer": "(xii) $1$; (xiii) $\\frac{4}{\\sqrt{3}}$, $\\pm\\frac{2}{\\sqrt{3}}$ এবং $\\tan\\theta = \\sqrt{3}$ অথবা $\\frac{1}{\\sqrt{3}}$; (xiv) $\\frac{13}{12}$।",
+      "agentConsensus": "মাধ্যমিকের অবশ্যপাঠ্য তিনটি অঙ্ক! (xiii) নম্বরে $\\pm\\frac{2}{\\sqrt{3}}$ চিহ্ন না দিলে $\\tan\\theta$-এর দুটি মানের একটি বাদ পড়ে যাবে।",
+      "auditNote": "তিনটি উত্তরই মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q4a": {
+      "question": "$PQR$ ত্রিভুজে $\\angle Q$ সমকোণ। $PR = \\sqrt{5}$ একক এবং $PQ - RQ = 1$ একক হলে, $\\cos P - \\cos R$-এর মান নির্ণয় করি।",
+      "given": "সমকোণী $\\triangle PQR$-এ $\\angle Q = 90^\\circ$, অতিভুজ $PR = \\sqrt{5}$ একক এবং $PQ - RQ = 1$ একক।",
+      "formulaUsed": "$\\cos P = \\frac{PQ}{PR}$ এবং $\\cos R = \\frac{RQ}{PR}$।",
+      "steps": [
+        "সমকোণী $\\triangle PQR$-এ ($\\angle Q = 90^\\circ$) অতিভুজ $PR = \\sqrt{5}$ একক।",
+        "$P$ কোণের সাপেক্ষে ভূমি $PQ \\implies \\cos P = \\frac{PQ}{PR}$ এবং $R$ কোণের সাপেক্ষে ভূমি $RQ \\implies \\cos R = \\frac{RQ}{PR}$।",
+        "অতএব সরাসরি বিয়োগ করে পাই:",
+        "$$\\cos P - \\cos R = \\frac{PQ}{PR} - \\frac{RQ}{PR} = \\frac{PQ - RQ}{PR} = \\frac{1}{\\sqrt{5}}$$"
+      ],
+      "finalAnswer": "$\\frac{1}{\\sqrt{5}}$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $PQR$ ($\\angle Q = 90^\\circ, PR = \\sqrt{5}$)",
+      "diagramCaption": "$\\cos P - \\cos R = \\frac{PQ - RQ}{PR} = \\frac{1}{\\sqrt{5}}$।",
+      "agentConsensus": "সরাসরি $\\frac{PQ - RQ}{PR}$ আকারে সাজালে আলাদাভাবে $PQ$ ও $RQ$ না বের করেই মুহূর্তে উত্তর মেলে।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{1}{\\sqrt{5}}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q4b": {
+      "question": "$XYZ$ ত্রিভুজে $\\angle Y$ সমকোণ। $XY = 2\\sqrt{3}$ একক এবং $XZ - YZ = 2$ একক হলে, $(\\sec X - \\tan X)$-এর মান নির্ণয় করি।",
+      "given": "সমকোণী $\\triangle XYZ$-এ $\\angle Y = 90^\\circ$, $XY = 2\\sqrt{3}$ একক এবং $XZ - YZ = 2$ একক।",
+      "formulaUsed": "$\\sec X = \\frac{XZ}{XY}$ এবং $\\tan X = \\frac{YZ}{XY}$।",
+      "steps": [
+        "সমকোণী $\\triangle XYZ$-এ $\\angle X$-এর সাপেক্ষে ভূমি $XY = 2\\sqrt{3}$, লম্ব $YZ$ এবং অতিভুজ $XZ$।",
+        "অতএব $\\sec X = \\frac{XZ}{XY}$ এবং $\\tan X = \\frac{YZ}{XY}$।",
+        "বিয়োগ করে পাই:",
+        "$$\\sec X - \\tan X = \\frac{XZ - YZ}{XY} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$$"
+      ],
+      "finalAnswer": "$\\frac{1}{\\sqrt{3}}$।",
+      "diagramTitle": "সমকোণী ত্রিভুজ $XYZ$ ($\\angle Y = 90^\\circ, XY = 2\\sqrt{3}$)",
+      "diagramCaption": "$\\sec X - \\tan X = \\frac{XZ - YZ}{XY} = \\frac{1}{\\sqrt{3}}$।",
+      "agentConsensus": "সরাসরি $\\frac{XZ - YZ}{XY}$ সূত্রে মান বসালেই দুই লাইনে উত্তর $\\frac{1}{\\sqrt{3}}$ পাওয়া যায়।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর উত্তর $\\frac{1}{\\sqrt{3}}$-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q5": {
+      "question": "**সম্পর্কগুলি থেকে $\\theta$ অপনয়ন করি:**\n(i) $x = 2\\sin\\theta$, $y = 3\\cos\\theta$\n(ii) $5x = 3\\sec\\theta$, $y = 3\\tan\\theta$",
+      "given": "(i) $x = 2\\sin\\theta, y = 3\\cos\\theta$; (ii) $5x = 3\\sec\\theta, y = 3\\tan\\theta$।",
+      "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$ এবং $\\sec^2\\theta - \\tan^2\\theta = 1$।",
+      "steps": [
+        "**(i)** $\\sin\\theta = \\frac{x}{2}$ এবং $\\cos\\theta = \\frac{y}{3}$। $\\sin^2\\theta + \\cos^2\\theta = 1$ অভেদে বসিয়ে পাই: $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$।",
+        "**(ii)** $\\sec\\theta = \\frac{5x}{3}$ এবং $\\tan\\theta = \\frac{y}{3}$। $\\sec^2\\theta - \\tan^2\\theta = 1$ অভেদে বসিয়ে পাই: $\\frac{25x^2}{9} - \\frac{y^2}{9} = 1 \\implies 25x^2 - y^2 = 9$।"
+      ],
+      "finalAnswer": "(i) $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$; (ii) $25x^2 - y^2 = 9$।",
+      "agentConsensus": "$\\theta$ অপনয়নের সবচেয়ে জনপ্রিয় মাধ্যমিক ধরন; প্রথমে ত্রিকোণমিতিক অনুপাতগুলি আলাদা করে অভেদে বসাবে।",
+      "auditNote": "উভয় উত্তরই মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q6a": {
+      "question": "(i) যদি $\\sin\\alpha = \\frac{5}{13}$ হয়, তাহলে দেখাই যে $\\tan\\alpha + \\sec\\alpha = 1.5$।\n(ii) যদি $\\tan A = \\frac{n}{m}$ হয়, তাহলে $\\sin A$ ও $\\sec A$ উভয়ের মান নির্ণয় করি।\n(iii) যদি $\\cos\\theta = \\frac{x}{\\sqrt{x^2 + y^2}}$ হয়, তাহলে দেখাই যে, $x\\sin\\theta = y\\cos\\theta$।",
+      "given": "ধনাত্মক সূক্ষ্মকোণ $\\alpha, A, \\theta$ এবং $m, n, x, y > 0$।",
+      "formulaUsed": "$\\cos\\alpha = \\sqrt{1 - \\sin^2\\alpha}$; $\\sec A = \\sqrt{1 + \\tan^2 A}$; $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta}$।",
+      "steps": [
+        "**(i)** $\\cos\\alpha = \\sqrt{1 - \\frac{25}{169}} = \\frac{12}{13} \\implies \\tan\\alpha = \\frac{5}{12}, \\sec\\alpha = \\frac{13}{12}$। অতএব $\\tan\\alpha + \\sec\\alpha = \\frac{18}{12} = 1.5$ (প্রমাণিত)।",
+        "**(ii)** $\\sec A = \\sqrt{1 + \\frac{n^2}{m^2}} = \\frac{\\sqrt{m^2 + n^2}}{m}$। ফলে $\\cos A = \\frac{m}{\\sqrt{m^2 + n^2}}$ এবং $\\sin A = \\tan A \\cdot \\cos A = \\frac{n}{\\sqrt{m^2 + n^2}}$।",
+        "**(iii)** $\\sin\\theta = \\sqrt{1 - \\frac{x^2}{x^2 + y^2}} = \\frac{y}{\\sqrt{x^2 + y^2}}$। অতএব $x\\sin\\theta = \\frac{xy}{\\sqrt{x^2 + y^2}} = y \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} = y\\cos\\theta$ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "(i) প্রমাণিত; (ii) $\\sin A = \\frac{n}{\\sqrt{m^2 + n^2}}$, $\\sec A = \\frac{\\sqrt{m^2 + n^2}}{m}$; (iii) প্রমাণিত।",
+      "agentConsensus": "চলরাশিযুক্ত ত্রিকোণমিতিক প্রমাণের তিনটি গুরুত্বপূর্ণ ধরন; (ii) নম্বরের উত্তর সরাসরি উত্তরমালার সাথে মেলে।",
+      "auditNote": "তিনটি অংশই পাইথনে যাচাইকৃত এবং (ii) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q6b": {
+      "question": "যদি $\\sin\\alpha = \\frac{a^2 - b^2}{a^2 + b^2}$ হয়, তাহলে দেখাই যে, $\\cot\\alpha = \\frac{2ab}{a^2 - b^2}$।",
+      "given": "$\\sin\\alpha = \\frac{a^2 - b^2}{a^2 + b^2}$ ($a > b > 0$, $\\alpha$ সূক্ষ্মকোণ)।",
+      "formulaUsed": "$\\cos^2\\alpha = 1 - \\sin^2\\alpha$, $(a^2+b^2)^2 - (a^2-b^2)^2 = 4a^2b^2$ এবং $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$।",
+      "steps": [
+        "অভেদ $\\cos^2\\alpha = 1 - \\sin^2\\alpha$ থেকে পাই:",
+        "$$\\cos^2\\alpha = 1 - \\left(\\frac{a^2 - b^2}{a^2 + b^2}\\right)^2 = \\frac{(a^2 + b^2)^2 - (a^2 - b^2)^2}{(a^2 + b^2)^2} = \\frac{4a^2b^2}{(a^2 + b^2)^2}$$",
+        "অতএব $\\cos\\alpha = \\frac{2ab}{a^2 + b^2}$ ($a > b > 0$)।",
+        "সুতরাং $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha} = \\frac{2ab/(a^2 + b^2)}{(a^2 - b^2)/(a^2 + b^2)} = \\frac{2ab}{a^2 - b^2}$ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\cot\\alpha = \\frac{2ab}{a^2 - b^2}$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২ (৩ নম্বর)-এর অবশ্যপাঠ্য অঙ্ক! $(a^2+b^2)^2 - (a^2-b^2)^2 = 4a^2b^2$ সূত্রটি সরাসরি প্রয়োগ করবে।",
+      "auditNote": "পাইথনে $(a,b) = (3,2)$ ও $(5,2)$ মানের জন্য অভেদটি নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch23-ex23_3-q6c": {
+      "question": "যদি $\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y}$ হয়, তাহলে দেখাই যে, $\\sin\\theta - \\cos\\theta = \\frac{x - y}{\\sqrt{x^2 + y^2}}$।",
+      "given": "$\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y}$ ($x, y > 0$, $\\theta$ সূক্ষ্মকোণ)।",
+      "formulaUsed": "অনুপাত ধ্রুবক $k$-পদ্ধতি এবং $\\sin^2\\theta + \\cos^2\\theta = 1$।",
+      "steps": [
+        "ধরি, $\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y} = k$ ($k > 0$)। অতএব $\\sin\\theta = kx$ এবং $\\cos\\theta = ky$।",
+        "$\\sin^2\\theta + \\cos^2\\theta = 1$ অভেদে বসিয়ে পাই:",
+        "$$k^2 x^2 + k^2 y^2 = 1 \\implies k^2(x^2 + y^2) = 1 \\implies k = \\frac{1}{\\sqrt{x^2 + y^2}}$$",
+        "অতএব $\\sin\\theta - \\cos\\theta = k(x - y) = \\frac{x - y}{\\sqrt{x^2 + y^2}}$ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\sin\\theta - \\cos\\theta = \\frac{x - y}{\\sqrt{x^2 + y^2}}$।",
+      "agentConsensus": "অধ্যায় ৫-এর $k$-পদ্ধতির সাথে ত্রিকোণমিতিক অভেদের চমৎকার প্রয়োগ; মাধ্যমিক প্রশ্ন ১২-এ অত্যন্ত জনপ্রিয়।",
+      "auditNote": "পাইথনে $(x,y)=(3,4)$ ও $(5,12)$ মানের জন্য নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch23-ex23_3-q6d": {
+      "question": "যদি $(1 + 4x^2)\\cos A = 4x$ হয়, তাহলে দেখাই যে, $\\csc A + \\cot A = \\frac{1 + 2x}{1 - 2x}$।",
+      "given": "$(1 + 4x^2)\\cos A = 4x$ (যেখানে $0 < 2x < 1$, ফলে $1 - 4x^2 > 0$)।",
+      "formulaUsed": "$\\sin A = \\sqrt{1 - \\cos^2 A}$ এবং $\\csc A + \\cot A = \\frac{1 + \\cos A}{\\sin A}$।",
+      "steps": [
+        "প্রদত্ত সম্পর্ক থেকে পাই: $\\cos A = \\frac{4x}{1 + 4x^2}$।",
+        "$\\sin^2 A = 1 - \\cos^2 A = 1 - \\frac{16x^2}{(1 + 4x^2)^2} = \\frac{(1 + 4x^2)^2 - 16x^2}{(1 + 4x^2)^2} = \\frac{(1 - 4x^2)^2}{(1 + 4x^2)^2}$।",
+        "অতএব $\\sin A = \\frac{1 - 4x^2}{1 + 4x^2}$ ($0 < 2x < 1$)।",
+        "বামপক্ষ $= \\csc A + \\cot A = \\frac{1 + \\cos A}{\\sin A} = \\frac{1 + \\frac{4x}{1 + 4x^2}}{\\frac{1 - 4x^2}{1 + 4x^2}} = \\frac{1 + 4x + 4x^2}{1 - 4x^2} = \\frac{(1 + 2x)^2}{(1 - 2x)(1 + 2x)} = \\frac{1 + 2x}{1 - 2x} =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\csc A + \\cot A = \\frac{1 + 2x}{1 - 2x}$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২-এর তারকাখচিত অবশ্যপাঠ্য প্রমাণ! লব $(1+2x)^2$ ও হর $(1-2x)(1+2x)$ উৎপাদকে ভেঙে নিলেই প্রমাণ সম্পূর্ণ হয়।",
+      "auditNote": "পাইথনে $x \\in \\{0.1, 0.25, 0.4\\}$-এর জন্য বামপক্ষ $=$ ডানপক্ষ যাচাইকৃত।"
+    },
+    "ch23-ex23_3-q7": {
+      "question": "যদি $x = a\\sin\\theta$ এবং $y = b\\tan\\theta$ হয়, তাহলে প্রমাণ করি যে, $\\frac{a^2}{x^2} - \\frac{b^2}{y^2} = 1$।",
+      "given": "$x = a\\sin\\theta$ এবং $y = b\\tan\\theta$ ($x, y \\ne 0$)।",
+      "formulaUsed": "$\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\cot\\theta = \\frac{1}{\\tan\\theta}$ এবং $\\csc^2\\theta - \\cot^2\\theta = 1$।",
+      "steps": [
+        "$x = a\\sin\\theta \\implies \\frac{a}{x} = \\frac{1}{\\sin\\theta} = \\csc\\theta \\implies \\frac{a^2}{x^2} = \\csc^2\\theta$।",
+        "$y = b\\tan\\theta \\implies \\frac{b}{y} = \\frac{1}{\\tan\\theta} = \\cot\\theta \\implies \\frac{b^2}{y^2} = \\cot^2\\theta$।",
+        "অতএব বামপক্ষ $= \\frac{a^2}{x^2} - \\frac{b^2}{y^2} = \\csc^2\\theta - \\cot^2\\theta = 1 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\frac{a^2}{x^2} - \\frac{b^2}{y^2} = 1$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২-এর অতি বিখ্যাত ৩ নম্বরের প্রমাণ! অনোন্যক নিয়ে $\\csc^2\\theta - \\cot^2\\theta = 1$ প্রয়োগ করলেই তিন লাইনে প্রমাণ হয়।",
+      "auditNote": "পাইথনে একাধিক সূক্ষ্মকোণ $\\theta$-এর জন্য বামপক্ষ $= 1$ নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch23-ex23_3-q8": {
+      "question": "যদি $\\sin\\theta + \\sin^2\\theta = 1$ হয়, তাহলে প্রমাণ করি যে, $\\cos^2\\theta + \\cos^4\\theta = 1$।",
+      "given": "$\\sin\\theta + \\sin^2\\theta = 1$।",
+      "formulaUsed": "$1 - \\sin^2\\theta = \\cos^2\\theta$।",
+      "steps": [
+        "প্রদত্ত সম্পর্ক থেকে পাই: $\\sin\\theta = 1 - \\sin^2\\theta = \\cos^2\\theta$।",
+        "উভয় পক্ষ বর্গ করে পাই: $\\sin^2\\theta = \\cos^4\\theta$।",
+        "সুতরাং বামপক্ষ $= \\cos^2\\theta + \\cos^4\\theta = \\sin\\theta + \\sin^2\\theta = 1 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\cos^2\\theta + \\cos^4\\theta = 1$।",
+      "agentConsensus": "মাধ্যমিক ত্রিকোণমিতির সবচেয়ে বিখ্যাত ও অবশ্যপাঠ্য প্রমাণ! $\\sin\\theta = \\cos^2\\theta$ বের করে বর্গ করলেই তিন লাইনে প্রমাণ শেষ।",
+      "auditNote": "পাইথনে $\\sin\\theta = \\frac{\\sqrt{5}-1}{2}$ মূলে $\\cos^2\\theta + \\cos^4\\theta = 1$ যাচাইকৃত।"
+    },
+    "ch23-ex23_3-q9a": {
+      "question": "**বহুবিকল্পীয় প্রশ্ন (M.C.Q.):**\n(i) যদি $3x = \\csc\\alpha$ এবং $\\frac{3}{x} = \\cot\\alpha$ হয়, তাহলে $3\\left(x^2 - \\frac{1}{x^2}\\right)$-এর মান: (a) $\\frac{1}{27}$  (b) $\\frac{1}{81}$  (c) $\\frac{1}{3}$  (d) $\\frac{1}{9}$\n(ii) যদি $2x = \\sec A$ এবং $\\frac{2}{x} = \\tan A$ হয়, তাহলে $2\\left(x^2 - \\frac{1}{x^2}\\right)$-এর মান: (a) $\\frac{1}{2}$  (b) $\\frac{1}{4}$  (c) $\\frac{1}{8}$  (d) $\\frac{1}{16}$\n(iii) $\\tan\\alpha + \\cot\\alpha = 2$ হলে, $(\\tan^{13}\\alpha + \\cot^{13}\\alpha)$-এর মান: (a) $1$  (b) $0$  (c) $2$  (d) কোনোটিই নয়\n(iv) যদি $\\sin\\theta - \\cos\\theta = 0$ ($0^\\circ \\le \\theta \\le 90^\\circ$) এবং $\\sec\\theta + \\csc\\theta = x$ হয়, তাহলে $x$-এর মান: (a) $1$  (b) $2$  (c) $\\sqrt{2}$  (d) $2\\sqrt{2}$\n(v) $2\\cos 3\\theta = 1$ হলে, $\\theta$-এর মান: (a) $10^\\circ$  (b) $15^\\circ$  (c) $20^\\circ$  (d) $30^\\circ$",
+      "given": "কষে দেখি ২৩.৩-এর ৯(A) অংশের পাঁচটি বহুবিকল্পীয় প্রশ্ন।",
+      "formulaUsed": "$\\csc^2\\alpha - \\cot^2\\alpha = 1$; $\\sec^2 A - \\tan^2 A = 1$; $\\tan\\alpha + \\cot\\alpha = 2 \\implies \\tan\\alpha = 1$।",
+      "steps": [
+        "**(i)** অভেদ প্রয়োগ করে পাই: $9\\left(x^2 - \\frac{1}{x^2}\\right) = \\csc^2\\alpha - \\cot^2\\alpha = 1 \\implies 3\\left(x^2 - \\frac{1}{x^2}\\right) = \\frac{1}{3}$, সঠিক বিকল্প **(c)**।",
+        "**(ii)** একইভাবে $4\\left(x^2 - \\frac{1}{x^2}\\right) = \\sec^2 A - \\tan^2 A = 1 \\implies 2\\left(x^2 - \\frac{1}{x^2}\\right) = \\frac{1}{2}$, সঠিক বিকল্প **(a)**।",
+        "**(iii)** $\\tan\\alpha + \\frac{1}{\\tan\\alpha} = 2$ থেকে পাই $\\tan\\alpha = 1, \\cot\\alpha = 1 \\implies 1^{13} + 1^{13} = 2$, সঠিক বিকল্প **(c)**।",
+        "**(iv)** $\\sin\\theta = \\cos\\theta$ হওয়ায় $\\theta = 45^\\circ \\implies x = \\sqrt{2} + \\sqrt{2} = 2\\sqrt{2}$, সঠিক বিকল্প **(d)**।",
+        "**(v)** $\\cos 3\\theta = \\frac{1}{2} = \\cos 60^\\circ$ থেকে পাই $3\\theta = 60^\\circ \\implies \\theta = 20^\\circ$, সঠিক বিকল্প **(c)**।"
+      ],
+      "finalAnswer": "(i) **(c)** $\\frac{1}{3}$; (ii) **(a)** $\\frac{1}{2}$; (iii) **(c)** $2$; (iv) **(d)** $2\\sqrt{2}$; (v) **(c)** $20^\\circ$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১ (MCQ)-এর অত্যন্ত গুরুত্বপূর্ণ পাঁচটি প্রশ্ন; প্রায় প্রতি বছরই এর অন্তত একটি আসে।",
+      "auditNote": "পাঁচটি বিকল্পই (c, a, c, d, c) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q9b": {
+      "question": "**নীচের বিবৃতিগুলি সত্য না মিথ্যা লিখি:**\n(i) যদি $0^\\circ \\le \\alpha < 90^\\circ$ হয়, তাহলে $(\\sec^2\\alpha + \\cos^2\\alpha)$-এর সর্বনিম্ন মান $2$।\n(ii) $(\\cos 0^\\circ \\times \\cos 1^\\circ \\times \\cos 2^\\circ \\times \\cos 3^\\circ \\times \\cdots \\times \\cos 90^\\circ)$-এর মান $1$।",
+      "given": "কষে দেখি ২৩.৩-এর ৯(B) অংশের দুটি সত্য/মিথ্যা বিবৃতি।",
+      "formulaUsed": "$\\sec^2\\alpha + \\cos^2\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2 \\ge 2$; $\\cos 90^\\circ = 0$।",
+      "steps": [
+        "**(i) সত্য:** $\\sec^2\\alpha + \\cos^2\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2\\sec\\alpha\\cos\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2 \\ge 2$, এবং $\\alpha = 0^\\circ$-এ মানটি $2$ হয়। তাই বিবৃতিটি **সত্য**।",
+        "**(ii) মিথ্যা:** গুণফলটিতে $\\cos 90^\\circ = 0$ উৎপাদক হিসেবে থাকায় সমগ্র গুণফলের মান $0$, $1$ নয়। তাই বিবৃতিটি **মিথ্যা**।"
+      ],
+      "finalAnswer": "(i) **সত্য**; (ii) **মিথ্যা**।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৩-এর খুবই সম্ভাব্য দুটি বিবৃতি; $\\cos 90^\\circ = 0$ মনে রাখবে।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে: (i) সত্য, (ii) মিথ্যা।"
+    },
+    "ch23-ex23_3-q9c": {
+      "question": "**শূন্যস্থান পূরণ করি:**\n(i) $\\left(\\frac{4}{\\sec^2\\theta} + \\frac{1}{1 + \\cot^2\\theta} + 3\\sin^2\\theta\\right)$-এর মান $\\underline{\\quad}$।\n(ii) $\\sin(\\theta - 30^\\circ) = \\frac{1}{2}$ হলে, $\\cos\\theta$-এর মান $\\underline{\\quad}$।\n(iii) $\\cos^2\\theta - \\sin^2\\theta = \\frac{1}{2}$ হলে, $\\cos^4\\theta - \\sin^4\\theta$-এর মান $\\underline{\\quad}$।",
+      "given": "কষে দেখি ২৩.৩-এর ৯(C) অংশের তিনটি শূন্যস্থান পূরণ।",
+      "formulaUsed": "$\\frac{1}{\\sec^2\\theta} = \\cos^2\\theta$, $\\frac{1}{1+\\cot^2\\theta} = \\sin^2\\theta$, $\\cos^4\\theta - \\sin^4\\theta = \\cos^2\\theta - \\sin^2\\theta$।",
+      "steps": [
+        "**(i)** অনোন্যক সম্পর্ক বসিয়ে পাই: $4\\cos^2\\theta + \\sin^2\\theta + 3\\sin^2\\theta = 4(\\cos^2\\theta + \\sin^2\\theta) = 4$।",
+        "**(ii)** আদর্শ কোণের মান থেকে পাই: $\\sin(\\theta - 30^\\circ) = \\sin 30^\\circ \\implies \\theta = 60^\\circ \\implies \\cos 60^\\circ = \\frac{1}{2}$।",
+        "**(iii)** উৎপাদকে বিশ্লেষণ করে পাই: $\\cos^4\\theta - \\sin^4\\theta = (\\cos^2\\theta + \\sin^2\\theta)(\\cos^2\\theta - \\sin^2\\theta) = 1 \\times \\frac{1}{2} = \\frac{1}{2}$।"
+      ],
+      "finalAnswer": "(i) $4$; (ii) $\\frac{1}{2}$; (iii) $\\frac{1}{2}$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ২ (শূন্যস্থান পূরণ)-এ তিনটিই অতি সম্ভাব্য প্রশ্ন।",
+      "auditNote": "তিনটি উত্তরই ($4, \\frac{1}{2}, \\frac{1}{2}$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q10a": {
+      "question": "**সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (S.A.):**\n(i) যদি $r\\cos\\theta = 2\\sqrt{3}$, $r\\sin\\theta = 2$ এবং $0^\\circ < \\theta < 90^\\circ$ হয়, তাহলে $r$ এবং $\\theta$ উভয়ের মান নির্ণয় করি।\n(ii) যদি $\\sin A + \\sin B = 2$ হয়, যেখানে $0^\\circ \\le A \\le 90^\\circ$ এবং $0^\\circ \\le B \\le 90^\\circ$, তাহলে $(\\cos A + \\cos B)$-এর মান নির্ণয় করি।\n(iii) যদি $0^\\circ < \\theta < 90^\\circ$ হয়, তাহলে $(9\\tan^2\\theta + 4\\cot^2\\theta)$-এর সর্বনিম্ন মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৩.৩-এর ১০(i), ১০(ii) ও ১০(iii) নং সংক্ষিপ্ত প্রশ্ন।",
+      "formulaUsed": "$r^2(\\cos^2\\theta + \\sin^2\\theta) = r^2$; $\\sin\\theta \\le 1$; $a^2 + b^2 = (a - b)^2 + 2ab$।",
+      "steps": [
+        "**(i)** বর্গ করে যোগ করলে $r^2 = (2\\sqrt{3})^2 + 2^2 = 16 \\implies r = 4$। ভাগ করে পাই $\\tan\\theta = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\tan 30^\\circ \\implies \\theta = 30^\\circ$।",
+        "**(ii)** $\\sin A \\le 1$ ও $\\sin B \\le 1$ হওয়ায় $\\sin A + \\sin B = 2 \\implies \\sin A = 1, \\sin B = 1 \\implies A = B = 90^\\circ$। অতএব $\\cos A + \\cos B = 0 + 0 = 0$।",
+        "**(iii)** $9\\tan^2\\theta + 4\\cot^2\\theta = (3\\tan\\theta - 2\\cot\\theta)^2 + 12\\tan\\theta\\cot\\theta = (3\\tan\\theta - 2\\cot\\theta)^2 + 12 \\ge 12$। সুতরাং সর্বনিম্ন মান $= 12$।"
+      ],
+      "finalAnswer": "(i) $r = 4, \\theta = 30^\\circ$; (ii) $0$; (iii) $12$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪ (২ নম্বর)-এর অত্যন্ত পরীক্ষামুখী তিনটি অঙ্ক! $(a\\tan^2\\theta + b\\cot^2\\theta)$-এর সর্বনিম্ন মান সর্বদা $2\\sqrt{ab}$।",
+      "auditNote": "তিনটি উত্তরই ($4, 30^\\circ$; $0$; $12$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch23-ex23_3-q10b": {
+      "question": "**সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (S.A.):**\n(iv) $(\\sin^6\\alpha + \\cos^6\\alpha + 3\\sin^2\\alpha\\cos^2\\alpha)$-এর মান নির্ণয় করি।\n(v) যদি $\\csc^2\\theta = 2\\cot\\theta$ এবং $0^\\circ < \\theta < 90^\\circ$ হয়, তাহলে $\\theta$-এর মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৩.৩-এর ১০(iv) ও ১০(v) নং সংক্ষিপ্ত প্রশ্ন।",
+      "formulaUsed": "$a^3 + b^3 + 3ab(a + b) = (a + b)^3$ এবং $\\csc^2\\theta = 1 + \\cot^2\\theta$।",
+      "steps": [
+        "**(iv)** $1 = \\sin^2\\alpha + \\cos^2\\alpha$ বসিয়ে পাই: $(\\sin^2\\alpha)^3 + (\\cos^2\\alpha)^3 + 3\\sin^2\\alpha\\cos^2\\alpha(\\sin^2\\alpha + \\cos^2\\alpha) = (\\sin^2\\alpha + \\cos^2\\alpha)^3 = 1^3 = 1$।",
+        "**(v)** $1 + \\cot^2\\theta = 2\\cot\\theta \\implies (\\cot\\theta - 1)^2 = 0 \\implies \\cot\\theta = 1 = \\cot 45^\\circ \\implies \\theta = 45^\\circ$।"
+      ],
+      "finalAnswer": "(iv) $1$; (v) $\\theta = 45^\\circ$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪-এর অতি চমৎকার দুটি ২ নম্বরের অঙ্ক।",
+      "auditNote": "উভয় উত্তরই ($1$ ও $45^\\circ$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৬)-এর সাথে হুবহু মিলেছে।"
+    }
+  }
+}

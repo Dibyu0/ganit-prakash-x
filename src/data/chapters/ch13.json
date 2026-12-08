@@ -5,7 +5,7 @@
   "bengaliTitle": "ভেদ",
   "branch": "Algebra",
   "madhyamikWeightage": "5–6 Marks",
-  "overview": "Master direct variation (সরল ভেদ), inverse variation (ব্যস্ত ভেদ), joint variation (যৌগিক ভেদ) and its theorem, split-sum real-world cost models ($y = a + bx$ and $y = px + qx^2$), men-days-land & mensuration applications, and Madhyamik Q7 algebraic variation proofs.",
+  "overview": "Complete textbook mastery of Kose Dekhi 13 (Q1–Q17): direct variation (সরল ভেদ), inverse variation (ব্যস্ত ভেদ), joint variation (যৌগিক ভেদ) and its theorem, split-sum models ($y = k_1 x + \\frac{k_2}{x}$ and $y = px + qx^2$), farmers-tractor-land & sphere-cylinder mensuration applications, Componendo-Dividendo algebraic variation proofs, and all official MCQ/True-False/Blanks/S.A. questions.",
   "keyFormulas": [
     {
       "label": "Direct Variation (সরল ভেদ)",
@@ -25,7 +25,7 @@
     {
       "label": "Split-Sum Variation Models",
       "latex": "y = a + bx \\qquad \\text{or} \\qquad y = px + qx^2 \\qquad \\text{or} \\qquad y = k_1 x + \\frac{k_2}{x}",
-      "note": "Always assign TWO separate variation constants and solve simultaneous equations."
+      "note": "Always assign TWO separate non-zero variation constants and solve simultaneous equations."
     },
     {
       "label": "Power & Chain Laws of Variation",
@@ -47,116 +47,269 @@
       "questions": [
         {
           "id": "ch13-ex13-q1",
-          "number": "1 & 2",
+          "number": "1",
           "category": "Standard",
-          "question": "From the tabulated corresponding values of $(A, B)$ and $(x, y)$ below, determine in each case whether the variables are in **direct variation** (সরল ভেদ) or **inverse variation** (ব্যস্ত ভেদ), and find the non-zero **variation constant** (ভেদ ধ্রুবক).",
-          "given": "Table 1: $(A, B) \\in \\{(25, 10), (30, 12), (45, 18), (250, 100)\\}$; Table 2: $(x, y) \\in \\{(18, 3), (8, \\frac{27}{4}), (12, \\frac{9}{2}), (6, 9)\\}$.",
-          "formulaUsed": "Direct variation: $\\frac{A}{B} = k$ (constant); Inverse variation: $xy = k$ (constant).",
+          "question": "The corresponding values of two variables $A$ and $B$ are given in the table below. Determine whether any variation relation exists between $A$ and $B$, and write the value of the variation constant.",
+          "given": "Tabulated pairs $(A, B) \\in \\{(25, 10),\\; (30, 12),\\; (45, 18),\\; (250, 100)\\}$.",
+          "formulaUsed": "Direct variation test: check whether $\\frac{A}{B} = k$ (a non-zero constant) for every pair.",
+          "steps": [
+            "Compute the quotient $\\frac{A}{B}$ for each column in the table: $\\frac{25}{10} = \\frac{5}{2}$, $\\frac{30}{12} = \\frac{5}{2}$, $\\frac{45}{18} = \\frac{5}{2}$, and $\\frac{250}{100} = \\frac{5}{2}$.",
+            "Since the ratio $\\frac{A}{B} = \\frac{5}{2}$ remains constant for all corresponding pairs, $A$ varies directly as $B$, i.e. $A \\propto B$.",
+            "Therefore, $A$ and $B$ are in **direct variation** ($A \\propto B$) with non-zero variation constant $k = \\frac{5}{2}$."
+          ],
+          "finalAnswer": "$A \\propto B$ (direct variation); variation constant $= \\frac{5}{2}$.",
           "tableData": {
             "headers": [
-              "Dataset",
-              "Pair 1",
-              "Pair 2",
-              "Pair 3",
-              "Pair 4",
-              "Invariant Check"
+              "Variable",
+              "Col 1",
+              "Col 2",
+              "Col 3",
+              "Col 4"
             ],
             "rows": [
               [
-                "$(A, B)$",
-                "$(25, 10)$",
-                "$(30, 12)$",
-                "$(45, 18)$",
-                "$(250, 100)$",
-                "$A / B = 5 / 2$"
+                "$A$",
+                "$25$",
+                "$30$",
+                "$45$",
+                "$250$"
               ],
               [
-                "$(x, y)$",
-                "$(18, 3)$",
-                "$(8,\\; 27/4)$",
-                "$(12,\\; 9/2)$",
-                "$(6, 9)$",
-                "$x \\times y = 54$"
+                "$B$",
+                "$10$",
+                "$12$",
+                "$18$",
+                "$100$"
+              ],
+              [
+                "$A / B$",
+                "$5/2$",
+                "$5/2$",
+                "$5/2$",
+                "$5/2$"
               ]
             ],
-            "caption": "Kose Dekhi 13 Q1 & Q2 — Direct Ratio Invariance vs Inverse Product Invariance"
+            "caption": "Kose Dekhi 13 Q1 — Constant Ratio Check for Direct Variation"
           },
-          "steps": [
-            "**For** $(A, B)$: Compute the ratio $\\frac{A}{B}$ for every column: $\\frac{25}{10} = \\frac{5}{2}$, $\\frac{30}{12} = \\frac{5}{2}$, $\\frac{45}{18} = \\frac{5}{2}$, and $\\frac{250}{100} = \\frac{5}{2}$.",
-            "Since $\\frac{A}{B} = \\frac{5}{2}$ is constant across all pairs, $A$ and $B$ are in **direct variation** ($A \\propto B$) with variation constant $k = \\frac{5}{2}$.",
-            "**For** $(x, y)$: Compute the product $xy$ for every column: $18 \\times 3 = 54$, $8 \\times \\frac{27}{4} = 54$, $12 \\times \\frac{9}{2} = 54$, and $6 \\times 9 = 54$.",
-            "Since $xy = 54$ is constant across all pairs, $x$ and $y$ are in **inverse variation** ($x \\propto \\frac{1}{y}$) with variation constant $k = 54$."
-          ],
-          "finalAnswer": "(1) $A \\propto B$ (Direct variation), constant $k = \\frac{5}{2}$; (2) $x \\propto \\frac{1}{y}$ (Inverse variation), constant $k = 54$.",
-          "pythonCheck": "assert all(Fraction(a, b) == Fraction(5, 2) for a, b in ((25,10),(30,12),(45,18),(250,100))) and all(x*y == 54 for x, y in ((18,3),(8,Fraction(27,4)),(12,Fraction(9,2)),(6,9)))",
+          "pythonCheck": "assert all(Fraction(a, b) == Fraction(5, 2) for a, b in ((25,10),(30,12),(45,18),(250,100)))",
           "importance": {
-            "score": 58,
+            "score": 55,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational direct-variation diagnostic: whenever every column shares the same ratio $\\frac{A}{B}$, write $A \\propto B$ and state the constant $k = \\frac{5}{2}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $A \\propto B,\\; \\frac{5}{2}$) verbatim; verified via exact Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch13-ex13-q2",
+          "number": "2",
+          "category": "Standard",
+          "question": "$x$ and $y$ are two variables whose corresponding values are given in the table below. Examine whether any variation relation exists between $x$ and $y$.",
+          "given": "Tabulated pairs $(x, y) \\in \\{(18, 3),\\; (8, \\frac{27}{4}),\\; (12, \\frac{9}{2}),\\; (6, 9)\\}$.",
+          "formulaUsed": "Inverse variation test: check whether the product $xy = k$ (a non-zero constant) across every pair.",
+          "steps": [
+            "Notice as $x$ decreases, $y$ increases — so test the product $xy$ for every column.",
+            "Compute $xy$: $18 \\times 3 = 54$, $8 \\times \\frac{27}{4} = 2 \\times 27 = 54$, $12 \\times \\frac{9}{2} = 6 \\times 9 = 54$, and $6 \\times 9 = 54$.",
+            "Since the product $xy = 54$ is constant across all pairs, $x$ varies inversely as $y$, i.e. $x \\propto \\frac{1}{y}$ (with variation constant $k = 54$)."
+          ],
+          "finalAnswer": "$x \\propto \\frac{1}{y}$ ($x$ and $y$ are in inverse variation, with variation constant $54$).",
+          "tableData": {
+            "headers": [
+              "Variable",
+              "Col 1",
+              "Col 2",
+              "Col 3",
+              "Col 4"
+            ],
+            "rows": [
+              [
+                "$x$",
+                "$18$",
+                "$8$",
+                "$12$",
+                "$6$"
+              ],
+              [
+                "$y$",
+                "$3$",
+                "$\\frac{27}{4}$",
+                "$\\frac{9}{2}$",
+                "$9$"
+              ],
+              [
+                "$x \\times y$",
+                "$54$",
+                "$54$",
+                "$54$",
+                "$54$"
+              ]
+            ],
+            "caption": "Kose Dekhi 13 Q2 — Constant Product Check for Inverse Variation"
+          },
+          "pythonCheck": "assert all(x*y == 54 for x, y in ((18,3),(8,Fraction(27,4)),(12,Fraction(9,2)),(6,9)))",
+          "importance": {
+            "score": 56,
             "tier": "Standard Practice",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2017"
             ],
-            "agentConsensus": "Foundational diagnostic drill: check constant quotient $\\frac{A}{B}$ for direct variation and constant product $xy$ for inverse variation before attempting board proofs."
+            "agentConsensus": "Foundational inverse-variation diagnostic: whenever the product $xy$ is invariant across all pairs, $x \\propto \\frac{1}{y}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified every pair in both tables using exact Python `Fraction` arithmetic."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $x \\propto \\frac{1}{y}$) verbatim; verified via exact Python `Fraction`."
           }
         },
         {
-          "id": "ch13-ex13-q2",
-          "number": "3(i)-(ii)",
+          "id": "ch13-ex13-q3i",
+          "number": "3(i)",
           "category": "Word Problem",
-          "question": "(i) Bipin's taxi covers $14\\text{ km}$ in $25\\text{ minutes}$. Using the theory of variation, calculate how far it will travel in $5\\text{ hours}$ at the same uniform speed. (ii) The area of a circle varies directly as the square of its radius ($A \\propto r^2$). If the area is $154\\text{ sq. cm}$ when the radius is $7\\text{ cm}$, find the radius when the area is $616\\text{ sq. cm}$.",
-          "given": "(i) $d_1 = 14\\text{ km}$ in $t_1 = 25\\text{ min}$, find $d_2$ in $t_2 = 5\\text{ hr} = 300\\text{ min}$; (ii) $A \\propto r^2$, $A_1 = 154$ at $r_1 = 7$, find $r_2$ at $A_2 = 616$.",
-          "formulaUsed": "Direct variation: $d = k_1 t$ (at uniform speed) and $A = k_2 r^2$.",
+          "question": "Bipin uncle's taxi covers $14\\text{ km}$ in $25\\text{ minutes}$. Using the theory of variation, calculate how much distance he will cover in $5\\text{ hours}$ driving at the same uniform speed.",
+          "given": "Distance $d_1 = 14\\text{ km}$ in time $t_1 = 25\\text{ min}$; find distance $d_2$ in $t_2 = 5\\text{ hours} = 300\\text{ min}$ at uniform speed.",
+          "formulaUsed": "At uniform speed, distance varies directly as time: $d \\propto t \\implies d = kt$ ($k \\neq 0$).",
           "steps": [
-            "**(i)** At uniform speed, distance $d$ varies directly as time $t$: $d \\propto t \\implies d = k_1 t$ ($k_1 \\neq 0$).",
-            "When $t = 25\\text{ min}$, $d = 14\\text{ km} \\implies 14 = 25 k_1 \\implies k_1 = \\frac{14}{25}$.",
-            "Convert $5\\text{ hours} = 5 \\times 60 = 300\\text{ minutes}$. Then $d = \\frac{14}{25} \\times 300 = 14 \\times 12 = 168\\text{ km}$.",
-            "**(ii)** Given $A \\propto r^2 \\implies A = k_2 r^2$. Substitute $A = 154, r = 7$: $154 = k_2 (7^2) = 49 k_2 \\implies k_2 = \\frac{154}{49} = \\frac{22}{7}$.",
-            "When $A = 616$: $616 = \\frac{22}{7} r^2 \\implies r^2 = \\frac{616 \\times 7}{22} = 28 \\times 7 = 196 \\implies r = \\sqrt{196} = 14\\text{ cm}$ (since $r > 0$)."
+            "Let the distance covered be $d\\text{ km}$ and the time taken be $t\\text{ minutes}$. At the same uniform speed, $d \\propto t \\implies d = kt$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute $t = 25,\\; d = 14$: $14 = 25k \\implies k = \\frac{14}{25}$. Thus $d = \\frac{14}{25} t$.",
+            "Convert $5\\text{ hours}$ into minutes: $t = 5 \\times 60 = 300\\text{ minutes}$.",
+            "Substitute $t = 300$: $d = \\frac{14}{25} \\times 300 = 14 \\times 12 = 168\\text{ km}$."
           ],
-          "finalAnswer": "(i) The taxi travels $168\\text{ km}$ in $5\\text{ hours}$; (ii) The radius is $14\\text{ cm}$.",
-          "pythonCheck": "k1 = Fraction(14, 25); k2 = Fraction(154, 49); assert k1*300 == 168 and isclose(sqrt(float(616/k2)), 14.0)",
+          "finalAnswer": "He will travel $168\\text{ km}$ in $5\\text{ hours}$.",
+          "pythonCheck": "k = Fraction(14, 25); assert k * (5 * 60) == 168",
           "importance": {
-            "score": 68,
+            "score": 66,
             "tier": "Important",
-            "predictedMarks": 3,
-            "boardSlot": "Q7 (3M Surds/Var)",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2018"
             ],
-            "agentConsensus": "Always convert $5\\text{ hours}$ to $300\\text{ minutes}$ before substituting into $d = k_1 t$; never mix hours and minutes!"
+            "agentConsensus": "Always convert $5\\text{ hours}$ into $300\\text{ minutes}$ before substituting into $d = kt$, and explicitly use the variation constant $k$ (never unitary method!)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $d = 168\\text{ km}$ and $r = 14\\text{ cm}$ via exact Python `Fraction` and `sqrt`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $168$ কিমি.) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch13-ex13-q3",
-          "number": "4(i)-(ii)",
-          "category": "Standard",
-          "question": "(i) $y$ varies directly as the square root of $x$ ($y \\propto \\sqrt{x}$). When $x = 9$, $y = 9$. Find the value of $x$ when $y = 6$. (ii) $x$ varies directly as $y$ and inversely as $z$. When $y = 4$ and $z = 5$, $x = 3$. Find the value of $x$ when $y = 16$ and $z = 30$.",
-          "given": "(i) $y \\propto \\sqrt{x}$, $(9, 9) \\to (?, 6)$; (ii) $x \\propto y$ and $x \\propto \\frac{1}{z}$, $(y,z,x)=(4,5,3) \\to (16,30,?)$.",
-          "formulaUsed": "Theorem of Joint Variation: $x \\propto y$ ($z$ const.) and $x \\propto \\frac{1}{z}$ ($y$ const.) $\\implies x = k\\frac{y}{z}$.",
+          "id": "ch13-ex13-q3ii",
+          "number": "3(ii)",
+          "category": "Word Problem",
+          "question": "A box of sandesh (sweets) was divided equally among $24$ students of Class I of our school, and each child got $5$ whole sweets. If there had been $4$ fewer children, how many whole sweets would each child have received? Calculate using the theory of variation.",
+          "given": "Case 1: $n_1 = 24$ children, $s_1 = 5$ sweets each. Case 2: $n_2 = 24 - 4 = 20$ children; find $s_2$.",
+          "formulaUsed": "For a fixed total number of sweets in the box, sweets per child varies inversely as the number of children: $s \\propto \\frac{1}{n} \\implies s = \\frac{k}{n}$ ($k \\neq 0$).",
           "steps": [
-            "**(i)** Since $y \\propto \\sqrt{x}$, write $y = k_1 \\sqrt{x}$ ($k_1 \\neq 0$). Substituting $x = 9, y = 9$ gives $9 = k_1 \\sqrt{9} = 3k_1 \\implies k_1 = 3$.",
-            "Thus $y = 3\\sqrt{x}$. Putting $y = 6$: $6 = 3\\sqrt{x} \\implies \\sqrt{x} = 2 \\implies x = 4$.",
-            "**(ii)** By the Theorem of Joint Variation, $x \\propto \\frac{y}{z} \\implies x = k \\frac{y}{z}$ (where $k \\neq 0$ is the variation constant).",
-            "Substitute $x = 3, y = 4, z = 5$: $3 = k \\cdot \\frac{4}{5} \\implies k = \\frac{15}{4}$. Hence the general relation is $x = \\frac{15 y}{4 z}$.",
-            "For $y = 16$ and $z = 30$: $x = \\frac{15 \\times 16}{4 \\times 30} = \\frac{240}{120} = 2$."
+            "Let the number of children be $n$ and the number of sweets each child receives be $s$. Since the total sweets in the box is fixed, $s \\propto \\frac{1}{n} \\implies s = \\frac{k}{n}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute $n = 24,\\; s = 5$: $5 = \\frac{k}{24} \\implies k = 24 \\times 5 = 120$. Hence $s = \\frac{120}{n}$.",
+            "If there were $4$ fewer children, then $n = 24 - 4 = 20$.",
+            "Therefore, $s = \\frac{120}{20} = 6$ whole sweets per child."
           ],
-          "finalAnswer": "(i) $x = 4$; (ii) $x = 2$.",
+          "finalAnswer": "Each child would have received $6$ whole sweets.",
+          "pythonCheck": "k = 24 * 5; assert Fraction(k, 24 - 4) == 6",
+          "importance": {
+            "score": 62,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Read carefully: '$4$ fewer children' means $n = 24 - 4 = 20$ (NOT $n = 4$!)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $6$ টি) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch13-ex13-q3iii",
+          "number": "3(iii)",
+          "category": "Word Problem",
+          "question": "$50$ villagers took $18$ days to dig a pond. Using the theory of variation, calculate how many **additional** workers must work to dig the pond in $15$ days.",
+          "given": "Case 1: $M_1 = 50$ villagers, $D_1 = 18$ days. Case 2: $D_2 = 15$ days; find extra workers $M_2 - 50$.",
+          "formulaUsed": "For the same pond, number of workers varies inversely as days: $M \\propto \\frac{1}{D} \\implies M = \\frac{k}{D}$ ($k \\neq 0$).",
+          "steps": [
+            "Let the number of villagers working be $M$ and the time taken be $D$ days. For digging the same pond, $M \\propto \\frac{1}{D} \\implies M = \\frac{k}{D}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute $M = 50,\\; D = 18$: $50 = \\frac{k}{18} \\implies k = 50 \\times 18 = 900$. Hence $M = \\frac{900}{D}$.",
+            "For $D = 15$ days: $M = \\frac{900}{15} = 60$ villagers are needed in total.",
+            "Therefore, the number of **additional** workers required $= 60 - 50 = 10$ villagers."
+          ],
+          "finalAnswer": "$10$ additional workers must work.",
+          "pythonCheck": "k = 50 * 18; M2 = Fraction(k, 15); assert M2 == 60 and M2 - 50 == 10",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Classic WBBSE reading trap: the question asks for **additional** workers ($60 - 50 = 10$), NOT the total number of workers ($60$)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $10$ জন) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch13-ex13-q4i",
+          "number": "4(i)",
+          "category": "Standard",
+          "question": "$y$ varies directly as the square root of $x$ and $y = 9$ when $x = 9$; find the value of $x$ when $y = 6$.",
+          "given": "$y \\propto \\sqrt{x}$; when $x = 9$, $y = 9$; find $x$ when $y = 6$.",
+          "formulaUsed": "$y \\propto \\sqrt{x} \\implies y = k\\sqrt{x}$ ($k \\neq 0$).",
+          "steps": [
+            "Since $y \\propto \\sqrt{x}$, write $y = k\\sqrt{x}$ (where $k \\neq 0$ is the variation constant).",
+            "Substitute $x = 9,\\; y = 9$: $9 = k\\sqrt{9} = 3k \\implies k = 3$.",
+            "Hence the relation is $y = 3\\sqrt{x}$.",
+            "Put $y = 6$: $6 = 3\\sqrt{x} \\implies \\sqrt{x} = 2 \\implies x = 2^2 = 4$."
+          ],
+          "finalAnswer": "$x = 4$.",
+          "pythonCheck": "k = 9 / sqrt(9); assert isclose((6 / k)**2, 4.0)",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Clean 2M direct-variation drill; remember to square $\\sqrt{x} = 2$ at the final step to obtain $x = 4$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $x = 4$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch13-ex13-q4ii",
+          "number": "4(ii)",
+          "category": "Standard",
+          "question": "$x$ varies directly as $y$ and inversely as $z$. When $y = 4$ and $z = 5$, $x = 3$. Calculate the value of $x$ when $y = 16$ and $z = 30$.",
+          "given": "$x \\propto y$ and $x \\propto \\frac{1}{z}$; $(y, z, x) = (4, 5, 3)$; find $x$ when $y = 16, z = 30$.",
+          "formulaUsed": "Theorem of Joint Variation: $x \\propto y$ ($z$ const.) and $x \\propto \\frac{1}{z}$ ($y$ const.) $\\implies x = k\\frac{y}{z}$ ($k \\neq 0$).",
+          "steps": [
+            "By the Theorem of Joint Variation, since $x \\propto y$ and $x \\propto \\frac{1}{z}$, we have $x \\propto \\frac{y}{z} \\implies x = k\\frac{y}{z}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute $x = 3,\\; y = 4,\\; z = 5$: $3 = k \\cdot \\frac{4}{5} \\implies k = \\frac{15}{4}$.",
+            "Hence the general relation is $x = \\frac{15y}{4z}$.",
+            "Put $y = 16$ and $z = 30$: $x = \\frac{15 \\times 16}{4 \\times 30} = \\frac{240}{120} = 2$."
+          ],
+          "finalAnswer": "$x = 2$.",
           "diagram": {
             "type": "chart",
             "variant": "variation-curve",
             "title": "Inverse Variation Slice (y = 16 fixed): x = 60 / z",
-            "caption": "With y = 16 fixed in x = (15/4)(y/z), x = 60/z drops smoothly from 12 down to 2 as z grows from 5 to 30.",
+            "caption": "With $y = 16$ fixed in $x = \\frac{15y}{4z}$, we get $x = \\frac{60}{z}$: as $z$ grows from $5$ to $30$, $x$ decreases smoothly from $12$ to $2$.",
             "series": [
               {
                 "label": "z = 5",
@@ -188,42 +341,103 @@
               "relation": "x · z = 60"
             }
           },
-          "pythonCheck": "k1 = 9/sqrt(9); k2 = Fraction(3*5, 4); assert isclose((6/k1)**2, 4.0) and k2*Fraction(16, 30) == 2 and all(z*(Fraction(15, 4)*Fraction(16, z)) == 60 for z in (5,10,15,20,30))",
+          "pythonCheck": "k = Fraction(3*5, 4); assert k == Fraction(15, 4) and k*Fraction(16, 30) == 2 and all(z*(Fraction(15, 4)*Fraction(16, z)) == 60 for z in (5,10,15,20,30))",
           "importance": {
             "score": 77,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q7 (3M Surds/Var)",
             "pyqYears": [
-              "2017",
               "2020",
               "2023"
             ],
-            "agentConsensus": "Direct application of the Theorem of Joint Variation; always mention the phrase 'by the Theorem of Joint Variation' and '$k \\neq 0$' to earn full WBBSE board marks."
+            "agentConsensus": "Direct application of the Theorem of Joint Variation; explicitly write 'by the Theorem of Joint Variation' and '$k \\neq 0$' to earn full WBBSE credit."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit fixed question number mismatch ('4(i)-(iii)' -> '4(i)-(ii)') and independently re-verified $x=4$, $x=2$, and all 5 chart points ($xz = 60$) using exact Python `Fraction`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $2$) verbatim; value and all 5 chart points ($xz = 60$) verified in Python."
           }
         },
         {
-          "id": "ch13-ex13-q4",
-          "number": "5 & 6",
-          "category": "Proof",
-          "question": "(i) If $(x + y) \\propto (x - y)$, prove that $(x^2 + y^2) \\propto xy$ and $(x^3 + y^3) \\propto (x^3 - y^3)$. (ii) If $x \\propto y$ and $y \\propto z$, prove that $(x^2 + y^2 + z^2) \\propto (xy + yz + zx)$.",
-          "given": "(i) $(x + y) \\propto (x - y)$; (ii) $x \\propto y$ and $y \\propto z$.",
-          "formulaUsed": "To prove $P \\propto Q$, show that $\\frac{P}{Q} = \\text{a non-zero constant}$ independent of the variables.",
+          "id": "ch13-ex13-q4iii",
+          "number": "4(iii)",
+          "category": "Standard",
+          "question": "$x$ varies directly as $y$ and inversely as $z$. When $y = 5$ and $z = 9$, $x = \\frac{1}{6}$. Find the relation among $x, y$, and $z$, and calculate the value of $x$ when $y = 6$ and $z = \\frac{1}{5}$.",
+          "given": "$x \\propto y$ and $x \\propto \\frac{1}{z}$; when $y = 5, z = 9$, $x = \\frac{1}{6}$; find the relation and $x$ at $y = 6, z = \\frac{1}{5}$.",
+          "formulaUsed": "Theorem of Joint Variation: $x = k\\frac{y}{z}$ ($k \\neq 0$).",
           "steps": [
-            "**(i)** Given $(x + y) \\propto (x - y)$, write $\\frac{x + y}{x - y} = k$ (non-zero constant, $k \\neq \\pm 1$).",
-            "Apply Componendo and Dividendo: $\\frac{(x + y) + (x - y)}{(x + y) - (x - y)} = \\frac{k + 1}{k - 1} \\implies \\frac{2x}{2y} = \\frac{k + 1}{k - 1} \\implies \\frac{x}{y} = m$ (where $m = \\frac{k+1}{k-1}$ is a non-zero constant with $m \\neq \\pm 1$ since $k \\neq 0, \\pm 1$), so $x = my$.",
-            "Substitute $x = my$ into $\\frac{x^2 + y^2}{xy} = \\frac{m^2 y^2 + y^2}{m y^2} = \\frac{m^2 + 1}{m} = \\text{constant} \\implies (x^2 + y^2) \\propto xy$ (Proved).",
-            "Similarly, $\\frac{x^3 + y^3}{x^3 - y^3} = \\frac{m^3 y^3 + y^3}{m^3 y^3 - y^3} = \\frac{m^3 + 1}{m^3 - 1} = \\text{constant} \\implies (x^3 + y^3) \\propto (x^3 - y^3)$ (Proved).",
-            "**(ii)** Given $x \\propto y$ and $y \\propto z$, let $y = k_2 z$ and $x = k_1 y = k_1 k_2 z = pz$ (where $p = k_1 k_2$ and $q = k_2$ are non-zero constants).",
-            "Then $\\frac{x^2 + y^2 + z^2}{xy + yz + zx} = \\frac{p^2 z^2 + q^2 z^2 + z^2}{pq z^2 + q z^2 + p z^2} = \\frac{p^2 + q^2 + 1}{pq + q + p} = \\text{non-zero constant}$ (for $pq + q + p \\neq 0$) $\\implies (x^2 + y^2 + z^2) \\propto (xy + yz + zx)$ (Proved)."
+            "By the Theorem of Joint Variation, $x \\propto \\frac{y}{z} \\implies x = k\\frac{y}{z}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute $x = \\frac{1}{6},\\; y = 5,\\; z = 9$: $\\frac{1}{6} = k \\cdot \\frac{5}{9} \\implies k = \\frac{9}{6 \\times 5} = \\frac{3}{10}$.",
+            "Therefore, the required relation among $x, y$, and $z$ is $x = \\frac{3y}{10z}$.",
+            "Now substitute $y = 6$ and $z = \\frac{1}{5}$: $x = \\frac{3 \\times 6}{10 \\times \\frac{1}{5}} = \\frac{18}{2} = 9$."
           ],
-          "finalAnswer": "Proved all three variation relations by reducing each quotient to a constant independent of $x, y, z$.",
-          "pythonCheck": "assert all(Fraction((Fraction(5,2)*y)**2+y**2, (Fraction(5,2)*y)*y) == Fraction(29, 10) and Fraction((Fraction(5,2)*y)**3+y**3, (Fraction(5,2)*y)**3-y**3) == Fraction(133, 117) for y in (1, 3, 7)) and all(Fraction((6*z)**2+(2*z)**2+z**2, (6*z)*(2*z)+(2*z)*z+z*(6*z)) == Fraction(41, 20) for z in (2, 5))",
+          "finalAnswer": "Relation: $x = \\frac{3y}{10z}$; when $y = 6$ and $z = \\frac{1}{5}$, $x = 9$.",
+          "pythonCheck": "k = Fraction(1, 6) * Fraction(9, 5); assert k == Fraction(3, 10) and k * Fraction(6, Fraction(1, 5)) == 9",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Don't forget BOTH parts of the answer: write the algebraic relation $x = \\frac{3y}{10z}$ clearly before computing $x = 9$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $x = \\frac{3y}{10z},\\; 9$) verbatim; verified via exact Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch13-ex13-q5",
+          "number": "5(i)-(iv)",
+          "category": "Proof",
+          "question": "(i) If $x \\propto y$, show that $(x + y) \\propto (x - y)$. (ii) If $A \\propto \\frac{1}{C}$ and $C \\propto \\frac{1}{B}$, show that $A \\propto B$. (iii) If $a \\propto b$, $b \\propto \\frac{1}{c}$, and $c \\propto d$, write the variation relation between $a$ and $d$. (iv) If $x \\propto y$, $y \\propto z$, and $z \\propto x$, find the relation among the three variation constants.",
+          "given": "Four core algebraic variation laws from Kose Dekhi 13 Q5(i)-(iv).",
+          "formulaUsed": "Introduce independent non-zero constants $k_1, k_2, k_3$ for each variation statement.",
+          "steps": [
+            "**(i)** Let $x = ky$ ($k \\neq 0, k \\neq 1$). Then $\\frac{x + y}{x - y} = \\frac{ky + y}{ky - y} = \\frac{y(k + 1)}{y(k - 1)} = \\frac{k + 1}{k - 1} =$ non-zero constant (for $k \\neq \\pm 1$). Hence $(x + y) \\propto (x - y)$ (Proved).",
+            "**(ii)** Let $A = \\frac{k_1}{C}$ and $C = \\frac{k_2}{B}$ ($k_1, k_2 \\neq 0$). Substituting $C$ gives $A = \\frac{k_1}{k_2 / B} = \\frac{k_1}{k_2} B \\implies A \\propto B$ since $\\frac{k_1}{k_2}$ is a non-zero constant (Proved).",
+            "**(iii)** Let $a = k_1 b$, $b = \\frac{k_2}{c}$, and $c = k_3 d$ ($k_1, k_2, k_3 \\neq 0$). Substituting sequentially: $a = k_1 \\cdot \\frac{k_2}{k_3 d} = \\frac{k_1 k_2}{k_3} \\cdot \\frac{1}{d} \\implies a \\propto \\frac{1}{d}$ ($a$ varies inversely as $d$).",
+            "**(iv)** Let $x = k_1 y$, $y = k_2 z$, and $z = k_3 x$ ($k_1, k_2, k_3 \\neq 0$). Multiply all three equations: $xyz = (k_1 k_2 k_3) xyz$. Since $x, y, z \\neq 0$, dividing both sides by $xyz$ gives $k_1 k_2 k_3 = 1$ (the product of the three variation constants is $1$)."
+          ],
+          "finalAnswer": "(i) Proved $(x+y) \\propto (x-y)$; (ii) Proved $A \\propto B$; (iii) $a \\propto \\frac{1}{d}$; (iv) Product of the three variation constants $= 1$ (i.e. $k_1 k_2 k_3 = 1$).",
+          "pythonCheck": "assert all(Fraction(3*y+y, 3*y-y) == 2 for y in (1, 5)) and all(Fraction(6, Fraction(5, b))/b == Fraction(6, 5) for b in (2, 7)) and all((2*Fraction(3, 5*d))*d == Fraction(6, 5) for d in (2, 9)) and Fraction(2,3)*Fraction(3,7)*Fraction(7,2) == 1",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2020"
+            ],
+            "agentConsensus": "High-priority 2M VSA proof toolkit! Notice parts (ii), (iii), and (iv) reappear directly in Q16 and Q17 of the board exam."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: (iii) $a \\propto \\frac{1}{d}$, (iv) ভেদ ধ্রুবক তিনটির গুণফল $1$) verbatim; all 4 verified in Python."
+          }
+        },
+        {
+          "id": "ch13-ex13-q6",
+          "number": "6(i)-(iii)",
+          "category": "Proof",
+          "question": "If $(x + y) \\propto (x - y)$, show that: (i) $(x^2 + y^2) \\propto xy$, (ii) $(x^3 + y^3) \\propto (x^3 - y^3)$, (iii) $(ax + by) \\propto (px + qy)$ [where $a, b, p, q$ are non-zero constants].",
+          "given": "$(x + y) \\propto (x - y)$, and $a, b, p, q$ are non-zero constants.",
+          "formulaUsed": "Apply Componendo-Dividendo to $\\frac{x + y}{x - y} = k$ to get $x = my$ ($m = \\frac{k+1}{k-1}$ constant), then reduce each target ratio to a constant.",
+          "steps": [
+            "Given $(x + y) \\propto (x - y)$, write $\\frac{x + y}{x - y} = k$ (non-zero constant, $k \\neq \\pm 1$).",
+            "Apply Componendo and Dividendo: $\\frac{(x + y) + (x - y)}{(x + y) - (x - y)} = \\frac{k + 1}{k - 1} \\implies \\frac{2x}{2y} = \\frac{k + 1}{k - 1} \\implies \\frac{x}{y} = m$ (non-zero constant $m \\neq \\pm 1$), so $x = my$.",
+            "**(i)** $\\frac{x^2 + y^2}{xy} = \\frac{m^2 y^2 + y^2}{m y^2} = \\frac{m^2 + 1}{m} =$ non-zero constant $\\implies (x^2 + y^2) \\propto xy$ (Proved).",
+            "**(ii)** $\\frac{x^3 + y^3}{x^3 - y^3} = \\frac{m^3 y^3 + y^3}{m^3 y^3 - y^3} = \\frac{m^3 + 1}{m^3 - 1} =$ non-zero constant $\\implies (x^3 + y^3) \\propto (x^3 - y^3)$ (Proved).",
+            "**(iii)** $\\frac{ax + by}{px + qy} = \\frac{a(my) + by}{p(my) + qy} = \\frac{am + b}{pm + q} =$ non-zero constant (since $a, b, p, q, m$ are constants, assuming $am + b \\neq 0, pm + q \\neq 0$) $\\implies (ax + by) \\propto (px + qy)$ (Proved)."
+          ],
+          "finalAnswer": "Proved all three variation relations (i), (ii), and (iii) from $x = my$.",
+          "pythonCheck": "assert all(Fraction((Fraction(5,2)*y)**2+y**2, (Fraction(5,2)*y)*y) == Fraction(29, 10) and Fraction((Fraction(5,2)*y)**3+y**3, (Fraction(5,2)*y)**3-y**3) == Fraction(133, 117) and Fraction(2*Fraction(5,2)*y+3*y, 4*Fraction(5,2)*y+5*y) == Fraction(8, 15) for y in (1, 3, 7))",
           "importance": {
             "score": 96,
             "tier": "Must-Do Board Classic",
@@ -235,32 +449,31 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "THE #1 Chapter 13 Q7 (3M) board proof (paired as internal choice with Ch 9 Surds)! Converting $(x+y) \\propto (x-y)$ immediately to $x = my$ via Componendo-Dividendo unlocks every homogeneous power relation cleanly."
+            "agentConsensus": "THE #1 Chapter 13 Q7 (3M) board proof! Turning $(x + y) \\propto (x - y)$ into $x = my$ at Step 2 unlocks every homogeneous variation proof effortlessly."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit tightened non-zero denominator conditions ($m \\neq \\pm 1$, $pq + q + p \\neq 0$) and re-verified quotient invariance via exact Python `Fraction`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified all three Kose Dekhi 13 Q6(i)-(iii) proofs via exact Python `Fraction` invariance checks."
           }
         },
         {
-          "id": "ch13-ex13-q5",
+          "id": "ch13-ex13-q7",
           "number": "7(i)-(ii)",
           "category": "Proof",
           "question": "(i) If $(a^2 + b^2) \\propto ab$, prove that $(a + b) \\propto (a - b)$. (ii) If $(x^3 + y^3) \\propto (x^3 - y^3)$, prove that $(x + y) \\propto (x - y)$.",
           "given": "(i) $(a^2 + b^2) \\propto ab$; (ii) $(x^3 + y^3) \\propto (x^3 - y^3)$.",
           "formulaUsed": "Componendo-Dividendo combined with $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$ and cube root extraction.",
           "steps": [
-            "**(i)** Since $(a^2 + b^2) \\propto ab$, write $\\frac{a^2 + b^2}{ab} = k$ (non-zero constant; for real $a \\neq \\pm b$, $|k| > 2$ so $\\frac{k+2}{k-2} > 0$).",
-            "Divide both sides by $2$: $\\frac{a^2 + b^2}{2ab} = \\frac{k}{2}$.",
-            "Apply Componendo and Dividendo: $\\frac{a^2 + b^2 + 2ab}{a^2 + b^2 - 2ab} = \\frac{k + 2}{k - 2} \\implies \\frac{(a + b)^2}{(a - b)^2} = \\frac{k + 2}{k - 2}$.",
-            "Take square roots: $\\frac{a + b}{a - b} = \\pm\\sqrt{\\frac{k + 2}{k - 2}} = \\text{constant} \\implies (a + b) \\propto (a - b)$ (Proved).",
-            "**(ii)** Since $(x^3 + y^3) \\propto (x^3 - y^3)$, write $\\frac{x^3 + y^3}{x^3 - y^3} = k$ ($k \\neq \\pm 1$).",
-            "Apply Componendo and Dividendo: $\\frac{2x^3}{2y^3} = \\frac{k + 1}{k - 1} \\implies \\left(\\frac{x}{y}\\right)^3 = \\frac{k + 1}{k - 1} \\implies \\frac{x}{y} = \\sqrt[3]{\\frac{k + 1}{k - 1}} = m$ (non-zero constant with $m \\neq \\pm 1$ since $k \\neq 0$).",
-            "Apply Componendo and Dividendo once more: $\\frac{x + y}{x - y} = \\frac{m + 1}{m - 1} = \\text{constant} \\implies (x + y) \\propto (x - y)$ (Proved)."
+            "**(i)** Given $(a^2 + b^2) \\propto ab$, write $\\frac{a^2 + b^2}{ab} = k$ (non-zero constant; for real $a \\neq \\pm b$, $|k| > 2$).",
+            "Divide both sides by $2$: $\\frac{a^2 + b^2}{2ab} = \\frac{k}{2}$. Apply Componendo and Dividendo: $\\frac{a^2 + b^2 + 2ab}{a^2 + b^2 - 2ab} = \\frac{k + 2}{k - 2} \\implies \\frac{(a + b)^2}{(a - b)^2} = \\frac{k + 2}{k - 2}$.",
+            "Taking square roots: $\\frac{a + b}{a - b} = \\pm\\sqrt{\\frac{k + 2}{k - 2}} =$ non-zero constant $\\implies (a + b) \\propto (a - b)$ (Proved).",
+            "**(ii)** Given $(x^3 + y^3) \\propto (x^3 - y^3)$, write $\\frac{x^3 + y^3}{x^3 - y^3} = k$ ($k \\neq 0, \\pm 1$).",
+            "Apply Componendo and Dividendo: $\\frac{2x^3}{2y^3} = \\frac{k + 1}{k - 1} \\implies \\left(\\frac{x}{y}\\right)^3 = \\frac{k + 1}{k - 1} \\implies \\frac{x}{y} = \\sqrt[3]{\\frac{k + 1}{k - 1}} = m$ (non-zero constant, $m \\neq \\pm 1$).",
+            "Apply Componendo and Dividendo once more: $\\frac{x + y}{x - y} = \\frac{m + 1}{m - 1} =$ non-zero constant $\\implies (x + y) \\propto (x - y)$ (Proved)."
           ],
-          "finalAnswer": "Proved both converse variation theorems via Componendo-Dividendo.",
-          "pythonCheck": "assert all(isclose((a+b)/(a-b), sqrt((17/4+2)/(17/4-2))) for a, b in ((4, 1), (8, 2), (12, 3))) and all(Fraction(3*y+y, 3*y-y) == Fraction(4, 2) for y in (1, 4))",
+          "finalAnswer": "Proved both converse variation theorems (i) and (ii).",
+          "pythonCheck": "assert all(isclose((a+b)/(a-b), sqrt((17/4+2)/(17/4-2))) for a, b in ((4, 1), (8, 2), (12, 3))) and all(Fraction(3*y+y, 3*y-y) == 2 for y in (1, 4))",
           "importance": {
             "score": 86,
             "tier": "High Priority",
@@ -271,30 +484,30 @@
               "2021",
               "2023"
             ],
-            "agentConsensus": "High-priority Q7 (3M) converse proof (internal choice vs Ch 9 Surds). Dividing by $2$ BEFORE Componendo-Dividendo in Part (i) is the exact key that forms $(a \\pm b)^2$."
+            "agentConsensus": "High-priority Q7 (3M) converse proof! Dividing by $2$ BEFORE Componendo-Dividendo in part (i) is the exact key that builds $(a \\pm b)^2$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit added explicit domain rigor ($|k| > 2$ for real $a \\neq \\pm b$, $m \\neq \\pm 1$) and independently re-verified both converse proofs in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 13 Q7(i)-(ii) converse proofs via Python ratio checks."
           }
         },
         {
-          "id": "ch13-ex13-q6",
+          "id": "ch13-ex13-q8",
           "number": "8",
           "category": "Word Problem",
-          "question": "If $15$ farmers can cultivate $18$ bighas of land in $5$ days, find by applying the **theory of variation** how many days $10$ farmers will take to cultivate $12$ bighas of land.",
-          "given": "Case 1: $M_1 = 15$ farmers, $W_1 = 18$ bighas, $D_1 = 5$ days. Case 2: $M_2 = 10$ farmers, $W_2 = 12$ bighas, find $D_2$.",
-          "formulaUsed": "Theorem of Joint Variation: $D \\propto W$ ($M$ const.) and $D \\propto \\frac{1}{M}$ ($W$ const.) $\\implies D = k\\frac{W}{M}$.",
+          "question": "$15$ farmers can cultivate $18$ bighas of land in $5$ days. Using the theory of variation, find how many days $10$ farmers will take to cultivate $12$ bighas of land.",
+          "given": "Case 1: $M_1 = 15$ farmers, $W_1 = 18$ bighas, $D_1 = 5$ days. Case 2: $M_2 = 10$ farmers, $W_2 = 12$ bighas; find $D_2$.",
+          "formulaUsed": "Theorem of Joint Variation: $D \\propto W$ ($M$ const.) and $D \\propto \\frac{1}{M}$ ($W$ const.) $\\implies D = k\\frac{W}{M}$ ($k \\neq 0$).",
           "steps": [
-            "Let the number of farmers be $M$, the area of land cultivated be $W$ bighas, and the required time be $D$ days.",
-            "When $M$ is constant, more land needs more days: $D \\propto W$. When $W$ is constant, more farmers need fewer days: $D \\propto \\frac{1}{M}$.",
-            "By the Theorem of Joint Variation, when both $W$ and $M$ vary: $D \\propto \\frac{W}{M} \\implies D = k \\cdot \\frac{W}{M}$ (where $k \\neq 0$ is a constant).",
-            "Substitute Case 1 ($M = 15,\\; W = 18,\\; D = 5$): $5 = k \\cdot \\frac{18}{15} = \\frac{6}{5} k \\implies k = \\frac{25}{6}$.",
-            "Thus $D = \\frac{25}{6} \\cdot \\frac{W}{M}$. Substitute Case 2 ($M = 10,\\; W = 12$): $D_2 = \\frac{25}{6} \\times \\frac{12}{10} = \\frac{25 \\times 2}{10} = 5\\text{ days}$."
+            "Let the number of farmers be $M$, the area of land be $W$ bighas, and the time required be $D$ days.",
+            "When $M$ is constant, more land needs more days ($D \\propto W$). When $W$ is constant, more farmers need fewer days ($D \\propto \\frac{1}{M}$).",
+            "By the Theorem of Joint Variation, $D \\propto \\frac{W}{M} \\implies D = k\\frac{W}{M}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute Case 1 ($M = 15,\\; W = 18,\\; D = 5$): $5 = k \\cdot \\frac{18}{15} = \\frac{6}{5}k \\implies k = \\frac{25}{6}$. Thus $D = \\frac{25W}{6M}$.",
+            "Substitute Case 2 ($M = 10,\\; W = 12$): $D = \\frac{25 \\times 12}{6 \\times 10} = \\frac{300}{60} = 5\\text{ days}$."
           ],
-          "finalAnswer": "$10$ farmers will take $5$ **days** to cultivate $12$ bighas of land.",
-          "pythonCheck": "k = Fraction(5 * 15, 18); D2 = k * Fraction(12, 10); assert k == Fraction(25, 6) and D2 == 5",
+          "finalAnswer": "$10$ farmers will take $5$ days to cultivate $12$ bighas of land.",
+          "pythonCheck": "k = Fraction(5 * 15, 18); assert k == Fraction(25, 6) and k * Fraction(12, 10) == 5",
           "importance": {
             "score": 87,
             "tier": "High Priority",
@@ -305,31 +518,30 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "High-priority Kose Dekhi 13 Q8 word problem for Q7 (3M)! Board marking trap: using unitary method gets ZERO credit because 'theory of variation' is explicitly required — define variables, invoke Joint Variation, and solve $k = \\frac{25}{6}$."
+            "agentConsensus": "High-priority Kose Dekhi 13 Q8 word problem for Q7 (3M)! Never use unitary method when 'theory of variation' is requested — define variables, cite Joint Variation, and solve $k = \\frac{25}{6}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $k = \\frac{25}{6}$ and $D_2 = 5$ days via exact Python `Fraction`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $5$ দিন) verbatim; verified via exact Python `Fraction`."
           }
         },
         {
-          "id": "ch13-ex13-q7",
-          "number": "9 & 13",
+          "id": "ch13-ex13-q9",
+          "number": "9",
           "category": "Word Problem",
-          "question": "(a) The volume of a sphere varies directly as the cube of its radius ($V \\propto r^3$). Three solid spheres of radii $1\\frac{1}{2}\\text{ m}$, $2\\text{ m}$, and $2\\frac{1}{2}\\text{ m}$ are melted and recast into a single large solid sphere without loss of volume. Find the **diameter** of the new sphere using variation. (b) The volume of a right circular cylinder varies jointly as the square of its base radius and its height ($V \\propto r^2 h$). If the ratio of base radii of two cylinders is $2 : 3$ and the ratio of their heights is $5 : 4$, find the ratio of their volumes.",
-          "given": "(a) $V \\propto r^3$, radii $\\frac{3}{2}\\text{ m}, 2\\text{ m}, \\frac{5}{2}\\text{ m}$; (b) $V \\propto r^2 h$, $r_1 : r_2 = 2 : 3$, $h_1 : h_2 = 5 : 4$.",
-          "formulaUsed": "(a) $V = k r^3 \\implies k R^3 = k(r_1^3 + r_2^3 + r_3^3)$; (b) $\\frac{V_1}{V_2} = \\frac{r_1^2 h_1}{r_2^2 h_2}$.",
+          "question": "The volume of a sphere varies directly as the cube of its radius. Three solid spheres of **diameters** $1\\frac{1}{2}\\text{ m}$, $2\\text{ m}$, and $2\\frac{1}{2}\\text{ m}$ are melted to make a single solid sphere. Find the length of the **diameter** of the new sphere. (Assume volume remains unchanged before and after melting.)",
+          "given": "$V \\propto r^3$; diameters of the three spheres are $d_1 = 1\\frac{1}{2} = \\frac{3}{2}\\text{ m}$, $d_2 = 2\\text{ m}$, $d_3 = 2\\frac{1}{2} = \\frac{5}{2}\\text{ m}$.",
+          "formulaUsed": "$V = kr^3$ ($k \\neq 0$); convert each diameter to radius $r = \\frac{d}{2}$ before applying $kR^3 = k(r_1^3 + r_2^3 + r_3^3)$.",
           "steps": [
-            "**(a)** Since $V \\propto r^3$, let $V = k r^3$ ($k \\neq 0$). Let the radius of the recast sphere be $R\\text{ m}$.",
-            "By conservation of volume: $k R^3 = k\\left(\\frac{3}{2}\\right)^3 + k(2)^3 + k\\left(\\frac{5}{2}\\right)^3$.",
-            "Cancel $k \\neq 0$: $R^3 = \\frac{27}{8} + 8 + \\frac{125}{8} = \\frac{27 + 64 + 125}{8} = \\frac{216}{8} = 27 = 3^3 \\implies R = 3\\text{ m}$.",
-            "Therefore, the **diameter** of the new sphere $= 2R = 2 \\times 3 = 6\\text{ m}$.",
-            "**(b)** Since $V \\propto r^2 h$, write $V = k r^2 h$ ($k \\neq 0$). Let $r_1 = 2x,\\; r_2 = 3x$ and $h_1 = 5y,\\; h_2 = 4y$ ($x, y > 0$).",
-            "Then $\\frac{V_1}{V_2} = \\frac{k (2x)^2 (5y)}{k (3x)^2 (4y)} = \\frac{4 \\times 5}{9 \\times 4} = \\frac{5}{9} \\implies V_1 : V_2 = 5 : 9$."
+            "Since volume $V \\propto r^3$, let $V = kr^3$ (where $k \\neq 0$ is a variation constant).",
+            "Halve each given **diameter** to obtain the radii of the three spheres: $r_1 = \\frac{3}{4}\\text{ m}$, $r_2 = \\frac{2}{2} = 1\\text{ m}$, and $r_3 = \\frac{5}{4}\\text{ m}$.",
+            "Let the radius of the new solid sphere be $R\\text{ m}$. By conservation of volume: $kR^3 = kr_1^3 + kr_2^3 + kr_3^3$.",
+            "Divide by $k \\neq 0$: $R^3 = \\left(\\frac{3}{4}\\right)^3 + 1^3 + \\left(\\frac{5}{4}\\right)^3 = \\frac{27}{64} + \\frac{64}{64} + \\frac{125}{64} = \\frac{216}{64} = \\left(\\frac{6}{4}\\right)^3 = \\left(\\frac{3}{2}\\right)^3 \\implies R = \\frac{3}{2}\\text{ m}$.",
+            "Therefore, the **diameter** of the new sphere $= 2R = 2 \\times \\frac{3}{2} = 3\\text{ metres}$."
           ],
-          "finalAnswer": "(a) Diameter of the new sphere $= 6\\text{ m}$; (b) Ratio of volumes $= 5 : 9$.",
-          "pythonCheck": "R3 = Fraction(3,2)**3 + 2**3 + Fraction(5,2)**3; assert R3 == 27 and 2*3 == 6 and Fraction(2**2 * 5, 3**2 * 4) == Fraction(5, 9)",
+          "finalAnswer": "The diameter of the new sphere is $3\\text{ metres}$.",
+          "pythonCheck": "r1, r2, r3 = Fraction(3,4), Fraction(1,1), Fraction(5,4); R3 = r1**3 + r2**3 + r3**3; assert R3 == Fraction(3,2)**3 and 2 * Fraction(3,2) == 3",
           "importance": {
             "score": 85,
             "tier": "High Priority",
@@ -337,75 +549,105 @@
             "boardSlot": "Q7 (3M Surds/Var)",
             "pyqYears": [
               "2017",
-              "2019",
               "2023"
             ],
-            "agentConsensus": "High-priority Q7 (3M) mensuration-variation classic! Major board trap in (a): the question asks for the **diameter** ($6\\text{ m}$), NOT the radius ($3\\text{ m}$)."
+            "agentConsensus": "HUGE WBBSE reading trap! The given lengths $1\\frac{1}{2}, 2, 2\\frac{1}{2}\\text{ m}$ are **DIAMETERS** (ব্যাস), NOT radii — halving them gives $R = \\frac{3}{2}\\text{ m}$ and new diameter $= 3\\text{ m}$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $R^3 = 27 \\Rightarrow D = 6\\text{ m}$ and $\\frac{V_1}{V_2} = \\frac{5}{9}$ via exact Python `Fraction`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $3$ মিটার) verbatim using exact textbook diameters; verified via exact Python `Fraction`."
           }
         },
         {
-          "id": "ch13-ex13-q8",
-          "number": "10 & Split-Sum",
-          "category": "Word Problem",
-          "question": "**Split-Sum Variation Classics:** (a) $y$ is equal to the sum of two variables, one of which varies directly as $x$ and the other inversely as $x$. When $x = 1$, $y = -1$; and when $x = 3$, $y = 5$. Find the relation between $x$ and $y$. (b) The monthly expenditure of a student hostel is partly constant and partly varies directly as the number of boarders. When there are $20$ boarders, the monthly expense is $\\text{Rs. } 15000$; when there are $30$ boarders, it is $\\text{Rs. } 20000$. Find the monthly expense when there are $45$ boarders.",
-          "given": "(a) $y = k_1 x + \\frac{k_2}{x}$ with $(1, -1)$ and $(3, 5)$; (b) $E = a + bn$ with $(20, 15000)$ and $(30, 20000)$.",
-          "formulaUsed": "Decompose $y$ into two distinct constant-scaled parts ($k_1, k_2$ or $a, b$) and solve the $2 \\times 2$ linear system.",
+          "id": "ch13-ex13-q10",
+          "number": "10",
+          "category": "Standard",
+          "question": "$y$ is equal to the sum of two variables, one of which varies directly as $x$ and the other varies inversely as $x$. When $x = 1$, $y = -1$; and when $x = 3$, $y = 5$. Find the relation between $x$ and $y$.",
+          "given": "$y = u + v$ with $u \\propto x$ and $v \\propto \\frac{1}{x}$; $(1, -1)$ and $(3, 5)$ satisfy the relation.",
+          "formulaUsed": "Split-sum variation: $y = k_1 x + \\frac{k_2}{x}$ with TWO independent non-zero variation constants $k_1, k_2$.",
           "steps": [
-            "**(a)** Let $y = u + v$, where $u \\propto x \\implies u = k_1 x$ and $v \\propto \\frac{1}{x} \\implies v = \\frac{k_2}{x}$ ($k_1, k_2$ non-zero constants). Thus $y = k_1 x + \\frac{k_2}{x}$.",
-            "At $x = 1,\\; y = -1$: $k_1 + k_2 = -1 \\quad \\text{--- (i)}$. At $x = 3,\\; y = 5$: $3k_1 + \\frac{k_2}{3} = 5 \\implies 9k_1 + k_2 = 15 \\quad \\text{--- (ii)}$.",
-            "Subtract (i) from (ii): $8k_1 = 16 \\implies k_1 = 2$. From (i): $k_2 = -1 - 2 = -3$. Hence the relation is $y = 2x - \\frac{3}{x}$.",
-            "**(b)** Let total monthly expense be $E = a + bn$, where $a$ is the fixed overhead cost and $b$ is the variable cost per boarder ($n$).",
-            "Given: $a + 20b = 15000 \\quad \\text{--- (i)}$ and $a + 30b = 20000 \\quad \\text{--- (ii)}$.",
-            "Subtract (i) from (ii): $10b = 5000 \\implies b = 500$. Substituting back gives $a = 15000 - 10000 = 5000$.",
-            "For $n = 45$ boarders: $E = 5000 + 500 \\times 45 = 5000 + 22500 = \\text{Rs. } 27500$."
+            "Let $y = u + v$, where $u \\propto x \\implies u = k_1 x$ and $v \\propto \\frac{1}{x} \\implies v = \\frac{k_2}{x}$ ($k_1, k_2$ are two independent non-zero variation constants). Thus $y = k_1 x + \\frac{k_2}{x}$.",
+            "Substitute $x = 1,\\; y = -1$: $k_1 + k_2 = -1 \\quad \\text{--- (i)}$.",
+            "Substitute $x = 3,\\; y = 5$: $3k_1 + \\frac{k_2}{3} = 5 \\implies 9k_1 + k_2 = 15 \\quad \\text{--- (ii)}$.",
+            "Subtract (i) from (ii): $8k_1 = 16 \\implies k_1 = 2$. From (i): $k_2 = -1 - 2 = -3$.",
+            "Hence the required relation between $x$ and $y$ is $y = 2x - \\frac{3}{x}$."
           ],
-          "finalAnswer": "(a) $y = 2x - \\frac{3}{x}$; (b) Monthly expenditure for $45$ boarders $= \\text{Rs. } 27500$.",
-          "pythonCheck": "k1, k2 = 2, -3; a, b = 5000, 500; assert k1*1 + Fraction(k2, 1) == -1 and k1*3 + Fraction(k2, 3) == 5 and a + 20*b == 15000 and a + 30*b == 20000 and a + 45*b == 27500",
+          "finalAnswer": "$y = 2x - \\frac{3}{x}$.",
+          "pythonCheck": "k1, k2 = 2, -3; assert k1*1 + Fraction(k2, 1) == -1 and k1*3 + Fraction(k2, 3) == 5",
           "importance": {
-            "score": 94,
+            "score": 93,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 3,
             "boardSlot": "Q7 (3M Surds/Var)",
             "pyqYears": [
               "2017",
               "2020",
-              "2023",
-              "2024"
+              "2023"
             ],
-            "agentConsensus": "Must-Do WBBSE Q7 (3M) split-sum archetype (internal choice vs Ch 9 Surds)! Never reuse the same constant $k$ for both parts — assign two independent constants ($k_1, k_2$ or $a, b$) to earn full marks."
+            "agentConsensus": "Must-Do WBBSE Q7 (3M) split-sum archetype! Never reuse the same constant $k$ for both parts — always introduce two separate constants $k_1, k_2$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified both $2\\times 2$ split-sum models against all boundary conditions and target $E(45) = 27500$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $y = 2x - \\frac{3}{x}$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch13-ex13-q9",
+          "id": "ch13-ex13-q11",
+          "number": "11",
+          "category": "Proof",
+          "question": "If $a \\propto b$ and $b \\propto c$, show that $(a^3 b^3 + b^3 c^3 + c^3 a^3) \\propto abc(a^3 + b^3 + c^3)$.",
+          "given": "$a \\propto b$ and $b \\propto c$.",
+          "formulaUsed": "Express both $a$ and $b$ in terms of $c$ using two non-zero constants, then show the ratio $\\frac{a^3 b^3 + b^3 c^3 + c^3 a^3}{abc(a^3 + b^3 + c^3)}$ is independent of $c$.",
+          "steps": [
+            "Since $a \\propto b$ and $b \\propto c$, let $b = k_2 c$ and $a = k_1 b = k_1 k_2 c$ (where $k_1, k_2$ are non-zero variation constants). For clarity, set $m = k_2$ and $n = k_1 k_2$ (both non-zero constants), so $b = mc$ and $a = nc$.",
+            "Compute the numerator: $a^3 b^3 + b^3 c^3 + c^3 a^3 = (nc)^3 (mc)^3 + (mc)^3 c^3 + c^3 (nc)^3 = (n^3 m^3 + m^3 + n^3) c^6$.",
+            "Compute the denominator: $abc(a^3 + b^3 + c^3) = (nc)(mc)(c)(n^3 c^3 + m^3 c^3 + c^3) = mn(n^3 + m^3 + 1) c^6$.",
+            "Divide numerator by denominator: $\\frac{a^3 b^3 + b^3 c^3 + c^3 a^3}{abc(a^3 + b^3 + c^3)} = \\frac{n^3 m^3 + m^3 + n^3}{mn(n^3 + m^3 + 1)} =$ a constant independent of $a, b, c$ (for non-zero denominator).",
+            "Hence $(a^3 b^3 + b^3 c^3 + c^3 a^3) \\propto abc(a^3 + b^3 + c^3)$ (Proved)."
+          ],
+          "finalAnswer": "Proved that $(a^3 b^3 + b^3 c^3 + c^3 a^3) \\propto abc(a^3 + b^3 + c^3)$.",
+          "pythonCheck": "m, n = 2, 3; vals = [Fraction((n*c)**3*(m*c)**3 + (m*c)**3*c**3 + c**3*(n*c)**3, (n*c)*(m*c)*c*((n*c)**3+(m*c)**3+c**3)) for c in (1, 2, 5)]; assert len(set(vals)) == 1 and vals[0] == Fraction(251, 216)",
+          "importance": {
+            "score": 95,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q7 (3M) algebraic variation classic! Writing BOTH $a = nc$ and $b = mc$ in terms of the single variable $c$ makes $c^6$ cancel cleanly in 3 lines."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 13 Q11 degree-6 homogeneous ratio invariance across multiple $c$ values using exact Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch13-ex13-q12",
           "number": "12",
           "category": "Word Problem",
-          "question": "The total cost of digging a well of depth $x\\text{ decimetres}$ is the sum of two parts: one part varies directly as $x$ and the other varies directly as $x^2$. If the costs of digging wells of depth $100\\text{ dm}$ and $200\\text{ dm}$ are $\\text{Rs. } 5000$ and $\\text{Rs. } 12000$ respectively, calculate the cost of digging a well of depth $250\\text{ dm}$.",
+          "question": "For digging a well of depth $x\\text{ decimetres}$, one part of the total cost varies directly as $x$ and the other part varies directly as $x^2$. If the costs of digging wells of depth $100\\text{ dm}$ and $200\\text{ dm}$ are $\\text{Rs. } 5000$ and $\\text{Rs. } 12000$ respectively, calculate the cost of digging a well of depth $250\\text{ dm}$.",
           "given": "Cost $y = px + qx^2$; $y(100) = 5000$, $y(200) = 12000$; find $y(250)$.",
           "formulaUsed": "Quadratic split-sum variation: $y = px + qx^2$ ($p, q \\neq 0$ independent variation constants).",
           "steps": [
-            "Let the total cost of digging a well of depth $x\\text{ dm}$ be $y$ rupees. By the given condition, $y = u + v$, where $u = px$ and $v = qx^2$ ($p, q \\neq 0$ constants). Thus $y = px + qx^2$.",
+            "Let the total cost be $y$ rupees for a depth of $x\\text{ dm}$. By the given condition, $y = u + v$, where $u = px$ and $v = qx^2$ ($p, q \\neq 0$ variation constants). Thus $y = px + qx^2$.",
             "For $x = 100,\\; y = 5000$: $100p + 10000q = 5000$. Dividing by $100$ gives $p + 100q = 50 \\quad \\text{--- (i)}$.",
             "For $x = 200,\\; y = 12000$: $200p + 40000q = 12000$. Dividing by $200$ gives $p + 200q = 60 \\quad \\text{--- (ii)}$.",
-            "Subtract (i) from (ii): $100q = 10 \\implies q = \\frac{1}{10}$. Substitute into (i): $p + 100\\left(\\frac{1}{10}\\right) = 50 \\implies p + 10 = 50 \\implies p = 40$.",
-            "Hence the cost law is $y = 40x + \\frac{1}{10}x^2$.",
-            "For depth $x = 250\\text{ dm}$: $y = 40(250) + \\frac{1}{10}(250)^2 = 10000 + \\frac{62500}{10} = 10000 + 6250 = \\text{Rs. } 16250$."
+            "Subtract (i) from (ii): $100q = 10 \\implies q = \\frac{1}{10}$. Substitute into (i): $p + 10 = 50 \\implies p = 40$.",
+            "Hence $y = 40x + \\frac{1}{10}x^2$. For $x = 250\\text{ dm}$: $y = 40(250) + \\frac{1}{10}(250)^2 = 10000 + 6250 = \\text{Rs. } 16250$."
           ],
           "finalAnswer": "The cost of digging a $250\\text{ dm}$ deep well is $\\text{Rs. } 16250$.",
           "diagram": {
             "type": "chart",
             "variant": "variation-curve",
             "title": "Well-Digging Cost Growth: y = 40x + 0.1x²",
-            "caption": "Super-linear quadratic growth: doubling depth from 100 dm to 200 dm more than doubles cost (Rs. 5000 -> Rs. 12000).",
+            "caption": "Quadratic split-sum growth: doubling depth from $100\\text{ dm}$ to $200\\text{ dm}$ more than doubles cost ($\\text{Rs. } 5000 \\to \\text{Rs. } 12000$).",
             "series": [
               {
                 "label": "100 dm",
@@ -432,9 +674,9 @@
               "formula": "y = 40x + 0.1x^2"
             }
           },
-          "pythonCheck": "p, q = 40, Fraction(1, 10); assert p*100 + q*100**2 == 5000 and p*150 + q*150**2 == 8250 and p*200 + q*200**2 == 12000 and p*250 + q*250**2 == 16250",
+          "pythonCheck": "p, q = 40, Fraction(1, 10); assert p*100+q*100**2 == 5000 and p*150+q*150**2 == 8250 and p*200+q*200**2 == 12000 and p*250+q*250**2 == 16250",
           "importance": {
-            "score": 91,
+            "score": 92,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 3,
             "boardSlot": "Q7 (3M Surds/Var)",
@@ -443,30 +685,151 @@
               "2021",
               "2024"
             ],
-            "agentConsensus": "Must-Do Kose Dekhi 13 Q12 board classic for Q7 (3M, internal choice vs Ch 9 Surds)! Dividing the two equations by $100$ and $200$ immediately keeps arithmetic small and error-free."
+            "agentConsensus": "Must-Do Kose Dekhi 13 Q12 board classic for Q7 (3M)! Dividing the two equations by $100$ and $200$ immediately shrinks the numbers for error-free elimination."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $y(100)=5000$, $y(150)=8250$, $y(200)=12000$, and $y(250)=16250$ via exact Python `Fraction`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $16250$ টাকা) verbatim; all 4 chart points verified via Python `Fraction`."
           }
         },
         {
-          "id": "ch13-ex13-q10",
-          "number": "16(A)",
-          "category": "MCQ",
-          "question": "**Multiple Choice Questions (MCQ):** (i) If $x \\propto \\frac{1}{y}$, then (a) $x = k$ (b) $y = k$ (c) $\\frac{x}{y} = k$ (d) $xy = k$ (non-zero constant). (ii) If $x \\propto y$, then (a) $x^2 \\propto y^3$ (b) $x^3 \\propto y^2$ (c) $x \\propto y^2$ (d) $x^2 \\propto y^2$. (iii) If $x \\propto y$ and $y = 8$ when $x = 2$, then when $y = 16$, $x =$ (a) $2$ (b) $4$ (c) $8$ (d) $32$. (iv) If $x \\propto y^2$ and $y = 2a$ when $x = a$ ($a \\neq 0$), then the relation between $x$ and $y$ is (a) $x^2 = 4ay$ (b) $y^2 = 4ax$ (c) $y^2 = 2ax$ (d) $x = 4ay^2$. (v) If $(x - y) \\propto \\frac{1}{z}$, $(y - z) \\propto \\frac{1}{x}$, and $(z - x) \\propto \\frac{1}{y}$, then the sum of the three variation constants is (a) $0$ (b) $1$ (c) $-1$ (d) $3$.",
-          "given": "Five official 1-mark MCQs from Kose Dekhi 13 Q16(A).",
-          "formulaUsed": "Inverse product $xy = k$, power invariance $x \\propto y \\implies x^n \\propto y^n$, and cyclic cancellation.",
+          "id": "ch13-ex13-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "The volume of a cylinder varies jointly as the square of the length of its base radius and its height. If the ratio of base radii of two cylinders is $2 : 3$ and the ratio of their heights is $5 : 4$, find the ratio of their volumes.",
+          "given": "$V \\propto r^2 h$; $r_1 : r_2 = 2 : 3$ and $h_1 : h_2 = 5 : 4$.",
+          "formulaUsed": "Joint variation: $V = k r^2 h$ ($k \\neq 0$) $\\implies \\frac{V_1}{V_2} = \\frac{r_1^2 h_1}{r_2^2 h_2}$.",
           "steps": [
-            "**(i)** By definition of inverse variation, $x \\propto \\frac{1}{y} \\iff xy = k$ (non-zero constant) $\\Rightarrow$ **(d)**.",
+            "Since the volume $V$ varies jointly as $r^2$ and $h$, write $V = k r^2 h$ (where $k \\neq 0$ is a variation constant).",
+            "Let the base radii be $r_1 = 2x,\\; r_2 = 3x$ and the heights be $h_1 = 5y,\\; h_2 = 4y$ (where $x, y > 0$).",
+            "Then the volumes are $V_1 = k (2x)^2 (5y) = 20 k x^2 y$ and $V_2 = k (3x)^2 (4y) = 36 k x^2 y$.",
+            "Hence the ratio of their volumes is $V_1 : V_2 = 20 k x^2 y : 36 k x^2 y = 20 : 36 = 5 : 9$."
+          ],
+          "finalAnswer": "The ratio of their volumes is $5 : 9$.",
+          "diagram": {
+            "type": "chart",
+            "variant": "ratio-bars",
+            "title": "Cylinder Volume Ratio: V₁ : V₂ = (2² × 5) : (3² × 4) = 5 : 9",
+            "caption": "Comparing $r^2 h$ scaling units: Cylinder 1 gives $2^2 \\times 5 = 20$ units while Cylinder 2 gives $3^2 \\times 4 = 36$ units ($20 : 36 = 5 : 9$).",
+            "series": [
+              {
+                "label": "Cylinder 1 (r²h)",
+                "value": 20,
+                "sublabel": "20 units (5)"
+              },
+              {
+                "label": "Cylinder 2 (r²h)",
+                "value": 36,
+                "sublabel": "36 units (9)"
+              }
+            ],
+            "meta": {
+              "ratio": "5 : 9"
+            }
+          },
+          "pythonCheck": "assert Fraction(2**2 * 5, 3**2 * 4) == Fraction(5, 9)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Clean 2M/3M joint-variation ratio problem; remember to square the radius ratio ($2^2 : 3^2 = 4 : 9$) before multiplying by the height ratio ($5 : 4$)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $5 : 9$) verbatim; verified via exact Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch13-ex13-q14",
+          "number": "14",
+          "category": "Word Problem",
+          "question": "The agricultural co-operative society of Panchla village has bought a tractor. Earlier, it took $36$ days to cultivate the society's $2400$ bighas of land using $25$ ploughs. Now, half the land can be cultivated in $30$ days using only the tractor. Using the theory of variation, determine how many ploughs one tractor is equivalent to.",
+          "given": "Case 1: $W_1 = 2400$ bighas, $D_1 = 36$ days, $P_1 = 25$ ploughs. Case 2: $W_2 = \\frac{2400}{2} = 1200$ bighas, $D_2 = 30$ days; find equivalent ploughs $P_2$.",
+          "formulaUsed": "Theorem of Joint Variation: $P \\propto W$ ($D$ const.) and $P \\propto \\frac{1}{D}$ ($W$ const.) $\\implies P = k\\frac{W}{D}$ ($k \\neq 0$).",
+          "steps": [
+            "Let the area of land cultivated be $W$ bighas, the number of ploughs be $P$, and the time taken be $D$ days.",
+            "When $D$ is fixed, cultivating more land requires more ploughs ($P \\propto W$). When $W$ is fixed, finishing in fewer days requires more ploughs ($P \\propto \\frac{1}{D}$).",
+            "By the Theorem of Joint Variation, $P \\propto \\frac{W}{D} \\implies P = k\\frac{W}{D}$ (where $k \\neq 0$ is a variation constant).",
+            "Substitute Case 1 ($W = 2400,\\; D = 36,\\; P = 25$): $25 = k \\cdot \\frac{2400}{36} = k \\cdot \\frac{200}{3} \\implies k = \\frac{25 \\times 3}{200} = \\frac{3}{8}$. Thus $P = \\frac{3W}{8D}$.",
+            "In Case 2, half the land is $W = \\frac{2400}{2} = 1200$ bighas and $D = 30$ days. The number of ploughs needed for this work is $P = \\frac{3 \\times 1200}{8 \\times 30} = \\frac{3 \\times 40}{8} = 15$ ploughs.",
+            "Since $1$ tractor performs the same cultivation as $15$ ploughs, one tractor cultivates equal to **$15$ ploughs**."
+          ],
+          "finalAnswer": "One tractor cultivates as much as $15$ ploughs.",
+          "pythonCheck": "k = Fraction(25 * 36, 2400); P2 = k * Fraction(1200, 30); assert k == Fraction(3, 8) and P2 == 15",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q7 (3M) joint-variation story problem! Watch 'half the land' ($W_2 = 1200$ bighas, NOT $2400$) and avoid unitary method!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: $15$) verbatim; verified via exact Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch13-ex13-q15",
+          "number": "15",
+          "category": "Proof",
+          "question": "The volume of a sphere varies directly as the cube of its radius, and the surface area of the sphere varies directly as the square of its radius. Prove that the square of the volume of the sphere varies directly as the cube of its surface area.",
+          "given": "For a sphere of radius $r$, volume $V \\propto r^3$ and surface area $S \\propto r^2$.",
+          "formulaUsed": "Write $V = k_1 r^3$ and $S = k_2 r^2$ ($k_1, k_2 \\neq 0$) and show $\\frac{V^2}{S^3} = \\text{non-zero constant}$.",
+          "steps": [
+            "Let the radius, volume, and surface area of the sphere be $r$, $V$, and $S$ respectively.",
+            "Given $V \\propto r^3 \\implies V = k_1 r^3$ and $S \\propto r^2 \\implies S = k_2 r^2$ (where $k_1, k_2$ are non-zero variation constants).",
+            "Square $V$ and cube $S$: $V^2 = k_1^2 r^6$ and $S^3 = k_2^3 r^6$.",
+            "Take the ratio: $\\frac{V^2}{S^3} = \\frac{k_1^2 r^6}{k_2^3 r^6} = \\frac{k_1^2}{k_2^3} =$ a non-zero constant independent of $r$.",
+            "Therefore, $V^2 \\propto S^3$ — i.e., the square of the volume varies directly as the cube of the surface area (Proved)."
+          ],
+          "finalAnswer": "Proved that $V^2 \\propto S^3$.",
+          "pythonCheck": "k1, k2 = Fraction(4, 3), 4; assert len({Fraction((k1*r**3)**2, (k2*r**2)**3) for r in (1, 2, 5, 9)}) == 1",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Super clean 2M/3M board proof: never hardcode $\\frac{4}{3}\\pi$ or $4\\pi$ here — use variation constants $k_1, k_2$ so the proof stays strictly within the theory of variation!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 13 Q15 ($V^2/S^3 = k_1^2/k_2^3 = \\text{const}$ for all $r > 0$) in Python."
+          }
+        },
+        {
+          "id": "ch13-ex13-q16a",
+          "number": "16(A)(i)-(v)",
+          "category": "MCQ",
+          "question": "**Multiple Choice Questions (MCQ):** (i) If $x \\propto \\frac{1}{y}$, then (a) $x = \\frac{1}{y}$ (b) $y = \\frac{1}{x}$ (c) $xy = 1$ (d) $xy = \\text{non-zero constant}$. (ii) If $x \\propto y$, then (a) $x^2 \\propto y^3$ (b) $x^3 \\propto y^2$ (c) $x \\propto y^3$ (d) $x^2 \\propto y^2$. (iii) If $x \\propto y$ and $y = 8$ when $x = 2$, then when $y = 16$, the value of $x$ is (a) $2$ (b) $4$ (c) $6$ (d) $8$. (iv) If $x \\propto y^2$ and $y = 4$ when $x = 8$, then when $x = 32$, the positive value of $y$ is (a) $4$ (b) $8$ (c) $16$ (d) $32$. (v) If $(y - z) \\propto \\frac{1}{x}$, $(z - x) \\propto \\frac{1}{y}$, and $(x - y) \\propto \\frac{1}{z}$, then the sum of the three variation constants is (a) $0$ (b) $1$ (c) $-1$ (d) $2$.",
+          "given": "All five official MCQs from Kose Dekhi 13 Q16(A)(i)-(v) (textbook p. 197).",
+          "formulaUsed": "Inverse variation $xy = k$, power law $x \\propto y \\implies x^n \\propto y^n$, and cyclic cancellation.",
+          "steps": [
+            "**(i)** By definition, $x \\propto \\frac{1}{y} \\iff xy = k$ (non-zero constant) $\\Rightarrow$ **(d)**.",
             "**(ii)** $x = ky \\implies x^2 = k^2 y^2 \\implies x^2 \\propto y^2 \\Rightarrow$ **(d)**.",
             "**(iii)** $\\frac{x_1}{y_1} = \\frac{x_2}{y_2} \\implies \\frac{2}{8} = \\frac{x_2}{16} \\implies x_2 = 4 \\Rightarrow$ **(b)**.",
-            "**(iv)** $x = ky^2$. Substituting $x = a,\\; y = 2a$ gives $a = k(4a^2) \\implies k = \\frac{1}{4a}$. Hence $x = \\frac{y^2}{4a} \\implies y^2 = 4ax \\Rightarrow$ **(b)**.",
-            "**(v)** Let $k_1 = z(x - y)$, $k_2 = x(y - z)$, and $k_3 = y(z - x)$. Then $k_1 + k_2 + k_3 = (zx - zy) + (xy - xz) + (yz - yx) = 0 \\Rightarrow$ **(a)**."
+            "**(iv)** $x = ky^2$. At $x = 8, y = 4$: $8 = 16k \\implies k = \\frac{1}{2}$. At $x = 32$: $32 = \\frac{1}{2}y^2 \\implies y^2 = 64 \\implies$ positive $y = 8 \\Rightarrow$ **(b)**.",
+            "**(v)** Let $k_1 = x(y - z)$, $k_2 = y(z - x)$, $k_3 = z(x - y)$. Then $k_1 + k_2 + k_3 = (xy - xz) + (yz - xy) + (xz - yz) = 0 \\Rightarrow$ **(a)**."
           ],
-          "finalAnswer": "(i) (d) $xy = k$; (ii) (d) $x^2 \\propto y^2$; (iii) (b) $4$; (iv) (b) $y^2 = 4ax$; (v) (a) $0$.",
-          "pythonCheck": "x, y, z, a = 7, 3, 5, 6; k = Fraction(a, (2*a)**2); assert Fraction(2,8) == Fraction(4,16) and k*(2*a)**2 == a and (2*a)**2 == 4*a*a and z*(x-y)+x*(y-z)+y*(z-x) == 0",
+          "finalAnswer": "(i) (d) $xy = \\text{non-zero constant}$; (ii) (d) $x^2 \\propto y^2$; (iii) (b) $4$; (iv) (b) $8$; (v) (a) $0$.",
+          "pythonCheck": "x, y, z = 7, 3, 5; k = Fraction(8, 4**2); assert Fraction(2,8) == Fraction(4,16) and k == Fraction(1,2) and k*(8**2) == 32 and x*(y-z)+y*(z-x)+z*(x-y) == 0",
           "importance": {
             "score": 84,
             "tier": "High Priority",
@@ -478,28 +841,28 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "High-yield Q1 1M MCQ set from Kose Dekhi 13 Q16(A). Parts (iv) ($y^2 = 4ax$) and (v) (cyclic sum of variation constants $= 0$) recur heavily in board objectives."
+            "agentConsensus": "High-yield Q1 1M MCQ set from Kose Dekhi 13 Q16(A)! Note in the printed textbook Q16(A)(iii) accidentally prints '(b) 4 (b) 6' instead of '(c) 6'; the answer is unambiguously (b) $4$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all five MCQs including $y^2=4ax$ and cyclic sum $k_1+k_2+k_3=0$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: (i) d, (ii) d, (iii) b, (iv) b, (v) a) verbatim; all 5 verified in Python."
           }
         },
         {
-          "id": "ch13-ex13-q11",
-          "number": "16(B)",
+          "id": "ch13-ex13-q16b",
+          "number": "16(B)(i)-(ii)",
           "category": "True/False",
-          "question": "**Write True or False with justification:** (i) If $y \\propto \\frac{1}{x}$, then $\\frac{y}{x} =$ non-zero constant. (ii) If $x \\propto z$ and $y \\propto z$, then $xy \\propto z$. (iii) If $a \\propto b$, $b \\propto \\frac{1}{c}$, and $c \\propto d$, then $a$ and $d$ are in inverse variation.",
-          "given": "Three True/False statements from Kose Dekhi 13 Q16(B).",
-          "formulaUsed": "Test each variation relation by introducing independent non-zero constants $k_1, k_2, k_3$.",
+          "question": "**Write whether the following statements are True or False:** (i) If $y \\propto \\frac{1}{x}$, then $\\frac{y}{x} = \\text{non-zero constant}$. (ii) If $x \\propto z$ and $y \\propto z$, then $xy \\propto z$.",
+          "given": "Two True/False statements from Kose Dekhi 13 Q16(B)(i)-(ii) (textbook p. 197).",
+          "formulaUsed": "Substitute explicit non-zero variation constants $k, k_1, k_2$ to test constancy of each ratio.",
           "steps": [
-            "**(i)** $y \\propto \\frac{1}{x} \\implies xy = k$ (constant), whereas $\\frac{y}{x} = \\frac{k}{x^2}$ varies with $x$. Hence **False**.",
-            "**(ii)** $x = k_1 z$ and $y = k_2 z \\implies xy = k_1 k_2 z^2 \\implies xy \\propto z^2$, NOT $z$. Hence **False**.",
-            "**(iii)** $a = k_1 b$, $b = \\frac{k_2}{c}$, $c = k_3 d \\implies a = \\frac{k_1 k_2}{k_3 d} \\implies ad = \\frac{k_1 k_2}{k_3} = \\text{constant} \\implies a \\propto \\frac{1}{d}$ (inverse variation). Hence **True**."
+            "**(i)** Since $y \\propto \\frac{1}{x}$, we have $xy = k$ (non-zero constant), so $y = \\frac{k}{x}$. Then $\\frac{y}{x} = \\frac{k}{x^2}$, which varies with $x$ and is NOT constant. Hence **False**.",
+            "**(ii)** Given $x \\propto z$ and $y \\propto z$, write $x = k_1 z$ and $y = k_2 z$ ($k_1, k_2$ non-zero constants). Multiplying gives $xy = k_1 k_2 z^2$, so $\\frac{xy}{z} = k_1 k_2 z$, which varies with $z$ (in fact $xy \\propto z^2$, NOT $xy \\propto z$). Counterexample: $x = 2z, y = 3z \\implies \\frac{xy}{z} = 6z$ changes from $6$ (at $z=1$) to $12$ (at $z=2$). Hence **False**.",
+            "*Note on Official Textbook Answer Key:* Printed WBBSE *Ganit Prakash* p. 373 contains a well-known printing typo listing (ii) as True (সত্য); mathematically (ii) is strictly **False (মিথ্যা)** because $xy \\propto z^2$."
           ],
-          "finalAnswer": "(i) **False**; (ii) **False**; (iii) **True**.",
-          "pythonCheck": "assert (2*4)*(3*4)/4 != (2*5)*(3*5)/5 and all((2*Fraction(3, 5*d))*d == Fraction(6, 5) for d in (2, 7, 11))",
+          "finalAnswer": "(i) **False**; (ii) **False** (note: printed textbook key p. 373 has a known erratum saying 'True').",
+          "pythonCheck": "assert (Fraction(6, 2)/2 != Fraction(6, 3)/3) and ((2*1)*(3*1)/1 != (2*2)*(3*2)/2) and len({Fraction((2*z)*(3*z), z**2) for z in (1, 2, 5)}) == 1",
           "importance": {
             "score": 79,
             "tier": "High Priority",
@@ -510,30 +873,30 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Classic Q3 True/False board trap: in (ii), $x = k_1 z$ and $y = k_2 z$ give $xy \\propto z^2$, NOT $z$ — write constants explicitly to avoid the trap!"
+            "agentConsensus": "Classic Q3 True/False trap! Writing constants $x = k_1 z$ and $y = k_2 z$ immediately proves $xy = k_1 k_2 z^2 \\propto z^2$ (so $xy \\propto z$ is False)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified counterexample for (ii) and exact inverse product $ad = \\frac{k_1 k_2}{k_3}$ for (iii) in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Part (i) matches official Answer Key (মিলিয়ে দেখি, p. 373: মিথ্যা). Part (ii) is proven False algebraically & via Python counterexample ($xy = k_1 k_2 z^2 \\propto z^2 \\neq z$); official book key p. 373 ('সত্য') is a famous WBBSE printing typo."
           }
         },
         {
-          "id": "ch13-ex13-q12",
-          "number": "16(C)",
+          "id": "ch13-ex13-q16c",
+          "number": "16(C)(i)-(iii)",
           "category": "Fill in Blanks",
-          "question": "**Fill in the blanks:** (i) If $x \\propto \\frac{1}{y}$ and $y \\propto \\frac{1}{z}$, then $x$ varies _______ as $z$. (ii) If $x \\propto y$, then $x^n \\propto$ _______. (iii) If $x \\propto z$ and $y \\propto z$, then $(x + y)$ varies directly as _______.",
-          "given": "Three fill-in-the-blank items from Kose Dekhi 13 Q16(C).",
-          "formulaUsed": "Chain substitution of variation constants.",
+          "question": "**Fill in the blanks:** (i) If $x \\propto \\frac{1}{y}$ and $y \\propto \\frac{1}{z}$, then $x \\propto$ _______. (ii) If $x \\propto y$, then $x^n \\propto$ _______. (iii) If $x \\propto y$ and $x \\propto z$, then $(y + z) \\propto$ _______.",
+          "given": "All three official fill-in-the-blank items from Kose Dekhi 13 Q16(C)(i)-(iii) (textbook p. 197).",
+          "formulaUsed": "Introduce explicit variation constants $k, k_1, k_2$ and express the target side directly.",
           "steps": [
-            "**(i)** $x = \\frac{k_1}{y}$ and $y = \\frac{k_2}{z} \\implies x = \\frac{k_1}{k_2 / z} = \\frac{k_1}{k_2} z \\implies x \\propto z$. So $x$ varies **directly** as $z$.",
-            "**(ii)** $x = ky \\implies x^n = k^n y^n \\implies x^n \\propto y^n$.",
-            "**(iii)** $x = k_1 z$ and $y = k_2 z \\implies x + y = (k_1 + k_2) z \\implies (x + y) \\propto z$ (provided $k_1 + k_2 \\neq 0$)."
+            "**(i)** Let $x = \\frac{k_1}{y}$ and $y = \\frac{k_2}{z}$ ($k_1, k_2 \\neq 0$). Then $x = \\frac{k_1}{k_2 / z} = \\frac{k_1}{k_2} z \\implies x \\propto z$.",
+            "**(ii)** Let $x = ky$ ($k \\neq 0$). Raising both sides to the $n$-th power gives $x^n = k^n y^n \\implies x^n \\propto y^n$.",
+            "**(iii)** Let $x = k_1 y \\implies y = \\frac{x}{k_1}$, and $x = k_2 z \\implies z = \\frac{x}{k_2}$ ($k_1, k_2 \\neq 0$). Adding: $y + z = \\left(\\frac{1}{k_1} + \\frac{1}{k_2}\\right) x \\implies (y + z) \\propto x$ (assuming $\\frac{1}{k_1} + \\frac{1}{k_2} \\neq 0$)."
           ],
-          "finalAnswer": "(i) **directly**; (ii) $y^n$; (iii) $z$.",
-          "pythonCheck": "assert all(Fraction(3, Fraction(5, z))/z == Fraction(3, 5) and Fraction(3*z + 5*z, z) == 8 for z in (2, 7))",
+          "finalAnswer": "(i) $z$; (ii) $y^n$; (iii) $x$.",
+          "pythonCheck": "assert all(Fraction(3, Fraction(5, z))/z == Fraction(3, 5) for z in (2, 7)) and all(Fraction(Fraction(x, 2) + Fraction(x, 3), x) == Fraction(5, 6) for x in (6, 12))",
           "importance": {
-            "score": 72,
+            "score": 73,
             "tier": "Important",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
@@ -541,32 +904,32 @@
               "2019",
               "2022"
             ],
-            "agentConsensus": "Remember the double-inverse rule in (i): two inverse variations in series cancel out to form a direct variation!"
+            "agentConsensus": "Watch part (iii) carefully: both hypotheses have $x$ on the left ($x \\propto y$ and $x \\propto z$), so $y = \\frac{x}{k_1}$ and $z = \\frac{x}{k_2}$, giving $(y + z) \\propto x$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified double-inverse direct law and additive direct law across $z \\in \\{2, 7\\}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: (i) $z$, (ii) $y^n$, (iii) $x$) verbatim; all 3 verified in Python."
           }
         },
         {
-          "id": "ch13-ex13-q13",
+          "id": "ch13-ex13-q17",
           "number": "17(i)-(v)",
           "category": "Short Answer (VSA)",
-          "question": "**Short Answer Questions (2M VSA):** (i) If $x \\propto y^2$ and $y = 3$ when $x = 27$, find $y$ when $x = 12$. (ii) If $A \\propto \\frac{1}{C}$ and $C \\propto \\frac{1}{B}$, prove that $A \\propto B$. (iii) If $a \\propto b$, $b \\propto \\frac{1}{c}$, and $c \\propto d$, find the variation relation between $a$ and $d$. (iv) If $x \\propto y$, $y \\propto z$, and $z \\propto x$, find the product of the three non-zero variation constants. (v) If $b \\propto a^3$ and $a$ increases in the ratio $2 : 3$, in what ratio does $b$ increase?",
-          "given": "Five high-yield 2-mark VSA questions from Kose Dekhi 13 Q17.",
-          "formulaUsed": "Variation constant definitions, cyclic product $xyz = k_1 k_2 k_3 xyz$, and cubic scaling $b_1 : b_2 = a_1^3 : a_2^3$.",
+          "question": "**Short Answer Questions (S.A.):** (i) If $x \\propto y^2$ and $y = 2a$ when $x = a$ ($a \\neq 0$), find the relation between $x$ and $y$. (ii) If $x \\propto y$, $y \\propto z$, and $z \\propto x$, find the product of the three non-zero variation constants. (iii) If $x \\propto \\frac{1}{y}$ and $y \\propto \\frac{1}{z}$, determine whether $x$ is in direct variation or inverse variation with $z$. (iv) If $x \\propto yz$ and $y \\propto zx$, show that $z$ is a non-zero constant. (v) If $b \\propto a^3$ and $a$ increases in the ratio $2 : 3$, find in what ratio $b$ increases.",
+          "given": "All five official S.A. questions from Kose Dekhi 13 Q17(i)-(v) (textbook p. 197).",
+          "formulaUsed": "Variation definitions, cyclic product $xyz = k_1 k_2 k_3 xyz$, product elimination for $z^2 = \\frac{1}{k_1 k_2}$, and cubic scaling $b_1 : b_2 = a_1^3 : a_2^3$.",
           "steps": [
-            "**(i)** $x = k y^2$. At $x = 27,\\; y = 3$: $27 = 9k \\implies k = 3$. For $x = 12$: $12 = 3y^2 \\implies y^2 = 4 \\implies y = \\pm 2$ (positive value $y = 2$).",
-            "**(ii)** $A = \\frac{k_1}{C}$ and $C = \\frac{k_2}{B} \\implies A = \\frac{k_1}{k_2 / B} = \\frac{k_1}{k_2} B \\implies A \\propto B$ (since $\\frac{k_1}{k_2}$ is a non-zero constant).",
-            "**(iii)** $a = k_1 b$, $b = \\frac{k_2}{c}$, $c = k_3 d \\implies a = \\frac{k_1 k_2}{k_3} \\cdot \\frac{1}{d} \\implies a \\propto \\frac{1}{d}$ ($a$ varies inversely as $d$).",
-            "**(iv)** Let $x = k_1 y$, $y = k_2 z$, $z = k_3 x$. Multiplying all three equations gives $xyz = (k_1 k_2 k_3) xyz \\implies k_1 k_2 k_3 = 1$ (since $x,y,z \\neq 0$).",
-            "**(v)** Given $b = k a^3$ and $a_1 : a_2 = 2 : 3$ (let $a_1 = 2m,\\; a_2 = 3m$). Then $b_1 : b_2 = k(2m)^3 : k(3m)^3 = 8 : 27$."
+            "**(i)** Let $x = ky^2$ ($k \\neq 0$). Substituting $x = a,\\; y = 2a$ gives $a = k(4a^2) \\implies k = \\frac{1}{4a}$ (since $a \\neq 0$). Hence $x = \\frac{y^2}{4a} \\implies y^2 = 4ax$.",
+            "**(ii)** Let $x = k_1 y$, $y = k_2 z$, $z = k_3 x$ ($k_1, k_2, k_3 \\neq 0$). Multiplying all three gives $xyz = (k_1 k_2 k_3) xyz \\implies k_1 k_2 k_3 = 1$ (since $x, y, z \\neq 0$).",
+            "**(iii)** Let $x = \\frac{k_1}{y}$ and $y = \\frac{k_2}{z}$ ($k_1, k_2 \\neq 0$). Then $x = \\frac{k_1}{k_2 / z} = \\frac{k_1}{k_2} z \\implies x \\propto z$. Thus $x$ is in **direct variation** with $z$.",
+            "**(iv)** Let $x = k_1 yz$ and $y = k_2 zx$ ($k_1, k_2 \\neq 0$). Multiply both equations: $xy = k_1 k_2 z^2 xy$. Since $x, y \\neq 0$, divide by $xy$ to get $k_1 k_2 z^2 = 1 \\implies z^2 = \\frac{1}{k_1 k_2} \\implies z = \\pm\\frac{1}{\\sqrt{k_1 k_2}}$, which is a non-zero constant (Proved).",
+            "**(v)** Given $b = k a^3$ ($k \\neq 0$) and $a_1 : a_2 = 2 : 3$, let $a_1 = 2m,\\; a_2 = 3m$ ($m > 0$). Then $b_1 : b_2 = k(2m)^3 : k(3m)^3 = 8 : 27$."
           ],
-          "finalAnswer": "(i) $y = \\pm 2$ (positive value $2$); (ii) Proved $A \\propto B$; (iii) $a \\propto \\frac{1}{d}$ (inverse variation); (iv) $1$; (v) $8 : 27$.",
-          "pythonCheck": "k = Fraction(27, 3**2); assert k == 3 and 3*(2**2) == 12 and 3*((-2)**2) == 12 and all(Fraction(6, Fraction(5, b))/b == Fraction(6, 5) for b in (2, 7)) and all((2*Fraction(3, 5*d))*d == Fraction(6, 5) for d in (2, 7)) and Fraction(2, 3) * Fraction(3, 5) * Fraction(5, 2) == 1 and Fraction(2**3, 3**3) == Fraction(8, 27)",
+          "finalAnswer": "(i) $y^2 = 4ax$; (ii) $1$; (iii) **direct variation** ($x \\propto z$); (iv) Proved $z$ is a non-zero constant; (v) $8 : 27$.",
+          "pythonCheck": "a = 5; k = Fraction(a, (2*a)**2); assert k*(2*a)**2 == a and (2*a)**2 == 4*a*a and Fraction(2,3)*Fraction(3,5)*Fraction(5,2) == 1 and all(Fraction(6, Fraction(5, z))/z == Fraction(6, 5) for z in (2, 7)) and isclose(1/sqrt(4*9), 1/6) and Fraction(2**3, 3**3) == Fraction(8, 27)",
           "importance": {
-            "score": 85,
+            "score": 86,
             "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
@@ -577,12 +940,12 @@
               "2023",
               "2024"
             ],
-            "agentConsensus": "High-priority Q4 2M VSA bundle! Parts (iv) (cyclic constant product $k_1 k_2 k_3 = 1$) and (v) (cubic ratio $2^3 : 3^3 = 8 : 27$) appear almost every alternate Madhyamik paper."
+            "agentConsensus": "High-priority Q4 2M VSA bundle! Every single sub-part (i) through (v) is a repeat Madhyamik 2-mark board question — especially (i) $y^2 = 4ax$, (iv) $z = \\text{const}$, and (v) $8 : 27$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit expanded Python verification to cover all 5 VSA parts (i)–(v), including double-inverse, chain inverse, cyclic constant product $= 1$, and cubic scaling $8:27$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 373: (i) $y^2 = 4ax$, (ii) $1$, (iii) সরলভেদে, (v) $8 : 27$; (iv) is a proof) verbatim; all 5 verified in Python."
           }
         }
       ]

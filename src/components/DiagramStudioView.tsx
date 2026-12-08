@@ -1,10 +1,13 @@
 import React, { useMemo, useState } from 'react';
 import { Compass, ArrowUpRight } from 'lucide-react';
 import type { ChapterData, DiagramSpec } from '../types/book';
+import type { Language } from '../types/i18n';
+import { fmtNum } from '../data/i18n';
 import { MathDiagram } from './diagrams/MathDiagram';
 
 interface Props {
   chapters: ChapterData[];
+  lang: Language;
   onNavigateToQuestion: (chapterId: number, exerciseId: string, questionId: string) => void;
 }
 
@@ -19,9 +22,10 @@ interface GalleryEntry {
   isConstruction: boolean;
 }
 
-export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuestion }) => {
+export const DiagramStudioView: React.FC<Props> = ({ chapters, lang, onNavigateToQuestion }) => {
   const [filter, setFilter] = useState<'all' | 'geometry' | 'construction' | 'solid3d' | 'heights' | 'statistics' | 'algebra'>('all');
   const [visibleCount, setVisibleCount] = useState(24);
+  const bnFont = lang === 'bn' ? 'font-bengali' : '';
 
   const entries = useMemo(() => {
     const list: GalleryEntry[] = [];
@@ -30,8 +34,11 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
         list.push({
           id: `th-${th.number}`,
           chapterId: ch.id,
-          chapterTitle: ch.title,
-          sourceLabel: `Ch ${ch.id} · Theorem ${th.number}`,
+          chapterTitle: lang === 'bn' ? ch.bengaliTitle : ch.title,
+          sourceLabel:
+            lang === 'bn'
+              ? `অধ্যায় ${fmtNum(ch.id, lang)} · উপপাদ্য ${fmtNum(th.number, lang)}`
+              : `Ch ${ch.id} · Theorem ${th.number}`,
           spec: th.diagram,
           isConstruction: false,
         });
@@ -42,10 +49,13 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
             list.push({
               id: q.id,
               chapterId: ch.id,
-              chapterTitle: ch.title,
+              chapterTitle: lang === 'bn' ? ch.bengaliTitle : ch.title,
               exerciseId: ex.id,
               questionId: q.id,
-              sourceLabel: `Ch ${ch.id} · ${ex.title} · Q${q.number}`,
+              sourceLabel:
+                lang === 'bn'
+                  ? `অধ্যায় ${fmtNum(ch.id, lang)} · ${ex.title} · প্রশ্ন ${fmtNum(q.number, lang)}`
+                  : `Ch ${ch.id} · ${ex.title} · Q${q.number}`,
               spec: q.diagram,
               isConstruction:
                 q.diagram.type === 'geometry' &&
@@ -56,7 +66,7 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
       }
     }
     return list;
-  }, [chapters]);
+  }, [chapters, lang]);
 
   const filtered = useMemo(() => {
     return entries.filter((e) => {
@@ -69,28 +79,29 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
   }, [entries, filter]);
 
   const pills: { id: typeof filter; label: string }[] = [
-    { id: 'all', label: `All Diagrams (${entries.length})` },
-    { id: 'geometry', label: 'Euclidean Geometry' },
-    { id: 'construction', label: 'Animated Constructions' },
-    { id: 'solid3d', label: 'Interactive 3D Solids' },
-    { id: 'heights', label: 'Trig & Heights' },
-    { id: 'statistics', label: 'Ogives & Histograms' },
-    { id: 'algebra', label: 'Parabolas & Finance' },
+    { id: 'all', label: lang === 'bn' ? `সকল চিত্র (${fmtNum(entries.length, lang)})` : `All Diagrams (${entries.length})` },
+    { id: 'geometry', label: lang === 'bn' ? 'ইউক্লিডীয় জ্যামিতি' : 'Euclidean Geometry' },
+    { id: 'construction', label: lang === 'bn' ? 'অ্যানিমেটেড সম্পাদ্য' : 'Animated Constructions' },
+    { id: 'solid3d', label: lang === 'bn' ? 'ত্রিমাত্রিক ঘনবস্তু (3D)' : 'Interactive 3D Solids' },
+    { id: 'heights', label: lang === 'bn' ? 'ত্রিকোণমিতি ও উচ্চতা' : 'Trig & Heights' },
+    { id: 'statistics', label: lang === 'bn' ? 'ওজাইভ ও আয়তলেখ' : 'Ogives & Histograms' },
+    { id: 'algebra', label: lang === 'bn' ? 'অধিবৃত্ত ও চার্ট' : 'Parabolas & Finance' },
   ];
 
   return (
-    <div className="space-y-6">
+    <div className={`space-y-6 ${bnFont}`}>
       <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 drafting-grid">
         <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--accent-teal)]/12 text-[var(--accent-teal)] text-xs font-semibold mb-2">
           <Compass className="w-3.5 h-3.5" />
-          Interactive Vector Atelier
+          {lang === 'bn' ? 'ইন্টারেক্টিভ ভেক্টর চিত্রশালা' : 'Interactive Vector Atelier'}
         </span>
-        <h2 className="font-serif-editorial text-2xl sm:text-3xl font-bold text-[var(--ink-primary)]">
-          Precision Diagram Gallery &amp; Geometry Lab
+        <h2 className={`${lang === 'bn' ? 'font-bengali' : 'font-serif-editorial'} text-2xl sm:text-3xl font-bold text-[var(--ink-primary)]`}>
+          {lang === 'bn' ? 'নিখুঁত জ্যামিতিক চিত্রশালা ও পরীক্ষাগার' : 'Precision Diagram Gallery & Geometry Lab'}
         </h2>
         <p className="text-sm text-[var(--ink-secondary)] mt-1 max-w-2xl">
-          Every theorem, geometric rider, step-by-step compass construction, interactive 3D solid,
-          heights-and-distances blueprint, ogive curve, and quadratic parabola across the entire textbook.
+          {lang === 'bn'
+            ? 'সম্পূর্ণ পাঠ্যবইয়ের প্রতিটি উপপাদ্য, প্রয়োগ, ধাপে ধাপে কম্পাস সম্পাদ্য, ত্রিমাত্রিক ঘনবস্তু, উচ্চতা-দূরত্বের নকশা, ওজাইভ এবং অধিবৃত্তের ইন্টারেক্টিভ চিত্র।'
+            : 'Every theorem, geometric rider, step-by-step compass construction, interactive 3D solid, heights-and-distances blueprint, ogive curve, and quadratic parabola across the entire textbook.'}
         </p>
 
         <div className="flex flex-wrap gap-2 mt-4">
@@ -118,7 +129,7 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
         {filtered.slice(0, visibleCount).map((entry) => (
           <div key={entry.id} className="space-y-1.5">
             <div className="flex items-center justify-between px-1">
-              <span className="font-mono-tech text-xs font-semibold text-[var(--ink-secondary)]">
+              <span className="text-xs font-semibold text-[var(--ink-secondary)]">
                 {entry.sourceLabel}
               </span>
               {entry.exerciseId && entry.questionId && (
@@ -127,7 +138,7 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
                   onClick={() => onNavigateToQuestion(entry.chapterId, entry.exerciseId!, entry.questionId!)}
                   className="inline-flex items-center gap-0.5 text-xs font-semibold text-[var(--accent-teal)] hover:underline cursor-pointer"
                 >
-                  Open Solution <ArrowUpRight className="w-3.5 h-3.5" />
+                  {lang === 'bn' ? 'সমাধান দেখুন' : 'Open Solution'} <ArrowUpRight className="w-3.5 h-3.5" />
                 </button>
               )}
             </div>
@@ -143,14 +154,16 @@ export const DiagramStudioView: React.FC<Props> = ({ chapters, onNavigateToQuest
             onClick={() => setVisibleCount((c) => c + 24)}
             className="px-5 py-2.5 rounded-xl bg-[var(--accent-teal)] text-white text-xs font-semibold hover:opacity-90 transition cursor-pointer"
           >
-            Load 24 More Diagrams ({filtered.length - visibleCount} remaining)
+            {lang === 'bn'
+              ? `আরও ২৪টি চিত্র দেখুন (বাকি ${fmtNum(filtered.length - visibleCount, lang)}টি)`
+              : `Load 24 More Diagrams (${filtered.length - visibleCount} remaining)`}
           </button>
           <button
             type="button"
             onClick={() => setVisibleCount(filtered.length)}
             className="px-4 py-2.5 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-xs font-semibold text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] cursor-pointer"
           >
-            Show All {filtered.length}
+            {lang === 'bn' ? `সব ${fmtNum(filtered.length, lang)}টি দেখুন` : `Show All ${filtered.length}`}
           </button>
         </div>
       )}

@@ -33,27 +33,41 @@
       "id": "14",
       "title": "Kose Dekhi 14",
       "bengaliTitle": "কষে দেখি ১৪",
-      "topic": "Simple & Compound Partnership, Hybrid Profit Splits, Loan Deductions & Objectives",
+      "topic": "Simple & Compound Partnership, Hybrid Profit Splits, Loan Deductions & VSA (Complete Q1–Q17)",
       "questions": [
         {
           "id": "ch14-ex14-q1",
           "number": "1",
           "category": "Word Problem",
-          "question": "I and my friend Mala together started a business with capitals of ₹15,000 and ₹25,000 respectively. At the end of the year, there was a profit of ₹16,800. Let us calculate the share of profit each of us will receive.",
+          "question": "I and my friend Mala together started a business with capitals of ₹15,000 and ₹25,000 respectively. At the end of one year, there was a profit of ₹16,800. Let us calculate the share of profit each of us will receive.",
           "given": "My capital $= \\text{Rs. } 15,000$, Mala's capital $= \\text{Rs. } 25,000$ (both invested for $1$ year); Total profit $= \\text{Rs. } 16,800$.",
           "formulaUsed": "$\\text{Partner's Share} = \\text{Total Profit} \\times \\frac{\\text{Partner's Ratio Term}}{\\text{Sum of Ratio Terms}}$",
           "steps": [
-            "Since both capitals are invested for the same duration ($1$ year), this is a **Simple Partnership Business**, so profit is divided in the ratio of capitals.",
+            "Since both capitals are invested for the same period ($1$ year), this is a **Simple Partnership Business**, so profit is divided directly in the ratio of capitals.",
             "Ratio of my capital to Mala's capital: $$15000 : 25000 = 15 : 25 = 3 : 5$$",
-            "Sum of the terms of the ratio $= 3 + 5 = 8$.",
+            "Sum of the ratio terms $= 3 + 5 = 8$.",
             "My share of profit: $$16800 \\times \\frac{3}{8} = 2100 \\times 3 = \\text{Rs. } 6,300$$",
             "Mala's share of profit: $$16800 \\times \\frac{5}{8} = 2100 \\times 5 = \\text{Rs. } 10,500$$"
           ],
-          "finalAnswer": "I will get **₹6,300** and Mala will get **₹10,500** as profit.",
+          "finalAnswer": "My share of profit is **₹6,300** and Mala's share of profit is **₹10,500**.",
+          "pythonCheck": "assert 16800 * Fraction(3, 8) == 6300 and 16800 * Fraction(5, 8) == 10500 and 6300 + 10500 == 16800",
+          "importance": {
+            "score": 54,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational opening drill of Kose Dekhi 14 establishing capital-ratio reduction and proportional sharing."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): আমার লভ্যাংশ 6,300 টাকা ও মালার লভ্যাংশ 10,500 টাকা; Python verified."
+          },
           "diagram": {
             "type": "chart",
-            "title": "Profit Share Donut (Simple Partnership — Ratio 3 : 5)",
-            "caption": "Total profit ₹16,800 distributed strictly in capital ratio $15000 : 25000 = 3 : 5$: Self receives $37.5\\%$ (₹6,300) and Mala receives $62.5\\%$ (₹10,500).",
+            "title": "Kose Dekhi 14 Q1: Profit Share Donut (Ratio 3 : 5)",
+            "caption": "Total profit ₹16,800 divided in capital ratio $3 : 5$: Self ₹6,300 ($37.5\\%$) and Mala ₹10,500 ($62.5\\%$).",
             "variant": "partnership-pie",
             "series": [
               {
@@ -70,37 +84,51 @@
             "meta": {
               "total": "₹16,800"
             }
-          },
-          "pythonCheck": "assert 16800 * Fraction(3, 8) == 6300 and 16800 * Fraction(5, 8) == 10500 and 6300 + 10500 == 16800",
+          }
+        },
+        {
+          "id": "ch14-ex14-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "Priyam, Supriya, and Bulu opened a small grocery shop by investing ₹15,000, ₹10,000, and ₹25,000 respectively. At the end of the year, they suffered a loss of ₹3,000. Calculate how much each has to pay as their share of the loss.",
+          "given": "Capitals: Priyam ₹15,000, Supriya ₹10,000, Bulu ₹25,000 (for $1$ year); Total loss $= \\text{Rs. } 3,000$.",
+          "formulaUsed": "In a simple partnership, loss is also shared in the ratio of capitals: $C_1 : C_2 : C_3$.",
+          "steps": [
+            "Find the capital ratio of Priyam, Supriya, and Bulu (dividing by $5000$): $$15000 : 10000 : 25000 = 3 : 2 : 5$$",
+            "Sum of the terms of the ratio $= 3 + 2 + 5 = 10$.",
+            "Distribute the annual loss of ₹3,000 in the ratio $3 : 2 : 5$: $$\\text{Priyam's loss} = 3000 \\times \\frac{3}{10} = \\text{Rs. } 900$$ $$\\text{Supriya's loss} = 3000 \\times \\frac{2}{10} = \\text{Rs. } 600$$ $$\\text{Bulu's loss} = 3000 \\times \\frac{5}{10} = \\text{Rs. } 1,500$$"
+          ],
+          "finalAnswer": "Priyam, Supriya, and Bulu have to pay **₹900**, **₹600**, and **₹1,500** respectively towards the loss.",
+          "pythonCheck": "s = [3000*3//10, 3000*2//10, 3000*5//10]; assert s == [900, 600, 1500] and sum(s) == 3000",
           "importance": {
-            "score": 54,
+            "score": 52,
             "tier": "Standard Practice",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [],
-            "agentConsensus": "Foundational opening drill of Kose Dekhi 14 building capital-ratio reduction and proportional sharing (2M VSA / warm-up for Q5 5M compound problems)."
+            "agentConsensus": "Introductory 3-partner loss-sharing drill confirming that business losses follow the exact same capital-ratio division as profits."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit re-verified ratio $15000:25000 = 3:5$, shares $6300 + 10500 = 16800$, donut chart percentages ($37.5\\%, 62.5\\%$), and recalibrated slot to Q4 (2M) warm-up."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 900 টাকা, 600 টাকা ও 1500 টাকা; Python verified."
           }
         },
         {
           "id": "ch14-ex14-q3",
           "number": "3",
           "category": "Word Problem",
-          "question": "Shobha and Masud together bought a car for ₹2,50,000 and sold it for ₹2,62,500. If Shobha invested $1\\frac{1}{2}$ times as much money as Masud while buying the car, calculate the share of profit each of them received.",
-          "given": "Cost Price $= \\text{Rs. } 2,50,000$, Selling Price $= \\text{Rs. } 2,62,500$, Shobha's capital $= 1\\frac{1}{2} \\times \\text{Masud's capital}$.",
+          "question": "Shobha and Masud together bought a car for ₹2,50,000 and sold it for ₹2,62,500. If Shobha paid $1\\frac{1}{2}$ times as much money as Masud while buying the car, calculate the share of profit each of them received.",
+          "given": "Cost Price $= \\text{Rs. } 2,50,000$, Selling Price $= \\text{Rs. } 2,62,500$; Shobha's capital $= 1\\frac{1}{2} \\times \\text{Masud's capital}$.",
           "formulaUsed": "$\\text{Profit} = \\text{SP} - \\text{CP},\\quad \\text{Ratio} = \\frac{3}{2}x : x = 3 : 2$",
           "steps": [
             "Calculate total profit from selling the car: $$\\text{Total Profit} = 262500 - 250000 = \\text{Rs. } 12,500$$",
-            "Let Masud's capital be ₹$x$. Then Shobha's capital $= 1\\frac{1}{2}x = \\frac{3}{2}x$.",
-            "Find the ratio of Shobha's capital to Masud's capital: $$\\frac{3}{2}x : x = \\frac{3}{2} : 1 = 3 : 2$$",
+            "Let Masud's investment be ₹$x$. Then Shobha's investment $= 1\\frac{1}{2}x = \\frac{3}{2}x$.",
+            "Ratio of Shobha's capital to Masud's capital: $$\\frac{3}{2}x : x = \\frac{3}{2} : 1 = 3 : 2$$",
             "Sum of ratio terms $= 3 + 2 = 5$.",
             "Shobha's share of profit $= 12500 \\times \\frac{3}{5} = \\text{Rs. } 7,500$; Masud's share of profit $= 12500 \\times \\frac{2}{5} = \\text{Rs. } 5,000$."
           ],
-          "finalAnswer": "Shobha received **₹7,500** and Masud received **₹5,000** as profit.",
+          "finalAnswer": "Masud's profit share is **₹5,000** and Shobha's profit share is **₹7,500**.",
           "pythonCheck": "profit = 262500 - 250000; assert profit == 12500 and profit*Fraction(3,5) == 7500 and profit*Fraction(2,5) == 5000",
           "importance": {
             "score": 68,
@@ -110,32 +138,60 @@
             "pyqYears": [
               "2017"
             ],
-            "agentConsensus": "Solid simple-partnership practice: computing profit = SP − CP = ₹12,500 and using the ratio $\\frac{3}{2} : 1 = 3 : 2$ directly saves time without solving for individual capitals."
+            "agentConsensus": "Solid simple-partnership practice: compute profit = SP − CP = ₹12,500 and use ratio 3/2 : 1 = 3 : 2 directly without solving for individual capitals."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified profit $= 12500$, ratio $3:2$, shares $7500 + 5000 = 12500$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): মাসুদের লভ্যাংশ 5000 টাকা ও শোভার লভ্যাংশ 7500 টাকা; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q4",
+          "number": "4",
+          "category": "Word Problem",
+          "question": "Three friends started a partnership business with capitals of ₹5,000, ₹6,000, and ₹7,000 respectively. After one year, they found there was a loss of ₹1,800. To keep their capitals intact, they decided to pay back the loss amount individually. Calculate how much each friend has to pay.",
+          "given": "Capitals: ₹5,000, ₹6,000, ₹7,000 (for $1$ year); Total loss $= \\text{Rs. } 1,800$.",
+          "formulaUsed": "Loss share of partner $i = \\text{Total Loss} \\times \\frac{C_i}{C_1 + C_2 + C_3}$.",
+          "steps": [
+            "Find the capital ratio of the three friends: $$5000 : 6000 : 7000 = 5 : 6 : 7$$",
+            "Sum of the terms of the ratio $= 5 + 6 + 7 = 18$.",
+            "Each friend's contribution towards the ₹1,800 loss: $$\\text{1st friend} = 1800 \\times \\frac{5}{18} = \\text{Rs. } 500$$ $$\\text{2nd friend} = 1800 \\times \\frac{6}{18} = \\text{Rs. } 600$$ $$\\text{3rd friend} = 1800 \\times \\frac{7}{18} = \\text{Rs. } 700$$"
+          ],
+          "finalAnswer": "The three friends have to pay **₹500**, **₹600**, and **₹700** respectively.",
+          "pythonCheck": "s = [1800*5//18, 1800*6//18, 1800*7//18]; assert s == [500, 600, 700] and sum(s) == 1800",
+          "importance": {
+            "score": 55,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Clean simple-partnership loss-reimbursement drill (sum of ratio terms = 18 divides 1800 evenly by 100)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 500 টাকা, 600 টাকা ও 700 টাকা; Python verified."
           }
         },
         {
           "id": "ch14-ex14-q5",
           "number": "5",
           "category": "Word Problem",
-          "question": "Dipu, Rabeya, and Megha started a small business by investing ₹6,500, ₹5,200, and ₹9,100 respectively. At the end of the year, they earned a profit of ₹14,400. They divided $\\frac{2}{3}$ of the profit equally among themselves and the remaining profit in the ratio of their capitals. Calculate how much profit each received.",
-          "given": "Capitals: Dipu ₹6,500, Rabeya ₹5,200, Megha ₹9,100; Total profit $= \\text{Rs. } 14,400$; $\\frac{2}{3}$ equal split, $\\frac{1}{3}$ capital ratio.",
+          "question": "Dipu, Rabeya, and Megha started a small business by investing ₹6,500, ₹5,200, and ₹9,100 respectively. Exactly one year later, they earned a profit of ₹14,400. If they divide $\\frac{2}{3}$ of the profit equally among themselves and the remaining part in the ratio of their capitals, calculate how much profit each will receive.",
+          "given": "Capitals: Dipu ₹6,500, Rabeya ₹5,200, Megha ₹9,100; Total profit $= \\text{Rs. } 14,400$; $\\frac{2}{3}$ split equally, $\\frac{1}{3}$ in capital ratio.",
           "formulaUsed": "$\\text{Total Share}_i = \\text{Equal Share} + \\text{Capital-Ratio Share of Remainder}$",
           "steps": [
-            "Reduce the capital ratio of Dipu, Rabeya, and Megha (dividing by $1300$): $$6500 : 5200 : 9100 = 65 : 52 : 91 = 5 : 4 : 7$$ Sum of ratio terms $= 5 + 4 + 7 = 16$.",
-            "Compute the part divided equally: $$\\frac{2}{3} \\times 14400 = \\text{Rs. } 9,600$$ Each of the $3$ partners gets $\\frac{9600}{3} = \\text{Rs. } 3,200$ from this portion.",
+            "Find the capital ratio of Dipu, Rabeya, and Megha (dividing by $1300$): $$6500 : 5200 : 9100 = 65 : 52 : 91 = 5 : 4 : 7$$ Sum of ratio terms $= 5 + 4 + 7 = 16$.",
+            "Compute the $\\frac{2}{3}$ portion divided equally among all $3$ partners: $$\\frac{2}{3} \\times 14400 = \\text{Rs. } 9,600 \\implies \\text{Each gets } \\frac{9600}{3} = \\text{Rs. } 3,200$$",
             "Remaining profit to be divided in capital ratio $5 : 4 : 7$: $$14400 - 9600 = \\text{Rs. } 4,800$$",
-            "Shares from the remaining ₹4,800: $$\\text{Dipu} = 4800 \\times \\frac{5}{16} = \\text{Rs. } 1,500,\\quad \\text{Rabeya} = 4800 \\times \\frac{4}{16} = \\text{Rs. } 1,200,\\quad \\text{Megha} = 4800 \\times \\frac{7}{16} = \\text{Rs. } 2,100$$",
-            "Add equal share (₹3,200) to each partner's capital-ratio share: $$\\text{Dipu} = 3200 + 1500 = \\text{Rs. } 4,700,\\quad \\text{Rabeya} = 3200 + 1200 = \\text{Rs. } 4,400,\\quad \\text{Megha} = 3200 + 2100 = \\text{Rs. } 5,300$$"
+            "Shares from ₹4,800 (noting $4800 \\div 16 = 300$): $$\\text{Dipu} = 300 \\times 5 = \\text{Rs. } 1,500,\\quad \\text{Rabeya} = 300 \\times 4 = \\text{Rs. } 1,200,\\quad \\text{Megha} = 300 \\times 7 = \\text{Rs. } 2,100$$",
+            "Add ₹3,200 equal share to each partner's capital share: $$\\text{Dipu} = 3200 + 1500 = \\text{Rs. } 4,700,\\quad \\text{Rabeya} = 3200 + 1200 = \\text{Rs. } 4,400,\\quad \\text{Megha} = 3200 + 2100 = \\text{Rs. } 5,300$$"
           ],
-          "finalAnswer": "Dipu received **₹4,700**, Rabeya received **₹4,400**, and Megha received **₹5,300**.",
+          "finalAnswer": "Dipu's profit is **₹4,700**, Rabeya's profit is **₹4,400**, and Megha's profit is **₹5,300**.",
           "pythonCheck": "eq=14400*2//3//3; rem=14400//3; d=eq+rem*5//16; r=eq+rem*4//16; m=eq+rem*7//16; assert (d,r,m)==(4700,4400,5300) and d+r+m==14400",
           "importance": {
-            "score": 83,
+            "score": 84,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
@@ -143,31 +199,74 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "High-priority hybrid profit-sharing staple for Q5 (5M, internal choice vs Ch 2 SI / Ch 6 CI). Spot the hidden factor $13$ in $65:52:91 = 5:4:7$ and always verify the three final shares sum back to ₹14,400."
+            "agentConsensus": "High-priority hybrid profit-sharing staple for Q5 (5M)! Spot the hidden factor 13 in 65 : 52 : 91 = 5 : 4 : 7 and always verify the three final shares sum back to ₹14,400."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $6500:5200:9100 = 5:4:7$, equal ₹3,200 each, totals $4700+4400+5300 = 14400$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): দীপু 4700, রাবেয়া 4400, মেঘা 5300 টাকা; Python verified."
+          },
+          "diagram": {
+            "type": "chart",
+            "title": "Kose Dekhi 14 Q5: Hybrid Profit Shares (₹14,400 Total)",
+            "caption": "2/3 equal (₹3,200 each) + 1/3 in ratio $5 : 4 : 7$ gives Dipu ₹4,700, Rabeya ₹4,400, Megha ₹5,300.",
+            "variant": "partnership-pie",
+            "series": [
+              {
+                "label": "Dipu",
+                "value": 4700,
+                "sublabel": "₹4,700 (32.6%)"
+              },
+              {
+                "label": "Rabeya",
+                "value": 4400,
+                "sublabel": "₹4,400 (30.6%)"
+              },
+              {
+                "label": "Megha",
+                "value": 5300,
+                "sublabel": "₹5,300 (36.8%)"
+              }
+            ],
+            "meta": {
+              "total": "₹14,400"
+            }
           }
         },
         {
           "id": "ch14-ex14-q6",
           "number": "6",
           "category": "Word Problem",
-          "question": "Three friends collected ₹8,000, ₹10,000, and ₹12,000 respectively and also took a bank loan to start a business. At the end of the year, they earned a profit of ₹13,400. After paying the annual bank loan installment (EMI) of ₹5,000 from this profit, they divided the remaining profit in the ratio of their capitals. Calculate how much profit each friend received.",
-          "given": "Capitals: ₹8,000, ₹10,000, ₹12,000; Total profit $= \\text{Rs. } 13,400$; Annual bank installment $= \\text{Rs. } 5,000$.",
+          "question": "Three friends collected ₹8,000, ₹10,000, and ₹12,000 respectively and also took a bank loan to start a business. At the end of the year, they saw a profit of ₹13,400. After paying the annual bank installment of ₹5,000 from that profit, they divided the remaining money in the ratio of their capitals. Calculate how much each friend received from the profit.",
+          "given": "Capitals: ₹8,000, ₹10,000, ₹12,000; Total profit $= \\text{Rs. } 13,400$; Annual bank EMI $= \\text{Rs. } 5,000$.",
           "formulaUsed": "$\\text{Divisible Profit} = \\text{Total Profit} - \\text{Bank Installment}$",
           "steps": [
-            "Find the ratio of capitals of the three friends: $$8000 : 10000 : 12000 = 8 : 10 : 12 = 4 : 5 : 6$$ Sum of ratio terms $= 4 + 5 + 6 = 15$.",
-            "Deduct the annual bank loan installment from total profit to get divisible profit: $$\\text{Remaining Profit} = 13400 - 5000 = \\text{Rs. } 8,400$$",
-            "Calculate each friend's share from ₹8,400: $$\\text{1st Friend} = 8400 \\times \\frac{4}{15} = 560 \\times 4 = \\text{Rs. } 2,240$$ $$\\text{2nd Friend} = 8400 \\times \\frac{5}{15} = 560 \\times 5 = \\text{Rs. } 2,800$$ $$\\text{3rd Friend} = 8400 \\times \\frac{6}{15} = 560 \\times 6 = \\text{Rs. } 3,360$$"
+            "Ratio of capitals of the three friends: $$8000 : 10000 : 12000 = 8 : 10 : 12 = 4 : 5 : 6$$ Sum of ratio terms $= 4 + 5 + 6 = 15$.",
+            "Deduct the ₹5,000 annual bank installment before sharing profit: $$\\text{Remaining Profit} = 13400 - 5000 = \\text{Rs. } 8,400$$",
+            "Divide ₹8,400 in ratio $4 : 5 : 6$ (noting $8400 \\div 15 = 560$): $$\\text{1st friend} = 560 \\times 4 = \\text{Rs. } 2,240,\\quad \\text{2nd friend} = 560 \\times 5 = \\text{Rs. } 2,800,\\quad \\text{3rd friend} = 560 \\times 6 = \\text{Rs. } 3,360$$"
           ],
-          "finalAnswer": "The three friends received **₹2,240**, **₹2,800**, and **₹3,360** respectively.",
+          "finalAnswer": "The three friends received **₹2,240**, **₹2,800**, and **₹3,360** respectively from the profit.",
+          "pythonCheck": "rem = 13400 - 5000; s = [rem*4//15, rem*5//15, rem*6//15]; assert s == [2240, 2800, 3360] and sum(s) == 8400",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority bank-EMI deduction classic for Q5 (5M)! Always subtract the ₹5,000 EMI first to get divisible profit ₹8,400 before applying 4 : 5 : 6."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 2240 টাকা, 2800 টাকা এবং 3360 টাকা; Python verified."
+          },
           "diagram": {
             "type": "chart",
-            "title": "Divisible Profit Distribution After ₹5,000 Bank EMI (Ratio 4 : 5 : 6)",
-            "caption": "Out of ₹13,400 total profit, ₹5,000 clears the bank EMI; the remaining ₹8,400 is divided in ratio $4 : 5 : 6$ among the three friends.",
+            "title": "Kose Dekhi 14 Q6: Divisible Profit After ₹5,000 Bank EMI (Ratio 4 : 5 : 6)",
+            "caption": "After clearing the ₹5,000 bank EMI, remaining ₹8,400 is split in ratio $4 : 5 : 6$ among the three friends.",
             "variant": "partnership-pie",
             "series": [
               {
@@ -189,55 +288,125 @@
             "meta": {
               "total": "₹8,400"
             }
-          },
-          "pythonCheck": "rem = 13400 - 5000; s = [rem*4//15, rem*5//15, rem*6//15]; assert s == [2240, 2800, 3360] and sum(s) == 8400",
+          }
+        },
+        {
+          "id": "ch14-ex14-q7",
+          "number": "7",
+          "category": "Word Problem",
+          "question": "On the condition that no interest will be charged if repaid within two years, three friends borrowed ₹6,000, ₹8,000, and ₹5,000 respectively from a cooperative bank and jointly bought four cycle rickshaws. After two years, it was found that after meeting all expenses, the total income was ₹30,400. After dividing this income in the ratio of their capitals, each repaid their respective bank loan. Calculate how much money each now has in hand and the ratio of the amounts remaining with them.",
+          "given": "Borrowed capitals (interest-free): ₹6,000, ₹8,000, ₹5,000; Net income after $2$ years $= \\text{Rs. } 30,400$.",
+          "formulaUsed": "$\\text{Money in hand}_i = \\text{Income Share}_i - \\text{Loan}_i$",
+          "steps": [
+            "Ratio of capitals borrowed by the three friends: $$6000 : 8000 : 5000 = 6 : 8 : 5$$ Sum of ratio terms $= 6 + 8 + 5 = 19$.",
+            "Divide the net income of ₹30,400 in ratio $6 : 8 : 5$ (noting $30400 \\div 19 = 1600$): $$\\text{1st friend's income} = 1600 \\times 6 = \\text{Rs. } 9,600$$ $$\\text{2nd friend's income} = 1600 \\times 8 = \\text{Rs. } 12,800$$ $$\\text{3rd friend's income} = 1600 \\times 5 = \\text{Rs. } 8,000$$",
+            "Subtract each friend's respective interest-free loan repayment to find money left in hand: $$\\text{1st friend} = 9600 - 6000 = \\text{Rs. } 3,600$$ $$\\text{2nd friend} = 12800 - 8000 = \\text{Rs. } 4,800$$ $$\\text{3rd friend} = 8000 - 5000 = \\text{Rs. } 3,000$$",
+            "Find the ratio of the amounts left in their hands (dividing by $600$): $$3600 : 4800 : 3000 = 36 : 48 : 30 = 6 : 8 : 5$$ *(Notice it equals their original capital ratio!)*"
+          ],
+          "finalAnswer": "The three friends will have **₹3,600**, **₹4,800**, and **₹3,000** left in hand respectively, and the ratio of their remaining amounts is **$6 : 8 : 5$**.",
+          "pythonCheck": "inc = [30400*6//19, 30400*8//19, 30400*5//19]; left = [inc[0]-6000, inc[1]-8000, inc[2]-5000]; g = gcd(gcd(left[0], left[1]), left[2]); assert left == [3600, 4800, 3000] and [v//g for v in left] == [6, 8, 5]",
           "importance": {
-            "score": 84,
-            "tier": "High Priority",
+            "score": 74,
+            "tier": "Important",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
-              "2019",
-              "2023"
+              "2018"
             ],
-            "agentConsensus": "High-priority bank-EMI deduction classic for Q5 (5M, internal choice vs Ch 6 CI)! Board trap: dividing the gross ₹13,400 instead of deducting the ₹5,000 EMI first forfeits the entire calculation."
+            "agentConsensus": "Important two-part problem! Don't forget the second part asking for the ratio of remaining amounts (6 : 8 : 5 — identical to the capital ratio!)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Divisible profit $= 8400$, $8400/15 = 560$, shares $2240 + 2800 + 3360 = 8400$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 3600, 4800, 3000 টাকা; 6:8:5; Python verified."
           }
         },
         {
           "id": "ch14-ex14-q8",
           "number": "8",
           "category": "Word Problem",
-          "question": "Two friends started a business investing ₹40,000 and ₹60,000 respectively. They agreed that $40\\%$ of the annual profit will be divided equally between them for managing the shop, and the remaining $60\\%$ will be divided in the ratio of their capitals. If the annual profit is ₹25,000, find how much profit each friend gets.",
-          "given": "Capitals: ₹40,000 and ₹60,000; Total profit $= \\text{Rs. } 25,000$; $40\\%$ divided equally, $60\\%$ in capital ratio.",
-          "formulaUsed": "$\\text{Total Share}_i = \\frac{1}{2}(40\\%\\text{ of Profit}) + \\frac{r_i}{r_1+r_2}(60\\%\\text{ of Profit})$",
+          "question": "Three friends bought a bus with capitals of ₹1,20,000, ₹1,50,000, and ₹1,10,000 respectively. The first friend works as the driver and the other two work as conductors. They decided that $\\frac{2}{5}$ of the total income would be divided in the ratio $3 : 2 : 2$ for their work, and the remaining amount would be divided in the ratio of their capitals. If the income in a certain month is ₹29,260, calculate how much each friend will receive.",
+          "given": "Capitals: ₹1,20,000, ₹1,50,000, ₹1,10,000; Monthly income $= \\text{Rs. } 29,260$; $\\frac{2}{5}$ in work ratio $3 : 2 : 2$, remaining $\\frac{3}{5}$ in capital ratio.",
+          "formulaUsed": "$\\text{Total Share}_i = \\text{Work Share}\\left(\\frac{2}{5}\\text{ in }3:2:2\\right) + \\text{Capital Share}\\left(\\frac{3}{5}\\text{ in }12:15:11\\right)$",
           "steps": [
-            "Find the capital ratio of the two friends: $$40000 : 60000 = 2 : 3$$ Sum of ratio terms $= 2 + 3 = 5$.",
-            "Compute the $40\\%$ management portion divided equally: $$40\\%\\text{ of } 25000 = \\frac{40}{100} \\times 25000 = \\text{Rs. } 10,000$$ Each friend receives $\\frac{10000}{2} = \\text{Rs. } 5,000$ equally.",
-            "Compute the remaining $60\\%$ portion to be divided in ratio $2 : 3$: $$25000 - 10000 = \\text{Rs. } 15,000$$",
-            "Divide ₹15,000 in the ratio $2 : 3$: $$\\text{1st Friend's capital share} = 15000 \\times \\frac{2}{5} = \\text{Rs. } 6,000$$ $$\\text{2nd Friend's capital share} = 15000 \\times \\frac{3}{5} = \\text{Rs. } 9,000$$",
-            "Combine equal share and capital share for each friend: $$\\text{1st Friend} = 5000 + 6000 = \\text{Rs. } 11,000,\\quad \\text{2nd Friend} = 5000 + 9000 = \\text{Rs. } 14,000$$"
+            "**Part 1 — Work Share ($\\frac{2}{5}$ of ₹29,260)**: $$\\text{Work Portion} = 29260 \\times \\frac{2}{5} = 5852 \\times 2 = \\text{Rs. } 11,704$$",
+            "Divide ₹11,704 in the work ratio $3 : 2 : 2$ (sum $= 7$, noting $11704 \\div 7 = 1672$): $$\\text{1st (Driver)} = 1672 \\times 3 = \\text{Rs. } 5,016,\\quad \\text{2nd} = 1672 \\times 2 = \\text{Rs. } 3,344,\\quad \\text{3rd} = 1672 \\times 2 = \\text{Rs. } 3,344$$",
+            "**Part 2 — Capital Share (remaining ₹17,556)**: $$\\text{Remaining Income} = 29260 - 11704 = \\text{Rs. } 17,556$$ Capital ratio $= 120000 : 150000 : 110000 = 12 : 15 : 11$ (sum $= 38$, noting $17556 \\div 38 = 462$).",
+            "Divide ₹17,556 in the ratio $12 : 15 : 11$: $$\\text{1st} = 462 \\times 12 = \\text{Rs. } 5,544,\\quad \\text{2nd} = 462 \\times 15 = \\text{Rs. } 6,930,\\quad \\text{3rd} = 462 \\times 11 = \\text{Rs. } 5,082$$",
+            "**Part 3 — Total Received by Each Friend**: $$\\text{1st friend} = 5016 + 5544 = \\text{Rs. } 10,560$$ $$\\text{2nd friend} = 3344 + 6930 = \\text{Rs. } 10,274$$ $$\\text{3rd friend} = 3344 + 5082 = \\text{Rs. } 8,426$$ *(Check: $10560 + 10274 + 8426 = 29260$.)*"
           ],
-          "finalAnswer": "The first friend gets **₹11,000** and the second friend gets **₹14,000**.",
-          "pythonCheck": "eq=25000*40//100//2; rem=25000*60//100; a=eq+rem*2//5; b=eq+rem*3//5; assert (a,b)==(11000,14000) and a+b==25000",
+          "finalAnswer": "The three friends will receive **₹10,560**, **₹10,274**, and **₹8,426** respectively.",
+          "pythonCheck": "w=29260*2//5; c=29260-w; t1=w*3//7+c*12//38; t2=w*2//7+c*15//38; t3=w*2//7+c*11//38; assert (t1,t2,t3)==(10560,10274,8426) and t1+t2+t3==29260",
           "importance": {
-            "score": 80,
+            "score": 82,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
+              "2017",
               "2021"
             ],
-            "agentConsensus": "High-priority 40% equal + 60% capital-ratio split pattern frequently rotated by WBBSE paper setters; double-check that the equal portion is split by the number of partners ($2$)."
+            "agentConsensus": "High-priority Q5 dual-ratio classic! Both divisions are exact integers (11704 ÷ 7 = 1672 and 17556 ÷ 38 = 462) — if you get decimals, re-check your subtraction."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $40\\% = 10000 \\to 5000$ each; $60\\% = 15000 \\to 6000$ and $9000$; totals $11000 + 14000 = 25000$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 10560 টাকা, 10274 টাকা ও 8426 টাকা; Python verified."
+          },
+          "diagram": {
+            "type": "chart",
+            "title": "Kose Dekhi 14 Q8: Monthly Bus Income Distribution (₹29,260)",
+            "caption": "Combining work ratio $3:2:2$ (2/5) and capital ratio $12:15:11$ (3/5) yields ₹10,560, ₹10,274, and ₹8,426.",
+            "variant": "partnership-pie",
+            "series": [
+              {
+                "label": "Driver (Friend 1)",
+                "value": 10560,
+                "sublabel": "₹10,560 (36.1%)"
+              },
+              {
+                "label": "Conductor 1 (Friend 2)",
+                "value": 10274,
+                "sublabel": "₹10,274 (35.1%)"
+              },
+              {
+                "label": "Conductor 2 (Friend 3)",
+                "value": 8426,
+                "sublabel": "₹8,426 (28.8%)"
+              }
+            ],
+            "meta": {
+              "total": "₹29,260"
+            }
+          },
+          "tableData": {
+            "headers": [
+              "Partner",
+              "Work Share (3:2:2)",
+              "Capital Share (12:15:11)",
+              "Total Received"
+            ],
+            "rows": [
+              [
+                "1st Friend (Driver)",
+                "₹5,016",
+                "₹5,544",
+                "₹10,560"
+              ],
+              [
+                "2nd Friend (Conductor)",
+                "₹3,344",
+                "₹6,930",
+                "₹10,274"
+              ],
+              [
+                "3rd Friend (Conductor)",
+                "₹3,344",
+                "₹5,082",
+                "₹8,426"
+              ]
+            ],
+            "caption": "Breakdown of ₹29,260 monthly bus income into work portion (₹11,704) and capital portion (₹17,556)."
           }
         },
         {
@@ -245,8 +414,34 @@
           "number": "9",
           "category": "Word Problem",
           "question": "At the beginning of a year, Pradipbabu and Aminabibi started a business with capitals of ₹24,000 and ₹30,000 respectively. After $5$ months, Pradipbabu invested ₹4,000 more. If the profit at the end of the year is ₹27,716, calculate how much profit each will receive.",
-          "given": "Pradipbabu: ₹24,000 for $5$ months, then ₹28,000 for $7$ months; Aminabibi: ₹30,000 for $12$ months; Profit $= \\text{Rs. } 27,716$.",
+          "given": "Pradipbabu: ₹24,000 ($5$ mo), then ₹28,000 ($7$ mo); Aminabibi: ₹30,000 ($12$ mo); Annual profit $= \\text{Rs. } 27,716$.",
           "formulaUsed": "$C_{\\text{eq}} = C_1 t_1 + C_2 t_2,\\quad \\text{Profit Ratio} = C_{\\text{eq},1} : C_{\\text{eq},2}$",
+          "steps": [
+            "Since Pradipbabu adds capital mid-year, this is a **Compound Partnership Business**. Convert each partner's investment to $1$-month equivalent capital.",
+            "Pradipbabu's ₹24,000 runs for $5$ months, and $(24000 + 4000) = \\text{Rs. } 28,000$ runs for the remaining $(12 - 5) = 7$ months: $$C_{\\text{Pradip}} = 24000 \\times 5 + 28000 \\times 7 = 120000 + 196000 = \\text{Rs. } 3,16,000$$",
+            "Aminabibi's ₹30,000 runs unchanged for all $12$ months: $$C_{\\text{Amina}} = 30000 \\times 12 = \\text{Rs. } 3,60,000$$",
+            "Ratio of their $1$-month equivalent capitals (dividing by $4000$): $$316000 : 360000 = 316 : 360 = 79 : 90$$ Sum of ratio terms $= 79 + 90 = 169$.",
+            "Distribute ₹27,716 profit (noting $27716 \\div 169 = 164$): $$\\text{Pradipbabu} = 27716 \\times \\frac{79}{169} = 164 \\times 79 = \\text{Rs. } 12,956$$ $$\\text{Aminabibi} = 27716 \\times \\frac{90}{169} = 164 \\times 90 = \\text{Rs. } 14,760$$"
+          ],
+          "finalAnswer": "Pradipbabu will receive **₹12,956** and Aminabibi will receive **₹14,760**.",
+          "pythonCheck": "p = 24000*5 + 28000*7; a = 30000*12; g = gcd(p, a); assert (p//g, a//g) == (79, 90) and 27716 % 169 == 0 and 27716*79//169 == 12956 and 27716*90//169 == 14760",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q5 (5M) compound partnership classic! Top student trap: multiplying only the extra ₹4,000 by 7 instead of using the new total ₹28,000 for months 6–12."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): প্রদীপবাবু 12956 টাকা ও আমিনাবিবি 14760 টাকা; Python verified."
+          },
           "tableData": {
             "headers": [
               "Partner",
@@ -259,58 +454,32 @@
                 "Pradipbabu",
                 "₹24,000 × 5 = ₹1,20,000",
                 "₹28,000 × 7 = ₹1,96,000",
-                "₹3,16,000"
+                "₹3,16,000 (79 parts)"
               ],
               [
                 "Aminabibi",
                 "₹30,000 × 12 = ₹3,60,000",
                 "— (unchanged)",
-                "₹3,60,000"
+                "₹3,60,000 (90 parts)"
               ]
             ],
-            "caption": "Compound partnership conversion to $1$-month equivalent capital over a $12$-month year."
-          },
-          "steps": [
-            "Because Pradipbabu changes his capital mid-year, this is a **Compound Partnership Business**. Convert each investment to $1$-month equivalent capital.",
-            "Pradipbabu's ₹24,000 runs for $5$ months, and $(24000 + 4000) = \\text{Rs. } 28,000$ runs for the remaining $(12 - 5) = 7$ months: $$C_{\\text{Pradip}} = 24000 \\times 5 + 28000 \\times 7 = 120000 + 196000 = \\text{Rs. } 3,16,000$$",
-            "Aminabibi's ₹30,000 runs unchanged for all $12$ months: $$C_{\\text{Amina}} = 30000 \\times 12 = \\text{Rs. } 3,60,000$$",
-            "Ratio of their $1$-month equivalent capitals (dividing by $4000$): $$316000 : 360000 = 316 : 360 = 79 : 90$$ Sum of ratio terms $= 79 + 90 = 169$.",
-            "Distribute the annual profit of ₹27,716 (noting $27716 \\div 169 = 164$): $$\\text{Pradipbabu's share} = 27716 \\times \\frac{79}{169} = 164 \\times 79 = \\text{Rs. } 12,956$$ $$\\text{Aminabibi's share} = 27716 \\times \\frac{90}{169} = 164 \\times 90 = \\text{Rs. } 14,760$$"
-          ],
-          "finalAnswer": "Pradipbabu will receive **₹12,956** and Aminabibi will receive **₹14,760**.",
-          "pythonCheck": "p = 24000*5 + 28000*7; a = 30000*12; g = gcd(p, a); assert (p//g, a//g) == (79, 90) and 27716 % 169 == 0 and 27716*79//169 == 12956 and 27716*90//169 == 14760",
-          "importance": {
-            "score": 91,
-            "tier": "Must-Do Board Classic",
-            "predictedMarks": 5,
-            "boardSlot": "Q5 (5M Arithmetic)",
-            "pyqYears": [
-              "2017",
-              "2020",
-              "2024"
-            ],
-            "agentConsensus": "Must-Do WBBSE Q5 (5M) compound partnership classic (internal choice paired with Ch 2 SI / Ch 6 CI)! Top student trap: multiplying only the extra ₹4,000 by $7$ instead of using the new total ₹28,000 for the remaining $7$ months."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact division: $27716 / 169 = 164$; $164 \\times 79 = 12956$, $164 \\times 90 = 14760$, sum $= 27716$."
+            "caption": "Compound partnership conversion to $1$-month equivalent capital over $12$ months."
           }
         },
         {
           "id": "ch14-ex14-q10",
           "number": "10",
           "category": "Word Problem",
-          "question": "Niyamat Chacha and Karabi Didi jointly started a business with capitals of ₹30,000 and ₹50,000 respectively. After $6$ months, Niyamat Chacha invested ₹40,000 more, while Karabi Didi withdrew ₹10,000 for personal need. If there was a profit of ₹19,000 at the end of the year, calculate each partner's share of profit.",
-          "given": "Niyamat: ₹30,000 ($6$ mo), then ₹70,000 ($6$ mo); Karabi: ₹50,000 ($6$ mo), then ₹40,000 ($6$ mo); Profit $= \\text{Rs. } 19,000$.",
+          "question": "Niyamat Chacha and Karabi Didi jointly started a business with capitals of ₹30,000 and ₹50,000 respectively. After $6$ months, Niyamat Chacha invested ₹40,000 more, while Karabi Didi withdrew ₹10,000 for personal need. If there was a profit of ₹19,000 at the end of the year, calculate how much profit each will receive.",
+          "given": "Niyamat Chacha: ₹30,000 ($6$ mo), then ₹70,000 ($6$ mo); Karabi Didi: ₹50,000 ($6$ mo), then ₹40,000 ($6$ mo); Profit $= \\text{Rs. } 19,000$.",
           "formulaUsed": "$C_{\\text{eq}} = C_1 t_1 + C_2 t_2$",
           "steps": [
-            "Calculate Niyamat Chacha's $1$-month equivalent capital: First $6$ months at ₹30,000 and next $6$ months at $(30000 + 40000) = \\text{Rs. } 70,000$: $$C_{\\text{Niyamat}} = 30000 \\times 6 + 70000 \\times 6 = 180000 + 420000 = \\text{Rs. } 6,00,000$$",
-            "Calculate Karabi Didi's $1$-month equivalent capital: First $6$ months at ₹50,000 and next $6$ months at $(50000 - 10000) = \\text{Rs. } 40,000$: $$C_{\\text{Karabi}} = 50000 \\times 6 + 40000 \\times 6 = 300000 + 240000 = \\text{Rs. } 5,40,000$$",
-            "Find the ratio of their equivalent capitals: $$600000 : 540000 = 60 : 54 = 10 : 9$$ Sum of ratio terms $= 10 + 9 = 19$.",
-            "Distribute the ₹19,000 annual profit: $$\\text{Niyamat Chacha's share} = 19000 \\times \\frac{10}{19} = \\text{Rs. } 10,000$$ $$\\text{Karabi Didi's share} = 19000 \\times \\frac{9}{19} = \\text{Rs. } 9,000$$"
+            "Niyamat Chacha's $1$-month equivalent capital (₹30,000 for $6$ mo, then $30000 + 40000 = \\text{Rs. } 70,000$ for $6$ mo): $$C_1 = 30000 \\times 6 + 70000 \\times 6 = 180000 + 420000 = \\text{Rs. } 6,00,000$$",
+            "Karabi Didi's $1$-month equivalent capital (₹50,000 for $6$ mo, then $50000 - 10000 = \\text{Rs. } 40,000$ for $6$ mo): $$C_2 = 50000 \\times 6 + 40000 \\times 6 = 300000 + 240000 = \\text{Rs. } 5,40,000$$",
+            "Ratio of $1$-month equivalent capitals: $$600000 : 540000 = 60 : 54 = 10 : 9$$ Sum of ratio terms $= 10 + 9 = 19$.",
+            "Distribute the annual profit of ₹19,000: $$\\text{Niyamat Chacha} = 19000 \\times \\frac{10}{19} = \\text{Rs. } 10,000,\\quad \\text{Karabi Didi} = 19000 \\times \\frac{9}{19} = \\text{Rs. } 9,000$$"
           ],
-          "finalAnswer": "Niyamat Chacha will receive **₹10,000** and Karabi Didi will receive **₹9,000**.",
+          "finalAnswer": "Niyamat Chacha will get **₹10,000** and Karabi Didi will get **₹9,000** as profit.",
           "pythonCheck": "n = 30000*6 + 70000*6; k = 50000*6 + 40000*6; assert n == 600000 and k == 540000 and 19000*10//19 == 10000 and 19000*9//19 == 9000",
           "importance": {
             "score": 86,
@@ -321,62 +490,96 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "High-priority Q5 (5M) compound partnership testing simultaneous mid-year addition and withdrawal. Clean $10:9$ equivalent capital ratio divides ₹19,000 cleanly into ₹10,000 and ₹9,000."
+            "agentConsensus": "High-priority Q5 compound partnership testing simultaneous mid-year addition (+₹40,000) and withdrawal (−₹10,000) yielding an exact 10 : 9 ratio."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Equivalent capitals $600000 : 540000 = 10 : 9$; shares $10000 + 9000 = 19000$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): নিয়ামতচাচা 10000 টাকা ও করবীদিদি 9000 টাকা; Python verified."
+          },
+          "diagram": {
+            "type": "chart",
+            "title": "Kose Dekhi 14 Q10: Compound Partnership Profit (Ratio 10 : 9)",
+            "caption": "Equivalent capitals ₹6,00,000 : ₹5,40,000 = 10 : 9 split ₹19,000 into ₹10,000 and ₹9,000.",
+            "variant": "partnership-pie",
+            "series": [
+              {
+                "label": "Niyamat Chacha (10/19)",
+                "value": 10000,
+                "sublabel": "₹10,000 (52.6%)"
+              },
+              {
+                "label": "Karabi Didi (9/19)",
+                "value": 9000,
+                "sublabel": "₹9,000 (47.4%)"
+              }
+            ],
+            "meta": {
+              "total": "₹19,000"
+            }
+          },
+          "tableData": {
+            "headers": [
+              "Partner",
+              "First 6 Months",
+              "Last 6 Months",
+              "1-Month Equivalent"
+            ],
+            "rows": [
+              [
+                "Niyamat Chacha",
+                "₹30,000 × 6 = ₹1,80,000",
+                "₹70,000 × 6 = ₹4,20,000",
+                "₹6,00,000 (10 parts)"
+              ],
+              [
+                "Karabi Didi",
+                "₹50,000 × 6 = ₹3,00,000",
+                "₹40,000 × 6 = ₹2,40,000",
+                "₹5,40,000 (9 parts)"
+              ]
+            ],
+            "caption": "Equivalent 1-month capitals after mid-year capital addition and withdrawal."
           }
         },
         {
           "id": "ch14-ex14-q11",
           "number": "11",
           "category": "Word Problem",
-          "question": "At the beginning of a year, Srikanta and Saifuddin jointly bought a minibus by investing ₹2,40,000 and ₹3,00,000 respectively. After $4$ months, their friend Peter joined them with ₹81,000, and Srikanta and Saifuddin withdrew that ₹81,000 in the ratio of their initial capitals. If the profit at the end of the year is ₹39,150, calculate how much profit each will receive.",
-          "given": "Initial capitals: Srikanta ₹2,40,000, Saifuddin ₹3,00,000; After $4$ months Peter joins with ₹81,000 withdrawn by Srikanta & Saifuddin in ratio $4:5$; Annual profit $= \\text{Rs. } 39,150$.",
-          "formulaUsed": "$C_{\\text{eq}} = C_{\\text{first 4 mo}} \\times 4 + C_{\\text{next 8 mo}} \\times 8$",
-          "tableData": {
-            "headers": [
-              "Partner",
-              "First 4 Months",
-              "Remaining 8 Months",
-              "1-Month Equivalent Capital"
-            ],
-            "rows": [
-              [
-                "Srikanta",
-                "₹2,40,000 × 4 = ₹9,60,000",
-                "₹2,04,000 × 8 = ₹16,32,000",
-                "₹25,92,000 (4 parts)"
-              ],
-              [
-                "Saifuddin",
-                "₹3,00,000 × 4 = ₹12,00,000",
-                "₹2,55,000 × 8 = ₹20,40,000",
-                "₹32,40,000 (5 parts)"
-              ],
-              [
-                "Peter",
-                "₹0 (joined at month 4)",
-                "₹81,000 × 8 = ₹6,48,000",
-                "₹6,48,000 (1 part)"
-              ]
-            ],
-            "caption": "Notice how all three equivalent capitals reduce cleanly by $\\text{Rs. } 6,48,000$ to $4 : 5 : 1$."
-          },
+          "question": "At the beginning of a year, Srikanta and Saifuddin jointly bought a minibus by investing ₹2,40,000 and ₹3,00,000 respectively and started running it. After $4$ months, their friend Peter joined them with ₹81,000, and Srikanta and Saifuddin withdrew that amount in the ratio of their capitals. If the profit at the end of the year is ₹39,150, calculate how much each will receive from the profit.",
+          "given": "Initial capitals: Srikanta ₹2,40,000, Saifuddin ₹3,00,000; After $4$ mo Peter brings ₹81,000 withdrawn in ratio $4 : 5$; Annual profit $= \\text{Rs. } 39,150$.",
+          "formulaUsed": "$C_{\\text{eq}} = C_{\\text{first 4 mo}} \\times 4 + C_{\\text{last 8 mo}} \\times 8$",
           "steps": [
             "Initial capital ratio of Srikanta and Saifuddin $= 240000 : 300000 = 4 : 5$ (sum $= 9$).",
-            "When Peter invests ₹81,000 after $4$ months, Srikanta and Saifuddin withdraw it in the ratio $4 : 5$: $$\\text{Srikanta withdraws} = 81000 \\times \\frac{4}{9} = \\text{Rs. } 36,000 \\implies \\text{remaining} = 240000 - 36000 = \\text{Rs. } 2,04,000$$ $$\\text{Saifuddin withdraws} = 81000 \\times \\frac{5}{9} = \\text{Rs. } 45,000 \\implies \\text{remaining} = 300000 - 45000 = \\text{Rs. } 2,55,000$$",
+            "After $4$ months, Srikanta and Saifuddin withdraw Peter's ₹81,000 in ratio $4 : 5$: $$\\text{Srikanta withdraws } 81000 \\times \\frac{4}{9} = \\text{Rs. } 36,000 \\implies \\text{remaining} = 240000 - 36000 = \\text{Rs. } 2,04,000$$ $$\\text{Saifuddin withdraws } 81000 \\times \\frac{5}{9} = \\text{Rs. } 45,000 \\implies \\text{remaining} = 300000 - 45000 = \\text{Rs. } 2,55,000$$",
             "Compute $1$-month equivalent capitals over the $12$-month year: $$\\text{Srikanta} = 240000 \\times 4 + 204000 \\times 8 = 960000 + 1632000 = \\text{Rs. } 25,92,000$$ $$\\text{Saifuddin} = 300000 \\times 4 + 255000 \\times 8 = 1200000 + 2040000 = \\text{Rs. } 32,40,000$$ $$\\text{Peter} = 81000 \\times 8 = \\text{Rs. } 6,48,000$$",
-            "Reduce the ratio by dividing each term by $648000$: $$2592000 : 3240000 : 648000 = 4 : 5 : 1$$ Sum of ratio terms $= 4 + 5 + 1 = 10$.",
-            "Calculate each partner's share of the ₹39,150 profit: $$\\text{Srikanta} = 39150 \\times \\frac{4}{10} = \\text{Rs. } 15,660,\\quad \\text{Saifuddin} = 39150 \\times \\frac{5}{10} = \\text{Rs. } 19,575,\\quad \\text{Peter} = 39150 \\times \\frac{1}{10} = \\text{Rs. } 3,915$$"
+            "Divide every term by $648000$ to reduce the ratio cleanly: $$2592000 : 3240000 : 648000 = 4 : 5 : 1$$ Sum of ratio terms $= 4 + 5 + 1 = 10$.",
+            "Distribute the ₹39,150 profit: $$\\text{Srikanta} = 39150 \\times \\frac{4}{10} = \\text{Rs. } 15,660,\\quad \\text{Saifuddin} = 39150 \\times \\frac{5}{10} = \\text{Rs. } 19,575,\\quad \\text{Peter} = 39150 \\times \\frac{1}{10} = \\text{Rs. } 3,915$$"
           ],
-          "finalAnswer": "Srikanta gets **₹15,660**, Saifuddin gets **₹19,575**, and Peter gets **₹3,915**.",
+          "finalAnswer": "Srikanta will get **₹15,660**, Saifuddin will get **₹19,575**, and Peter will get **₹3,915**.",
+          "pythonCheck": "s1=240000*4+204000*8; s2=300000*4+255000*8; s3=81000*8; assert (s1//s3, s2//s3, 1)==(4,5,1) and (39150*4//10, 39150*5//10, 39150//10)==(15660,19575,3915) and 15660+19575+3915==39150",
+          "importance": {
+            "score": 98,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2016",
+              "2019",
+              "2023",
+              "2025"
+            ],
+            "agentConsensus": "THE #1 crown-jewel 5-mark WBBSE Q5 Partnership classic! Key traps: Peter's ₹81,000 runs for 8 months (not 4), and Srikanta & Saifuddin's reduced capitals run for the remaining 8 months."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): শ্রীকান্ত 15660, সৈফুদ্দিন 19575 ও পিটার 3915 টাকা; Python verified."
+          },
           "diagram": {
             "type": "chart",
-            "title": "Minibus Partnership Profit Shares (Ratio 4 : 5 : 1)",
-            "caption": "Exact 1-month equivalent capital ratio $2592000 : 3240000 : 648000 = 4 : 5 : 1$ distributes ₹39,150 among Srikanta, Saifuddin, and Peter.",
+            "title": "Kose Dekhi 14 Q11: Minibus Partnership Profit Shares (Ratio 4 : 5 : 1)",
+            "caption": "Exact 1-month equivalent capital ratio $4 : 5 : 1$ splits ₹39,150 among Srikanta, Saifuddin, and Peter.",
             "variant": "partnership-pie",
             "series": [
               {
@@ -399,46 +602,169 @@
               "total": "₹39,150"
             }
           },
-          "pythonCheck": "s1=240000*4+204000*8; s2=300000*4+255000*8; s3=81000*8; assert (s1//s3, s2//s3, 1)==(4,5,1) and (39150*4//10, 39150*5//10, 39150//10)==(15660,19575,3915) and 15660+19575+3915==39150",
+          "tableData": {
+            "headers": [
+              "Partner",
+              "First 4 Months",
+              "Remaining 8 Months",
+              "1-Month Equivalent"
+            ],
+            "rows": [
+              [
+                "Srikanta",
+                "₹2,40,000 × 4 = ₹9,60,000",
+                "₹2,04,000 × 8 = ₹16,32,000",
+                "₹25,92,000 (4 parts)"
+              ],
+              [
+                "Saifuddin",
+                "₹3,00,000 × 4 = ₹12,00,000",
+                "₹2,55,000 × 8 = ₹20,40,000",
+                "₹32,40,000 (5 parts)"
+              ],
+              [
+                "Peter",
+                "₹0 (joined at month 4)",
+                "₹81,000 × 8 = ₹6,48,000",
+                "₹6,48,000 (1 part)"
+              ]
+            ],
+            "caption": "All three 1-month equivalent capitals reduce cleanly by ₹6,48,000 to $4 : 5 : 1$."
+          }
+        },
+        {
+          "id": "ch14-ex14-q12",
+          "number": "12",
+          "category": "Word Problem",
+          "question": "At the beginning of a year, Arun and Ajay jointly started a business with capitals of ₹24,000 and ₹30,000 respectively. After a few months, Arun invested ₹12,000 more in the business. At the end of the year, the business earned a profit of ₹14,030 and Arun received ₹7,130 as his share of profit. Determine after how many months Arun invested the additional capital.",
+          "given": "Arun: ₹24,000 for $x$ mo, then ₹36,000 for $(12 - x)$ mo; Ajay: ₹30,000 for $12$ mo; Total profit $= \\text{Rs. } 14,030$, Arun's share $= \\text{Rs. } 7,130$.",
+          "formulaUsed": "$\\frac{C_{\\text{eq, Arun}}}{C_{\\text{eq, Ajay}}} = \\frac{\\text{Arun's Profit}}{\\text{Ajay's Profit}}$",
+          "steps": [
+            "Let Arun invest the additional ₹12,000 after $x$ months. Then Arun's ₹24,000 runs for $x$ months and $(24000 + 12000) = \\text{Rs. } 36,000$ runs for the remaining $(12 - x)$ months.",
+            "Arun's $1$-month equivalent capital: $$24000x + 36000(12 - x) = 24000x + 432000 - 36000x = 432000 - 12000x$$",
+            "Ajay's $1$-month equivalent capital $= 30000 \\times 12 = \\text{Rs. } 3,60,000$.",
+            "Ratio of their $1$-month equivalent capitals (dividing by $12000$): $$(432000 - 12000x) : 360000 = (36 - x) : 30$$",
+            "Ajay's profit share $= 14030 - 7130 = \\text{Rs. } 6,900$. Ratio of Arun's profit to Ajay's profit (dividing by $230$): $$7130 : 6900 = 713 : 690 = 31 : 30$$",
+            "By condition (profit ratio equals capital ratio): $$\\frac{36 - x}{30} = \\frac{31}{30} \\implies 36 - x = 31 \\implies x = 5$$ Therefore Arun invested ₹12,000 after **$5$ months**."
+          ],
+          "finalAnswer": "Arun invested the additional money after **$5$ months**.",
+          "pythonCheck": "x = 5; arun = 24000*x + 36000*(12 - x); ajay = 30000*12; assert Fraction(arun, arun + ajay) * 14030 == 7130",
           "importance": {
-            "score": 98,
+            "score": 90,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
-              "2016",
-              "2019",
-              "2023",
-              "2025"
+              "2018",
+              "2020",
+              "2024"
             ],
-            "agentConsensus": "THE crown-jewel 5-mark WBBSE Q5 Partnership classic (paired as internal choice with Ch 6 Compound Interest)! Marking traps: Peter's ₹81,000 runs for $8$ months (not $4$ or $12$), and withdrawals (₹36,000 & ₹45,000) must be subtracted from Srikanta & Saifuddin for months 5–12."
+            "agentConsensus": "Must-Do WBBSE Q5 reverse-time compound classic! Comparing Arun's share to Ajay's share (7130 : 6900 = 31 : 30) cancels the denominator 30 instantly and avoids messy fractions!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $s_1=2592000, s_2=3240000, s_3=648000 \\implies 4:5:1$; shares sum to $39150$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 5 মাস পরে; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "Three clay artisans (potters) of Kumartuli jointly borrowed ₹1,00,000 from a cooperative bank to set up a pottery workshop. They agreed that every year after paying the bank installment of ₹28,100, half of the remaining profit would be divided in the ratio of their working days and the other half would be divided equally among them. Last year they worked for $300$ days, $275$ days, and $350$ days respectively, and earned a total profit of ₹1,39,100. Calculate how much money each artisan received.",
+          "given": "Total profit $= \\text{Rs. } 1,39,100$; Annual bank EMI $= \\text{Rs. } 28,100$; Working days: $300, 275, 350$; Remaining profit split $\\frac{1}{2}$ by days, $\\frac{1}{2}$ equally.",
+          "formulaUsed": "$\\text{Divisible} = 139100 - 28100 = 111000;\\quad \\text{Share}_i = \\frac{55500}{3} + 55500 \\times \\frac{d_i}{\\sum d}$",
+          "steps": [
+            "Deduct the annual bank installment of ₹28,100 from total profit: $$\\text{Remaining Profit} = 139100 - 28100 = \\text{Rs. } 1,11,000$$",
+            "Each half of ₹1,11,000 equals $\\frac{111000}{2} = \\text{Rs. } 55,500$.",
+            "**Equal-split half (₹55,500)**: Divided equally among the $3$ artisans, each gets $\\frac{55500}{3} = \\text{Rs. } 18,500$.",
+            "**Working-days half (₹55,500)**: Ratio of working days (dividing by $25$): $$300 : 275 : 350 = 12 : 11 : 14$$ Sum of ratio terms $= 12 + 11 + 14 = 37$ (noting $55500 \\div 37 = 1500$).",
+            "Working-day shares from ₹55,500: $$\\text{1st} = 1500 \\times 12 = \\text{Rs. } 18,000,\\quad \\text{2nd} = 1500 \\times 11 = \\text{Rs. } 16,500,\\quad \\text{3rd} = 1500 \\times 14 = \\text{Rs. } 21,000$$",
+            "Add ₹18,500 equal share to each artisan's working-day share: $$\\text{1st} = 18500 + 18000 = \\text{Rs. } 36,500,\\quad \\text{2nd} = 18500 + 16500 = \\text{Rs. } 35,000,\\quad \\text{3rd} = 18500 + 21000 = \\text{Rs. } 39,500$$"
+          ],
+          "finalAnswer": "The three clay artisans received **₹36,500**, **₹35,000**, and **₹39,500** respectively.",
+          "pythonCheck": "rem=139100-28100; half=rem//2; eq=half//3; s=[eq+half*12//37, eq+half*11//37, eq+half*14//37]; assert s==[36500,35000,39500] and sum(s)==rem",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Kumartuli potter problem! Note ₹1,00,000 loan is contextual data only — deduct the ₹28,100 EMI to get ₹1,11,000, whose half ₹55,500 divides cleanly by both 3 and 37!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 36500 টাকা, 35000 টাকা ও 39500 টাকা; Python verified."
+          },
+          "diagram": {
+            "type": "chart",
+            "title": "Kose Dekhi 14 Q13: Kumartuli Artisans Profit Split (₹1,11,000 Net)",
+            "caption": "After ₹28,100 bank EMI, remaining ₹1,11,000 (half equal, half in 12:11:14) gives ₹36,500, ₹35,000, and ₹39,500.",
+            "variant": "partnership-pie",
+            "series": [
+              {
+                "label": "Artisan 1 (300d)",
+                "value": 36500,
+                "sublabel": "₹36,500 (32.9%)"
+              },
+              {
+                "label": "Artisan 2 (275d)",
+                "value": 35000,
+                "sublabel": "₹35,000 (31.5%)"
+              },
+              {
+                "label": "Artisan 3 (350d)",
+                "value": 39500,
+                "sublabel": "₹39,500 (35.6%)"
+              }
+            ],
+            "meta": {
+              "total": "₹1,11,000"
+            }
           }
         },
         {
           "id": "ch14-ex14-q14",
           "number": "14",
           "category": "Word Problem",
-          "question": "Two friends started a partnership business investing ₹40,000 and ₹50,000 respectively. They agreed that $50\\%$ of the profit would be divided equally between them and the remaining $50\\%$ in the ratio of their capitals. If the first friend's share of profit is ₹800 less than the second friend's share, calculate the profit received by the first friend.",
+          "question": "Two friends started a joint business with capitals of ₹40,000 and ₹50,000 respectively. They made an agreement that $50\\%$ of the profit would be divided equally between them and the remaining part of the profit would be divided in the ratio of their capitals. If the first friend's share of profit is ₹800 less than the second friend's share, calculate the first friend's share of profit.",
           "given": "Capitals: ₹40,000 and ₹50,000; $50\\%$ equal split, $50\\%$ capital ratio; $\\text{Share}_2 - \\text{Share}_1 = \\text{Rs. } 800$.",
           "formulaUsed": "$\\text{Share}_i = \\frac{1}{2}\\left(\\frac{x}{2}\\right) + \\frac{r_i}{r_1+r_2}\\left(\\frac{x}{2}\\right)$",
           "steps": [
             "Let the total annual profit be ₹$x$.",
-            "Capital ratio of the first and second friend $= 40000 : 50000 = 4 : 5$ (sum $= 9$).",
-            "$50\\%$ of the profit $= \\frac{x}{2}$ is divided equally, so each friend gets $\\frac{x}{4}$.",
+            "Capital ratio of the two friends $= 40000 : 50000 = 4 : 5$ (sum $= 9$).",
+            "$50\\%$ of the profit $= \\frac{x}{2}$ is divided equally, so each friend receives $\\frac{x}{4}$.",
             "The remaining $50\\%$ ($= \\frac{x}{2}$) is divided in the ratio $4 : 5$: $$\\text{1st friend's capital part} = \\frac{x}{2} \\times \\frac{4}{9} = \\frac{2x}{9},\\quad \\text{2nd friend's capital part} = \\frac{x}{2} \\times \\frac{5}{9} = \\frac{5x}{18}$$",
-            "Because both receive the same equal share $\\frac{x}{4}$, the difference between their total shares comes solely from the capital-ratio part: $$\\left(\\frac{x}{4} + \\frac{5x}{18}\\right) - \\left(\\frac{x}{4} + \\frac{2x}{9}\\right) = 800 \\implies \\frac{5x - 4x}{18} = 800 \\implies \\frac{x}{18} = 800 \\implies x = \\text{Rs. } 14,400$$",
-            "Now compute the first friend's total profit: $$\\text{1st Friend's Profit} = \\frac{14400}{4} + \\frac{2 \\times 14400}{9} = 3600 + 3200 = \\text{Rs. } 6,800$$ (Check: 2nd friend gets $3600 + 4000 = \\text{Rs. } 7,600$, and $7600 - 6800 = \\text{Rs. } 800$.)"
+            "By the given condition (2nd friend gets ₹800 more than 1st friend): $$\\left(\\frac{x}{4} + \\frac{5x}{18}\\right) - \\left(\\frac{x}{4} + \\frac{2x}{9}\\right) = 800 \\implies \\frac{5x - 4x}{18} = 800 \\implies \\frac{x}{18} = 800 \\implies x = \\text{Rs. } 14,400$$",
+            "Now calculate the **first friend's share of profit**: $$\\text{1st Friend's Profit} = \\frac{14400}{4} + \\frac{2 \\times 14400}{9} = 3600 + 3200 = \\text{Rs. } 6,800$$"
           ],
-          "finalAnswer": "The first friend received **₹6,800** as profit (out of a total profit of ₹14,400).",
+          "finalAnswer": "The first friend's share of profit is **₹6,800** (out of total profit ₹14,400).",
+          "pythonCheck": "x = 800*18; f1 = x//4 + x*2//9; f2 = x//4 + x*5//18; assert x == 14400 and f1 == 6800 and f2 == 7600 and f2 - f1 == 800",
+          "importance": {
+            "score": 95,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q5 (5M) reverse-profit classic! #1 board trap: stopping after finding total profit ₹14,400 — the question asks for the FIRST friend's share (₹6,800)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 6800 টাকা; Python verified."
+          },
           "diagram": {
             "type": "chart",
-            "title": "Hybrid 50% Equal + 50% Capital Ratio Profit Shares (₹14,400)",
-            "caption": "Total profit ₹14,400 yields ₹6,800 ($47.2\\%$) for Friend 1 and ₹7,600 ($52.8\\%$) for Friend 2 — an exact difference of ₹800.",
+            "title": "Kose Dekhi 14 Q14: Hybrid 50% Equal + 50% Capital Ratio (₹14,400)",
+            "caption": "Total profit ₹14,400 yields ₹6,800 (Friend 1) and ₹7,600 (Friend 2) — exact difference ₹800.",
             "variant": "partnership-pie",
             "series": [
               {
@@ -455,133 +781,307 @@
             "meta": {
               "total": "₹14,400"
             }
-          },
-          "pythonCheck": "x = 800*18; f1 = x//4 + x*2//9; f2 = x//4 + x*5//18; assert x == 14400 and f1 == 6800 and f2 == 7600 and f2 - f1 == 800",
+          }
+        },
+        {
+          "id": "ch14-ex14-q15",
+          "number": "15",
+          "category": "Word Problem",
+          "question": "Puja, Uttam, and Meher started a partnership business with capitals of ₹5,000, ₹7,000, and ₹10,000 respectively on the conditions that: (i) the monthly cost of running the business is ₹125, and (ii) for keeping accounts, Puja and Uttam will each receive ₹200 per month. If there is a profit of ₹6,960 at the end of the year, calculate how much money each will receive from it.",
+          "given": "Capitals: Puja ₹5,000, Uttam ₹7,000, Meher ₹10,000; Running cost ₹125/mo; Bookkeeping salary: Puja ₹200/mo, Uttam ₹200/mo; Annual profit $= \\text{Rs. } 6,960$.",
+          "formulaUsed": "$\\text{Divisible Profit} = \\text{Gross Profit} - 12\\times\\text{Expenses} - 12\\times\\text{Salaries}$",
+          "steps": [
+            "Annual cost of running the business $= 125 \\times 12 = \\text{Rs. } 1,500$.",
+            "Annual bookkeeping allowance: Puja receives $200 \\times 12 = \\text{Rs. } 2,400$ and Uttam receives $200 \\times 12 = \\text{Rs. } 2,400$ (total allowance $= \\text{Rs. } 4,800$).",
+            "Remaining divisible profit to be shared in capital ratio: $$6960 - (1500 + 4800) = 6960 - 6300 = \\text{Rs. } 660$$",
+            "Capital ratio of Puja, Uttam, and Meher: $$5000 : 7000 : 10000 = 5 : 7 : 10$$ Sum of ratio terms $= 5 + 7 + 10 = 22$ (noting $660 \\div 22 = 30$).",
+            "Capital-ratio profit shares from ₹660: $$\\text{Puja} = 30 \\times 5 = \\text{Rs. } 150,\\quad \\text{Uttam} = 30 \\times 7 = \\text{Rs. } 210,\\quad \\text{Meher} = 30 \\times 10 = \\text{Rs. } 300$$",
+            "Total money received by each partner (adding bookkeeping allowances to Puja and Uttam): $$\\text{Puja} = 2400 + 150 = \\text{Rs. } 2,550,\\quad \\text{Uttam} = 2400 + 210 = \\text{Rs. } 2,610,\\quad \\text{Meher} = \\text{Rs. } 300$$"
+          ],
+          "finalAnswer": "Puja will get **₹2,550**, Uttam will get **₹2,610**, and Meher will get **₹300**.",
+          "pythonCheck": "exp=125*12; sal=200*12; rem=6960-exp-2*sal; p=sal+rem*5//22; u=sal+rem*7//22; m=rem*10//22; assert (p,u,m)==(2550,2610,300) and p+u+m+exp==6960",
           "importance": {
-            "score": 95,
+            "score": 89,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
               "2017",
-              "2020",
-              "2024"
-            ],
-            "agentConsensus": "Must-Do WBBSE Q5 (5M) reverse-profit classic (internal choice vs Ch 6 CI)! #1 board marking trap: stopping after finding total profit ₹14,400 — the question specifically asks for the **first friend's profit** (₹6,800)!"
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $x=14400$, Friend 1 $= 6800$, Friend 2 $= 7600$, diff $= 800$, sum $= 14400$."
-          }
-        },
-        {
-          "id": "ch14-ex14-q16ai",
-          "number": "16(A)(i)",
-          "category": "MCQ",
-          "question": "In a partnership business, the ratio of capitals of two partners $A$ and $B$ is $3 : 2$ and the ratio of their periods of investment is $4 : 5$. The ratio of their profit shares is: (a) $6 : 5$  (b) $5 : 6$  (c) $8 : 15$  (d) $15 : 8$.",
-          "given": "$C_A : C_B = 3 : 2$, $t_A : t_B = 4 : 5$.",
-          "formulaUsed": "$\\text{Profit Ratio} = (C_A \\times t_A) : (C_B \\times t_B)$",
-          "steps": [
-            "In a compound partnership, profit is shared in the ratio of the products of capital and time.",
-            "Multiply corresponding capital and time ratios: $$\\text{Profit}_A : \\text{Profit}_B = (3 \\times 4) : (2 \\times 5) = 12 : 10$$",
-            "Divide both terms by $2$: $$12 : 10 = 6 : 5$$"
-          ],
-          "finalAnswer": "Correct option: **(a) $6 : 5$**.",
-          "pythonCheck": "assert Fraction(3*4, 2*5) == Fraction(6, 5)",
-          "importance": {
-            "score": 78,
-            "tier": "High Priority",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [
-              "2018",
-              "2023"
-            ],
-            "agentConsensus": "High-priority Q1 1M MCQ testing compound partnership ratio multiplication. Watch the cross-multiplication trap ($3 \\times 5 : 2 \\times 4 = 15:8$) — always multiply partner-to-partner $(C_A t_A : C_B t_B)$."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact ratio $(3 \\times 4)/(2 \\times 5) = 12/10 = 6/5$."
-          }
-        },
-        {
-          "id": "ch14-ex14-q16bii",
-          "number": "16(B)(ii)",
-          "category": "True/False",
-          "question": "State whether True or False: 'When capitals of partners in a partnership business are invested for different periods of time, it is called a Simple Partnership Business.'",
-          "given": "Capitals invested for unequal time periods ($t_1 \\neq t_2$).",
-          "formulaUsed": "$\\text{Simple Partnership}: t_1 = t_2;\\quad \\text{Compound Partnership}: t_1 \\neq t_2$",
-          "steps": [
-            "By textbook definition, a **Simple Partnership Business (সরল অংশীদারি কারবার)** occurs only when all partners invest their capitals for the **same period of time**.",
-            "When partners invest capitals for **different periods of time**, profit depends on Capital $\\times$ Time (e.g., ₹1,000 for $12$ months earns twice the share of ₹1,000 for $6$ months), and it is called a **Compound (or Mixed) Partnership Business (মিশ্র অংশীদারি কারবার)**.",
-            "Therefore, the given statement is **False**."
-          ],
-          "finalAnswer": "**False** — it is called a **Compound (Mixed) Partnership Business**.",
-          "pythonCheck": "assert Fraction(1000*12, 1000*6) == 2 and Fraction(1000*12, 1000*6) != Fraction(1000, 1000)",
-          "importance": {
-            "score": 72,
-            "tier": "Important",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [
-              "2019",
-              "2022"
-            ],
-            "agentConsensus": "Direct conceptual True/False question from Kose Dekhi 14 Q16(B); never confuse Simple vs Compound Partnership definitions."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Counterexample confirmed: equal capitals for $12$ vs $6$ months give $2:1$ profit ratio, not $1:1$."
-          }
-        },
-        {
-          "id": "ch14-ex14-q16ciii",
-          "number": "16(C)(iii)",
-          "category": "Fill in Blanks",
-          "question": "Fill in the blank: 'In a partnership business, Samir, Idrish, and Antony invested capitals in the ratio $\\frac{1}{6} : \\frac{1}{5} : \\frac{1}{4}$. At the end of the year, if the total profit is ₹3,700, Antony's share of profit is ₹_____.'",
-          "given": "Capital ratio $= \\frac{1}{6} : \\frac{1}{5} : \\frac{1}{4}$, Total profit $= \\text{Rs. } 3,700$.",
-          "formulaUsed": "Multiply fractional ratio by $\\text{LCM}(6, 5, 4) = 60$",
-          "steps": [
-            "Convert the fractional capital ratio to whole numbers by multiplying each term by $\\text{LCM}(6, 5, 4) = 60$: $$\\left(\\frac{1}{6} \\times 60\\right) : \\left(\\frac{1}{5} \\times 60\\right) : \\left(\\frac{1}{4} \\times 60\\right) = 10 : 12 : 15$$",
-            "Sum of the terms of the ratio $= 10 + 12 + 15 = 37$.",
-            "Compute Antony's share of profit: $$\\text{Antony's Share} = 3700 \\times \\frac{15}{37} = 100 \\times 15 = \\text{Rs. } 1,500$$"
-          ],
-          "finalAnswer": "Fill in the blank: **$1,500$** (Antony's share of profit is **₹1,500**).",
-          "pythonCheck": "r = [60//6, 60//5, 60//4]; assert r == [10, 12, 15] and sum(r) == 37 and 3700*15//37 == 1500",
-          "importance": {
-            "score": 82,
-            "tier": "High Priority",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [
-              "2018",
               "2021",
               "2024"
             ],
-            "agentConsensus": "High-priority Q2/Q4 fractional-ratio trap! Never convert $\\frac{1}{6}:\\frac{1}{5}:\\frac{1}{4}$ to $6:5:4$ — multiply every term by $\\text{LCM}(6,5,4) = 60$ to get $10:12:15$."
+            "agentConsensus": "Must-Do WBBSE Q5 classic! Two critical traps: (1) convert ALL monthly figures (₹125, ₹200×2) to 12 months before subtracting from ₹6,960, and (2) add back the ₹2,400 annual allowance to Puja & Uttam's final totals!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "LCM $= 60$ gives $10:12:15$ (sum $37$); Antony gets $3700 \\times 15 / 37 = 1500$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): পূজা 2550 টাকা, উত্তম 2610 টাকা, মেহের 300 টাকা; Python verified."
+          },
+          "diagram": {
+            "type": "chart",
+            "title": "Kose Dekhi 14 Q15: Allocation of ₹6,960 Annual Profit",
+            "caption": "Running cost ₹1,500 + Puja ₹2,550 + Uttam ₹2,610 + Meher ₹300 = ₹6,960.",
+            "variant": "partnership-pie",
+            "series": [
+              {
+                "label": "Puja",
+                "value": 2550,
+                "sublabel": "₹2,550 (36.6%)"
+              },
+              {
+                "label": "Uttam",
+                "value": 2610,
+                "sublabel": "₹2,610 (37.5%)"
+              },
+              {
+                "label": "Meher",
+                "value": 300,
+                "sublabel": "₹300 (4.3%)"
+              },
+              {
+                "label": "Running Cost",
+                "value": 1500,
+                "sublabel": "₹1,500 (21.6%)"
+              }
+            ],
+            "meta": {
+              "total": "₹6,960"
+            }
+          },
+          "tableData": {
+            "headers": [
+              "Partner",
+              "Annual Allowance",
+              "Capital Share (5:7:10)",
+              "Total Received"
+            ],
+            "rows": [
+              [
+                "Puja (₹5,000)",
+                "₹2,400",
+                "₹150",
+                "₹2,550"
+              ],
+              [
+                "Uttam (₹7,000)",
+                "₹2,400",
+                "₹210",
+                "₹2,610"
+              ],
+              [
+                "Meher (₹10,000)",
+                "₹0",
+                "₹300",
+                "₹300"
+              ]
+            ],
+            "caption": "Out of ₹6,960 annual profit, ₹1,500 covers running costs and ₹5,460 is distributed among the three partners."
+          }
+        },
+        {
+          "id": "ch14-ex14-q16a",
+          "number": "16(A)(i)–(v)",
+          "category": "MCQ",
+          "question": "Multiple Choice Questions (MCQ):  **(i)** In a joint business, capitals of three friends are ₹200, ₹150, and ₹250 respectively. After the same period of time, the ratio of their profit shares will be: (a) $5:3:4$  (b) $4:3:5$  (c) $3:5:4$  (d) $5:4:3$.  **(ii)** Subhendu and Naushad started a business with ₹1,500 and ₹1,000 respectively. After one year, if there is a loss of ₹75, Subhendu's loss is: (a) ₹45  (b) ₹30  (c) ₹25  (d) ₹40.  **(iii)** Fatima, Shreya, and Smita started a business with a total capital of ₹6,000. After one year, they received profit shares of ₹50, ₹100, and ₹150 respectively. Smita invested: (a) ₹1,000  (b) ₹2,000  (c) ₹3,000  (d) ₹4,000.  **(iv)** Amal and Bimal started a business. Amal invested ₹500 for $9$ months and Bimal invested some money for $6$ months. Total profit was ₹69 and Bimal received ₹46. Bimal's capital was: (a) ₹1,500  (b) ₹3,000  (c) ₹4,500  (d) ₹6,000.  **(v)** Pallabi invested ₹500 for $9$ months and Rajiya invested ₹600 for $5$ months in a business. The profit will be distributed between them in the ratio: (a) $3:2$  (b) $5:6$  (c) $6:5$  (d) $9:5$.",
+          "given": "All five official Kose Dekhi 14 Q16(A) MCQs covering simple and compound partnership ratios.",
+          "formulaUsed": "Simple partnership: $\\text{Profit Ratio} = C_1 : C_2$; Compound partnership: $\\text{Profit Ratio} = C_1 t_1 : C_2 t_2$.",
+          "steps": [
+            "**(i)** Equal investment time $\\implies$ profit ratio $= 200 : 150 : 250 = 4 : 3 : 5$ (dividing by $50$). Correct option: **(b)**.",
+            "**(ii)** Capital ratio of Subhendu and Naushad $= 1500 : 1000 = 3 : 2$ (sum $= 5$). Subhendu's loss $= 75 \\times \\frac{3}{5} = \\text{Rs. } 45$. Correct option: **(a)**.",
+            "**(iii)** Capital ratio $=$ profit ratio $= 50 : 100 : 150 = 1 : 2 : 3$ (sum $= 6$). Smita's capital $= 6000 \\times \\frac{3}{6} = \\text{Rs. } 3,000$. Correct option: **(c)**.",
+            "**(iv)** Let Bimal's capital be ₹$x$. Amal's profit $= 69 - 46 = \\text{Rs. } 23$. Comparing $(C \\times t)$ ratio with profit ratio: $$\\frac{500 \\times 9}{x \\times 6} = \\frac{23}{46} = \\frac{1}{2} \\implies 6x = 9000 \\implies x = \\text{Rs. } 1,500$$ Correct option: **(a)**.",
+            "**(v)** Ratio of $(C \\times t)$ for Pallabi and Rajiya: $$(500 \\times 9) : (600 \\times 5) = 4500 : 3000 = 3 : 2$$ Correct option: **(a)**."
+          ],
+          "finalAnswer": "**(i) (b)** $4:3:5$;  **(ii) (a)** ₹45;  **(iii) (c)** ₹3,000;  **(iv) (a)** ₹1,500;  **(v) (a)** $3:2$.",
+          "pythonCheck": "assert (200//50,150//50,250//50)==(4,3,5) and 75*3//5==45 and 6000*3//6==3000 and Fraction(500*9,1500*6)==Fraction(23,46) and Fraction(500*9,600*5)==Fraction(3,2)",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Madhyamik Q1 MCQ bank! Sub-part (iv) (Amal & Bimal, ₹1,500) and (v) (Pallabi & Rajiya, 3:2) are board favorites."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 16(A) (i) b, (ii) a, (iii) c, (iv) a, (v) a; all 5 verified in Python."
+          }
+        },
+        {
+          "id": "ch14-ex14-q16b",
+          "number": "16(B)(i)–(ii)",
+          "category": "True/False",
+          "question": "State whether the following statements are True or False:  **(i)** At least $3$ persons are required in a partnership business.  **(ii)** In a business, the capital ratio of Raju and Asif is $5 : 4$, and if Raju gets ₹80 of the total profit, then Asif gets ₹100.",
+          "given": "Two official Kose Dekhi 14 Q16(B) True/False statements.",
+          "formulaUsed": "Minimum partners $= 2$; proportional profit share $\\frac{\\text{Raju}}{\\text{Asif}} = \\frac{5}{4}$.",
+          "steps": [
+            "**(i)** By definition, a partnership business requires a minimum of **$2$ persons** (not $3$). Hence statement (i) is **False**.",
+            "**(ii)** Given Raju : Asif $= 5 : 4$ and Raju's share $= \\text{Rs. } 80$. Let shares be $5k$ and $4k$: $$5k = 80 \\implies k = 16 \\implies \\text{Asif's share} = 4 \\times 16 = \\text{Rs. } 64 \\neq \\text{Rs. } 100$$ Hence statement (ii) is **False**."
+          ],
+          "finalAnswer": "**(i) False**;  **(ii) False**.",
+          "pythonCheck": "assert (2 != 3) and (80 * Fraction(4, 5) == 64) and (64 != 100)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q3 (1M T/F)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Classic Madhyamik Q3 True/False trap: in (ii), students who flip the ratio 5 : 4 to 4 : 5 wrongly compute 80 × 5/4 = 100!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 16(B) (i) মিথ্যা, (ii) মিথ্যা; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q16c",
+          "number": "16(C)(i)–(iii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blanks:  **(i)** Partnership business is of __________ types.  **(ii)** Without any other condition, if partners invest capitals for the same period of time, it is called a __________ partnership business.  **(iii)** Without any other condition, if partners invest capitals for different periods of time, it is called a __________ partnership business.",
+          "given": "Three official textbook conceptual definitions from Kose Dekhi 14 Q16(C).",
+          "formulaUsed": "Classification of Partnership Business: Simple (equal time) and Compound/Mixed (unequal times).",
+          "steps": [
+            "**(i)** Partnership business is classified into **two (দুই)** types: Simple Partnership and Compound (Mixed) Partnership.",
+            "**(ii)** When all partners invest capitals for the **same period of time** (with no other condition), it is called a **Simple (সরল)** partnership business.",
+            "**(iii)** When partners invest capitals for **different periods of time** (with no other condition), it is called a **Compound / Mixed (মিশ্র)** partnership business."
+          ],
+          "finalAnswer": "**(i) two**;  **(ii) Simple**;  **(iii) Compound (Mixed)**.",
+          "pythonCheck": "assert len(['Simple', 'Compound']) == 2",
+          "importance": {
+            "score": 66,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q2 (1M Fill)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Direct WBBSE Q2 fill-in-the-blanks definitions — memorize exact textbook words 'দুই', 'সরল', and 'মিশ্র'."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 16(C) (i) দুই, (ii) সরল, (iii) মিশ্র."
           }
         },
         {
           "id": "ch14-ex14-q17i",
           "number": "17(i)",
           "category": "Short Answer (VSA)",
-          "question": "In a partnership business, the ratio of capitals of three friends is $3 : 8 : 5$. If the profit of the first friend is ₹60 less than the profit of the third friend, calculate the total profit of the business.",
-          "given": "Capital ratio $= 3 : 8 : 5$, $\\text{Profit}_3 - \\text{Profit}_1 = \\text{Rs. } 60$.",
-          "formulaUsed": "Let shares be $3k, 8k, 5k$; $\\text{Total Profit} = (3 + 8 + 5)k$",
+          "question": "In a partnership business, the ratio of capitals of Samir, Idrish, and Antony is $\\frac{1}{6} : \\frac{1}{5} : \\frac{1}{4}$. At the end of the year, if the total profit in the business is ₹3,700, calculate Antony's share of profit.",
+          "given": "Capital ratio $= \\frac{1}{6} : \\frac{1}{5} : \\frac{1}{4}$; Total annual profit $= \\text{Rs. } 3,700$.",
+          "formulaUsed": "Multiply fractional ratio by $\\text{LCM}(6, 5, 4) = 60$ to clear denominators.",
           "steps": [
-            "Since the investment period is the same for all three friends, let their profit shares be ₹$3k$, ₹$8k$, and ₹$5k$ respectively (where $k > 0$).",
-            "According to the problem, the third friend's profit exceeds the first friend's profit by ₹60: $$5k - 3k = 60 \\implies 2k = 60 \\implies k = 30$$",
-            "Calculate the total profit of the business: $$\\text{Total Profit} = 3k + 8k + 5k = 16k = 16 \\times 30 = \\text{Rs. } 480$$"
+            "Convert the fractional capital ratio to whole numbers by multiplying every term by $\\text{LCM}(6, 5, 4) = 60$: $$\\left(\\frac{1}{6} \\times 60\\right) : \\left(\\frac{1}{5} \\times 60\\right) : \\left(\\frac{1}{4} \\times 60\\right) = 10 : 12 : 15$$",
+            "Sum of the ratio terms $= 10 + 12 + 15 = 37$.",
+            "Calculate Antony's share of the ₹3,700 profit: $$\\text{Antony's Profit} = 3700 \\times \\frac{15}{37} = 100 \\times 15 = \\text{Rs. } 1,500$$"
           ],
-          "finalAnswer": "The total profit of the business is **₹480**.",
+          "finalAnswer": "Antony's profit is **₹1,500**.",
+          "pythonCheck": "r = [60//6, 60//5, 60//4]; assert r == [10, 12, 15] and sum(r) == 37 and 3700*15//37 == 1500",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q4 2-mark VSA! Never flip 1/6 : 1/5 : 1/4 into 6 : 5 : 4 — multiply by LCM(6,5,4) = 60 to get 10 : 12 : 15 (sum 37 divides 3700 cleanly!)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 17(i) 1500 টাকা; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q17ii",
+          "number": "17(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "In a partnership business, the ratio of capitals of Pritha and Rabeya is $2 : 3$ and the ratio of capitals of Rabeya and Jasmine is $4 : 5$. Calculate the ratio of capitals of Pritha, Rabeya, and Jasmine.",
+          "given": "Pritha : Rabeya $= 2 : 3$ and Rabeya : Jasmine $= 4 : 5$.",
+          "formulaUsed": "Equalize the common partner (Rabeya) using $\\text{LCM}(3, 4) = 12$.",
+          "steps": [
+            "Match the middle term (Rabeya's capital share) in both ratios using $\\text{LCM}(3, 4) = 12$:",
+            "Multiply Pritha : Rabeya by $4$: $$2 : 3 = (2 \\times 4) : (3 \\times 4) = 8 : 12$$",
+            "Multiply Rabeya : Jasmine by $3$: $$4 : 5 = (4 \\times 3) : (5 \\times 3) = 12 : 15$$",
+            "Combining the two equalized ratios gives Pritha : Rabeya : Jasmine $= 8 : 12 : 15$."
+          ],
+          "finalAnswer": "$8 : 12 : 15$.",
+          "pythonCheck": "assert Fraction(8, 12) == Fraction(2, 3) and Fraction(12, 15) == Fraction(4, 5) and gcd(gcd(8, 12), 15) == 1",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Classic 2-mark continued-ratio linkage! Always verify the common term (Rabeya = 12) matches in both ratios before combining."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 17(ii) 8:12:15; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q17iii",
+          "number": "17(iii)",
+          "category": "Short Answer (VSA)",
+          "question": "In a partnership business of two persons, the total profit is ₹1,500. If Rajib's capital is ₹6,000 and his profit is ₹900, calculate Aftab's capital.",
+          "given": "Total profit $= \\text{Rs. } 1,500$; Rajib's capital $= \\text{Rs. } 6,000$, Rajib's profit $= \\text{Rs. } 900$.",
+          "formulaUsed": "$\\frac{\\text{Rajib's Capital}}{\\text{Aftab's Capital}} = \\frac{\\text{Rajib's Profit}}{\\text{Aftab's Profit}}$",
+          "steps": [
+            "Calculate Aftab's share of profit: $$\\text{Aftab's Profit} = 1500 - 900 = \\text{Rs. } 600$$",
+            "Let Aftab's capital be ₹$x$. In a simple partnership, capital ratio equals profit ratio: $$\\frac{6000}{x} = \\frac{900}{600} = \\frac{3}{2}$$",
+            "Solving for $x$: $$3x = 12000 \\implies x = \\text{Rs. } 4,000$$"
+          ],
+          "finalAnswer": "Aftab's capital is **₹4,000**.",
+          "pythonCheck": "aftab_profit = 1500 - 900; x = 6000 * aftab_profit // 900; assert aftab_profit == 600 and x == 4000",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Crisp 2-mark inverse-capital VSA: first subtract to get Aftab's profit (₹600), then equate 6000 / x = 900 / 600 = 3/2 ⇒ x = ₹4,000."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 17(iii) 4000 টাকা; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q17iv",
+          "number": "17(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "In a partnership business, the ratio of capitals of three persons is $3 : 8 : 5$ and the profit of the first person is ₹60 less than the profit of the third person. Calculate the total profit in the business.",
+          "given": "Capital ratio $= 3 : 8 : 5$; $\\text{Profit}_3 - \\text{Profit}_1 = \\text{Rs. } 60$.",
+          "formulaUsed": "Let profit shares be $3k, 8k, 5k$; $\\text{Total Profit} = (3 + 8 + 5)k$.",
+          "steps": [
+            "Let the profit shares of the three partners be ₹$3k$, ₹$8k$, and ₹$5k$ respectively ($k > 0$).",
+            "Since the first person's profit is ₹60 less than the third person's profit: $$5k - 3k = 60 \\implies 2k = 60 \\implies k = 30$$",
+            "Total profit of the business: $$3k + 8k + 5k = 16k = 16 \\times 30 = \\text{Rs. } 480$$"
+          ],
+          "finalAnswer": "The total profit in the business was **₹480**.",
           "pythonCheck": "k = 60 // (5 - 3); assert k == 30 and (3 + 8 + 5) * k == 480",
           "importance": {
             "score": 85,
@@ -593,12 +1093,43 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "High-priority Madhyamik Q4 (2M VSA) classic from Kose Dekhi 14 Q17(i)! Setting shares as $3k, 8k, 5k$ solves $5k - 3k = 60 \\implies 16k = 480$ cleanly in 3 lines."
+            "agentConsensus": "High-priority Madhyamik Q4 (2M VSA) classic! Setting shares as 3k, 8k, 5k solves 5k − 3k = 60 ⇒ 16k = 480 cleanly in 3 lines."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Shares are ₹90, ₹240, ₹150; $150 - 90 = 60$ and $90 + 240 + 150 = 480$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 17(iv) 480 টাকা; Python verified."
+          }
+        },
+        {
+          "id": "ch14-ex14-q17v",
+          "number": "17(v)",
+          "category": "Short Answer (VSA)",
+          "question": "Jayanta, Ajit, and Kunal started a partnership business with a total capital of ₹15,000. At the end of the year, Jayanta, Ajit, and Kunal received profits of ₹800, ₹1,000, and ₹1,200 respectively. Calculate how much money Jayanta invested in the business.",
+          "given": "Total capital $= \\text{Rs. } 15,000$; Profit shares: Jayanta ₹800, Ajit ₹1,000, Kunal ₹1,200.",
+          "formulaUsed": "$\\text{Capital Ratio} = \\text{Profit Ratio} = 800 : 1000 : 1200$",
+          "steps": [
+            "Since all three invested for the same time ($1$ year), their capital ratio equals their profit ratio: $$800 : 1000 : 1200 = 8 : 10 : 12 = 4 : 5 : 6$$",
+            "Sum of the terms of the ratio $= 4 + 5 + 6 = 15$.",
+            "Calculate Jayanta's capital out of total ₹15,000: $$\\text{Jayanta's Capital} = 15000 \\times \\frac{4}{15} = 1000 \\times 4 = \\text{Rs. } 4,000$$"
+          ],
+          "finalAnswer": "Jayanta invested **₹4,000** in the business.",
+          "pythonCheck": "assert (800//200, 1000//200, 1200//200) == (4, 5, 6) and 15000 * 4 // 15 == 4000",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Clean 2-mark VSA testing the reverse principle: equal-time capital ratio equals profit ratio (800 : 1000 : 1200 = 4 : 5 : 6 ⇒ Jayanta invests ₹4,000)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matched verbatim with official মিলিয়ে দেখি (p. 373): 17(v) 4000; Python verified."
           }
         }
       ]

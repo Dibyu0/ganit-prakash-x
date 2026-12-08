@@ -1,0 +1,262 @@
+{
+  "chapterId": 24,
+  "overview": "পূরক কোণদ্বয়ের ($\\alpha + \\beta = 90^\\circ$) ক্ষেত্রে ছয়টি ত্রিকোণমিতিক অনুপাত কীভাবে পরস্পরের সাথে সম্পর্কিত হয়, তা এই অধ্যায়ে আলোচনা করা হয়েছে। মাধ্যমিক পরীক্ষায় প্রশ্ন ১–৪ নৈর্ব্যক্তিক ও সংক্ষিপ্ত অংশ এবং প্রশ্ন ১২-এ অ-আদর্শ কোণের মান নির্ণয়, ট্যানজেন্টের ধারাবাহিক গুণফল, অর্ধবৃত্ত ও আয়তক্ষেত্র সংক্রান্ত প্রমাণে দ্রুত পূর্ণ নম্বর অর্জনের জন্য এটি অত্যন্ত গুরুত্বপূর্ণ অধ্যায়।",
+  "madhyamikWeightage": "৩–৫ নম্বর (প্রশ্ন ১–৪ ও ১২)",
+  "keyFormulas": [
+    {
+      "label": "সাইন–কোসাইন পূরক কোণের সম্পর্ক",
+      "note": "$0^\\circ \\le \\theta \\le 90^\\circ$-এর জন্য প্রযোজ্য।"
+    },
+    {
+      "label": "ট্যানজেন্ট–কট্যানজেন্ট পূরক কোণের সম্পর্ক",
+      "note": "$\\alpha + \\beta = 90^\\circ$ হলেই সরাসরি $\\tan\\alpha \\cdot \\tan\\beta = 1$ পাওয়া যায়।"
+    },
+    {
+      "label": "সেক্যান্ট–কোসেক্যান্ট পূরক কোণের সম্পর্ক",
+      "note": "$\\sec 5A = \\csc(A + 36^\\circ)$-জাতীয় কোণের সমীকরণ সমাধানে ব্যবহৃত হয়।"
+    },
+    {
+      "label": "পূরক কোণের বর্গের সমষ্টি",
+      "note": "যেকোনো একটি কোণকে $(90^\\circ - \\theta)$ আকারে রূপান্তর করে $\\sin^2\\theta + \\cos^2\\theta = 1$ প্রয়োগ করতে হয়।"
+    },
+    {
+      "label": "ত্রিভুজ ও বৃত্তস্থ চতুর্ভুজের অর্ধকোণ সম্পর্ক",
+      "note": "$\\sin\\left(\\frac{B+C}{2}\\right) = \\cos\\frac{A}{2}$ এবং $\\tan\\frac{A}{2}\\tan\\frac{C}{2} = 1$ প্রমাণের জন্য অপরিহার্য।"
+    }
+  ],
+  "exercises": {
+    "24": {
+      "title": "কষে দেখি ২৪",
+      "topic": "পূরক কোণের ত্রিকোণমিতিক সম্পর্ক, প্রমাণ, অর্ধবৃত্ত ও আয়তক্ষেত্র সংক্রান্ত প্রয়োগ, সমীকরণ ও নৈর্ব্যক্তিক (প্রশ্ন ১–১৩)"
+    }
+  },
+  "questions": {
+    "ch24-ex24-q1": {
+      "question": "**মান নির্ণয় করি:**\n(i) $\\frac{\\sin 38^\\circ}{\\cos 52^\\circ}$   (ii) $\\frac{\\csc 79^\\circ}{\\sec 11^\\circ}$   (iii) $\\frac{\\tan 27^\\circ}{\\cot 63^\\circ}$",
+      "given": "পূরক কোণজোড়া: $38^\\circ + 52^\\circ = 90^\\circ$, $79^\\circ + 11^\\circ = 90^\\circ$, $27^\\circ + 63^\\circ = 90^\\circ$।",
+      "formulaUsed": "$\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\csc(90^\\circ - \\theta) = \\sec\\theta$, $\\tan(90^\\circ - \\theta) = \\cot\\theta$।",
+      "steps": [
+        "**(i)** পূরক কোণের সম্পর্ক প্রয়োগ করে পাই: $\\frac{\\sin 38^\\circ}{\\cos 52^\\circ} = \\frac{\\sin(90^\\circ - 52^\\circ)}{\\cos 52^\\circ} = \\frac{\\cos 52^\\circ}{\\cos 52^\\circ} = 1$।",
+        "**(ii)** একইভাবে $\\frac{\\csc 79^\\circ}{\\sec 11^\\circ} = \\frac{\\csc(90^\\circ - 11^\\circ)}{\\sec 11^\\circ} = \\frac{\\sec 11^\\circ}{\\sec 11^\\circ} = 1$।",
+        "**(iii)** এবং $\\frac{\\tan 27^\\circ}{\\cot 63^\\circ} = \\frac{\\tan(90^\\circ - 63^\\circ)}{\\cot 63^\\circ} = \\frac{\\cot 63^\\circ}{\\cot 63^\\circ} = 1$।"
+      ],
+      "finalAnswer": "(i) $1$; (ii) $1$; (iii) $1$।",
+      "diagramTitle": "সমকোণী ত্রিভুজে পূরক কোণ $\\theta$ ও $(90^\\circ - \\theta)$",
+      "diagramCaption": "$\\angle A = 90^\\circ - \\theta$ হওয়ায় $\\sin(90^\\circ - \\theta) = \\frac{BC}{AC} = \\cos\\theta$।",
+      "agentConsensus": "কষে দেখি ২৪-এর ১ নম্বর ভিত্তিমূলক অঙ্ক: প্রতিটি পূরক জোড়ার কেবল একটি কোণকে পরিবর্তন করবে।",
+      "auditNote": "তিনটি উত্তরই ($1, 1, 1$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch24-ex24-q2a": {
+      "question": "**দেখাই যে:**\n(i) $\\sin 66^\\circ - \\cos 24^\\circ = 0$\n(ii) $\\cos^2 57^\\circ + \\cos^2 33^\\circ = 1$\n(iii) $\\cos^2 75^\\circ - \\sin^2 15^\\circ = 0$",
+      "given": "পূরক জোড়া: $66^\\circ + 24^\\circ = 90^\\circ$, $57^\\circ + 33^\\circ = 90^\\circ$, $75^\\circ + 15^\\circ = 90^\\circ$।",
+      "formulaUsed": "$\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\cos(90^\\circ - \\theta) = \\sin\\theta$, $\\sin^2\\theta + \\cos^2\\theta = 1$।",
+      "steps": [
+        "**(i)** বামপক্ষ $= \\sin(90^\\circ - 24^\\circ) - \\cos 24^\\circ = \\cos 24^\\circ - \\cos 24^\\circ = 0 =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(ii)** বামপক্ষ $= \\cos^2(90^\\circ - 33^\\circ) + \\cos^2 33^\\circ = \\sin^2 33^\\circ + \\cos^2 33^\\circ = 1 =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(iii)** বামপক্ষ $= \\cos^2(90^\\circ - 15^\\circ) - \\sin^2 15^\\circ = \\sin^2 15^\\circ - \\sin^2 15^\\circ = 0 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "তিনটি অভেদ (i)–(iii)-ই প্রমাণিত হলো।",
+      "agentConsensus": "পূরক কোণের সাথে মৌলিক অভেদ $\\sin^2\\theta + \\cos^2\\theta = 1$ প্রয়োগের আদর্শ অনুশীলনী।",
+      "auditNote": "পাইথনে তিনটি অভেদই নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch24-ex24-q2b": {
+      "question": "**দেখাই যে:**\n(iv) $\\csc^2 48^\\circ - \\tan^2 42^\\circ = 1$\n(v) $\\sec 70^\\circ \\sin 20^\\circ + \\cos 20^\\circ \\csc 70^\\circ = 2$",
+      "given": "পূরক কোণজোড়া: $48^\\circ + 42^\\circ = 90^\\circ$ এবং $70^\\circ + 20^\\circ = 90^\\circ$।",
+      "formulaUsed": "$\\tan(90^\\circ - \\theta) = \\cot\\theta$, $\\csc^2\\theta - \\cot^2\\theta = 1$, $\\sec(90^\\circ - \\theta) = \\csc\\theta$।",
+      "steps": [
+        "**(iv)** $\\tan 42^\\circ = \\tan(90^\\circ - 48^\\circ) = \\cot 48^\\circ$ বসিয়ে বামপক্ষ $= \\csc^2 48^\\circ - \\cot^2 48^\\circ = 1 =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(v)** $\\sec 70^\\circ = \\csc 20^\\circ$ ও $\\csc 70^\\circ = \\sec 20^\\circ$ বসিয়ে বামপক্ষ $= \\csc 20^\\circ \\sin 20^\\circ + \\cos 20^\\circ \\sec 20^\\circ = 1 + 1 = 2 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "উভয় অভেদ (iv) ও (v) প্রমাণিত হলো।",
+      "agentConsensus": "পূরক কোণ ও অনোন্যক সম্পর্কের চমৎকার প্রয়োগ; মাধ্যমিক প্রশ্ন ৪-এ আসতে পারে।",
+      "auditNote": "পাইথনে উভয় অভেদের সাংখ্যিক সত্যতা যাচাইকৃত।"
+    },
+    "ch24-ex24-q3": {
+      "question": "যদি $\\alpha$ ও $\\beta$ কোণ দুটি পরস্পর পূরক কোণ হয়, তাহলে দেখাই যে:\n(i) $\\sin^2\\alpha + \\sin^2\\beta = 1$\n(ii) $\\cot\\beta + \\cos\\beta = \\frac{\\cos\\beta}{\\cos\\alpha}(1 + \\sin\\beta)$\n(iii) $\\frac{\\sec\\alpha}{\\cos\\alpha} - \\cot^2\\beta = 1$",
+      "given": "$\\alpha + \\beta = 90^\\circ \\implies \\alpha = 90^\\circ - \\beta$ এবং $\\beta = 90^\\circ - \\alpha$।",
+      "formulaUsed": "$\\sin(90^\\circ - \\beta) = \\cos\\beta$, $\\cos\\alpha = \\sin\\beta$, $\\cot\\beta = \\tan\\alpha$, $\\sec^2\\alpha - \\tan^2\\alpha = 1$।",
+      "steps": [
+        "**(i)** বামপক্ষ $= \\sin^2(90^\\circ - \\beta) + \\sin^2\\beta = \\cos^2\\beta + \\sin^2\\beta = 1 =$ ডানপক্ষ (প্রমাণিত)।",
+        "**(ii)** ডানপক্ষে $\\cos\\alpha = \\sin\\beta$ বসিয়ে পাই: $\\frac{\\cos\\beta}{\\sin\\beta}(1 + \\sin\\beta) = \\frac{\\cos\\beta}{\\sin\\beta} + \\cos\\beta = \\cot\\beta + \\cos\\beta =$ বামপক্ষ (প্রমাণিত)।",
+        "**(iii)** $\\frac{1}{\\cos\\alpha} = \\sec\\alpha$ ও $\\cot\\beta = \\tan\\alpha$ বসিয়ে বামপক্ষ $= \\sec^2\\alpha - \\tan^2\\alpha = 1 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "তিনটি পূরক কোণের অভেদ (i)–(iii)-ই প্রমাণিত হলো।",
+      "agentConsensus": "কষে দেখি ২৪-এর ৩ নম্বরের তিনটি গুরুত্বপূর্ণ প্রমাণ; (ii)-এ ডানপক্ষ থেকে শুরু করলে প্রমাণটি দু-লাইনে সম্পন্ন হয়।",
+      "auditNote": "পাইথনে একাধিক সূক্ষ্মকোণের জন্য তিনটি অভেদই নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch24-ex24-q4": {
+      "question": "যদি $\\sin 17^\\circ = \\frac{x}{y}$ হয়, তাহলে দেখাই যে, $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$।",
+      "given": "$\\sin 17^\\circ = \\frac{x}{y}$ ($0 < x < y$)।",
+      "formulaUsed": "$\\cos 17^\\circ = \\sqrt{1 - \\sin^2 17^\\circ}$ এবং $\\sin 73^\\circ = \\cos 17^\\circ$।",
+      "steps": [
+        "$\\cos 17^\\circ = \\sqrt{1 - \\sin^2 17^\\circ} = \\sqrt{1 - \\frac{x^2}{y^2}} = \\frac{\\sqrt{y^2 - x^2}}{y}$।",
+        "পূরক কোণের সূত্রানুসারে $\\sin 73^\\circ = \\sin(90^\\circ - 17^\\circ) = \\cos 17^\\circ$।",
+        "বামপক্ষ $= \\sec 17^\\circ - \\sin 73^\\circ = \\frac{1}{\\cos 17^\\circ} - \\cos 17^\\circ = \\frac{1 - \\cos^2 17^\\circ}{\\cos 17^\\circ} = \\frac{\\sin^2 17^\\circ}{\\cos 17^\\circ}$।",
+        "মান বসিয়ে পাই: $\\frac{x^2 / y^2}{\\sqrt{y^2 - x^2} / y} = \\frac{x^2}{y\\sqrt{y^2 - x^2}} =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$।",
+      "agentConsensus": "কষে দেখি ২৪-এর ৪ নম্বর মাধ্যমিক প্রশ্ন ১২-এর সর্বশ্রেষ্ঠ অবশ্যপাঠ্য প্রমাণ!",
+      "auditNote": "পাইথনে $17^\\circ$ ও $73^\\circ$-এর সাংখ্যিক মানে বামপক্ষ $=$ ডানপক্ষ যাচাইকৃত।"
+    },
+    "ch24-ex24-q5": {
+      "question": "দেখাই যে, $\\sec^2 12^\\circ - \\frac{1}{\\tan^2 78^\\circ} = 1$।",
+      "given": "$12^\\circ + 78^\\circ = 90^\\circ$।",
+      "formulaUsed": "$\\frac{1}{\\tan 78^\\circ} = \\cot 78^\\circ = \\tan 12^\\circ$ এবং $\\sec^2 12^\\circ - \\tan^2 12^\\circ = 1$।",
+      "steps": [
+        "$\\frac{1}{\\tan^2 78^\\circ} = \\cot^2 78^\\circ = \\cot^2(90^\\circ - 12^\\circ) = \\tan^2 12^\\circ$।",
+        "বামপক্ষ $= \\sec^2 12^\\circ - \\tan^2 12^\\circ = 1 =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\sec^2 12^\\circ - \\frac{1}{\\tan^2 78^\\circ} = 1$।",
+      "agentConsensus": "প্রশ্ন ৪ (২ নম্বর)-এর দ্রুত ও নিখুঁত প্রমাণ।",
+      "auditNote": "পাইথনে $\\sec^2 12^\\circ - \\frac{1}{\\tan^2 78^\\circ} = 1$ যাচাইকৃত।"
+    },
+    "ch24-ex24-q6": {
+      "question": "$\\angle A + \\angle B = 90^\\circ$ হলে, দেখাই যে, $1 + \\frac{\\tan A}{\\tan B} = \\sec^2 A$।",
+      "given": "$\\angle A + \\angle B = 90^\\circ \\implies B = 90^\\circ - A$।",
+      "formulaUsed": "$\\tan(90^\\circ - A) = \\cot A = \\frac{1}{\\tan A}$ এবং $1 + \\tan^2 A = \\sec^2 A$।",
+      "steps": [
+        "$\\angle B = 90^\\circ - \\angle A \\implies \\tan B = \\tan(90^\\circ - A) = \\cot A = \\frac{1}{\\tan A}$।",
+        "বামপক্ষ $= 1 + \\frac{\\tan A}{1/\\tan A} = 1 + \\tan^2 A = \\sec^2 A =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $1 + \\frac{\\tan A}{\\tan B} = \\sec^2 A$।",
+      "agentConsensus": "কষে দেখি ২৪-এর ৬ নম্বর পরিচ্ছন্ন প্রমাণমূলক প্রশ্ন।",
+      "auditNote": "পাইথনে একাধিক সূক্ষ্মকোণ $A$-এর জন্য অভেদটি যাচাইকৃত।"
+    },
+    "ch24-ex24-q7": {
+      "question": "দেখাই যে, $\\csc^2 22^\\circ \\cot^2 68^\\circ = \\sin^2 22^\\circ + \\sin^2 68^\\circ + \\cot^2 68^\\circ$।",
+      "given": "$22^\\circ + 68^\\circ = 90^\\circ$।",
+      "formulaUsed": "$\\cot 68^\\circ = \\tan 22^\\circ$, $\\sin 68^\\circ = \\cos 22^\\circ$, $1 + \\tan^2 22^\\circ = \\sec^2 22^\\circ$।",
+      "steps": [
+        "$68^\\circ = 90^\\circ - 22^\\circ$ ব্যবহার করে পাই $\\cot 68^\\circ = \\tan 22^\\circ$ এবং $\\sin 68^\\circ = \\cos 22^\\circ$।",
+        "বামপক্ষ $= \\csc^2 22^\\circ \\cdot \\tan^2 22^\\circ = \\frac{1}{\\sin^2 22^\\circ} \\cdot \\frac{\\sin^2 22^\\circ}{\\cos^2 22^\\circ} = \\sec^2 22^\\circ$।",
+        "ডানপক্ষ $= \\sin^2 22^\\circ + \\cos^2 22^\\circ + \\tan^2 22^\\circ = 1 + \\tan^2 22^\\circ = \\sec^2 22^\\circ$।",
+        "সুতরাং বামপক্ষ $=$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: বামপক্ষ $=$ ডানপক্ষ $= \\sec^2 22^\\circ$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১২ (৩ নম্বর)-এর অবশ্যপাঠ্য অঙ্ক! বামপক্ষ ও ডানপক্ষ উভয়কেই আলাদাভাবে $\\sec^2 22^\\circ$ প্রমাণ করাই সবচেয়ে সহজ কৌশল।",
+      "auditNote": "পাইথনে বামপক্ষ $=$ ডানপক্ষ $= \\sec^2 22^\\circ$ যাচাইকৃত।"
+    },
+    "ch24-ex24-q8": {
+      "question": "যদি $\\angle P + \\angle Q = 90^\\circ$ হয়, তবে দেখাই যে, $\\sqrt{\\frac{\\sin P}{\\cos Q} - \\sin P \\cos Q} = \\cos P$।",
+      "given": "$\\angle P + \\angle Q = 90^\\circ$ ($P, Q$ ধনাত্মক সূক্ষ্মকোণ)।",
+      "formulaUsed": "$\\cos Q = \\sin P$ এবং $1 - \\sin^2 P = \\cos^2 P$।",
+      "steps": [
+        "$\\angle Q = 90^\\circ - \\angle P \\implies \\cos Q = \\cos(90^\\circ - P) = \\sin P$।",
+        "বামপক্ষ $= \\sqrt{\\frac{\\sin P}{\\sin P} - \\sin P \\cdot \\sin P} = \\sqrt{1 - \\sin^2 P} = \\sqrt{\\cos^2 P} = \\cos P =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: $\\sqrt{\\frac{\\sin P}{\\cos Q} - \\sin P \\cos Q} = \\cos P$।",
+      "agentConsensus": "কষে দেখি ২৪-এর ৮ নম্বর অতি জনপ্রিয় প্রমাণ।",
+      "auditNote": "পাইথনে একাধিক সূক্ষ্মকোণ $P$-এর জন্য নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch24-ex24-q9": {
+      "question": "প্রমাণ করি যে, $\\cot 12^\\circ \\cot 38^\\circ \\cot 52^\\circ \\cot 78^\\circ \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$।",
+      "given": "পূরক জোড়া $(12^\\circ, 78^\\circ)$, $(38^\\circ, 52^\\circ)$ এবং আদর্শ কোণ $60^\\circ$।",
+      "formulaUsed": "$\\cot(90^\\circ - \\theta) = \\tan\\theta$, $\\cot\\theta \\cdot \\tan\\theta = 1$, $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$।",
+      "steps": [
+        "পূরক জোড়াগুলি একসাথে সাজিয়ে পাই:",
+        "$$\\text{LHS} = (\\cot 12^\\circ \\cot 78^\\circ)(\\cot 38^\\circ \\cot 52^\\circ)\\cot 60^\\circ$$",
+        "$\\cot 78^\\circ = \\tan 12^\\circ$ ও $\\cot 52^\\circ = \\tan 38^\\circ$ বসিয়ে পাই: $(\\cot 12^\\circ \\tan 12^\\circ)(\\cot 38^\\circ \\tan 38^\\circ) \\cdot \\frac{1}{\\sqrt{3}} = 1 \\times 1 \\times \\frac{1}{\\sqrt{3}} = \\frac{1}{\\sqrt{3}} =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "প্রমাণিত: বামপক্ষ $=$ ডানপক্ষ $= \\frac{1}{\\sqrt{3}}$।",
+      "agentConsensus": "পূরক জোড়া বেঁধে প্রমাণ করার ক্লাসিক অঙ্ক; মাঝখানে থাকা $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$-ই চূড়ান্ত মান।",
+      "auditNote": "পাইথনে সম্পূর্ণ গুণফলটির মান $\\frac{1}{\\sqrt{3}}$ বলে যাচাইকৃত।"
+    },
+    "ch24-ex24-q10": {
+      "question": "$O$ কেন্দ্রীয় যে-কোনো একটি বৃত্তের $AOB$ একটি ব্যাস এবং বৃত্তের উপর $C$ যে-কোনো একটি বিন্দু। এবার $A, C$; $B, C$ এবং $O, C$ যুক্ত করে দেখাই যে:\n(i) $\\tan\\angle ABC = \\cot\\angle ACO$\n(ii) $\\sin^2\\angle BCO + \\sin^2\\angle ACO = 1$\n(iii) $\\csc^2\\angle CAB - 1 = \\tan^2\\angle ABC$",
+      "given": "$O$ কেন্দ্রীয় বৃত্তের ব্যাস $AOB$, পরিধির উপর বিন্দু $C$ এবং ব্যাসার্ধ $OA = OB = OC$।",
+      "formulaUsed": "অর্ধবৃত্তস্থ কোণ সমকোণ ($\\angle ACB = 90^\\circ$); একই বৃত্তের ব্যাসার্ধ সমান; পূরক কোণের ত্রিকোণমিতিক সম্পর্ক।",
+      "steps": [
+        "$AOB$ ব্যাস হওয়ায় অর্ধবৃত্তস্থ কোণ $\\angle ACB = 90^\\circ$। সুতরাং $\\angle ABC + \\angle CAB = 90^\\circ$ এবং $\\angle BCO + \\angle ACO = 90^\\circ$।",
+        "আবার $OA = OC$ (একই বৃত্তের ব্যাসার্ধ) হওয়ায় $\\angle ACO = \\angle CAB$ এবং $OB = OC$ হওয়ায় $\\angle BCO = \\angle ABC$।",
+        "**(i)** $\\tan\\angle ABC = \\tan(90^\\circ - \\angle CAB) = \\cot\\angle CAB = \\cot\\angle ACO$ (প্রমাণিত)।",
+        "**(ii)** $\\angle BCO = 90^\\circ - \\angle ACO$ বসিয়ে পাই: $\\sin^2(90^\\circ - \\angle ACO) + \\sin^2\\angle ACO = \\cos^2\\angle ACO + \\sin^2\\angle ACO = 1$ (প্রমাণিত)।",
+        "**(iii)** $\\csc^2\\angle CAB - 1 = \\cot^2\\angle CAB = \\cot^2(90^\\circ - \\angle ABC) = \\tan^2\\angle ABC$ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "অর্ধবৃত্তস্থ কোণ সংক্রান্ত তিনটি প্রমাণ (i)–(iii)-ই প্রমাণিত হলো।",
+      "diagramTitle": "$O$ কেন্দ্রীয় বৃত্তের ব্যাস $AOB$ ও অর্ধবৃত্তস্থ কোণ $\\angle ACB = 90^\\circ$",
+      "diagramCaption": "অর্ধবৃত্তস্থ $\\angle ACB = 90^\\circ$ এবং $OA = OB = OC$ হওয়ায় $\\angle ACO = \\angle CAB$ ও $\\angle BCO = \\angle ABC$।",
+      "agentConsensus": "বৃত্তের উপপাদ্য (অর্ধবৃত্তস্থ কোণ সমকোণ) ও পূরক ত্রিকোণমিতির অনন্য মেলবন্ধন — মাধ্যমিক প্রশ্ন ১২-এর অবশ্যপাঠ্য অঙ্ক!",
+      "auditNote": "পাইথনে একাধিক কোণের জন্য তিনটি অভেদই নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch24-ex24-q11": {
+      "question": "$ABCD$ একটি আয়তাকার চিত্র। $A, C$ যুক্ত করে প্রমাণ করি যে:\n(i) $\\tan\\angle ACD = \\cot\\angle ACB$\n(ii) $\\tan^2\\angle CAD + 1 = \\frac{1}{\\sin^2\\angle BAC}$",
+      "given": "আয়তক্ষেত্র $ABCD$ (প্রতিটি কোণ $90^\\circ$) ও কর্ণ $AC$।",
+      "formulaUsed": "$\\angle ACD + \\angle ACB = 90^\\circ$; $\\angle CAD + \\angle BAC = 90^\\circ$; $1 + \\tan^2\\theta = \\sec^2\\theta$।",
+      "steps": [
+        "আয়তক্ষেত্র $ABCD$-এর প্রতিটি অন্তঃকোণ সমকোণ, অর্থাৎ $\\angle BCD = 90^\\circ$ ও $\\angle BAD = 90^\\circ$।",
+        "**(i)** $\\angle ACD + \\angle ACB = 90^\\circ \\implies \\angle ACD = 90^\\circ - \\angle ACB$। অতএব $\\tan\\angle ACD = \\tan(90^\\circ - \\angle ACB) = \\cot\\angle ACB$ (প্রমাণিত)।",
+        "**(ii)** $\\angle CAD + \\angle BAC = 90^\\circ \\implies \\angle CAD = 90^\\circ - \\angle BAC$। বামপক্ষ $= \\tan^2\\angle CAD + 1 = \\sec^2\\angle CAD = \\sec^2(90^\\circ - \\angle BAC) = \\csc^2\\angle BAC = \\frac{1}{\\sin^2\\angle BAC} =$ ডানপক্ষ (প্রমাণিত)।"
+      ],
+      "finalAnswer": "উভয় সম্পর্ক (i) ও (ii) প্রমাণিত হলো।",
+      "diagramTitle": "আয়তক্ষেত্র $ABCD$ ও কর্ণ $AC$",
+      "diagramCaption": "$\\angle BCD = 90^\\circ$ ও $\\angle BAD = 90^\\circ$ হওয়ায় কর্ণ $AC$ শীর্ষবিন্দুতে পূরক কোণজোড়া তৈরি করে।",
+      "agentConsensus": "আয়তক্ষেত্রের সমকোণকে কর্ণ $AC$ দ্বারা দুটি পূরক কোণে বিভক্ত করার সহজ ও পরীক্ষামুখী প্রমাণ।",
+      "auditNote": "পাইথনে উভয় অভেদই নির্ভুলভাবে যাচাইকৃত।"
+    },
+    "ch24-ex24-q12a": {
+      "question": "**বহুবিকল্পীয় প্রশ্ন (M.C.Q.):**\n(i) $(\\sin 43^\\circ \\cos 47^\\circ + \\cos 43^\\circ \\sin 47^\\circ)$-এর মান: (a) $0$  (b) $1$  (c) $\\sin 4^\\circ$  (d) $\\cos 4^\\circ$\n(ii) $\\left(\\frac{\\tan 35^\\circ}{\\cot 55^\\circ} + \\frac{\\cot 78^\\circ}{\\tan 12^\\circ}\\right)$-এর মান: (a) $0$  (b) $1$  (c) $2$  (d) কোনোটিই নয়\n(iii) $\\{\\cos(40^\\circ + \\theta) - \\sin(50^\\circ - \\theta)\\}$-এর মান: (a) $2\\cos\\theta$  (b) $7\\sin\\theta$  (c) $0$  (d) $1$\n(iv) $ABC$ একটি ত্রিভুজ। $\\sin\\left(\\frac{B + C}{2}\\right) =$ (a) $\\sin\\frac{A}{2}$  (b) $\\cos\\frac{A}{2}$  (c) $\\sin A$  (d) $\\cos A$\n(v) $A + B = 90^\\circ$ এবং $\\tan A = \\frac{3}{4}$ হলে, $\\cot B$-এর মান: (a) $\\frac{3}{4}$  (b) $\\frac{4}{3}$  (c) $\\frac{3}{5}$  (d) $\\frac{4}{5}$",
+      "given": "কষে দেখি ২৪-এর ১২(A) অংশের পাঁচটি বহুবিকল্পীয় প্রশ্ন।",
+      "formulaUsed": "পূরক কোণের সম্পর্ক; $\\sin^2\\theta + \\cos^2\\theta = 1$; ত্রিভুজে $\\frac{B+C}{2} = 90^\\circ - \\frac{A}{2}$।",
+      "steps": [
+        "**(i)** $\\sin^2 43^\\circ + \\cos^2 43^\\circ = 1 \\implies$ **(b)**।",
+        "**(ii)** $1 + 1 = 2 \\implies$ **(c)**।",
+        "**(iii)** $(40^\\circ + \\theta) + (50^\\circ - \\theta) = 90^\\circ \\implies \\cos(40^\\circ + \\theta) = \\sin(50^\\circ - \\theta)$, তাই বিয়োগফল $0 \\implies$ **(c)**।",
+        "**(iv)** $\\frac{B+C}{2} = 90^\\circ - \\frac{A}{2} \\implies \\sin\\left(\\frac{B+C}{2}\\right) = \\cos\\frac{A}{2} \\implies$ **(b)**।",
+        "**(v)** $\\cot B = \\cot(90^\\circ - A) = \\tan A = \\frac{3}{4} \\implies$ **(a)**।"
+      ],
+      "finalAnswer": "(i) **(b)** $1$; (ii) **(c)** $2$; (iii) **(c)** $0$; (iv) **(b)** $\\cos\\frac{A}{2}$; (v) **(a)** $\\frac{3}{4}$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ১ (MCQ)-এর অত্যন্ত সম্ভাব্য ৫টি প্রশ্ন; সবগুলোই পূরক কোণের সরাসরি প্রয়োগ।",
+      "auditNote": "পাঁচটি বিকল্পই (b, c, c, b, a) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch24-ex24-q12b": {
+      "question": "**নীচের বিবৃতিগুলি সত্য না মিথ্যা লিখি:**\n(i) $\\cos 54^\\circ$ এবং $\\sin 36^\\circ$-এর মান সমান।\n(ii) $(\\sin 12^\\circ - \\cos 78^\\circ)$-এর সরলতম মান $1$।",
+      "given": "কষে দেখি ২৪-এর ১২(B) অংশের দুটি সত্য/মিথ্যা বিবৃতি।",
+      "formulaUsed": "$\\cos(90^\\circ - \\theta) = \\sin\\theta$।",
+      "steps": [
+        "**(i) সত্য:** $\\cos 54^\\circ = \\cos(90^\\circ - 36^\\circ) = \\sin 36^\\circ$।",
+        "**(ii) মিথ্যা:** $\\sin 12^\\circ - \\cos 78^\\circ = \\sin 12^\\circ - \\sin 12^\\circ = 0$, যা $1$ নয়।"
+      ],
+      "finalAnswer": "(i) **সত্য**; (ii) **মিথ্যা**।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৩-এর সহজ দুটি বিবৃতি।",
+      "auditNote": "মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে: (i) সত্য, (ii) মিথ্যা।"
+    },
+    "ch24-ex24-q12c": {
+      "question": "**শূন্যস্থান পূরণ করি:**\n(i) $(\\tan 15^\\circ \\times \\tan 45^\\circ \\times \\tan 60^\\circ \\times \\tan 75^\\circ)$-এর মান $\\underline{\\quad}$।\n(ii) $(\\sin 12^\\circ \\times \\cos 18^\\circ \\times \\sec 78^\\circ \\times \\csc 72^\\circ)$-এর মান $\\underline{\\quad}$।\n(iii) $A$ এবং $B$ পরস্পর পূরক কোণ হলে, $\\sin A = \\underline{\\quad}$।",
+      "given": "কষে দেখি ২৪-এর ১২(C) অংশের তিনটি শূন্যস্থান পূরণ।",
+      "formulaUsed": "$\\tan 75^\\circ = \\cot 15^\\circ$, $\\sec 78^\\circ = \\csc 12^\\circ$, $\\csc 72^\\circ = \\sec 18^\\circ$, $\\sin(90^\\circ - B) = \\cos B$।",
+      "steps": [
+        "**(i)** পূরক জোড়া সাজিয়ে পাই: $(\\tan 15^\\circ \\cot 15^\\circ) \\times 1 \\times \\sqrt{3} = \\sqrt{3}$।",
+        "**(ii)** পূরক ও অনোন্যক সম্পর্ক থেকে পাই: $(\\sin 12^\\circ \\csc 12^\\circ)(\\cos 18^\\circ \\sec 18^\\circ) = 1 \\times 1 = 1$।",
+        "**(iii)** যেহেতু $A = 90^\\circ - B$, তাই $\\sin A = \\sin(90^\\circ - B) = \\cos B$।"
+      ],
+      "finalAnswer": "(i) $\\sqrt{3}$; (ii) $1$; (iii) $\\cos B$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ২-এর জন্য অত্যন্ত সম্ভাব্য তিনটি শূন্যস্থান।",
+      "auditNote": "তিনটি উত্তরই ($\\sqrt{3}, 1, \\cos B$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch24-ex24-q13a": {
+      "question": "**সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (S.A.):**\n(i) $\\sin 10\\theta = \\cos 8\\theta$ এবং $10\\theta$ ধনাত্মক সূক্ষ্মকোণ হলে, $\\tan 9\\theta$-এর মান নির্ণয় করি।\n(ii) $\\tan 4\\theta \\times \\tan 6\\theta = 1$ এবং $6\\theta$ ধনাত্মক সূক্ষ্মকোণ হলে, $\\theta$-এর মান নির্ণয় করি।\n(iii) $\\frac{2\\sin^2 63^\\circ + 1 + 2\\sin^2 27^\\circ}{3\\cos^2 17^\\circ - 2 + 3\\cos^2 73^\\circ}$-এর মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৪-এর ১৩(i), ১৩(ii) ও ১৩(iii) নং সংক্ষিপ্ত প্রশ্ন।",
+      "formulaUsed": "$\\sin A = \\cos B \\implies A + B = 90^\\circ$; $\\tan A \\tan B = 1 \\implies A + B = 90^\\circ$; $\\sin^2\\theta + \\cos^2\\theta = 1$।",
+      "steps": [
+        "**(i)** $\\sin 10\\theta = \\sin(90^\\circ - 8\\theta) \\implies 18\\theta = 90^\\circ \\implies 9\\theta = 45^\\circ \\implies \\tan 9\\theta = \\tan 45^\\circ = 1$।",
+        "**(ii)** $\\tan 4\\theta = \\cot 6\\theta = \\tan(90^\\circ - 6\\theta) \\implies 10\\theta = 90^\\circ \\implies \\theta = 9^\\circ$।",
+        "**(iii)** $\\sin 27^\\circ = \\cos 63^\\circ$ ও $\\cos 73^\\circ = \\sin 17^\\circ$ বসিয়ে পাই: $\\frac{2(\\sin^2 63^\\circ + \\cos^2 63^\\circ) + 1}{3(\\cos^2 17^\\circ + \\sin^2 17^\\circ) - 2} = \\frac{2 + 1}{3 - 2} = 3$।"
+      ],
+      "finalAnswer": "(i) $1$; (ii) $9^\\circ$; (iii) $3$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪ (২ নম্বর)-এর অবশ্যপাঠ্য তিনটি অঙ্ক! প্রায় প্রতি বছরই এর একটি সরাসরি পরীক্ষায় আসে।",
+      "auditNote": "তিনটি উত্তরই ($1, 9^\\circ, 3$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে।"
+    },
+    "ch24-ex24-q13b": {
+      "question": "**সংক্ষিপ্ত উত্তরধর্মী প্রশ্ন (S.A.):**\n(iv) $(\\tan 1^\\circ \\times \\tan 2^\\circ \\times \\tan 3^\\circ \\times \\cdots \\times \\tan 89^\\circ)$-এর মান নির্ণয় করি।\n(v) $\\sec 5A = \\csc(A + 36^\\circ)$ এবং $5A$ ধনাত্মক সূক্ষ্মকোণ হলে, $A$-এর মান নির্ণয় করি।",
+      "given": "কষে দেখি ২৪-এর ১৩(iv) ও ১৩(v) নং সংক্ষিপ্ত প্রশ্ন।",
+      "formulaUsed": "$\\tan\\theta \\cdot \\tan(90^\\circ - \\theta) = 1$, $\\tan 45^\\circ = 1$; $\\sec 5A = \\csc(90^\\circ - 5A)$।",
+      "steps": [
+        "**(iv)** পূরক জোড়ায় সাজিয়ে পাই: $(\\tan 1^\\circ \\tan 89^\\circ)(\\tan 2^\\circ \\tan 88^\\circ)\\cdots(\\tan 44^\\circ \\tan 46^\\circ)\\cdot\\tan 45^\\circ = 1 \\times 1 \\times \\cdots \\times 1 = 1$।",
+        "**(v)** $\\sec 5A = \\csc(90^\\circ - 5A)$ বসিয়ে পাই: $90^\\circ - 5A = A + 36^\\circ \\implies 6A = 54^\\circ \\implies A = 9^\\circ$ (যাচাই: $5A = 45^\\circ$ সূক্ষ্মকোণ)।"
+      ],
+      "finalAnswer": "(iv) $1$; (v) $9^\\circ$।",
+      "agentConsensus": "মাধ্যমিক প্রশ্ন ৪ (২ নম্বর)-এর অতি গুরুত্বপূর্ণ দুটি অঙ্ক।",
+      "auditNote": "উভয় উত্তরই ($1$ ও $9^\\circ$) মিলিয়ে দেখি (পৃষ্ঠা ৩৭৭)-এর সাথে হুবহু মিলেছে।"
+    }
+  }
+}

@@ -17,9 +17,18 @@ import {
   Layers,
   Filter,
   CheckCircle2,
+  Languages,
 } from 'lucide-react';
 import { CHAPTERS, getBookStats } from './data';
+import {
+  BRANCH_LABELS,
+  TIER_LABELS,
+  UI_TEXT,
+  fmtNum,
+  localizeChapter,
+} from './data/i18n';
 import type { MathBranch, ImportanceTier } from './types/book';
+import type { Language } from './types/i18n';
 import { QuestionCard } from './components/QuestionCard';
 import { TheoremCard } from './components/TheoremCard';
 import { ExamRadarView } from './components/ExamRadarView';
@@ -50,6 +59,11 @@ const ALL_BRANCHES: MathBranch[] = [
 ];
 
 export default function App() {
+  const [lang, setLang] = useState<Language>(() => {
+    if (typeof window === 'undefined') return 'bn';
+    const saved = localStorage.getItem('gp10-lang');
+    return saved === 'en' ? 'en' : 'bn';
+  });
   const [view, setView] = useState<AppView>('atlas');
   const [selectedChapterId, setSelectedChapterId] = useState<number>(CHAPTERS[0]?.id ?? 1);
   const [selectedExerciseId, setSelectedExerciseId] = useState<string>('ALL');
@@ -78,6 +92,11 @@ export default function App() {
     localStorage.setItem('gp10-theme', darkMode ? 'dark' : 'light');
   }, [darkMode]);
 
+  useEffect(() => {
+    localStorage.setItem('gp10-lang', lang);
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   const toggleMastered = (id: string) => {
     setMasteredIds((prev) => {
       const next = new Set(prev);
@@ -88,12 +107,20 @@ export default function App() {
     });
   };
 
-  const stats = useMemo(() => getBookStats(CHAPTERS), []);
+  const localizedChapters = useMemo(
+    () => CHAPTERS.map((ch) => localizeChapter(ch, lang)),
+    [lang]
+  );
+
+  const stats = useMemo(() => getBookStats(localizedChapters), [localizedChapters]);
 
   const currentChapter = useMemo(
-    () => CHAPTERS.find((c) => c.id === selectedChapterId) ?? CHAPTERS[0],
-    [selectedChapterId]
+    () => localizedChapters.find((c) => c.id === selectedChapterId) ?? localizedChapters[0],
+    [localizedChapters, selectedChapterId]
   );
+
+  const t = UI_TEXT[lang];
+  const bnFont = lang === 'bn' ? 'font-bengali' : '';
 
   const openChapter = (chapterId: number, exerciseId = 'ALL') => {
     setSelectedChapterId(chapterId);
@@ -116,7 +143,6 @@ export default function App() {
     }, 120);
   };
 
-  // Global search results across the whole textbook
   const globalSearchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (q.length < 2) return null;
@@ -131,14 +157,20 @@ export default function App() {
       score: number;
     }[] = [];
 
-    for (const ch of CHAPTERS) {
-      for (const ex of ch.exercises) {
-        for (const item of ex.questions) {
-          const hay = `${ch.title} ${ch.bengaliTitle} ${ex.id} ${ex.title} ${ex.topic} ${item.number} ${item.question} ${item.finalAnswer} ${item.importance.boardSlot}`.toLowerCase();
+    for (let ci = 0; ci < localizedChapters.length; ci++) {
+      const ch = localizedChapters[ci];
+      const enCh = CHAPTERS[ci];
+      for (let ei = 0; ei < ch.exercises.length; ei++) {
+        const ex = ch.exercises[ei];
+        const enEx = enCh.exercises[ei];
+        for (let qi = 0; qi < ex.questions.length; qi++) {
+          const item = ex.questions[qi];
+          const enItem = enEx.questions[qi];
+          const hay = `${ch.title} ${ch.bengaliTitle} ${ex.id} ${ex.title} ${ex.topic} ${item.number} ${item.question} ${item.finalAnswer} ${enItem.question} ${enItem.finalAnswer}`.toLowerCase();
           if (hay.includes(q)) {
             matches.push({
               chapterId: ch.id,
-              chapterTitle: ch.title,
+              chapterTitle: lang === 'bn' ? ch.bengaliTitle : ch.title,
               exerciseId: ex.id,
               exerciseTitle: ex.title,
               questionId: item.id,
@@ -151,20 +183,20 @@ export default function App() {
       }
     }
     return matches.slice(0, 30);
-  }, [searchQuery]);
+  }, [searchQuery, localizedChapters, lang]);
 
   const filteredChaptersSidebar = useMemo(() => {
-    if (branchFilter === 'ALL') return CHAPTERS;
-    return CHAPTERS.filter((c) => c.branch === branchFilter);
-  }, [branchFilter]);
+    if (branchFilter === 'ALL') return localizedChapters;
+    return localizedChapters.filter((c) => c.branch === branchFilter);
+  }, [branchFilter, localizedChapters]);
 
   return (
-    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)] flex flex-col">
+    <div className={`min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)] flex flex-col ${bnFont}`}>
       {/* Sticky Editorial Topbar */}
       <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/92 backdrop-blur-md">
-        <div className="max-w-[1600px] mx-auto px-4 h-16 flex items-center justify-between gap-3">
+        <div className="max-w-[1600px] mx-auto px-4 h-16 flex items-center justify-between gap-2.5">
           {/* Brand + Mobile Menu */}
-          <div className="flex items-center gap-3 min-w-0">
+          <div className="flex items-center gap-2.5 min-w-0">
             <button
               type="button"
               onClick={() => setSidebarOpen((v) => !v)}
@@ -178,18 +210,18 @@ export default function App() {
               onClick={() => setView('atlas')}
               className="flex items-center gap-2.5 text-left cursor-pointer group"
             >
-              <div className="w-9 h-9 rounded-xl bg-[var(--accent-vermilion)] text-white flex items-center justify-center font-serif-editorial font-bold text-lg shadow-xs">
+              <div className="w-9 h-9 rounded-xl bg-[var(--accent-vermilion)] text-white flex items-center justify-center font-bengali font-bold text-lg shadow-xs shrink-0">
                 গ
               </div>
               <div className="leading-tight">
-                <div className="font-serif-editorial font-bold text-base sm:text-lg tracking-tight text-[var(--ink-primary)] flex items-center gap-2">
-                  <span>Ganit Prakash X</span>
-                  <span className="hidden sm:inline font-bengali text-xs font-semibold text-[var(--accent-vermilion)]">
-                    গণিত প্রকাশ (১.১ – ২৬.৪)
+                <div className="font-bold text-base sm:text-lg tracking-tight text-[var(--ink-primary)] flex items-center gap-2">
+                  <span className="font-bengali text-[var(--accent-vermilion)]">গণিত প্রকাশ X</span>
+                  <span className="hidden sm:inline font-serif-editorial text-xs font-semibold text-[var(--ink-muted)]">
+                    (১.১ – ২৬.৪)
                   </span>
                 </div>
-                <div className="text-[11px] text-[var(--ink-muted)] hidden sm:block">
-                  WBBSE Class 10 · 100% Verified Solutions · Interactive Diagrams · Agent Exam Ratings
+                <div className="text-[11px] text-[var(--ink-muted)] hidden md:block truncate max-w-[340px]">
+                  {t.subtitle}
                 </div>
               </div>
             </button>
@@ -198,11 +230,11 @@ export default function App() {
           {/* Center Navigation Pills */}
           <nav className="hidden xl:flex items-center gap-1 p-1 rounded-xl bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)]">
             {[
-              { id: 'atlas' as const, label: 'Book Atlas', icon: BookOpen },
-              { id: 'chapter' as const, label: 'Chapter Study', icon: Layers },
-              { id: 'radar' as const, label: 'Exam Radar', icon: Flame },
-              { id: 'diagrams' as const, label: 'Diagram Lab', icon: Compass },
-              { id: 'vault' as const, label: 'Theorems & Formulas', icon: Sigma },
+              { id: 'atlas' as const, label: t.navAtlas, icon: BookOpen },
+              { id: 'chapter' as const, label: t.navStudy, icon: Layers },
+              { id: 'radar' as const, label: t.navRadar, icon: Flame },
+              { id: 'diagrams' as const, label: t.navDiagrams, icon: Compass },
+              { id: 'vault' as const, label: t.navVault, icon: Sigma },
             ].map((item) => {
               const Icon = item.icon;
               const active = view === item.id;
@@ -225,15 +257,46 @@ export default function App() {
           </nav>
 
           {/* Right Controls */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            {/* Prominent Bengali / English Toggle */}
+            <div
+              className="inline-flex items-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-alt)] p-0.5"
+              role="group"
+              aria-label="Language switcher"
+            >
+              <button
+                type="button"
+                onClick={() => setLang('bn')}
+                className={`px-2.5 py-1 rounded-lg text-xs font-bengali font-bold transition cursor-pointer flex items-center gap-1 ${
+                  lang === 'bn'
+                    ? 'bg-[var(--accent-vermilion)] text-white shadow-xs'
+                    : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                }`}
+              >
+                <Languages className="w-3 h-3" />
+                বাংলা
+              </button>
+              <button
+                type="button"
+                onClick={() => setLang('en')}
+                className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                  lang === 'en'
+                    ? 'bg-[var(--accent-teal)] text-white shadow-xs'
+                    : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
+                }`}
+              >
+                EN
+              </button>
+            </div>
+
             {/* Search Input */}
-            <div className="relative hidden md:block w-52 lg:w-64">
+            <div className="relative hidden md:block w-44 lg:w-56">
               <Search className="w-3.5 h-3.5 text-[var(--ink-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search 1.1–26.4, Theorem..."
+                placeholder={t.searchPlaceholder}
                 className="w-full pl-8 pr-7 py-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none focus:border-[var(--accent-teal)]"
               />
               {searchQuery && (
@@ -246,14 +309,17 @@ export default function App() {
                 </button>
               )}
 
-              {/* Search Dropdown */}
               {globalSearchResults && (
                 <div className="absolute right-0 mt-2 w-96 max-h-[420px] overflow-y-auto rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-xl p-2 z-50">
                   <div className="px-2.5 py-1.5 text-[11px] font-semibold text-[var(--ink-muted)] border-b border-[var(--border-subtle)]">
-                    {globalSearchResults.length} matches across Chapters 1–26
+                    {lang === 'bn'
+                      ? `${fmtNum(globalSearchResults.length, lang)}টি ফলাফল পাওয়া গেছে`
+                      : `${globalSearchResults.length} matches across Chapters 1–26`}
                   </div>
                   {globalSearchResults.length === 0 ? (
-                    <div className="p-4 text-xs text-[var(--ink-muted)] text-center">No matching questions found.</div>
+                    <div className="p-4 text-xs text-[var(--ink-muted)] text-center">
+                      {lang === 'bn' ? 'কোনো মিল পাওয়া যায়নি।' : 'No matching questions found.'}
+                    </div>
                   ) : (
                     globalSearchResults.map((m) => (
                       <button
@@ -265,11 +331,15 @@ export default function App() {
                         }}
                         className="w-full text-left px-3 py-2 rounded-xl hover:bg-[var(--bg-surface-alt)] transition cursor-pointer"
                       >
-                        <div className="flex items-center justify-between text-[11px] font-mono-tech font-bold text-[var(--accent-teal)]">
+                        <div className="flex items-center justify-between text-[11px] font-bold text-[var(--accent-teal)]">
                           <span>
-                            Ch {m.chapterId} · {m.exerciseTitle} · Q{m.number}
+                            {lang === 'bn'
+                              ? `অধ্যায় ${fmtNum(m.chapterId, lang)} · ${m.exerciseTitle} · প্রশ্ন ${fmtNum(m.number, lang)}`
+                              : `Ch ${m.chapterId} · ${m.exerciseTitle} · Q${m.number}`}
                           </span>
-                          <span className="text-[var(--accent-vermilion)]">{m.score}/100</span>
+                          <span className="text-[var(--accent-vermilion)]">
+                            {fmtNum(m.score, lang)}/{fmtNum(100, lang)}
+                          </span>
                         </div>
                         <div className="text-xs text-[var(--ink-secondary)] line-clamp-2 mt-0.5">
                           <MathText text={m.snippet} />
@@ -290,10 +360,9 @@ export default function App() {
                   ? 'border-[var(--accent-vermilion)] bg-[var(--accent-vermilion)]/12 text-[var(--accent-vermilion)]'
                   : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
               }`}
-              title="Toggle Self-Test Mode (hide solutions until clicked)"
             >
               {hideSolutions ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-              <span className="hidden sm:inline">{hideSolutions ? 'Quiz Mode' : 'Solutions On'}</span>
+              <span className="hidden sm:inline">{hideSolutions ? t.quizMode : t.solutionsOn}</span>
             </button>
 
             {/* Theme Toggle */}
@@ -301,7 +370,6 @@ export default function App() {
               type="button"
               onClick={() => setDarkMode((d) => !d)}
               className="p-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] cursor-pointer"
-              title="Toggle Archival Light / Midnight Blueprint Dark theme"
               aria-label="Toggle theme"
             >
               {darkMode ? <Sun className="w-4 h-4 text-[var(--accent-gold)]" /> : <Moon className="w-4 h-4" />}
@@ -312,11 +380,11 @@ export default function App() {
         {/* Mobile / Tablet Navigation Bar */}
         <div className="xl:hidden border-t border-[var(--border-subtle)] px-3 py-1.5 flex items-center gap-1 overflow-x-auto bg-[var(--bg-surface)]">
           {[
-            { id: 'atlas' as const, label: 'Atlas', icon: BookOpen },
-            { id: 'chapter' as const, label: 'Study', icon: Layers },
-            { id: 'radar' as const, label: 'Exam Radar', icon: Flame },
-            { id: 'diagrams' as const, label: 'Diagrams', icon: Compass },
-            { id: 'vault' as const, label: 'Theorems', icon: Sigma },
+            { id: 'atlas' as const, label: t.navAtlas, icon: BookOpen },
+            { id: 'chapter' as const, label: t.navStudy, icon: Layers },
+            { id: 'radar' as const, label: t.navRadar, icon: Flame },
+            { id: 'diagrams' as const, label: t.navDiagrams, icon: Compass },
+            { id: 'vault' as const, label: t.navVault, icon: Sigma },
           ].map((item) => {
             const Icon = item.icon;
             const active = view === item.id;
@@ -347,9 +415,9 @@ export default function App() {
         >
           <div className="p-3.5 border-b border-[var(--border-subtle)] sticky top-0 bg-[var(--bg-surface)]/95 backdrop-blur-xs z-10 space-y-2">
             <div className="flex items-center justify-between text-xs font-semibold text-[var(--ink-muted)] uppercase tracking-wider">
-              <span>Chapters 1 – 26</span>
-              <span className="font-mono-tech text-[var(--accent-emerald)]">
-                {masteredIds.size}/{stats.totalQuestions} done
+              <span>{t.chaptersHeading}</span>
+              <span className="text-[var(--accent-emerald)]">
+                {fmtNum(masteredIds.size, lang)}/{fmtNum(stats.totalQuestions, lang)} {t.doneLabel}
               </span>
             </div>
             <select
@@ -358,10 +426,10 @@ export default function App() {
               className="w-full px-2.5 py-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-xs font-medium text-[var(--ink-primary)] cursor-pointer"
               aria-label="Filter chapters by branch"
             >
-              <option value="ALL">All 7 Branches ({CHAPTERS.length} Chapters)</option>
+              <option value="ALL">{t.allBranches}</option>
               {ALL_BRANCHES.map((b) => (
                 <option key={b} value={b}>
-                  {b}
+                  {BRANCH_LABELS[lang][b]}
                 </option>
               ))}
             </select>
@@ -372,8 +440,9 @@ export default function App() {
               const active = view === 'chapter' && currentChapter?.id === ch.id;
               const exRange =
                 ch.exercises.length === 1
-                  ? `Ex ${ch.exercises[0].id}`
-                  : `Ex ${ch.exercises[0]?.id}–${ch.exercises[ch.exercises.length - 1]?.id}`;
+                  ? `${lang === 'bn' ? 'কষে দেখি' : 'Ex'} ${fmtNum(ch.exercises[0].id, lang)}`
+                  : `${lang === 'bn' ? 'কষে দেখি' : 'Ex'} ${fmtNum(ch.exercises[0]?.id, lang)}–${fmtNum(ch.exercises[ch.exercises.length - 1]?.id, lang)}`;
+              const qCount = ch.exercises.reduce((s, e) => s + e.questions.length, 0);
               return (
                 <button
                   key={ch.id}
@@ -386,24 +455,26 @@ export default function App() {
                   }`}
                 >
                   <span
-                    className={`shrink-0 w-7 h-7 rounded-lg font-mono-tech text-xs font-bold flex items-center justify-center ${
+                    className={`shrink-0 w-7 h-7 rounded-lg text-xs font-bold flex items-center justify-center ${
                       active
                         ? 'bg-[var(--accent-teal)] text-white'
                         : 'bg-[var(--bg-surface-alt)] text-[var(--ink-secondary)]'
                     }`}
                   >
-                    {String(ch.id).padStart(2, '0')}
+                    {fmtNum(String(ch.id).padStart(2, '0'), lang)}
                   </span>
                   <div className="min-w-0 flex-1">
                     <div className="text-xs font-semibold text-[var(--ink-primary)] truncate">
-                      {ch.title}
+                      {lang === 'bn' ? ch.bengaliTitle : ch.title}
                     </div>
-                    <div className="font-bengali text-[11px] text-[var(--ink-muted)] truncate">
-                      {ch.bengaliTitle}
+                    <div className="text-[11px] text-[var(--ink-muted)] truncate">
+                      {lang === 'bn' ? ch.title : ch.bengaliTitle}
                     </div>
-                    <div className="flex items-center justify-between mt-1 text-[10px] font-mono-tech text-[var(--ink-muted)]">
+                    <div className="flex items-center justify-between mt-1 text-[10px] text-[var(--ink-muted)]">
                       <span>{exRange}</span>
-                      <span>{ch.exercises.reduce((s, e) => s + e.questions.length, 0)} Qs</span>
+                      <span>
+                        {fmtNum(qCount, lang)} {lang === 'bn' ? 'প্রশ্ন' : 'Qs'}
+                      </span>
                     </div>
                   </div>
                 </button>
@@ -416,33 +487,37 @@ export default function App() {
         <main className="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-6">
           {view === 'atlas' && (
             <div className="space-y-8">
-              {/* Hero Editorial Banner */}
               <section className="rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 sm:p-8 drafting-grid relative overflow-hidden">
                 <div className="max-w-3xl space-y-3">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent-vermilion)]/12 text-[var(--accent-vermilion)] text-xs font-semibold">
                       <Sparkles className="w-3.5 h-3.5" />
-                      Complete WBBSE Class 10 Madhyamik Compendium
+                      {t.heroBadge1}
                     </span>
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent-emerald)]/12 text-[var(--accent-emerald)] text-xs font-semibold">
                       <ShieldCheck className="w-3.5 h-3.5" />
-                      100% Math Audited &amp; Python Rechecked
+                      {t.heroBadge2}
                     </span>
                   </div>
 
-                  <h1 className="font-serif-editorial text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[var(--ink-primary)] leading-[1.12]">
-                    Ganit Prakash{' '}
-                    <span className="text-[var(--accent-vermilion)] font-bengali font-bold">গণিত প্রকাশ</span>
-                    <span className="block text-xl sm:text-2xl font-normal text-[var(--ink-secondary)] mt-1.5">
-                      Every Kose Dekhi Exercise from 1.1 to 26.4 · Precision Interactive Diagrams · Multi-Agent Exam Importance
+                  <h1 className={`${lang === 'bn' ? 'font-bengali' : 'font-serif-editorial'} text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[var(--ink-primary)] leading-[1.18]`}>
+                    {lang === 'bn' ? (
+                      <>
+                        গণিত প্রকাশ <span className="text-[var(--accent-vermilion)]">দশম শ্রেণি</span>
+                      </>
+                    ) : (
+                      <>
+                        Ganit Prakash{' '}
+                        <span className="text-[var(--accent-vermilion)] font-bengali font-bold">গণিত প্রকাশ</span>
+                      </>
+                    )}
+                    <span className="block text-lg sm:text-2xl font-normal text-[var(--ink-secondary)] mt-2">
+                      {t.heroSub}
                     </span>
                   </h1>
 
                   <p className="text-sm sm:text-base text-[var(--ink-secondary)] leading-relaxed">
-                    Every chapter solved step-by-step in crisp LaTeX, verified independently by Math Auditor
-                    Agents, illustrated with interactive Euclidean figures, animated compass constructions,
-                    rotatable 3D mensuration solids, elevation blueprints, and ogives — and ranked for the
-                    90-mark WBBSE Madhyamik exam.
+                    {t.heroDesc}
                   </p>
 
                   <div className="flex flex-wrap gap-2.5 pt-2">
@@ -451,7 +526,7 @@ export default function App() {
                       onClick={() => openChapter(1)}
                       className="px-5 py-2.5 rounded-xl bg-[var(--accent-vermilion)] text-white text-sm font-semibold hover:opacity-92 transition cursor-pointer inline-flex items-center gap-2 shadow-xs"
                     >
-                      Start at Kose Dekhi 1.1 <ChevronRight className="w-4 h-4" />
+                      {t.startBtn} <ChevronRight className="w-4 h-4" />
                     </button>
                     <button
                       type="button"
@@ -459,7 +534,7 @@ export default function App() {
                       className="px-4 py-2.5 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-sm font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-vermilion)] transition cursor-pointer inline-flex items-center gap-2"
                     >
                       <Flame className="w-4 h-4 text-[var(--accent-vermilion)]" />
-                      Exam Importance Radar
+                      {t.radarBtn}
                     </button>
                     <button
                       type="button"
@@ -467,7 +542,7 @@ export default function App() {
                       className="px-4 py-2.5 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-sm font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-teal)] transition cursor-pointer inline-flex items-center gap-2"
                     >
                       <Compass className="w-4 h-4 text-[var(--accent-teal)]" />
-                      Explore Diagram Lab
+                      {t.diagramsBtn}
                     </button>
                   </div>
                 </div>
@@ -475,23 +550,23 @@ export default function App() {
                 {/* KPI Metrics Strip */}
                 <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-7 pt-6 border-t border-[var(--border-subtle)]">
                   {[
-                    { label: 'Chapters', value: stats.totalChapters, sub: 'Ch 1 – Ch 26', color: 'text-[var(--ink-primary)]' },
-                    { label: 'Exercises', value: stats.totalExercises, sub: '1.1 – 26.4', color: 'text-[var(--accent-teal)]' },
-                    { label: 'Solved Qs', value: stats.totalQuestions, sub: 'Step-by-step', color: 'text-[var(--accent-indigo)]' },
+                    { label: t.kpiChapters, value: fmtNum(stats.totalChapters, lang), sub: lang === 'bn' ? 'অধ্যায় ১ – ২৬' : 'Ch 1 – Ch 26', color: 'text-[var(--ink-primary)]' },
+                    { label: t.kpiExercises, value: fmtNum(stats.totalExercises, lang), sub: lang === 'bn' ? '১.১ – ২৬.৪' : '1.1 – 26.4', color: 'text-[var(--accent-teal)]' },
+                    { label: t.kpiSolved, value: fmtNum(stats.totalQuestions, lang), sub: lang === 'bn' ? 'ধাপে ধাপে' : 'Step-by-step', color: 'text-[var(--accent-indigo)]' },
                     {
-                      label: 'Verified',
-                      value: `${stats.totalQuestions ? Math.round((stats.totalVerified / stats.totalQuestions) * 100) : 100}%`,
-                      sub: `${stats.totalVerified} audited`,
+                      label: t.kpiVerified,
+                      value: `${fmtNum(stats.totalQuestions ? Math.round((stats.totalVerified / stats.totalQuestions) * 100) : 100, lang)}%`,
+                      sub: `${fmtNum(stats.totalVerified, lang)} ${lang === 'bn' ? 'যাচাইকৃত' : 'audited'}`,
                       color: 'text-[var(--accent-emerald)]',
                     },
-                    { label: 'Diagrams', value: stats.totalDiagrams, sub: 'Interactive SVG', color: 'text-[var(--accent-gold)]' },
-                    { label: 'Must-Do Gems', value: stats.mustDoCount, sub: 'Board Classics', color: 'text-[var(--accent-vermilion)]' },
+                    { label: t.kpiDiagrams, value: fmtNum(stats.totalDiagrams, lang), sub: lang === 'bn' ? 'ইন্টারেক্টিভ SVG' : 'Interactive SVG', color: 'text-[var(--accent-gold)]' },
+                    { label: t.kpiMustDo, value: fmtNum(stats.mustDoCount, lang), sub: lang === 'bn' ? 'মাধ্যমিক স্পেশাল' : 'Board Classics', color: 'text-[var(--accent-vermilion)]' },
                   ].map((m) => (
                     <div
                       key={m.label}
                       className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]/90 px-4 py-3"
                     >
-                      <div className={`font-mono-tech text-2xl font-bold ${m.color}`}>{m.value}</div>
+                      <div className={`text-2xl font-bold ${m.color}`}>{m.value}</div>
                       <div className="text-xs font-semibold text-[var(--ink-primary)]">{m.label}</div>
                       <div className="text-[11px] text-[var(--ink-muted)]">{m.sub}</div>
                     </div>
@@ -502,9 +577,7 @@ export default function App() {
               {/* Complete 26-Chapter Grid */}
               <section className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h2 className="font-serif-editorial text-2xl font-bold text-[var(--ink-primary)]">
-                    Complete Textbook Index (Chapters 1 – 26)
-                  </h2>
+                  <h2 className="text-2xl font-bold text-[var(--ink-primary)]">{t.indexHeading}</h2>
                   <div className="flex flex-wrap gap-1.5">
                     {(['ALL', ...ALL_BRANCHES] as const).map((b) => (
                       <button
@@ -517,7 +590,7 @@ export default function App() {
                             : 'bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--ink-secondary)]'
                         }`}
                       >
-                        {b === 'ALL' ? 'All' : b}
+                        {b === 'ALL' ? t.allFilter : BRANCH_LABELS[lang][b]}
                       </button>
                     ))}
                   </div>
@@ -540,20 +613,20 @@ export default function App() {
                       >
                         <div className="space-y-2.5">
                           <div className="flex items-center justify-between gap-2">
-                            <span className="font-mono-tech text-xs font-bold text-[var(--ink-muted)]">
-                              CHAPTER {String(ch.id).padStart(2, '0')}
+                            <span className="text-xs font-bold text-[var(--ink-muted)]">
+                              {t.chapterOf} {fmtNum(String(ch.id).padStart(2, '0'), lang)}
                             </span>
                             <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${BRANCH_COLORS[ch.branch]}`}>
-                              {ch.branch}
+                              {BRANCH_LABELS[lang][ch.branch]}
                             </span>
                           </div>
 
                           <div>
-                            <h3 className="font-serif-editorial font-bold text-lg text-[var(--ink-primary)] leading-snug">
-                              {ch.title}
+                            <h3 className="font-bold text-lg text-[var(--ink-primary)] leading-snug">
+                              {lang === 'bn' ? ch.bengaliTitle : ch.title}
                             </h3>
-                            <div className="font-bengali text-sm text-[var(--accent-vermilion)] mt-0.5">
-                              {ch.bengaliTitle}
+                            <div className="text-xs text-[var(--accent-vermilion)] mt-0.5">
+                              {lang === 'bn' ? ch.title : ch.bengaliTitle}
                             </div>
                           </div>
 
@@ -561,33 +634,32 @@ export default function App() {
                             <MathText text={ch.overview} />
                           </p>
 
-                          {/* Exercise Quick Jump Chips */}
                           <div className="flex flex-wrap gap-1.5 pt-1">
                             {ch.exercises.map((ex) => (
                               <button
                                 key={ex.id}
                                 type="button"
                                 onClick={() => openChapter(ch.id, ex.id)}
-                                className="px-2 py-0.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface-alt)] text-[11px] font-mono-tech font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-teal)] hover:text-[var(--accent-teal)] transition cursor-pointer"
+                                className="px-2 py-0.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface-alt)] text-[11px] font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-teal)] hover:text-[var(--accent-teal)] transition cursor-pointer"
                               >
-                                {ex.id}
+                                {fmtNum(ex.id, lang)}
                               </button>
                             ))}
                           </div>
                         </div>
 
                         <div className="pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
-                          <div className="flex items-center gap-3 text-[var(--ink-muted)] font-mono-tech text-[11px]">
-                            <span>{qCount} Qs</span>
-                            {diagCount > 0 && <span className="text-[var(--accent-teal)]">{diagCount} figs</span>}
-                            {mustDos > 0 && <span className="text-[var(--accent-vermilion)]">{mustDos} Must-Do</span>}
+                          <div className="flex items-center gap-3 text-[var(--ink-muted)] text-[11px]">
+                            <span>{fmtNum(qCount, lang)} {lang === 'bn' ? 'প্রশ্ন' : 'Qs'}</span>
+                            {diagCount > 0 && <span className="text-[var(--accent-teal)]">{fmtNum(diagCount, lang)} {lang === 'bn' ? 'চিত্র' : 'figs'}</span>}
+                            {mustDos > 0 && <span className="text-[var(--accent-vermilion)]">{fmtNum(mustDos, lang)} {lang === 'bn' ? 'অবশ্যপাঠ্য' : 'Must-Do'}</span>}
                           </div>
                           <button
                             type="button"
                             onClick={() => openChapter(ch.id)}
                             className="inline-flex items-center gap-1 font-semibold text-[var(--accent-teal)] hover:underline cursor-pointer"
                           >
-                            Open <ChevronRight className="w-3.5 h-3.5" />
+                            {t.openBtn} <ChevronRight className="w-3.5 h-3.5" />
                           </button>
                         </div>
                       </div>
@@ -600,30 +672,28 @@ export default function App() {
 
           {view === 'chapter' && currentChapter && (
             <div className="space-y-6">
-              {/* Chapter Header Card */}
               <section className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 drafting-grid space-y-4">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-mono-tech text-xs font-bold text-[var(--accent-vermilion)]">
-                        CHAPTER {String(currentChapter.id).padStart(2, '0')} OF 26
+                      <span className="text-xs font-bold text-[var(--accent-vermilion)]">
+                        {t.chapterOf} {fmtNum(String(currentChapter.id).padStart(2, '0'), lang)} {t.ofTotal}
                       </span>
                       <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${BRANCH_COLORS[currentChapter.branch]}`}>
-                        {currentChapter.branch}
+                        {BRANCH_LABELS[lang][currentChapter.branch]}
                       </span>
-                      <span className="px-2.5 py-0.5 rounded-full bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] text-[11px] font-mono-tech font-semibold text-[var(--ink-secondary)]">
-                        Madhyamik Weightage: {currentChapter.madhyamikWeightage}
+                      <span className="px-2.5 py-0.5 rounded-full bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] text-[11px] font-semibold text-[var(--ink-secondary)]">
+                        {t.weightage}: {currentChapter.madhyamikWeightage}
                       </span>
                     </div>
-                    <h1 className="font-serif-editorial text-2xl sm:text-3xl font-bold text-[var(--ink-primary)]">
-                      {currentChapter.title}
+                    <h1 className="text-2xl sm:text-3xl font-bold text-[var(--ink-primary)]">
+                      {lang === 'bn' ? currentChapter.bengaliTitle : currentChapter.title}
                     </h1>
-                    <div className="font-bengali text-base text-[var(--accent-vermilion)]">
-                      {currentChapter.bengaliTitle}
+                    <div className="text-sm text-[var(--accent-vermilion)]">
+                      {lang === 'bn' ? currentChapter.title : currentChapter.bengaliTitle}
                     </div>
                   </div>
 
-                  {/* Prev / Next Chapter Buttons */}
                   <div className="flex items-center gap-2 shrink-0">
                     <button
                       type="button"
@@ -631,15 +701,15 @@ export default function App() {
                       onClick={() => openChapter(currentChapter.id - 1)}
                       className="px-3 py-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs font-semibold disabled:opacity-35 hover:border-[var(--accent-teal)] cursor-pointer"
                     >
-                      ← Ch {currentChapter.id - 1}
+                      ← {lang === 'bn' ? `অধ্যায় ${fmtNum(currentChapter.id - 1, lang)}` : `Ch ${currentChapter.id - 1}`}
                     </button>
                     <button
                       type="button"
-                      disabled={currentChapter.id >= CHAPTERS.length}
+                      disabled={currentChapter.id >= localizedChapters.length}
                       onClick={() => openChapter(currentChapter.id + 1)}
                       className="px-3 py-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs font-semibold disabled:opacity-35 hover:border-[var(--accent-teal)] cursor-pointer"
                     >
-                      Ch {currentChapter.id + 1} →
+                      {lang === 'bn' ? `অধ্যায় ${fmtNum(currentChapter.id + 1, lang)}` : `Ch ${currentChapter.id + 1}`} →
                     </button>
                   </div>
                 </div>
@@ -648,7 +718,6 @@ export default function App() {
                   <MathText text={currentChapter.overview} />
                 </p>
 
-                {/* Key Formulas Strip */}
                 {currentChapter.keyFormulas.length > 0 && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 pt-2">
                     {currentChapter.keyFormulas.map((f, idx) => (
@@ -666,19 +735,16 @@ export default function App() {
                 )}
               </section>
 
-              {/* Official WBBSE Theorems for Geometry Chapters */}
               {currentChapter.theorems && currentChapter.theorems.length > 0 && (
                 <div className="space-y-4">
-                  <h2 className="font-serif-editorial text-xl font-bold text-[var(--ink-primary)]">
-                    Official WBBSE Madhyamik Theorems (Question 9 · 5 Marks)
-                  </h2>
+                  <h2 className="text-xl font-bold text-[var(--ink-primary)]">{t.theoremsSection}</h2>
                   {currentChapter.theorems.map((th) => (
-                    <TheoremCard key={th.number} theorem={th} />
+                    <TheoremCard key={th.number} theorem={th} lang={lang} />
                   ))}
                 </div>
               )}
 
-              {/* Exercise Selector & Question Filters Bar */}
+              {/* Exercise Selector & Filters */}
               <div className="sticky top-16 z-20 py-3 bg-[var(--bg-canvas)]/95 backdrop-blur-xs border-y border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <button
@@ -690,20 +756,20 @@ export default function App() {
                         : 'bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--ink-secondary)]'
                     }`}
                   >
-                    All Exercises ({currentChapter.exercises.length})
+                    {t.allExercises} ({fmtNum(currentChapter.exercises.length, lang)})
                   </button>
                   {currentChapter.exercises.map((ex) => (
                     <button
                       key={ex.id}
                       type="button"
                       onClick={() => setSelectedExerciseId(ex.id)}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-mono-tech font-semibold cursor-pointer transition ${
+                      className={`px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition ${
                         selectedExerciseId === ex.id
                           ? 'bg-[var(--accent-teal)] text-white'
                           : 'bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
                       }`}
                     >
-                      Kose Dekhi {ex.id}
+                      {ex.title}
                     </button>
                   ))}
                 </div>
@@ -717,11 +783,12 @@ export default function App() {
                       className="px-2.5 py-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs font-medium text-[var(--ink-primary)] cursor-pointer"
                       aria-label="Filter questions by importance tier"
                     >
-                      <option value="ALL">All Importance Tiers</option>
-                      <option value="Must-Do Board Classic">Must-Do Board Classic</option>
-                      <option value="High Priority">High Priority</option>
-                      <option value="Important">Important</option>
-                      <option value="Standard Practice">Standard Practice</option>
+                      <option value="ALL">{t.allTiers}</option>
+                      {(['Must-Do Board Classic', 'High Priority', 'Important', 'Standard Practice'] as const).map((tier) => (
+                        <option key={tier} value={tier}>
+                          {TIER_LABELS[lang][tier]}
+                        </option>
+                      ))}
                     </select>
                   </div>
                   <button
@@ -733,12 +800,11 @@ export default function App() {
                         : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]'
                     }`}
                   >
-                    Diagrams Only
+                    {t.diagramsOnly}
                   </button>
                 </div>
               </div>
 
-              {/* Exercises & Questions */}
               <div className="space-y-8">
                 {currentChapter.exercises
                   .filter((ex) => selectedExerciseId === 'ALL' || ex.id === selectedExerciseId)
@@ -752,25 +818,27 @@ export default function App() {
                       <section key={ex.id} className="space-y-4">
                         <div className="flex flex-wrap items-baseline justify-between gap-2 pb-2 border-b-2 border-[var(--border-subtle)]">
                           <div>
-                            <h2 className="font-serif-editorial text-xl font-bold text-[var(--ink-primary)] flex items-center gap-2.5">
+                            <h2 className="text-xl font-bold text-[var(--ink-primary)] flex items-center gap-2.5">
                               <span>{ex.title}</span>
-                              <span className="font-bengali text-base font-semibold text-[var(--accent-vermilion)]">
-                                ({ex.bengaliTitle})
-                              </span>
+                              {lang === 'en' && (
+                                <span className="font-bengali text-base font-semibold text-[var(--accent-vermilion)]">
+                                  ({ex.bengaliTitle})
+                                </span>
+                              )}
                             </h2>
                             <p className="text-xs text-[var(--ink-muted)] mt-0.5">
                               <MathText text={ex.topic} />
                             </p>
                           </div>
-                          <span className="inline-flex items-center gap-1 text-xs font-mono-tech text-[var(--accent-emerald)] font-semibold">
+                          <span className="inline-flex items-center gap-1 text-xs text-[var(--accent-emerald)] font-semibold">
                             <CheckCircle2 className="w-3.5 h-3.5" />
-                            {visibleQuestions.length} solved &amp; verified
+                            {fmtNum(visibleQuestions.length, lang)} {t.solvedVerified}
                           </span>
                         </div>
 
                         {visibleQuestions.length === 0 ? (
                           <div className="rounded-xl border border-dashed border-[var(--border-strong)] p-6 text-center text-xs text-[var(--ink-muted)]">
-                            No questions match the current filter in {ex.title}. Reset filters above to view all.
+                            {t.noMatch}
                           </div>
                         ) : (
                           <div className="space-y-4">
@@ -781,6 +849,7 @@ export default function App() {
                                 exerciseTitle={ex.title}
                                 hideSolutionsGlobal={hideSolutions}
                                 isMastered={masteredIds.has(q.id)}
+                                lang={lang}
                                 onToggleMastered={toggleMastered}
                               />
                             ))}
@@ -794,15 +863,15 @@ export default function App() {
           )}
 
           {view === 'radar' && (
-            <ExamRadarView chapters={CHAPTERS} onNavigateToQuestion={navigateToQuestion} />
+            <ExamRadarView chapters={localizedChapters} lang={lang} onNavigateToQuestion={navigateToQuestion} />
           )}
 
           {view === 'diagrams' && (
-            <DiagramStudioView chapters={CHAPTERS} onNavigateToQuestion={navigateToQuestion} />
+            <DiagramStudioView chapters={localizedChapters} lang={lang} onNavigateToQuestion={navigateToQuestion} />
           )}
 
           {view === 'vault' && (
-            <FormulaVaultView chapters={CHAPTERS} onSelectChapter={(id) => openChapter(id)} />
+            <FormulaVaultView chapters={localizedChapters} lang={lang} onSelectChapter={(id) => openChapter(id)} />
           )}
         </main>
       </div>

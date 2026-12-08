@@ -13,6 +13,8 @@ import {
   Award,
 } from 'lucide-react';
 import type { Question, ImportanceTier } from '../types/book';
+import type { Language } from '../types/i18n';
+import { CATEGORY_LABELS, TIER_LABELS, UI_TEXT, fmtNum } from '../data/i18n';
 import { MathText } from './MathText';
 import { MathDiagram } from './diagrams/MathDiagram';
 
@@ -21,6 +23,7 @@ interface Props {
   exerciseTitle: string;
   hideSolutionsGlobal: boolean;
   isMastered: boolean;
+  lang: Language;
   onToggleMastered: (id: string) => void;
 }
 
@@ -62,13 +65,16 @@ export const QuestionCard: React.FC<Props> = ({
   exerciseTitle,
   hideSolutionsGlobal,
   isMastered,
+  lang,
   onToggleMastered,
 }) => {
   const [localReveal, setLocalReveal] = useState(false);
   const [showAuditDrawer, setShowAuditDrawer] = useState(false);
 
+  const t = UI_TEXT[lang];
   const solutionVisible = !hideSolutionsGlobal || localReveal;
   const tierStyle = getTierStyles(question.importance.tier);
+  const bnFont = lang === 'bn' ? 'font-bengali' : '';
 
   return (
     <article
@@ -82,50 +88,47 @@ export const QuestionCard: React.FC<Props> = ({
       {/* Top Meta Bar */}
       <div className="px-5 py-3.5 border-b border-[var(--border-subtle)] bg-[var(--bg-surface-alt)]/55 flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="px-2.5 py-1 rounded-lg bg-[var(--ink-primary)] text-[var(--bg-surface)] text-xs font-mono-tech font-semibold">
-            {exerciseTitle} · Q{question.number}
+          <span className={`px-2.5 py-1 rounded-lg bg-[var(--ink-primary)] text-[var(--bg-surface)] text-xs font-semibold ${lang === 'bn' ? 'font-bengali' : 'font-mono-tech'}`}>
+            {exerciseTitle} · {t.qPrefix}{fmtNum(question.number, lang)}
           </span>
-          <span className="px-2 py-0.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[11px] font-medium text-[var(--ink-secondary)]">
-            {question.category}
+          <span className={`px-2 py-0.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[11px] font-medium text-[var(--ink-secondary)] ${bnFont}`}>
+            {CATEGORY_LABELS[lang][question.category]}
           </span>
           <span className="px-2 py-0.5 rounded-md bg-[var(--accent-indigo)]/10 text-[var(--accent-indigo)] text-[11px] font-mono-tech font-semibold">
-            {question.importance.predictedMarks}M · {question.importance.boardSlot}
+            {fmtNum(question.importance.predictedMarks, lang)}{lang === 'bn' ? ' নম্বর' : 'M'} · {question.importance.boardSlot}
           </span>
           {question.importance.pyqYears?.length > 0 && (
             <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[var(--accent-gold)]/15 text-[var(--accent-gold)] text-[11px] font-mono-tech font-semibold">
               <Award className="w-3 h-3" />
-              PYQ {question.importance.pyqYears.join(', ')}
+              {lang === 'bn' ? 'মাধ্যমিক ' : 'PYQ '}
+              {question.importance.pyqYears.map((y) => fmtNum(y, lang)).join(', ')}
             </span>
           )}
         </div>
 
         <div className="flex items-center gap-2">
-          {/* Exam Importance Score Pill */}
           <button
             type="button"
             onClick={() => setShowAuditDrawer((v) => !v)}
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-xs font-semibold cursor-pointer transition hover:opacity-90 ${tierStyle.bg} ${tierStyle.text} ${tierStyle.border}`}
-            title="Click to inspect Multi-Agent Exam Rating & Math Audit"
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-xs font-semibold cursor-pointer transition hover:opacity-90 ${tierStyle.bg} ${tierStyle.text} ${tierStyle.border} ${bnFont}`}
           >
             <Flame className="w-3.5 h-3.5" />
-            <span>{question.importance.score}/100</span>
-            <span className="hidden sm:inline">· {question.importance.tier}</span>
+            <span>{fmtNum(question.importance.score, lang)}/{fmtNum(100, lang)}</span>
+            <span className="hidden sm:inline">· {TIER_LABELS[lang][question.importance.tier]}</span>
           </button>
 
-          {/* Verified Check Badge */}
           {question.verification.verified && (
             <button
               type="button"
               onClick={() => setShowAuditDrawer((v) => !v)}
-              className="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-[var(--accent-emerald)]/12 text-[var(--accent-emerald)] text-[11px] font-semibold cursor-pointer hover:opacity-90"
+              className={`inline-flex items-center gap-1 px-2 py-1 rounded-full bg-[var(--accent-emerald)]/12 text-[var(--accent-emerald)] text-[11px] font-semibold cursor-pointer hover:opacity-90 ${bnFont}`}
               title={question.verification.auditNote}
             >
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span className="hidden md:inline">Rechecked</span>
+              <span className="hidden md:inline">{t.rechecked}</span>
             </button>
           )}
 
-          {/* Mastered Toggle */}
           <button
             type="button"
             onClick={() => onToggleMastered(question.id)}
@@ -134,7 +137,6 @@ export const QuestionCard: React.FC<Props> = ({
                 ? 'border-[var(--accent-emerald)] bg-[var(--accent-emerald)]/12 text-[var(--accent-emerald)]'
                 : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--ink-muted)] hover:text-[var(--ink-primary)]'
             }`}
-            title={isMastered ? 'Marked as mastered' : 'Mark as mastered'}
             aria-label="Toggle mastered"
           >
             {isMastered ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
@@ -144,15 +146,15 @@ export const QuestionCard: React.FC<Props> = ({
 
       {/* Expandable Multi-Agent Rating & Math Verification Drawer */}
       {showAuditDrawer && (
-        <div className="px-5 py-3.5 border-b border-[var(--border-subtle)] bg-[var(--bg-blueprint)] grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+        <div className={`px-5 py-3.5 border-b border-[var(--border-subtle)] bg-[var(--bg-blueprint)] grid grid-cols-1 md:grid-cols-2 gap-3 text-xs ${bnFont}`}>
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3">
             <div className="flex items-center justify-between mb-1.5">
               <span className="font-semibold text-[var(--accent-vermilion)] flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5" />
-                Exam Strategist Agent Rating
+                {t.examAgentTitle}
               </span>
               <span className="font-mono-tech font-bold text-[var(--ink-primary)]">
-                {question.importance.score} / 100
+                {fmtNum(question.importance.score, lang)} / {fmtNum(100, lang)}
               </span>
             </div>
             <div className="w-full h-1.5 rounded-full bg-[var(--bg-surface-alt)] overflow-hidden mb-2">
@@ -170,14 +172,14 @@ export const QuestionCard: React.FC<Props> = ({
             <div className="flex items-center justify-between mb-1.5">
               <span className="font-semibold text-[var(--accent-emerald)] flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                Math Auditor Verification
+                {t.mathAuditTitle}
               </span>
               <span className="font-mono-tech text-[11px] text-[var(--accent-emerald)] font-semibold">
-                {question.verification.verified ? 'PASSED ✓' : 'PENDING'}
+                {question.verification.verified ? t.passed : 'PENDING'}
               </span>
             </div>
-            <div className="text-[11px] font-mono-tech text-[var(--ink-muted)] mb-1">
-              Method: {question.verification.method}
+            <div className="text-[11px] text-[var(--ink-muted)] mb-1">
+              {t.methodLabel} {question.verification.method}
             </div>
             <p className="text-[var(--ink-secondary)] leading-relaxed">
               <MathText text={question.verification.auditNote} />
@@ -187,13 +189,13 @@ export const QuestionCard: React.FC<Props> = ({
       )}
 
       {/* Main Content */}
-      <div className="p-5 space-y-4">
+      <div className={`p-5 space-y-4 ${bnFont}`}>
         {/* Question Statement */}
         <div className="text-[15.5px] leading-relaxed text-[var(--ink-primary)] font-medium">
           <MathText text={question.question} />
         </div>
 
-        {/* Optional Table Data (Statistics, Partnership, etc.) */}
+        {/* Optional Table Data */}
         {question.tableData && (
           <div className="overflow-x-auto rounded-xl border border-[var(--border-subtle)]">
             <table className="w-full text-xs sm:text-sm border-collapse">
@@ -244,7 +246,6 @@ export const QuestionCard: React.FC<Props> = ({
           )}
 
           <div className={question.diagram ? 'xl:col-span-7 space-y-3' : 'space-y-3'}>
-            {/* Practice Mode Hide/Show Toggle */}
             {hideSolutionsGlobal && (
               <button
                 type="button"
@@ -252,19 +253,18 @@ export const QuestionCard: React.FC<Props> = ({
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-[var(--accent-teal)]/35 bg-[var(--accent-teal)]/8 text-[var(--accent-teal)] text-xs font-semibold hover:bg-[var(--accent-teal)]/15 transition cursor-pointer"
               >
                 {localReveal ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                {localReveal ? 'Hide Solution' : 'Reveal Step-by-Step Solution'}
+                {localReveal ? t.hideSol : t.revealSol}
               </button>
             )}
 
             {solutionVisible && (
               <div className="space-y-3">
-                {/* Given & Formula Strip */}
                 {(question.given || question.formulaUsed) && (
                   <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface-alt)]/50 px-4 py-2.5 text-xs space-y-1.5">
                     {question.given && (
                       <div className="text-[var(--ink-secondary)]">
                         <span className="font-semibold uppercase tracking-wider text-[10.5px] text-[var(--ink-muted)] mr-2">
-                          Given:
+                          {t.given}
                         </span>
                         <MathText text={question.given} />
                       </div>
@@ -272,7 +272,7 @@ export const QuestionCard: React.FC<Props> = ({
                     {question.formulaUsed && (
                       <div className="text-[var(--accent-teal)] font-medium">
                         <span className="font-semibold uppercase tracking-wider text-[10.5px] text-[var(--ink-muted)] mr-2">
-                          Key Rule:
+                          {t.keyRule}
                         </span>
                         <MathText text={question.formulaUsed} />
                       </div>
@@ -280,7 +280,6 @@ export const QuestionCard: React.FC<Props> = ({
                   </div>
                 )}
 
-                {/* Step-by-Step Solution */}
                 <ol className="space-y-2.5">
                   {question.steps.map((step, sIdx) => (
                     <li
@@ -288,7 +287,7 @@ export const QuestionCard: React.FC<Props> = ({
                       className="flex gap-3 text-sm leading-relaxed text-[var(--ink-secondary)]"
                     >
                       <span className="shrink-0 w-5 h-5 mt-0.5 rounded-full bg-[var(--bg-surface-alt)] border border-[var(--border-subtle)] text-[11px] font-mono-tech font-semibold text-[var(--ink-muted)] flex items-center justify-center">
-                        {sIdx + 1}
+                        {fmtNum(sIdx + 1, lang)}
                       </span>
                       <div className="min-w-0 flex-1">
                         <MathText text={step} />
@@ -297,12 +296,11 @@ export const QuestionCard: React.FC<Props> = ({
                   ))}
                 </ol>
 
-                {/* Final Answer Box */}
                 <div className="rounded-xl border border-[var(--accent-emerald)]/35 bg-[var(--accent-emerald)]/8 px-4 py-3 flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[var(--accent-emerald)] shrink-0 mt-0.5" />
                   <div className="text-sm text-[var(--ink-primary)] font-medium leading-relaxed">
                     <span className="text-[11px] uppercase tracking-wider font-bold text-[var(--accent-emerald)] block mb-0.5">
-                      Final Verified Answer
+                      {t.finalAnswer}
                     </span>
                     <MathText text={question.finalAnswer} />
                   </div>
@@ -312,7 +310,6 @@ export const QuestionCard: React.FC<Props> = ({
           </div>
         </div>
 
-        {/* Footer quick toggle for Agent Insight */}
         <div className="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs text-[var(--ink-muted)]">
           <button
             type="button"
@@ -320,7 +317,7 @@ export const QuestionCard: React.FC<Props> = ({
             className="inline-flex items-center gap-1 hover:text-[var(--ink-primary)] font-medium cursor-pointer"
           >
             {showAuditDrawer ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
-            {showAuditDrawer ? 'Hide Agent Rating & Math Recheck' : 'Inspect Agent Exam Rating & Math Recheck'}
+            {showAuditDrawer ? t.hideAudit : t.inspectAudit}
           </button>
           <span className="font-mono-tech text-[11px]">{question.id}</span>
         </div>

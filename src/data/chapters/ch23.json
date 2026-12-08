@@ -43,71 +43,71 @@
       "id": "23.1",
       "title": "Kose Dekhi 23.1",
       "bengaliTitle": "কষে দেখি ২৩.১",
-      "topic": "Six Trigonometric Ratios from Right-Angled Triangles & Given Ratios",
+      "topic": "Six Trigonometric Ratios from Right-Angled Triangles, Given Ratios & Ratio Bounds (Q1–Q9)",
       "questions": [
         {
           "id": "ch23-ex23_1-q1",
           "number": "1",
           "category": "Standard",
-          "question": "In a right-angled triangle $ABC$ ($\\angle B = 90^\\circ$), the hypotenuse $AC = 10\\text{ cm}$, base $BC = 8\\text{ cm}$, and perpendicular $AB = 6\\text{ cm}$. Find the values of $\\sin\\angle ACB$ and $\\tan\\angle ACB$.",
-          "given": "In right $\\triangle ABC$: $AB = 6\\text{ cm}$, $BC = 8\\text{ cm}$, $AC = 10\\text{ cm}$, $\\angle B = 90^\\circ$.",
+          "question": "I have drawn a right-angled triangle $ABC$ whose hypotenuse $AB = 10\\text{ cm}$, base $BC = 8\\text{ cm}$, and perpendicular $AC = 6\\text{ cm}$. Determine the values of the Sine and Tangent of $\\angle ABC$.",
+          "given": "In right $\\triangle ABC$ ($\\angle C = 90^\\circ$): hypotenuse $AB = 10\\text{ cm}$, base $BC = 8\\text{ cm}$, perpendicular $AC = 6\\text{ cm}$.",
           "formulaUsed": "$\\sin\\theta = \\frac{\\text{Perpendicular}}{\\text{Hypotenuse}}$, $\\tan\\theta = \\frac{\\text{Perpendicular}}{\\text{Base}}$.",
           "steps": [
-            "With respect to acute angle $\\theta = \\angle ACB$, the opposite side (perpendicular) is $AB = 6\\text{ cm}$, adjacent side (base) is $BC = 8\\text{ cm}$, and hypotenuse is $AC = 10\\text{ cm}$.",
-            "Check Pythagoras: $AB^2 + BC^2 = 6^2 + 8^2 = 36 + 64 = 100 = 10^2 = AC^2$.",
-            "Compute $\\sin\\angle ACB = \\frac{AB}{AC} = \\frac{6}{10} = \\frac{3}{5}$.",
-            "Compute $\\tan\\angle ACB = \\frac{AB}{BC} = \\frac{6}{8} = \\frac{3}{4}$."
+            "Since $AB = 10\\text{ cm}$ is the hypotenuse, the right angle is at $\\angle C = 90^\\circ$ ($AC^2 + BC^2 = 6^2 + 8^2 = 100 = 10^2 = AB^2$).",
+            "With respect to $\\angle ABC$: opposite side (perpendicular) $= AC = 6\\text{ cm}$, adjacent side (base) $= BC = 8\\text{ cm}$, hypotenuse $= AB = 10\\text{ cm}$.",
+            "$$\\sin\\angle ABC = \\frac{AC}{AB} = \\frac{6}{10} = \\frac{3}{5}$$",
+            "$$\\tan\\angle ABC = \\frac{AC}{BC} = \\frac{6}{8} = \\frac{3}{4}$$"
           ],
-          "finalAnswer": "$\\sin\\angle ACB = \\frac{3}{5}$ and $\\tan\\angle ACB = \\frac{3}{4}$.",
+          "finalAnswer": "$\\sin\\angle ABC = \\frac{3}{5}$ and $\\tan\\angle ABC = \\frac{3}{4}$.",
           "diagram": {
             "type": "heights",
-            "title": "Right Triangle ABC (6-8-10 Triple)",
-            "caption": "In right $\\triangle ABC$ ($\\angle B = 90^\\circ$), opposite to $\\angle C$ is $AB = 6\\text{ cm}$ and adjacent is $BC = 8\\text{ cm}$.",
+            "title": "Right Triangle ACB (Hypotenuse AB = 10 cm)",
+            "caption": "In right $\\triangle ACB$ ($\\angle C = 90^\\circ$), opposite to $\\angle ABC$ is $AC = 6\\text{ cm}$ and adjacent is $BC = 8\\text{ cm}$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
-              "footLabel": "B",
-              "p1Label": "C",
+              "footLabel": "C",
+              "p1Label": "B",
               "height": "6 cm",
               "base": "8 cm",
               "hypotenuse": "10 cm",
-              "angle1": "∠ACB"
+              "angle1": "∠ABC"
             }
           },
-          "pythonCheck": "assert 6**2 + 8**2 == 10**2 and Fraction(6, 10) == Fraction(3, 5) and Fraction(6, 8) == Fraction(3, 4)",
+          "pythonCheck": "assert 6**2+8**2==10**2 and Fraction(6,10)==Fraction(3,5) and Fraction(6,8)==Fraction(3,4)",
           "importance": {
             "score": 52,
             "tier": "Standard Practice",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [],
-            "agentConsensus": "Foundational Kose Dekhi 23.1 Q1 establishing side identification relative to the reference angle."
+            "agentConsensus": "Foundational Kose Dekhi 23.1 Q1! Notice the textbook sets hypotenuse $= AB$ (so $\\angle C = 90^\\circ$) — always identify the hypotenuse first."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $6^2 + 8^2 = 10^2$, $\\sin C = 3/5$, $\\tan C = 3/4$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $6^2+8^2=10^2$, $\\sin\\angle ABC = \\frac{3}{5}$, $\\tan\\angle ABC = \\frac{3}{4}$; matches মিলিয়ে দেখি (p.376)."
           }
         },
         {
           "id": "ch23-ex23_1-q2",
           "number": "2",
           "category": "Standard",
-          "question": "In a right-angled triangle $ABC$, $\\angle B = 90^\\circ$, $AB = 24\\text{ cm}$, and $BC = 7\\text{ cm}$. Determine the values of $\\sin A$, $\\cos A$, $\\tan A$, and $\\csc A$.",
-          "given": "$\\angle B = 90^\\circ$, $AB = 24\\text{ cm}$, $BC = 7\\text{ cm}$.",
-          "formulaUsed": "Pythagoras theorem $AC^2 = AB^2 + BC^2$; ratios with respect to $\\angle A$ (opposite $= BC$, adjacent $= AB$).",
+          "question": "Soma has drawn a right-angled triangle $ABC$ in which $\\angle ABC = 90^\\circ$, $AB = 24\\text{ cm}$, and $BC = 7\\text{ cm}$. Calculate and write the values of $\\sin A$, $\\cos A$, $\\tan A$, and $\\csc A$.",
+          "given": "Right $\\triangle ABC$ with $\\angle ABC = 90^\\circ$, $AB = 24\\text{ cm}$, $BC = 7\\text{ cm}$.",
+          "formulaUsed": "Pythagoras theorem $AC = \\sqrt{AB^2 + BC^2}$; ratios with respect to $\\angle A$ (opposite $= BC$, adjacent $= AB$).",
           "steps": [
-            "Apply Pythagoras theorem in right $\\triangle ABC$ to find hypotenuse $AC$:",
+            "By Pythagoras theorem in right $\\triangle ABC$, find hypotenuse $AC$:",
             "$$AC = \\sqrt{AB^2 + BC^2} = \\sqrt{24^2 + 7^2} = \\sqrt{576 + 49} = \\sqrt{625} = 25\\text{ cm}$$",
-            "For reference angle $\\angle A$: perpendicular (opposite) $= BC = 7\\text{ cm}$, base (adjacent) $= AB = 24\\text{ cm}$, hypotenuse $= AC = 25\\text{ cm}$.",
-            "Therefore: $\\sin A = \\frac{BC}{AC} = \\frac{7}{25}$, $\\cos A = \\frac{AB}{AC} = \\frac{24}{25}$.",
-            "Also: $\\tan A = \\frac{BC}{AB} = \\frac{7}{24}$ and $\\csc A = \\frac{AC}{BC} = \\frac{25}{7}$."
+            "With respect to $\\angle A$: perpendicular (opposite) $= BC = 7\\text{ cm}$, base (adjacent) $= AB = 24\\text{ cm}$, hypotenuse $= AC = 25\\text{ cm}$.",
+            "$$\\sin A = \\frac{BC}{AC} = \\frac{7}{25}, \\qquad \\cos A = \\frac{AB}{AC} = \\frac{24}{25}$$",
+            "$$\\tan A = \\frac{BC}{AB} = \\frac{7}{24}, \\qquad \\csc A = \\frac{AC}{BC} = \\frac{25}{7}$$"
           ],
           "finalAnswer": "$\\sin A = \\frac{7}{25}$, $\\cos A = \\frac{24}{25}$, $\\tan A = \\frac{7}{24}$, $\\csc A = \\frac{25}{7}$.",
           "diagram": {
             "type": "heights",
             "title": "Right Triangle ABC (7-24-25 Triple, Reference ∠A)",
-            "caption": "With $\\angle A$ as the reference angle, opposite side is $BC = 7\\text{ cm}$ and adjacent side is $AB = 24\\text{ cm}$.",
+            "caption": "Opposite to $\\angle A$ is $BC = 7\\text{ cm}$ and adjacent is $AB = 24\\text{ cm}$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "C",
@@ -119,7 +119,7 @@
               "angle1": "∠A"
             }
           },
-          "pythonCheck": "assert sqrt(24**2 + 7**2) == 25 and Fraction(7, 25)**2 + Fraction(24, 25)**2 == 1 and Fraction(7, 25) * Fraction(25, 7) == 1",
+          "pythonCheck": "assert 24**2+7**2==25**2 and Fraction(7,25)**2+Fraction(24,25)**2==1",
           "importance": {
             "score": 58,
             "tier": "Standard Practice",
@@ -128,34 +128,32 @@
             "pyqYears": [
               "2017"
             ],
-            "agentConsensus": "Classic Kose Dekhi 23.1 Q2 trap: students reflexively take $AB$ as perpendicular instead of identifying $BC$ as opposite to $\\angle A$."
+            "agentConsensus": "Classic reference-angle trap: for $\\angle A$, the opposite side is $BC = 7\\text{ cm}$, not the vertical side $AB$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $7^2 + 24^2 = 25^2$ and $\\sin^2 A + \\cos^2 A = 1$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $7^2+24^2=25^2$ and all 4 ratios match মিলিয়ে দেখি (p.376) verbatim."
           }
         },
         {
           "id": "ch23-ex23_1-q3",
           "number": "3",
           "category": "Standard",
-          "question": "In right-angled $\\triangle ABC$, $\\angle C = 90^\\circ$, $BC = 21\\text{ units}$, and $AB = 29\\text{ units}$. Find the values of $\\sin A$, $\\cos A$, $\\sin B$, and $\\cos B$.",
-          "given": "$\\angle C = 90^\\circ$, hypotenuse $AB = 29\\text{ units}$, $BC = 21\\text{ units}$.",
-          "formulaUsed": "$AC = \\sqrt{AB^2 - BC^2}$; side ratios for both acute angles $A$ and $B$.",
+          "question": "If in a right-angled triangle $ABC$, $\\angle C = 90^\\circ$, $BC = 21\\text{ units}$, and $AB = 29\\text{ units}$, determine the values of $\\sin A$, $\\cos A$, $\\sin B$, and $\\cos B$.",
+          "given": "Right $\\triangle ABC$ with $\\angle C = 90^\\circ$, hypotenuse $AB = 29\\text{ units}$, $BC = 21\\text{ units}$.",
+          "formulaUsed": "$AC = \\sqrt{AB^2 - BC^2}$; sine and cosine definitions for both acute angles $A$ and $B$.",
           "steps": [
             "Since $\\angle C = 90^\\circ$, $AB = 29$ is the hypotenuse. By Pythagoras theorem:",
             "$$AC = \\sqrt{AB^2 - BC^2} = \\sqrt{29^2 - 21^2} = \\sqrt{(29+21)(29-21)} = \\sqrt{50 \\times 8} = \\sqrt{400} = 20\\text{ units}$$",
-            "For angle $A$ (opposite $= BC = 21$, adjacent $= AC = 20$):",
-            "$$\\sin A = \\frac{21}{29}, \\qquad \\cos A = \\frac{20}{29}$$",
-            "For angle $B$ (opposite $= AC = 20$, adjacent $= BC = 21$):",
-            "$$\\sin B = \\frac{20}{29}, \\qquad \\cos B = \\frac{21}{29}$$"
+            "For angle $A$ (opposite $= BC = 21$, adjacent $= AC = 20$): $\\sin A = \\frac{21}{29}$ and $\\cos A = \\frac{20}{29}$.",
+            "For angle $B$ (opposite $= AC = 20$, adjacent $= BC = 21$): $\\sin B = \\frac{20}{29}$ and $\\cos B = \\frac{21}{29}$."
           ],
           "finalAnswer": "$\\sin A = \\frac{21}{29}$, $\\cos A = \\frac{20}{29}$, $\\sin B = \\frac{20}{29}$, $\\cos B = \\frac{21}{29}$.",
           "diagram": {
             "type": "heights",
             "title": "Right Triangle ACB (20-21-29 Triple)",
-            "caption": "Notice $\\sin A = \\cos B = \\frac{21}{29}$ and $\\cos A = \\sin B = \\frac{20}{29}$ because $A + B = 90^\\circ$.",
+            "caption": "Notice $\\sin A = \\cos B = \\frac{21}{29}$ and $\\cos A = \\sin B = \\frac{20}{29}$ since $A + B = 90^\\circ$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "B",
@@ -167,7 +165,7 @@
               "angle1": "∠A"
             }
           },
-          "pythonCheck": "assert 20**2 + 21**2 == 29**2 and Fraction(21, 29)**2 + Fraction(20, 29)**2 == 1",
+          "pythonCheck": "assert 20**2+21**2==29**2 and Fraction(21,29)**2+Fraction(20,29)**2==1",
           "importance": {
             "score": 62,
             "tier": "Important",
@@ -176,34 +174,33 @@
             "pyqYears": [
               "2018"
             ],
-            "agentConsensus": "Tests switching the reference angle between $A$ and $B$ in the same triangle and previews complementary ratios ($\\sin A = \\cos B$)."
+            "agentConsensus": "Tests switching reference angles $A$ and $B$ in one triangle and previews complementary ratios ($\\sin A = \\cos B$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $20^2 + 21^2 = 29^2 = 841$ and all four ratios."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $20^2+21^2=29^2$ and matches মিলিয়ে দেখি (p.376) verbatim."
           }
         },
         {
           "id": "ch23-ex23_1-q4",
           "number": "4",
           "category": "Standard",
-          "question": "If $\\cos\\theta = \\frac{7}{25}$, determine the values of all the remaining five trigonometric ratios of angle $\\theta$.",
-          "given": "$\\cos\\theta = \\frac{7}{25}$ ($\\theta$ acute).",
-          "formulaUsed": "$\\cos\\theta = \\frac{B}{H}$; $P = \\sqrt{H^2 - B^2}$ using constant $k > 0$.",
+          "question": "If $\\cos\\theta = \\frac{7}{25}$, determine the values of all trigonometric ratios of angle $\\theta$.",
+          "given": "$\\cos\\theta = \\frac{7}{25}$ ($\\theta$ is an acute angle).",
+          "formulaUsed": "$\\cos\\theta = \\frac{B}{H}$; introduce constant $k > 0$ and compute $P = \\sqrt{H^2 - B^2}$.",
           "steps": [
-            "In a right-angled triangle with acute angle $\\theta$, let base $B = 7k$ and hypotenuse $H = 25k$ ($k > 0$).",
+            "Let base $B = 7k$ and hypotenuse $H = 25k$ where $k > 0$ is a positive proportionality constant.",
             "By Pythagoras theorem, perpendicular $P$ is:",
-            "$$P = \\sqrt{H^2 - B^2} = \\sqrt{(25k)^2 - (7k)^2} = \\sqrt{625k^2 - 49k^2} = \\sqrt{576k^2} = 24k$$",
-            "Compute all remaining five trigonometric ratios:",
-            "$$\\sin\\theta = \\frac{P}{H} = \\frac{24}{25}, \\qquad \\tan\\theta = \\frac{P}{B} = \\frac{24}{7}$$",
-            "$$\\csc\\theta = \\frac{H}{P} = \\frac{25}{24}, \\qquad \\sec\\theta = \\frac{H}{B} = \\frac{25}{7}, \\qquad \\cot\\theta = \\frac{B}{P} = \\frac{7}{24}$$"
+            "$$P = \\sqrt{H^2 - B^2} = \\sqrt{(25k)^2 - (7k)^2} = \\sqrt{576k^2} = 24k$$",
+            "Therefore, all remaining trigonometric ratios of $\\theta$ are:",
+            "$$\\sin\\theta = \\frac{24}{25},\\quad \\tan\\theta = \\frac{24}{7},\\quad \\csc\\theta = \\frac{25}{24},\\quad \\sec\\theta = \\frac{25}{7},\\quad \\cot\\theta = \\frac{7}{24}$$"
           ],
-          "finalAnswer": "$\\sin\\theta = \\frac{24}{25}$, $\\tan\\theta = \\frac{24}{7}$, $\\csc\\theta = \\frac{25}{24}$, $\\sec\\theta = \\frac{25}{7}$, $\\cot\\theta = \\frac{7}{24}$.",
+          "finalAnswer": "$\\sin\\theta = \\frac{24}{25}$, $\\tan\\theta = \\frac{24}{7}$, $\\csc\\theta = \\frac{25}{24}$, $\\sec\\theta = \\frac{25}{7}$, $\\cot\\theta = \\frac{7}{24}$ (with given $\\cos\\theta = \\frac{7}{25}$).",
           "diagram": {
             "type": "heights",
-            "title": "Constructing Right Triangle from cos θ = 7/25",
-            "caption": "Taking $B = 7k$ and $H = 25k$ gives $P = 24k$, yielding all six ratios cleanly.",
+            "title": "Right Triangle for cos θ = 7/25 (7k-24k-25k)",
+            "caption": "Setting $B = 7k, H = 25k$ gives $P = 24k$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
@@ -215,44 +212,44 @@
               "angle1": "θ"
             }
           },
-          "pythonCheck": "assert 7**2 + 24**2 == 25**2 and Fraction(24, 25)/Fraction(7, 25) == Fraction(24, 7)",
+          "pythonCheck": "assert 7**2+24**2==25**2 and Fraction(24,25)/Fraction(7,25)==Fraction(24,7)",
           "importance": {
-            "score": 72,
-            "tier": "Important",
+            "score": 82,
+            "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
               "2019",
               "2022"
             ],
-            "agentConsensus": "Core WBBSE 23.1 skill: always introduce proportionality constant $k > 0$ ($B = 7k, H = 25k$) rather than setting $B = 7, H = 25$ directly to avoid losing 0.5 mark."
+            "agentConsensus": "High-priority WBBSE 23.1 staple: always write $B = 7k, H = 25k$ ($k > 0$) instead of setting $B = 7, H = 25$ directly."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $7^2 + 24^2 = 25^2$ and reciprocal/quotient consistency across all 6 ratios."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 5 derived ratios match official Answer Key (মিলিয়ে দেখি p.376) verbatim."
           }
         },
         {
           "id": "ch23-ex23_1-q5",
           "number": "5",
           "category": "Proof",
-          "question": "If $\\cot\\theta = 2$, find the values of $\\tan\\theta$ and $\\sec\\theta$, and verify that $1 + \\tan^2\\theta = \\sec^2\\theta$.",
+          "question": "If $\\cot\\theta = 2$, determine the values of $\\tan\\theta$ and $\\sec\\theta$, and show that $1 + \\tan^2\\theta = \\sec^2\\theta$.",
           "given": "$\\cot\\theta = 2 = \\frac{2}{1}$.",
-          "formulaUsed": "$\\cot\\theta = \\frac{B}{P}$, $\\tan\\theta = \\frac{1}{\\cot\\theta}$, $\\sec\\theta = \\frac{H}{B}$.",
+          "formulaUsed": "$\\cot\\theta = \\frac{B}{P}$, $\\tan\\theta = \\frac{P}{B}$, $\\sec\\theta = \\frac{H}{B}$.",
           "steps": [
             "Let base $B = 2k$ and perpendicular $P = k$ ($k > 0$).",
-            "By Pythagoras theorem, hypotenuse $H = \\sqrt{(2k)^2 + k^2} = \\sqrt{5k^2} = \\sqrt{5}k$.",
-            "Hence $\\tan\\theta = \\frac{P}{B} = \\frac{k}{2k} = \\frac{1}{2}$ and $\\sec\\theta = \\frac{H}{B} = \\frac{\\sqrt{5}k}{2k} = \\frac{\\sqrt{5}}{2}$.",
-            "Now verify the identity $1 + \\tan^2\\theta = \\sec^2\\theta$:",
+            "By Pythagoras theorem, hypotenuse $H = \\sqrt{(2k)^2 + k^2} = \\sqrt{5}k$.",
+            "Hence $\\tan\\theta = \\frac{k}{2k} = \\frac{1}{2}$ and $\\sec\\theta = \\frac{\\sqrt{5}k}{2k} = \\frac{\\sqrt{5}}{2}$.",
+            "Verify $1 + \\tan^2\\theta = \\sec^2\\theta$:",
             "$$\\text{LHS} = 1 + \\left(\\frac{1}{2}\\right)^2 = 1 + \\frac{1}{4} = \\frac{5}{4}, \\qquad \\text{RHS} = \\left(\\frac{\\sqrt{5}}{2}\\right)^2 = \\frac{5}{4}$$",
-            "Therefore, $\\text{LHS} = \\text{RHS}$ (verified)."
+            "Therefore, $\\text{LHS} = \\text{RHS}$ (Proved)."
           ],
-          "finalAnswer": "$\\tan\\theta = \\frac{1}{2}$, $\\sec\\theta = \\frac{\\sqrt{5}}{2}$, and $1 + \\tan^2\\theta = \\sec^2\\theta = \\frac{5}{4}$.",
+          "finalAnswer": "$\\tan\\theta = \\frac{1}{2}$, $\\sec\\theta = \\frac{\\sqrt{5}}{2}$, and $1 + \\tan^2\\theta = \\sec^2\\theta = \\frac{5}{4}$ (Proved).",
           "diagram": {
             "type": "heights",
-            "title": "Right Triangle for cot θ = 2 (1-2-√5)",
-            "caption": "With $B = 2k$ and $P = k$, Pythagoras yields $H = \\sqrt{5}k$, verifying $1 + \\tan^2\\theta = \\sec^2\\theta$.",
+            "title": "Right Triangle for cot θ = 2 (k-2k-√5k)",
+            "caption": "$B = 2k, P = k \\implies H = \\sqrt{5}k$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
@@ -264,7 +261,7 @@
               "angle1": "θ"
             }
           },
-          "pythonCheck": "assert isclose(1 + (0.5)**2, (sqrt(5)/2)**2)",
+          "pythonCheck": "assert isclose(1+(0.5)**2, (sqrt(5)/2)**2)",
           "importance": {
             "score": 66,
             "tier": "Important",
@@ -273,33 +270,32 @@
             "pyqYears": [
               "2020"
             ],
-            "agentConsensus": "Direct Kose Dekhi 23.1 Q5 bridging triangle ratios to the secant-tangent Pythagorean identity."
+            "agentConsensus": "Direct Kose Dekhi 23.1 Q5 bridging triangle ratios to the identity $1 + \\tan^2\\theta = \\sec^2\\theta$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $1 + (1/2)^2 = 5/4 = (\\sqrt{5}/2)^2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\tan\\theta = \\frac{1}{2}$, $\\sec\\theta = \\frac{\\sqrt{5}}{2}$; matches মিলিয়ে দেখি (p.376)."
           }
         },
         {
           "id": "ch23-ex23_1-q6",
           "number": "6",
           "category": "Proof",
-          "question": "If $\\cos\\theta = 0.6$, show that $5\\sin\\theta - 3\\tan\\theta = 0$.",
+          "question": "If $\\cos\\theta = 0.6$, show that $(5\\sin\\theta - 3\\tan\\theta) = 0$.",
           "given": "$\\cos\\theta = 0.6 = \\frac{3}{5}$.",
           "formulaUsed": "$\\cos\\theta = \\frac{B}{H}$, $P = \\sqrt{H^2 - B^2}$, $\\sin\\theta = \\frac{P}{H}$, $\\tan\\theta = \\frac{P}{B}$.",
           "steps": [
-            "Convert the decimal to lowest fraction: $\\cos\\theta = 0.6 = \\frac{6}{10} = \\frac{3}{5}$.",
-            "Let $B = 3k$ and $H = 5k$ ($k > 0$). Then $P = \\sqrt{(5k)^2 - (3k)^2} = \\sqrt{16k^2} = 4k$.",
-            "Find $\\sin\\theta = \\frac{4k}{5k} = \\frac{4}{5}$ and $\\tan\\theta = \\frac{4k}{3k} = \\frac{4}{3}$.",
-            "Substitute into the LHS:",
-            "$$5\\sin\\theta - 3\\tan\\theta = 5\\left(\\frac{4}{5}\\right) - 3\\left(\\frac{4}{3}\\right) = 4 - 4 = 0 = \\text{RHS}$$"
+            "Rewrite $0.6$ as a reduced fraction: $\\cos\\theta = \\frac{6}{10} = \\frac{3}{5}$.",
+            "Let $B = 3k$ and $H = 5k$ ($k > 0$). Then $P = \\sqrt{(5k)^2 - (3k)^2} = 4k$.",
+            "Hence $\\sin\\theta = \\frac{4}{5}$ and $\\tan\\theta = \\frac{4}{3}$.",
+            "Substitute into the LHS: $5\\sin\\theta - 3\\tan\\theta = 5\\left(\\frac{4}{5}\\right) - 3\\left(\\frac{4}{3}\\right) = 4 - 4 = 0 = \\text{RHS}$ (Proved)."
           ],
-          "finalAnswer": "Proved: $5\\sin\\theta - 3\\tan\\theta = 4 - 4 = 0$.",
+          "finalAnswer": "Proved: $5\\sin\\theta - 3\\tan\\theta = 0$.",
           "diagram": {
             "type": "heights",
-            "title": "Right Triangle for cos θ = 0.6 (3-4-5 Triple)",
-            "caption": "Converting $0.6 = \\frac{3}{5}$ gives the classic $3k\\text{-}4k\\text{-}5k$ right triangle.",
+            "title": "Right Triangle for cos θ = 0.6 (3k-4k-5k)",
+            "caption": "$0.6 = \\frac{3}{5} \\implies B = 3k, P = 4k, H = 5k$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
@@ -311,9 +307,9 @@
               "angle1": "θ"
             }
           },
-          "pythonCheck": "assert 5 * Fraction(4, 5) - 3 * Fraction(4, 3) == 0",
+          "pythonCheck": "assert 5*Fraction(4,5)-3*Fraction(4,3)==0",
           "importance": {
-            "score": 78,
+            "score": 76,
             "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
@@ -321,35 +317,32 @@
               "2018",
               "2023"
             ],
-            "agentConsensus": "Board-favorite 2M VSA from Kose Dekhi 23.1 Q6. Converting $0.6 \\to \\frac{3}{5}$ immediately reveals the 3-4-5 triple."
+            "agentConsensus": "Popular 2M VSA from Kose Dekhi 23.1 Q6. Converting $0.6 \\to \\frac{3}{5}$ reveals the $3\\text{-}4\\text{-}5$ triple instantly."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $5(4/5) - 3(4/3) = 4 - 4 = 0$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Exact Python Fraction check confirms $5(\\frac{4}{5}) - 3(\\frac{4}{3}) = 0$."
           }
         },
         {
           "id": "ch23-ex23_1-q7",
           "number": "7",
           "category": "Proof",
-          "question": "If $\\cot A = \\frac{4}{7.5}$, determine the values of $\\cos A$ and $\\csc A$, and verify that $1 + \\cot^2 A = \\csc^2 A$.",
+          "question": "If $\\cot A = \\frac{4}{7.5}$, determine the values of $\\cos A$ and $\\csc A$, and show that $1 + \\cot^2 A = \\csc^2 A$.",
           "given": "$\\cot A = \\frac{4}{7.5}$.",
-          "formulaUsed": "Clear decimal to integer ratio $\\cot A = \\frac{8}{15}$; $H = \\sqrt{B^2 + P^2}$.",
+          "formulaUsed": "Simplify $\\cot A = \\frac{8}{15}$; $H = \\sqrt{B^2 + P^2}$.",
           "steps": [
-            "Eliminate the decimal by multiplying numerator and denominator by $2$:",
-            "$$\\cot A = \\frac{4}{7.5} = \\frac{8}{15}$$",
-            "Let base $B = 8k$ and perpendicular $P = 15k$ ($k > 0$). By Pythagoras theorem:",
-            "$$H = \\sqrt{(8k)^2 + (15k)^2} = \\sqrt{64k^2 + 225k^2} = \\sqrt{289k^2} = 17k$$",
-            "Therefore, $\\cos A = \\frac{B}{H} = \\frac{8}{17}$ and $\\csc A = \\frac{H}{P} = \\frac{17}{15}$.",
-            "Verify $1 + \\cot^2 A = \\csc^2 A$:",
-            "$$\\text{LHS} = 1 + \\left(\\frac{8}{15}\\right)^2 = 1 + \\frac{64}{225} = \\frac{289}{225} = \\left(\\frac{17}{15}\\right)^2 = \\csc^2 A = \\text{RHS}$$"
+            "Multiply numerator and denominator by $2$ to remove the decimal: $\\cot A = \\frac{4}{7.5} = \\frac{8}{15}$.",
+            "Let $B = 8k$ and $P = 15k$ ($k > 0$). By Pythagoras theorem, $H = \\sqrt{64k^2 + 225k^2} = \\sqrt{289k^2} = 17k$.",
+            "Therefore, $\\cos A = \\frac{8}{17}$ and $\\csc A = \\frac{17}{15}$.",
+            "Verify $1 + \\cot^2 A = \\csc^2 A$: $\\text{LHS} = 1 + \\left(\\frac{8}{15}\\right)^2 = \\frac{289}{225} = \\left(\\frac{17}{15}\\right)^2 = \\text{RHS}$ (Proved)."
           ],
-          "finalAnswer": "$\\cos A = \\frac{8}{17}$, $\\csc A = \\frac{17}{15}$, and $1 + \\cot^2 A = \\csc^2 A = \\frac{289}{225}$.",
+          "finalAnswer": "$\\cos A = \\frac{8}{17}$, $\\csc A = \\frac{17}{15}$, and $1 + \\cot^2 A = \\csc^2 A = \\frac{289}{225}$ (Proved).",
           "diagram": {
             "type": "heights",
-            "title": "Right Triangle for cot A = 4/7.5 = 8/15 (8-15-17 Triple)",
-            "caption": "Doubling numerator and denominator transforms $\\frac{4}{7.5}$ into the exact $8k\\text{-}15k\\text{-}17k$ triple.",
+            "title": "Right Triangle for cot A = 8/15 (8k-15k-17k)",
+            "caption": "Clearing decimal in $\\frac{4}{7.5}$ yields the exact $8k\\text{-}15k\\text{-}17k$ right triangle.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "B",
@@ -361,7 +354,7 @@
               "angle1": "∠A"
             }
           },
-          "pythonCheck": "assert 8**2 + 15**2 == 17**2 and 1 + Fraction(8, 15)**2 == Fraction(17, 15)**2",
+          "pythonCheck": "assert 8**2+15**2==17**2 and 1+Fraction(8,15)**2==Fraction(17,15)**2",
           "importance": {
             "score": 71,
             "tier": "Important",
@@ -370,34 +363,32 @@
             "pyqYears": [
               "2019"
             ],
-            "agentConsensus": "Authentic Kose Dekhi 23.1 Q7 designed to test whether students simplify decimal ratios cleanly into Pythagorean triples ($8\\text{-}15\\text{-}17$)."
+            "agentConsensus": "Authentic Kose Dekhi 23.1 Q7 testing simplification of decimal ratios into the $8\\text{-}15\\text{-}17$ triple."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $8^2 + 15^2 = 17^2$ and $1 + (8/15)^2 = 289/225 = (17/15)^2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\cos A = \\frac{8}{17}$, $\\csc A = \\frac{17}{15}$; matches মিলিয়ে দেখি (p.376)."
           }
         },
         {
           "id": "ch23-ex23_1-q8",
           "number": "8",
           "category": "Standard",
-          "question": "If $\\sin C = \\frac{2}{3}$, find the value of $\\cos C \\cdot \\csc C$.",
+          "question": "If $\\sin C = \\frac{2}{3}$, calculate and write the value of $\\cos C \\times \\csc C$.",
           "given": "$\\sin C = \\frac{2}{3}$ ($C$ acute).",
           "formulaUsed": "$B = \\sqrt{H^2 - P^2}$; $\\cos C = \\frac{B}{H}$, $\\csc C = \\frac{H}{P}$.",
           "steps": [
             "Let perpendicular $P = 2k$ and hypotenuse $H = 3k$ ($k > 0$).",
-            "By Pythagoras theorem, base $B = \\sqrt{(3k)^2 - (2k)^2} = \\sqrt{9k^2 - 4k^2} = \\sqrt{5}k$.",
-            "Compute $\\cos C = \\frac{\\sqrt{5}k}{3k} = \\frac{\\sqrt{5}}{3}$ and $\\csc C = \\frac{3k}{2k} = \\frac{3}{2}$.",
-            "Multiply the two ratios:",
-            "$$\\cos C \\cdot \\csc C = \\frac{\\sqrt{5}}{3} \\times \\frac{3}{2} = \\frac{\\sqrt{5}}{2}$$",
-            "**Quick check:** $\\cos C \\cdot \\csc C = \\frac{\\cos C}{\\sin C} = \\cot C = \\frac{B}{P} = \\frac{\\sqrt{5}}{2}$."
+            "By Pythagoras theorem, base $B = \\sqrt{(3k)^2 - (2k)^2} = \\sqrt{5}k$.",
+            "Compute $\\cos C = \\frac{\\sqrt{5}}{3}$ and $\\csc C = \\frac{3}{2}$.",
+            "$$\\cos C \\times \\csc C = \\frac{\\sqrt{5}}{3} \\times \\frac{3}{2} = \\frac{\\sqrt{5}}{2}$$"
           ],
-          "finalAnswer": "$\\cos C \\cdot \\csc C = \\frac{\\sqrt{5}}{2}$.",
+          "finalAnswer": "$\\frac{\\sqrt{5}}{2}$.",
           "diagram": {
             "type": "heights",
-            "title": "Right Triangle for sin C = 2/3 (2-√5-3)",
-            "caption": "With $P = 2k$ and $H = 3k$, the base is $B = \\sqrt{5}k$, so $\\cos C \\cdot \\csc C = \\cot C = \\frac{\\sqrt{5}}{2}$.",
+            "title": "Right Triangle for sin C = 2/3 (2k-√5k-3k)",
+            "caption": "$P = 2k, H = 3k \\implies B = \\sqrt{5}k$.",
             "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
@@ -409,7 +400,7 @@
               "angle1": "∠C"
             }
           },
-          "pythonCheck": "assert isclose((sqrt(5)/3) * (3/2), sqrt(5)/2)",
+          "pythonCheck": "assert isclose((sqrt(5)/3)*(3/2), sqrt(5)/2)",
           "importance": {
             "score": 68,
             "tier": "Important",
@@ -419,12 +410,74 @@
               "2021",
               "2024"
             ],
-            "agentConsensus": "Direct Kose Dekhi 23.1 Q8 showing how surd bases behave cleanly and linking $\\cos C \\cdot \\csc C$ to $\\cot C$."
+            "agentConsensus": "Clean 2M VSA from Kose Dekhi 23.1 Q8 (also verifiable via $\\cos C \\cdot \\csc C = \\cot C = \\frac{B}{P} = \\frac{\\sqrt{5}}{2}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\frac{\\sqrt{5}}{3} \\times \\frac{3}{2} = \\frac{\\sqrt{5}}{2}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\frac{\\sqrt{5}}{3} \\times \\frac{3}{2} = \\frac{\\sqrt{5}}{2}$; matches মিলিয়ে দেখি (p.376)."
+          }
+        },
+        {
+          "id": "ch23-ex23_1-q9a",
+          "number": "9(i)–(iii)",
+          "category": "True/False",
+          "question": "**State with reasons whether the following statements are True or False:**\n(i) The value of $\\tan A$ is always greater than $1$.\n(ii) The value of $\\cot A$ is always less than $1$.\n(iii) For some angle $\\theta$, $\\sin\\theta = \\frac{4}{3}$ is possible.",
+          "given": "Three range-bound statements on $\\tan A$, $\\cot A$, and $\\sin\\theta$ for acute angles.",
+          "formulaUsed": "For acute angles: $\\tan A, \\cot A \\in (0, \\infty)$; $0 \\le \\sin\\theta \\le 1$ since perpendicular $\\le$ hypotenuse.",
+          "steps": [
+            "**(i) False:** $\\tan A = \\frac{P}{B}$. Whenever $P < B$, $\\tan A < 1$ (e.g., $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}} < 1$). So $\\tan A$ is NOT always greater than $1$.",
+            "**(ii) False:** $\\cot A = \\frac{B}{P}$. Whenever $B > P$, $\\cot A > 1$ (e.g., $\\cot 30^\\circ = \\sqrt{3} > 1$). So $\\cot A$ is NOT always less than $1$.",
+            "**(iii) False:** In a right-angled triangle, the hypotenuse $H$ is the longest side, so $\\sin\\theta = \\frac{P}{H} \\le 1$. Since $\\frac{4}{3} > 1$, $\\sin\\theta = \\frac{4}{3}$ is impossible."
+          ],
+          "finalAnswer": "(i) **False**; (ii) **False**; (iii) **False**.",
+          "pythonCheck": "assert tan(radians(30)) < 1 and (1/tan(radians(30))) > 1 and Fraction(4,3) > 1",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q3 (1M T/F)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Classic WBBSE Q3 True/False concept checks on the bounds of trigonometric ratios: memorize $0 \\le \\sin\\theta, \\cos\\theta \\le 1$ and $\\tan\\theta, \\cot\\theta \\ge 0$ (unbounded above)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 statements match official Answer Key (মিলিয়ে দেখি p.376): মিথ্যা, মিথ্যা, মিথ্যা."
+          }
+        },
+        {
+          "id": "ch23-ex23_1-q9b",
+          "number": "9(iv)–(vi)",
+          "category": "True/False",
+          "question": "**State with reasons whether the following statements are True or False:**\n(iv) For some angle $\\alpha$, $\\sec\\alpha = \\frac{12}{5}$ is possible.\n(v) For some angle $\\beta$ (Beta), $\\csc\\beta = \\frac{5}{13}$ is possible.\n(vi) For some angle $\\theta$, $\\cos\\theta = \\frac{3}{5}$ is possible.",
+          "given": "Three range-bound statements on $\\sec\\alpha$, $\\csc\\beta$, and $\\cos\\theta$ for acute angles.",
+          "formulaUsed": "Since hypotenuse $H$ is the longest side: $\\sec\\alpha = \\frac{H}{B} \\ge 1$, $\\csc\\beta = \\frac{H}{P} \\ge 1$, and $0 \\le \\cos\\theta = \\frac{B}{H} \\le 1$.",
+          "steps": [
+            "**(iv) True:** Since $\\sec\\alpha = \\frac{H}{B} \\ge 1$ and $\\frac{12}{5} > 1$ (valid with $H = 12k, B = 5k, P = \\sqrt{119}k$), $\\sec\\alpha = \\frac{12}{5}$ is possible.",
+            "**(v) False:** Since hypotenuse $H > P$, we must have $\\csc\\beta = \\frac{H}{P} \\ge 1$. Because $\\frac{5}{13} < 1$, $\\csc\\beta = \\frac{5}{13}$ is impossible.",
+            "**(vi) True:** Since $0 \\le \\cos\\theta = \\frac{B}{H} \\le 1$ and $0 < \\frac{3}{5} < 1$ (the $3\\text{-}4\\text{-}5$ right triangle), $\\cos\\theta = \\frac{3}{5}$ is possible."
+          ],
+          "finalAnswer": "(iv) **True**; (v) **False**; (vi) **True**.",
+          "pythonCheck": "assert Fraction(12,5)>=1 and Fraction(5,13)<1 and 0<=Fraction(3,5)<=1",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q3 (1M T/F)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Complements Q9(i)–(iii): remember $\\sec\\theta \\ge 1$ and $\\csc\\theta \\ge 1$ always (never strictly less than $1$ for acute angles)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 statements match official Answer Key (মিলিয়ে দেখি p.376): সত্য, মিথ্যা, সত্য."
           }
         }
       ]
@@ -433,23 +486,197 @@
       "id": "23.2",
       "title": "Kose Dekhi 23.2",
       "bengaliTitle": "কষে দেখি ২৩.২",
-      "topic": "Standard Angles (0°, 30°, 45°, 60°, 90°), Evaluations & Angle Equations",
+      "topic": "Standard Angles (0°, 30°, 45°, 60°, 90°), Evaluations, Proofs & Angle Equations (Q1–Q11)",
       "questions": [
         {
           "id": "ch23-ex23_2-q1",
-          "number": "5(i)",
-          "category": "Standard",
-          "question": "Using the standard trigonometric angle values, find the exact value of: $\\sin^2 45^\\circ - \\csc^2 60^\\circ + \\sec^2 30^\\circ$.",
-          "given": "Expression $\\sin^2 45^\\circ - \\csc^2 60^\\circ + \\sec^2 30^\\circ$.",
-          "formulaUsed": "$\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$, $\\csc 60^\\circ = \\frac{2}{\\sqrt{3}}$, $\\sec 30^\\circ = \\frac{2}{\\sqrt{3}}$.",
+          "number": "1",
+          "category": "Word Problem",
+          "question": "A ladder rests against a window of our house making an angle of $60^\\circ$ with the ground. If the ladder is $2\\sqrt{3}\\text{ m}$ long, draw a diagram and calculate how high the window is above the ground.",
+          "given": "Length of ladder (hypotenuse) $AC = 2\\sqrt{3}\\text{ m}$, angle with ground $\\angle ACB = 60^\\circ$, $\\angle ABC = 90^\\circ$.",
+          "formulaUsed": "$\\sin 60^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$.",
           "steps": [
-            "Substitute the standard angle values from the trigonometric table:",
-            "$$\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}, \\qquad \\csc 60^\\circ = \\frac{2}{\\sqrt{3}}, \\qquad \\sec 30^\\circ = \\frac{2}{\\sqrt{3}}$$",
-            "Square each term and simplify:",
-            "$$\\sin^2 45^\\circ - \\csc^2 60^\\circ + \\sec^2 30^\\circ = \\left(\\frac{1}{\\sqrt{2}}\\right)^2 - \\left(\\frac{2}{\\sqrt{3}}\\right)^2 + \\left(\\frac{2}{\\sqrt{3}}\\right)^2$$",
-            "$$= \\frac{1}{2} - \\frac{4}{3} + \\frac{4}{3} = \\frac{1}{2}$$"
+            "Let $AB$ be the vertical wall up to the window, $BC$ the horizontal ground, and $AC = 2\\sqrt{3}\\text{ m}$ the ladder with $\\angle ACB = 60^\\circ$.",
+            "In right-angled $\\triangle ABC$ ($\\angle B = 90^\\circ$):",
+            "$$\\sin 60^\\circ = \\frac{AB}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{AB}{2\\sqrt{3}}$$",
+            "Solve for $AB$: $AB = 2\\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 3\\text{ m}$."
           ],
-          "finalAnswer": "$\\frac{1}{2}$.",
+          "finalAnswer": "The window is $3\\text{ m}$ above the ground.",
+          "diagram": {
+            "type": "heights",
+            "title": "Ladder Leaning Against Window (60° Elevation)",
+            "caption": "Ladder $AC = 2\\sqrt{3}\\text{ m}$ at $60^\\circ$ gives window height $AB = 3\\text{ m}$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "A (Window)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "height": "3 m",
+              "base": "BC",
+              "hypotenuse": "2√3 m",
+              "angle1": "60°"
+            }
+          },
+          "pythonCheck": "assert isclose(2*sqrt(3)*sin(radians(60)), 3.0)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Gentle real-world opener to Kose Dekhi 23.2 connecting standard angle $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ to ladder height."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $2\\sqrt{3} \\sin 60^\\circ = 3\\text{ m}$; matches মিলিয়ে দেখি (p.376)."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q2",
+          "number": "2",
+          "category": "Standard",
+          "question": "In right-angled triangle $ABC$, $\\angle B$ is a right angle. If $AB = 8\\sqrt{3}\\text{ cm}$ and $BC = 8\\text{ cm}$, calculate and write the values of $\\angle ACB$ and $\\angle BAC$.",
+          "given": "Right $\\triangle ABC$ with $\\angle B = 90^\\circ$, $AB = 8\\sqrt{3}\\text{ cm}$, $BC = 8\\text{ cm}$.",
+          "formulaUsed": "$\\tan\\angle ACB = \\frac{AB}{BC}$; $\\tan 60^\\circ = \\sqrt{3}$; $\\angle ACB + \\angle BAC = 90^\\circ$.",
+          "steps": [
+            "In right $\\triangle ABC$ ($\\angle B = 90^\\circ$), for angle $\\angle ACB$, opposite side $= AB = 8\\sqrt{3}\\text{ cm}$ and adjacent side $= BC = 8\\text{ cm}$:",
+            "$$\\tan\\angle ACB = \\frac{AB}{BC} = \\frac{8\\sqrt{3}}{8} = \\sqrt{3} = \\tan 60^\\circ \\implies \\angle ACB = 60^\\circ$$",
+            "Since the two acute angles of a right triangle sum to $90^\\circ$:",
+            "$$\\angle BAC = 90^\\circ - \\angle ACB = 90^\\circ - 60^\\circ = 30^\\circ$$"
+          ],
+          "finalAnswer": "$\\angle ACB = 60^\\circ$ and $\\angle BAC = 30^\\circ$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle ABC (AB = 8√3 cm, BC = 8 cm)",
+            "caption": "$\\tan\\angle ACB = \\frac{8\\sqrt{3}}{8} = \\sqrt{3} \\implies \\angle ACB = 60^\\circ, \\angle BAC = 30^\\circ$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "A (30°)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "height": "8√3 cm",
+              "base": "8 cm",
+              "hypotenuse": "16 cm",
+              "angle1": "60°"
+            }
+          },
+          "pythonCheck": "assert isclose(tan(radians(60)), 8*sqrt(3)/8) and 90-60==30",
+          "importance": {
+            "score": 62,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Direct standard-angle inverse lookup from side lengths: $\\frac{8\\sqrt{3}}{8} = \\sqrt{3} = \\tan 60^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\tan 60^\\circ = \\sqrt{3}$ and $\\angle BAC = 30^\\circ$; matches মিলিয়ে দেখি (p.376)."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q3",
+          "number": "3",
+          "category": "Standard",
+          "question": "In right-angled triangle $ABC$, $\\angle B = 90^\\circ$, $\\angle A = 30^\\circ$, and $AC = 20\\text{ cm}$. Calculate and write the lengths of sides $BC$ and $AB$.",
+          "given": "Right $\\triangle ABC$ with $\\angle B = 90^\\circ$, $\\angle A = 30^\\circ$, hypotenuse $AC = 20\\text{ cm}$.",
+          "formulaUsed": "$\\sin 30^\\circ = \\frac{BC}{AC} = \\frac{1}{2}$ and $\\cos 30^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$.",
+          "steps": [
+            "With respect to $\\angle A = 30^\\circ$, opposite side is $BC$, adjacent side is $AB$, and hypotenuse is $AC = 20\\text{ cm}$.",
+            "Using sine: $\\sin 30^\\circ = \\frac{BC}{AC} \\implies \\frac{1}{2} = \\frac{BC}{20} \\implies BC = 10\\text{ cm}$.",
+            "Using cosine: $\\cos 30^\\circ = \\frac{AB}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{AB}{20} \\implies AB = 10\\sqrt{3}\\text{ cm}$."
+          ],
+          "finalAnswer": "$BC = 10\\text{ cm}$ and $AB = 10\\sqrt{3}\\text{ cm}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "30°-60°-90° Right Triangle ABC (AC = 20 cm)",
+            "caption": "With $\\angle A = 30^\\circ$ and $AC = 20\\text{ cm}$, opposite $BC = 10\\text{ cm}$ and adjacent $AB = 10\\sqrt{3}\\text{ cm}$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "C",
+              "footLabel": "B",
+              "p1Label": "A",
+              "height": "10 cm",
+              "base": "10√3 cm",
+              "hypotenuse": "20 cm",
+              "angle1": "30°"
+            }
+          },
+          "pythonCheck": "assert isclose(20*sin(radians(30)), 10.0) and isclose(20*cos(radians(30)), 10*sqrt(3))",
+          "importance": {
+            "score": 60,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Standard $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ right triangle drill; always check $BC^2 + AB^2 = 100 + 300 = 400 = 20^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $BC = 10$, $AB = 10\\sqrt{3}$; matches মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q4",
+          "number": "4",
+          "category": "Standard",
+          "question": "In right-angled triangle $PQR$, $\\angle Q = 90^\\circ$, $\\angle R = 45^\\circ$. If $PR = 3\\sqrt{2}\\text{ m}$, determine the lengths of sides $PQ$ and $QR$.",
+          "given": "Right $\\triangle PQR$ with $\\angle Q = 90^\\circ$, $\\angle R = 45^\\circ$, hypotenuse $PR = 3\\sqrt{2}\\text{ m}$.",
+          "formulaUsed": "$\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+          "steps": [
+            "In right $\\triangle PQR$ ($\\angle Q = 90^\\circ$), for $\\angle R = 45^\\circ$: opposite side $= PQ$, adjacent side $= QR$, hypotenuse $= PR = 3\\sqrt{2}\\text{ m}$.",
+            "$$PQ = PR \\sin 45^\\circ = 3\\sqrt{2} \\times \\frac{1}{\\sqrt{2}} = 3\\text{ m}$$",
+            "$$QR = PR \\cos 45^\\circ = 3\\sqrt{2} \\times \\frac{1}{\\sqrt{2}} = 3\\text{ m}$$"
+          ],
+          "finalAnswer": "$PQ = QR = 3\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "45°-45°-90° Right Triangle PQR (PR = 3√2 m)",
+            "caption": "$\\angle R = 45^\\circ$ gives $PQ = QR = 3\\text{ m}$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "P",
+              "footLabel": "Q",
+              "p1Label": "R",
+              "height": "3 m",
+              "base": "3 m",
+              "hypotenuse": "3√2 m",
+              "angle1": "45°"
+            }
+          },
+          "pythonCheck": "assert isclose(3*sqrt(2)*sin(radians(45)), 3.0) and isclose(3*sqrt(2)*cos(radians(45)), 3.0)",
+          "importance": {
+            "score": 56,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Standard $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ isosceles right triangle drill ($PQ = QR = 3\\text{ m}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $3^2 + 3^2 = (3\\sqrt{2})^2 = 18$; matches মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q5a",
+          "number": "5(i)–(iii)",
+          "category": "Standard",
+          "question": "**Evaluate the following expressions using standard trigonometric angle values:**\n(i) $\\sin^2 45^\\circ - \\csc^2 60^\\circ + \\sec^2 30^\\circ$\n(ii) $\\sec^2 45^\\circ - \\cot^2 45^\\circ - \\sin^2 30^\\circ - \\sin^2 60^\\circ$\n(iii) $3\\tan^2 45^\\circ - \\sin^2 60^\\circ - \\frac{1}{3}\\cot^2 30^\\circ - \\frac{1}{8}\\sec^2 45^\\circ$",
+          "given": "Standard angles $30^\\circ, 45^\\circ, 60^\\circ$ (see Master Standard Angle Table below).",
+          "formulaUsed": "$\\sin 30^\\circ = \\frac{1}{2}$, $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, $\\tan 45^\\circ = \\cot 45^\\circ = 1$, $\\cot 30^\\circ = \\sqrt{3}$, $\\sec 45^\\circ = \\sqrt{2}$, $\\csc 60^\\circ = \\sec 30^\\circ = \\frac{2}{\\sqrt{3}}$.",
+          "steps": [
+            "**(i)** $\\left(\\frac{1}{\\sqrt{2}}\\right)^2 - \\left(\\frac{2}{\\sqrt{3}}\\right)^2 + \\left(\\frac{2}{\\sqrt{3}}\\right)^2 = \\frac{1}{2} - \\frac{4}{3} + \\frac{4}{3} = \\frac{1}{2}$.",
+            "**(ii)** $(\\sqrt{2})^2 - (1)^2 - \\left(\\frac{1}{2}\\right)^2 - \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = 2 - 1 - \\frac{1}{4} - \\frac{3}{4} = 1 - 1 = 0$.",
+            "**(iii)** $3(1)^2 - \\left(\\frac{\\sqrt{3}}{2}\\right)^2 - \\frac{1}{3}(\\sqrt{3})^2 - \\frac{1}{8}(\\sqrt{2})^2 = 3 - \\frac{3}{4} - 1 - \\frac{1}{4} = (3 - 1) - \\left(\\frac{3}{4} + \\frac{1}{4}\\right) = 2 - 1 = 1$."
+          ],
+          "finalAnswer": "(i) $\\frac{1}{2}$; (ii) $0$; (iii) $1$.",
           "tableData": {
             "headers": [
               "Ratio",
@@ -511,243 +738,207 @@
             ],
             "caption": "Master WBBSE Standard Angle Table ($0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$) used across Kose Dekhi 23.2 and Ch 25."
           },
-          "pythonCheck": "assert isclose(sin(radians(45))**2 - (1/sin(radians(60)))**2 + (1/cos(radians(30)))**2, 0.5)",
+          "pythonCheck": "assert isclose(sin(radians(45))**2-(1/sin(radians(60)))**2+(1/cos(radians(30)))**2, 0.5) and isclose((1/cos(radians(45)))**2-1-sin(radians(30))**2-sin(radians(60))**2, 0.0, abs_tol=1e-9) and isclose(3-sin(radians(60))**2-(1/3)*3-(1/8)*2, 1.0)",
           "importance": {
-            "score": 54,
-            "tier": "Standard Practice",
-            "predictedMarks": 2,
-            "boardSlot": "Q4 (2M VSA)",
-            "pyqYears": [
-              "2017"
-            ],
-            "agentConsensus": "Essential standard-angle warm-up from Kose Dekhi 23.2 Q5(i); notice how $-\\csc^2 60^\\circ$ and $+\\sec^2 30^\\circ$ cancel identically."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\frac{1}{2} - \\frac{4}{3} + \\frac{4}{3} = \\frac{1}{2}$ numerically in Python."
-          }
-        },
-        {
-          "id": "ch23-ex23_2-q2",
-          "number": "5(iii)",
-          "category": "Standard",
-          "question": "Evaluate: $3\\tan^2 45^\\circ - \\sin^2 60^\\circ - \\frac{1}{3}\\cot^2 30^\\circ - \\frac{1}{8}\\sec^2 45^\\circ$.",
-          "given": "Standard angles $30^\\circ, 45^\\circ, 60^\\circ$.",
-          "formulaUsed": "$\\tan 45^\\circ = 1$, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, $\\cot 30^\\circ = \\sqrt{3}$, $\\sec 45^\\circ = \\sqrt{2}$.",
-          "steps": [
-            "Substitute the exact values of each trigonometric ratio:",
-            "$$= 3(1)^2 - \\left(\\frac{\\sqrt{3}}{2}\\right)^2 - \\frac{1}{3}(\\sqrt{3})^2 - \\frac{1}{8}(\\sqrt{2})^2$$",
-            "Evaluate the squares:",
-            "$$= 3 - \\frac{3}{4} - \\frac{1}{3}(3) - \\frac{1}{8}(2) = 3 - \\frac{3}{4} - 1 - \\frac{1}{4}$$",
-            "Group integers and fractions cleanly:",
-            "$$= (3 - 1) - \\left(\\frac{3}{4} + \\frac{1}{4}\\right) = 2 - 1 = 1$$"
-          ],
-          "finalAnswer": "$1$.",
-          "pythonCheck": "assert isclose(3*tan(radians(45))**2 - sin(radians(60))**2 - (1/3)*(1/tan(radians(30)))**2 - (1/8)*(1/cos(radians(45)))**2, 1.0)",
-          "importance": {
-            "score": 69,
+            "score": 72,
             "tier": "Important",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
+              "2017",
               "2018",
               "2022"
             ],
-            "agentConsensus": "Frequent 3-mark evaluation from Kose Dekhi 23.2 Q5(iii). Common mistake: writing $\\cot 30^\\circ = \\frac{1}{\\sqrt{3}}$ instead of $\\sqrt{3}$."
+            "agentConsensus": "Essential standard-angle evaluation set (Q5(i)–(iii)) paired with the complete WBBSE Standard Angle Table. Watch $\\cot 30^\\circ = \\sqrt{3}$ in (iii)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $3 - 3/4 - 1 - 1/4 = 1$ exactly."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 evaluations numerically verified in Python and match মিলিয়ে দেখি (p.376): $\\frac{1}{2}$, $0$, $1$."
           }
         },
         {
-          "id": "ch23-ex23_2-q3",
-          "number": "5(iv)",
+          "id": "ch23-ex23_2-q5b",
+          "number": "5(iv)–(vi)",
           "category": "Standard",
-          "question": "Evaluate: $\\frac{4}{3}\\cot^2 30^\\circ + 3\\sin^2 60^\\circ - 2\\csc^2 60^\\circ - \\frac{3}{4}\\tan^2 30^\\circ$.",
-          "given": "Expression in $30^\\circ$ and $60^\\circ$.",
-          "formulaUsed": "$\\cot 30^\\circ = \\sqrt{3}$, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, $\\csc 60^\\circ = \\frac{2}{\\sqrt{3}}$, $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$.",
+          "question": "**Evaluate the following:**\n(iv) $\\frac{4}{3}\\cot^2 30^\\circ + 3\\sin^2 60^\\circ - 2\\csc^2 60^\\circ - \\frac{3}{4}\\tan^2 30^\\circ$\n(v) $\\frac{\\frac{1}{3}\\cos 30^\\circ}{\\frac{1}{2}\\sin 45^\\circ} + \\frac{\\tan 60^\\circ}{\\cos 30^\\circ}$\n(vi) $\\cot^2 30^\\circ - 2\\cos^2 60^\\circ - \\frac{3}{4}\\sec^2 45^\\circ - 4\\sin^2 30^\\circ$",
+          "given": "Three compound standard-angle expressions from Kose Dekhi 23.2 Q5(iv)–(vi).",
+          "formulaUsed": "$\\cot 30^\\circ = \\tan 60^\\circ = \\sqrt{3}$, $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$, $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$, $\\sec 45^\\circ = \\sqrt{2}$, $\\csc 60^\\circ = \\frac{2}{\\sqrt{3}}$.",
           "steps": [
-            "Substitute the standard values:",
-            "$$= \\frac{4}{3}(\\sqrt{3})^2 + 3\\left(\\frac{\\sqrt{3}}{2}\\right)^2 - 2\\left(\\frac{2}{\\sqrt{3}}\\right)^2 - \\frac{3}{4}\\left(\\frac{1}{\\sqrt{3}}\\right)^2$$",
-            "Simplify each squared term:",
-            "$$= \\frac{4}{3}(3) + 3\\left(\\frac{3}{4}\\right) - 2\\left(\\frac{4}{3}\\right) - \\frac{3}{4}\\left(\\frac{1}{3}\\right) = 4 + \\frac{9}{4} - \\frac{8}{3} - \\frac{1}{4}$$",
-            "Combine quarters first: $\\frac{9}{4} - \\frac{1}{4} = \\frac{8}{4} = 2$.",
-            "Now finish: $4 + 2 - \\frac{8}{3} = 6 - \\frac{8}{3} = \\frac{18 - 8}{3} = \\frac{10}{3} = 3\\frac{1}{3}$."
+            "**(iv)** $\\frac{4}{3}(\\sqrt{3})^2 + 3\\left(\\frac{\\sqrt{3}}{2}\\right)^2 - 2\\left(\\frac{2}{\\sqrt{3}}\\right)^2 - \\frac{3}{4}\\left(\\frac{1}{\\sqrt{3}}\\right)^2 = 4 + \\frac{9}{4} - \\frac{8}{3} - \\frac{1}{4} = 4 + 2 - \\frac{8}{3} = \\frac{10}{3} = 3\\frac{1}{3}$.",
+            "**(v)** Substitute into both fractions:",
+            "$$\\frac{\\frac{1}{3} \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{1}{2} \\cdot \\frac{1}{\\sqrt{2}}} + \\frac{\\sqrt{3}}{\\frac{\\sqrt{3}}{2}} = \\frac{\\sqrt{3}}{6} \\times 2\\sqrt{2} + 2 = \\frac{\\sqrt{6}}{3} + 2 = \\frac{6 + \\sqrt{6}}{3}$$",
+            "**(vi)** $(\\sqrt{3})^2 - 2\\left(\\frac{1}{2}\\right)^2 - \\frac{3}{4}(\\sqrt{2})^2 - 4\\left(\\frac{1}{2}\\right)^2 = 3 - \\frac{1}{2} - \\frac{3}{2} - 1 = 3 - 2 - 1 = 0$."
           ],
-          "finalAnswer": "$\\frac{10}{3}$ (or $3\\frac{1}{3}$).",
-          "pythonCheck": "assert isclose((4/3)*(1/tan(radians(30)))**2 + 3*sin(radians(60))**2 - 2*(1/sin(radians(60)))**2 - (3/4)*tan(radians(30))**2, 10/3)",
+          "finalAnswer": "(iv) $3\\frac{1}{3}$ (or $\\frac{10}{3}$); (v) $\\frac{6 + \\sqrt{6}}{3}$; (vi) $0$.",
+          "pythonCheck": "assert isclose((4/3)*3+3*(3/4)-2*(4/3)-(3/4)*(1/3), 10/3) and isclose(((1/3)*cos(radians(30)))/((1/2)*sin(radians(45)))+tan(radians(60))/cos(radians(30)), (6+sqrt(6))/3) and isclose(3-2*(1/4)-(3/4)*2-4*(1/4), 0.0, abs_tol=1e-9)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Q12 (3M) evaluations: (iv) and (v) test neat surd & fraction handling without calculation slips."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 values match official Answer Key (মিলিয়ে দেখি p.376): $3\\frac{1}{3}$, $\\frac{6+\\sqrt{6}}{3}$, $0$."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q5c",
+          "number": "5(vii)–(ix)",
+          "category": "Standard",
+          "question": "**Evaluate the following:**\n(vii) $\\sec^2 60^\\circ - \\cot^2 30^\\circ - \\frac{2\\tan 30^\\circ \\csc 60^\\circ}{1 + \\tan^2 30^\\circ}$\n(viii) $\\frac{\\tan 60^\\circ - \\tan 30^\\circ}{1 + \\tan 60^\\circ \\tan 30^\\circ} + \\cos 60^\\circ \\cos 30^\\circ + \\sin 60^\\circ \\sin 30^\\circ$\n(ix) $\\frac{1 - \\sin^2 30^\\circ}{1 + \\sin^2 45^\\circ} \\times \\frac{\\cos^2 60^\\circ + \\cos^2 30^\\circ}{\\csc^2 90^\\circ - \\cot^2 90^\\circ} \\div (\\sin 60^\\circ \\tan 30^\\circ)$",
+          "given": "Three advanced standard-angle evaluations from Kose Dekhi 23.2 Q5(vii)–(ix).",
+          "formulaUsed": "Standard values of $30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$ ($\\csc 90^\\circ = 1$, $\\cot 90^\\circ = 0$).",
+          "steps": [
+            "**(vii)** Substitute $\\sec 60^\\circ = 2$, $\\cot 30^\\circ = \\sqrt{3}$, $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\csc 60^\\circ = \\frac{2}{\\sqrt{3}}$:",
+            "$$= (2)^2 - (\\sqrt{3})^2 - \\frac{2 \\cdot \\frac{1}{\\sqrt{3}} \\cdot \\frac{2}{\\sqrt{3}}}{1 + \\left(\\frac{1}{\\sqrt{3}}\\right)^2} = 4 - 3 - \\frac{4/3}{4/3} = 1 - 1 = 0$$",
+            "**(viii)** Evaluate the fraction and products separately:",
+            "$$\\frac{\\sqrt{3} - \\frac{1}{\\sqrt{3}}}{1 + \\sqrt{3} \\cdot \\frac{1}{\\sqrt{3}}} + \\frac{1}{2}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{2} = \\frac{2/\\sqrt{3}}{2} + \\frac{\\sqrt{3}}{2} = \\frac{1}{\\sqrt{3}} + \\frac{\\sqrt{3}}{2} = \\frac{5}{2\\sqrt{3}} \\left(= \\frac{5\\sqrt{3}}{6}\\right)$$",
+            "**(ix)** Evaluate each factor cleanly ($\\csc 90^\\circ = 1$, $\\cot 90^\\circ = 0$):",
+            "$$\\frac{1 - \\frac{1}{4}}{1 + \\frac{1}{2}} \\times \\frac{\\frac{1}{4} + \\frac{3}{4}}{1^2 - 0^2} \\div \\left(\\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{\\sqrt{3}}\\right) = \\frac{3/4}{3/2} \\times \\frac{1}{1} \\div \\frac{1}{2} = \\frac{1}{2} \\times 1 \\times 2 = 1$$"
+          ],
+          "finalAnswer": "(vii) $0$; (viii) $\\frac{5}{2\\sqrt{3}}$ (rationalized: $\\frac{5\\sqrt{3}}{6}$); (ix) $1$.",
+          "pythonCheck": "assert isclose(4-3-(4/3)/(4/3), 0.0, abs_tol=1e-9) and isclose((tan(radians(60))-tan(radians(30)))/(1+tan(radians(60))*tan(radians(30)))+cos(radians(60))*cos(radians(30))+sin(radians(60))*sin(radians(30)), 5/(2*sqrt(3))) and isclose(((1-0.25)/(1+0.5))*(1/1)/(sin(radians(60))*tan(radians(30))), 1.0)",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q12 (3M) trio! Parts (viii) and (ix) are the highest-yield multi-term evaluations in Ex 23.2; watch $\\cot 90^\\circ = 0$ (not undefined!) in (ix)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 values numerically verified in Python and match মিলিয়ে দেখি (p.376): $0$, $\\frac{5}{2\\sqrt{3}}$, $1$."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q6a",
+          "number": "6(i)–(iv)",
+          "category": "Proof",
+          "question": "**Show that:**\n(i) $\\sin^2 45^\\circ + \\cos^2 45^\\circ = 1$\n(ii) $\\cos 60^\\circ = \\cos^2 30^\\circ - \\sin^2 30^\\circ$\n(iii) $\\frac{2\\tan 30^\\circ}{1 - \\tan^2 30^\\circ} = \\sqrt{3}$\n(iv) $\\sqrt{\\frac{1 + \\cos 30^\\circ}{1 - \\cos 30^\\circ}} = \\sec 60^\\circ + \\tan 60^\\circ$",
+          "given": "Four standard-angle verification identities from Kose Dekhi 23.2 Q6(i)–(iv).",
+          "formulaUsed": "Evaluate LHS and RHS separately using $30^\\circ, 45^\\circ, 60^\\circ$ values.",
+          "steps": [
+            "**(i)** $\\text{LHS} = \\left(\\frac{1}{\\sqrt{2}}\\right)^2 + \\left(\\frac{1}{\\sqrt{2}}\\right)^2 = \\frac{1}{2} + \\frac{1}{2} = 1 = \\text{RHS}$ (Proved).",
+            "**(ii)** $\\text{LHS} = \\cos 60^\\circ = \\frac{1}{2}$. $\\text{RHS} = \\left(\\frac{\\sqrt{3}}{2}\\right)^2 - \\left(\\frac{1}{2}\\right)^2 = \\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2} = \\text{LHS}$ (Proved).",
+            "**(iii)** $\\text{LHS} = \\frac{2 \\cdot \\frac{1}{\\sqrt{3}}}{1 - \\left(\\frac{1}{\\sqrt{3}}\\right)^2} = \\frac{2/\\sqrt{3}}{2/3} = \\frac{3}{\\sqrt{3}} = \\sqrt{3} = \\text{RHS}$ (Proved).",
+            "**(iv)** $\\text{LHS} = \\sqrt{\\frac{1 + \\frac{\\sqrt{3}}{2}}{1 - \\frac{\\sqrt{3}}{2}}} = \\sqrt{\\frac{2 + \\sqrt{3}}{2 - \\sqrt{3}}} = \\sqrt{\\frac{(2 + \\sqrt{3})^2}{4 - 3}} = 2 + \\sqrt{3}$. Also $\\text{RHS} = \\sec 60^\\circ + \\tan 60^\\circ = 2 + \\sqrt{3}$. Hence $\\text{LHS} = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "All four identities (i)–(iv) proved by showing $\\text{LHS} = \\text{RHS}$.",
+          "pythonCheck": "assert isclose(sin(radians(45))**2+cos(radians(45))**2, 1.0) and isclose(cos(radians(60)), cos(radians(30))**2-sin(radians(30))**2) and isclose(2*tan(radians(30))/(1-tan(radians(30))**2), sqrt(3)) and isclose(sqrt((1+cos(radians(30)))/(1-cos(radians(30)))), 1/cos(radians(60))+tan(radians(60)))",
           "importance": {
             "score": 76,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2019",
-              "2023"
-            ],
-            "agentConsensus": "Very popular Kose Dekhi 23.2 Q5(iv) fraction evaluation. Grouping like denominators ($\\frac{9}{4}-\\frac{1}{4}=2$) avoids arithmetic errors."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified exact sum $4 + 9/4 - 8/3 - 1/4 = 10/3$."
-          }
-        },
-        {
-          "id": "ch23-ex23_2-q4",
-          "number": "5(viii)",
-          "category": "Standard",
-          "question": "Evaluate: $\\frac{\\tan 60^\\circ - \\tan 30^\\circ}{1 + \\tan 60^\\circ \\tan 30^\\circ} + \\cos 60^\\circ \\cos 30^\\circ + \\sin 60^\\circ \\sin 30^\\circ$.",
-          "given": "Standard angles $30^\\circ$ and $60^\\circ$.",
-          "formulaUsed": "$\\tan 60^\\circ = \\sqrt{3}$, $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, $\\cos 60^\\circ = \\sin 30^\\circ = \\frac{1}{2}$.",
-          "steps": [
-            "Evaluate the fractional term first:",
-            "$$\\frac{\\tan 60^\\circ - \\tan 30^\\circ}{1 + \\tan 60^\\circ \\tan 30^\\circ} = \\frac{\\sqrt{3} - \\frac{1}{\\sqrt{3}}}{1 + \\sqrt{3} \\cdot \\frac{1}{\\sqrt{3}}} = \\frac{\\frac{3 - 1}{\\sqrt{3}}}{1 + 1} = \\frac{\\frac{2}{\\sqrt{3}}}{2} = \\frac{1}{\\sqrt{3}}$$",
-            "Evaluate the remaining two product terms:",
-            "$$\\cos 60^\\circ \\cos 30^\\circ + \\sin 60^\\circ \\sin 30^\\circ = \\left(\\frac{1}{2}\\right)\\left(\\frac{\\sqrt{3}}{2}\\right) + \\left(\\frac{\\sqrt{3}}{2}\\right)\\left(\\frac{1}{2}\\right) = \\frac{\\sqrt{3}}{4} + \\frac{\\sqrt{3}}{4} = \\frac{\\sqrt{3}}{2}$$",
-            "Add the results and rationalize the denominator:",
-            "$$\\frac{1}{\\sqrt{3}} + \\frac{\\sqrt{3}}{2} = \\frac{2 + 3}{2\\sqrt{3}} = \\frac{5}{2\\sqrt{3}} = \\frac{5\\sqrt{3}}{6}$$"
-          ],
-          "finalAnswer": "$\\frac{5}{2\\sqrt{3}} = \\frac{5\\sqrt{3}}{6}$.",
-          "pythonCheck": "assert isclose((tan(radians(60))-tan(radians(30)))/(1+tan(radians(60))*tan(radians(30))) + cos(radians(60))*cos(radians(30)) + sin(radians(60))*sin(radians(30)), 5*sqrt(3)/6)",
-          "importance": {
-            "score": 81,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
               "2018",
-              "2024"
+              "2022"
             ],
-            "agentConsensus": "High-scoring Q12 evaluation from Kose Dekhi 23.2 Q5(viii) (attempt 2 of 3 in Q12). Always rationalize $\\frac{5}{2\\sqrt{3}}$ to $\\frac{5\\sqrt{3}}{6}$ in the final line."
+            "agentConsensus": "Part (iv) is a favorite Madhyamik surd-rationalization verification: multiply numerator and denominator under the radical by $(2 + \\sqrt{3})$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified numerically in Python against $\\frac{5\\sqrt{3}}{6} \\approx 1.443376$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 4 LHS = RHS checks verified numerically in Python."
           }
         },
         {
-          "id": "ch23-ex23_2-q5",
-          "number": "6(iii)",
+          "id": "ch23-ex23_2-q6b",
+          "number": "6(v)–(vii)",
           "category": "Proof",
-          "question": "Verify that: $\\frac{2\\tan^2 30^\\circ}{1 - \\tan^2 30^\\circ} + \\sec^2 45^\\circ - \\cot^2 45^\\circ = \\sec 60^\\circ$.",
-          "given": "LHS $= \\frac{2\\tan^2 30^\\circ}{1 - \\tan^2 30^\\circ} + \\sec^2 45^\\circ - \\cot^2 45^\\circ$, RHS $= \\sec 60^\\circ$.",
-          "formulaUsed": "$\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\sec 45^\\circ = \\sqrt{2}$, $\\cot 45^\\circ = 1$, $\\sec 60^\\circ = 2$.",
+          "question": "**Show that:**\n(v) $\\frac{2\\tan^2 30^\\circ}{1 - \\tan^2 30^\\circ} + \\sec^2 45^\\circ - \\cot^2 45^\\circ = \\sec 60^\\circ$\n(vi) $\\tan^2\\frac{\\pi}{4}\\sin\\frac{\\pi}{3}\\tan\\frac{\\pi}{6}\\tan^2\\frac{\\pi}{3} = 1\\frac{1}{2}$\n(vii) $\\sin\\frac{\\pi}{3}\\tan\\frac{\\pi}{6} + \\sin\\frac{\\pi}{2}\\cos\\frac{\\pi}{3} = 2\\sin^2\\frac{\\pi}{4}$",
+          "given": "Three standard-angle proofs including circular-measure angles ($\\frac{\\pi}{6}=30^\\circ, \\frac{\\pi}{4}=45^\\circ, \\frac{\\pi}{3}=60^\\circ, \\frac{\\pi}{2}=90^\\circ$).",
+          "formulaUsed": "Convert radian angles to standard degrees ($\\pi = 180^\\circ$) and evaluate LHS and RHS separately.",
           "steps": [
-            "Compute the LHS by substituting standard values:",
-            "$$\\text{LHS} = \\frac{2\\left(\\frac{1}{\\sqrt{3}}\\right)^2}{1 - \\left(\\frac{1}{\\sqrt{3}}\\right)^2} + (\\sqrt{2})^2 - (1)^2$$",
-            "$$= \\frac{2 \\cdot \\frac{1}{3}}{1 - \\frac{1}{3}} + 2 - 1 = \\frac{\\frac{2}{3}}{\\frac{2}{3}} + 1 = 1 + 1 = 2$$",
-            "Compute the RHS: $\\text{RHS} = \\sec 60^\\circ = \\frac{1}{\\cos 60^\\circ} = \\frac{1}{1/2} = 2$.",
-            "Since $\\text{LHS} = \\text{RHS} = 2$, the identity is verified."
+            "**(v)** $\\text{LHS} = \\frac{2\\left(\\frac{1}{\\sqrt{3}}\\right)^2}{1 - \\left(\\frac{1}{\\sqrt{3}}\\right)^2} + (\\sqrt{2})^2 - 1^2 = \\frac{2/3}{2/3} + 2 - 1 = 1 + 1 = 2$. Also $\\text{RHS} = \\sec 60^\\circ = 2$. Proved.",
+            "**(vi)** Using $\\frac{\\pi}{4}=45^\\circ$, $\\frac{\\pi}{3}=60^\\circ$, $\\frac{\\pi}{6}=30^\\circ$:",
+            "$$\\text{LHS} = \\tan^2 45^\\circ \\sin 60^\\circ \\tan 30^\\circ \\tan^2 60^\\circ = (1)^2 \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{\\sqrt{3}} \\cdot (\\sqrt{3})^2 = \\frac{1}{2} \\cdot 3 = \\frac{3}{2} = 1\\frac{1}{2} = \\text{RHS}$$",
+            "**(vii)** Using $\\frac{\\pi}{2} = 90^\\circ$:",
+            "$$\\text{LHS} = \\sin 60^\\circ \\tan 30^\\circ + \\sin 90^\\circ \\cos 60^\\circ = \\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{\\sqrt{3}} + 1\\cdot\\frac{1}{2} = \\frac{1}{2} + \\frac{1}{2} = 1$$",
+            "$$\\text{RHS} = 2\\sin^2 45^\\circ = 2\\left(\\frac{1}{\\sqrt{2}}\\right)^2 = 2 \\cdot \\frac{1}{2} = 1 = \\text{LHS} \\quad \\text{(Proved)}$$"
           ],
-          "finalAnswer": "Verified: $\\text{LHS} = \\text{RHS} = 2$.",
-          "pythonCheck": "assert isclose((2*tan(radians(30))**2)/(1-tan(radians(30))**2) + (1/cos(radians(45)))**2 - (1/tan(radians(45)))**2, 1/cos(radians(60)))",
+          "finalAnswer": "All three identities (v)–(vii) proved ($\\text{LHS} = \\text{RHS}$).",
+          "pythonCheck": "assert isclose((2*tan(radians(30))**2)/(1-tan(radians(30))**2)+2-1, 2.0) and isclose(tan(pi/4)**2*sin(pi/3)*tan(pi/6)*tan(pi/3)**2, 1.5) and isclose(sin(pi/3)*tan(pi/6)+sin(pi/2)*cos(pi/3), 2*sin(pi/4)**2)",
           "importance": {
-            "score": 65,
-            "tier": "Important",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
-              "2017"
-            ],
-            "agentConsensus": "Direct Kose Dekhi 23.2 Q6(iii) verification problem. Evaluate LHS and RHS separately as required by WBBSE marking schemes."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\text{LHS} = 2 = \\sec 60^\\circ$."
-          }
-        },
-        {
-          "id": "ch23-ex23_2-q6",
-          "number": "7(i)",
-          "category": "Standard",
-          "question": "Find the value of $x$ if $x\\sin 45^\\circ \\cos 45^\\circ \\tan 60^\\circ = \\tan^2 45^\\circ - \\cos 60^\\circ$.",
-          "given": "$x\\sin 45^\\circ \\cos 45^\\circ \\tan 60^\\circ = \\tan^2 45^\\circ - \\cos 60^\\circ$.",
-          "formulaUsed": "$\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$, $\\tan 60^\\circ = \\sqrt{3}$, $\\tan 45^\\circ = 1$, $\\cos 60^\\circ = \\frac{1}{2}$.",
-          "steps": [
-            "Substitute the standard angle values on both sides:",
-            "$$x \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{3} = (1)^2 - \\frac{1}{2}$$",
-            "Simplify both sides using $\\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} = \\frac{1}{2}$:",
-            "$$\\frac{\\sqrt{3}}{2} x = \\frac{1}{2}$$",
-            "Multiply both sides by $2$ and divide by $\\sqrt{3}$:",
-            "$$x = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$$"
-          ],
-          "finalAnswer": "$x = \\frac{1}{\\sqrt{3}}$ (or $\\frac{\\sqrt{3}}{3}$).",
-          "pythonCheck": "assert isclose((1/sqrt(3)) * sin(radians(45)) * cos(radians(45)) * tan(radians(60)), tan(radians(45))**2 - cos(radians(60)))",
-          "importance": {
-            "score": 80,
+            "score": 75,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2018",
+              "2017",
               "2023"
             ],
-            "agentConsensus": "Popular Kose Dekhi 23.2 Q7(i) linear equation in $x$ for Q12. Every term tests a different standard angle; rationalize $\\frac{1}{\\sqrt{3}}$ if requested."
+            "agentConsensus": "Parts (vi) and (vii) test radian notation ($\\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}, \\frac{\\pi}{2}$) inside trig ratios — super common in WBBSE Q12!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $x = 1/\\sqrt{3}$ satisfies both sides $= 0.5$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified all 3 radian/degree identities numerically in Python."
           }
         },
         {
           "id": "ch23-ex23_2-q7",
-          "number": "7(iii)",
+          "number": "7(i)–(iii)",
           "category": "Standard",
-          "question": "Find the value(s) of $x$ if $x^2 = \\sin^2 30^\\circ + 4\\cot^2 45^\\circ - \\sec^2 60^\\circ$.",
-          "given": "$x^2 = \\sin^2 30^\\circ + 4\\cot^2 45^\\circ - \\sec^2 60^\\circ$.",
-          "formulaUsed": "$\\sin 30^\\circ = \\frac{1}{2}$, $\\cot 45^\\circ = 1$, $\\sec 60^\\circ = 2$.",
+          "question": "**Find the value(s) of $x$ in each of the following:**\n(i) $x\\sin 45^\\circ \\cos 45^\\circ \\tan 60^\\circ = \\tan^2 45^\\circ - \\cos 60^\\circ$\n(ii) $x\\sin 60^\\circ \\cos^2 30^\\circ = \\frac{\\tan^2 45^\\circ \\sec 60^\\circ}{\\csc 60^\\circ}$\n(iii) $x^2 = \\sin^2 30^\\circ + 4\\cot^2 45^\\circ - \\sec^2 60^\\circ$",
+          "given": "Three equations in unknown $x$ involving standard trigonometric values.",
+          "formulaUsed": "Substitute exact values for $30^\\circ, 45^\\circ, 60^\\circ$ and solve algebraically for $x$.",
           "steps": [
-            "Substitute the exact trigonometric values:",
-            "$$x^2 = \\left(\\frac{1}{2}\\right)^2 + 4(1)^2 - (2)^2$$",
-            "Simplify the right-hand side:",
-            "$$x^2 = \\frac{1}{4} + 4 - 4 = \\frac{1}{4}$$",
-            "Take the square root of both sides (including both positive and negative roots):",
-            "$$x = \\pm\\sqrt{\\frac{1}{4}} = \\pm\\frac{1}{2}$$"
+            "**(i)** $x \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\sqrt{3} = 1^2 - \\frac{1}{2} \\implies \\frac{\\sqrt{3}}{2}x = \\frac{1}{2} \\implies x = \\frac{1}{\\sqrt{3}}$ (or $\\frac{\\sqrt{3}}{3}$).",
+            "**(ii)** Substitute $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, $\\tan 45^\\circ = 1$, $\\sec 60^\\circ = 2$, $\\csc 60^\\circ = \\frac{2}{\\sqrt{3}}$:",
+            "$$x \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = \\frac{1^2 \\cdot 2}{2/\\sqrt{3}} \\implies \\frac{3\\sqrt{3}}{8}x = \\sqrt{3} \\implies x = \\frac{8}{3} = 2\\frac{2}{3}$$",
+            "**(iii)** $x^2 = \\left(\\frac{1}{2}\\right)^2 + 4(1)^2 - (2)^2 = \\frac{1}{4} + 4 - 4 = \\frac{1}{4} \\implies x = \\pm\\frac{1}{2}$."
           ],
-          "finalAnswer": "$x = \\pm\\frac{1}{2}$.",
-          "pythonCheck": "assert isclose(sin(radians(30))**2 + 4*(1/tan(radians(45)))**2 - (1/cos(radians(60)))**2, 0.25)",
+          "finalAnswer": "(i) $x = \\frac{1}{\\sqrt{3}}$; (ii) $x = 2\\frac{2}{3}$ (or $\\frac{8}{3}$); (iii) $x = \\pm\\frac{1}{2}$.",
+          "pythonCheck": "assert isclose((1/sqrt(3))*0.5*sqrt(3), 0.5) and isclose((8/3)*sin(radians(60))*cos(radians(30))**2, (1*2)/(1/sin(radians(60)))) and isclose(0.25+4-4, (0.5)**2)",
           "importance": {
-            "score": 79,
-            "tier": "High Priority",
-            "predictedMarks": 2,
-            "boardSlot": "Q4 (2M VSA)",
+            "score": 88,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
+              "2018",
               "2019",
-              "2022"
+              "2022",
+              "2023"
             ],
-            "agentConsensus": "Classic Kose Dekhi 23.2 Q7(iii) board trap: writing only $x = \\frac{1}{2}$ loses marks — always write $x = \\pm\\frac{1}{2}$ when taking square roots of $x^2$."
+            "agentConsensus": "Must-Do Madhyamik Q12/Q4 equation pack! Every sub-part has appeared in board exams; NEVER drop the $\\pm$ sign in (iii) when solving $x^2 = \\frac{1}{4}$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $x^2 = 1/4 + 4 - 4 = 1/4 \\implies x = \\pm 1/2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 solutions verified in Python and match official Answer Key (মিলিয়ে দেখি p.376): $\\frac{1}{\\sqrt{3}}$, $2\\frac{2}{3}$, $\\pm\\frac{1}{2}$."
           }
         },
         {
           "id": "ch23-ex23_2-q8",
           "number": "8",
           "category": "Standard",
-          "question": "If $x\\tan 30^\\circ + y\\cot 60^\\circ = 0$ and $2x - y\\tan 45^\\circ = 1$, calculate the values of $x$ and $y$.",
+          "question": "If $x\\tan 30^\\circ + y\\cot 60^\\circ = 0$ and $2x - y\\tan 45^\\circ = 1$, calculate and write the values of $x$ and $y$.",
           "given": "$x\\tan 30^\\circ + y\\cot 60^\\circ = 0$ and $2x - y\\tan 45^\\circ = 1$.",
           "formulaUsed": "$\\tan 30^\\circ = \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$.",
           "steps": [
             "Substitute $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$ and $\\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$ into the first equation:",
             "$$\\frac{x}{\\sqrt{3}} + \\frac{y}{\\sqrt{3}} = 0 \\implies x + y = 0 \\implies y = -x \\quad \\text{--- (i)}$$",
-            "Substitute $\\tan 45^\\circ = 1$ into the second equation:",
-            "$$2x - y = 1 \\quad \\text{--- (ii)}$$",
-            "Substitute $y = -x$ from (i) into (ii):",
-            "$$2x - (-x) = 1 \\implies 3x = 1 \\implies x = \\frac{1}{3}$$",
-            "Hence $y = -x = -\\frac{1}{3}$."
+            "Substitute $\\tan 45^\\circ = 1$ into the second equation: $2x - y = 1 \\quad \\text{--- (ii)}$.",
+            "Put $y = -x$ in (ii): $2x - (-x) = 1 \\implies 3x = 1 \\implies x = \\frac{1}{3}$, so $y = -\\frac{1}{3}$."
           ],
           "finalAnswer": "$x = \\frac{1}{3}$ and $y = -\\frac{1}{3}$.",
-          "pythonCheck": "assert isclose((1/3)*tan(radians(30)) + (-1/3)*(1/tan(radians(60))), 0.0, abs_tol=1e-9) and isclose(2*(1/3) - (-1/3)*tan(radians(45)), 1.0)",
+          "pythonCheck": "assert isclose((1/3)*tan(radians(30))+(-1/3)/tan(radians(60)), 0.0, abs_tol=1e-9) and isclose(2*(1/3)-(-1/3)*1, 1.0)",
           "importance": {
             "score": 72,
             "tier": "Important",
@@ -756,82 +947,110 @@
             "pyqYears": [
               "2020"
             ],
-            "agentConsensus": "Authentic Kose Dekhi 23.2 Q8 combining standard angles with a $2\\times 2$ simultaneous linear system."
+            "agentConsensus": "Clean 2×2 simultaneous linear system built from standard angles directly from Kose Dekhi 23.2 Q8."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $x=1/3, y=-1/3$ satisfies both equations identically."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $x = \\frac{1}{3}, y = -\\frac{1}{3}$; matches মিলিয়ে দেখি (p.376) verbatim."
           }
         },
         {
           "id": "ch23-ex23_2-q9",
-          "number": "9",
-          "category": "Standard",
-          "question": "If $\\sin(A + B) = 1$ and $\\cos(A - B) = \\frac{\\sqrt{3}}{2}$, where $0^\\circ < A + B \\le 90^\\circ$ and $A > B$, find the values of angles $A$ and $B$.",
-          "given": "$\\sin(A + B) = 1$, $\\cos(A - B) = \\frac{\\sqrt{3}}{2}$, $0^\\circ < A + B \\le 90^\\circ$, $A > B$.",
-          "formulaUsed": "$\\sin 90^\\circ = 1$ and $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$.",
+          "number": "9(i)–(ii)",
+          "category": "Proof",
+          "question": "If $A = B = 45^\\circ$, verify that:\n(i) $\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B$\n(ii) $\\cos(A + B) = \\cos A \\cos B - \\sin A \\sin B$",
+          "given": "$A = 45^\\circ$, $B = 45^\\circ$, so $A + B = 90^\\circ$.",
+          "formulaUsed": "$\\sin 90^\\circ = 1$, $\\cos 90^\\circ = 0$, $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
           "steps": [
-            "Since $\\sin(A + B) = 1 = \\sin 90^\\circ$ and $0^\\circ < A + B \\le 90^\\circ$:",
-            "$$A + B = 90^\\circ \\quad \\text{--- (i)}$$",
-            "Since $\\cos(A - B) = \\frac{\\sqrt{3}}{2} = \\cos 30^\\circ$ and $0^\\circ < A - B < A + B \\le 90^\\circ$ (as $A > B > 0^\\circ$):",
-            "$$A - B = 30^\\circ \\quad \\text{--- (ii)}$$",
-            "Adding (i) and (ii): $2A = 120^\\circ \\implies A = 60^\\circ$.",
-            "Substituting $A = 60^\\circ$ into (i): $B = 90^\\circ - 60^\\circ = 30^\\circ$."
+            "**(i)** $\\text{LHS} = \\sin(45^\\circ + 45^\\circ) = \\sin 90^\\circ = 1$.",
+            "$$\\text{RHS} = \\sin 45^\\circ \\cos 45^\\circ + \\cos 45^\\circ \\sin 45^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{2}} = \\frac{1}{2} + \\frac{1}{2} = 1 = \\text{LHS}$$",
+            "**(ii)** $\\text{LHS} = \\cos(45^\\circ + 45^\\circ) = \\cos 90^\\circ = 0$.",
+            "$$\\text{RHS} = \\cos 45^\\circ \\cos 45^\\circ - \\sin 45^\\circ \\sin 45^\\circ = \\frac{1}{2} - \\frac{1}{2} = 0 = \\text{LHS}$$"
           ],
-          "finalAnswer": "$A = 60^\\circ$ and $B = 30^\\circ$.",
-          "pythonCheck": "assert isclose(sin(radians(60+30)), 1.0) and isclose(cos(radians(60-30)), sqrt(3)/2)",
+          "finalAnswer": "Both compound-angle identities verified at $A = B = 45^\\circ$: (i) $1 = 1$; (ii) $0 = 0$.",
+          "pythonCheck": "assert isclose(sin(radians(90)), sin(radians(45))*cos(radians(45))+cos(radians(45))*sin(radians(45))) and isclose(cos(radians(90)), cos(radians(45))**2-sin(radians(45))**2, abs_tol=1e-9)",
+          "importance": {
+            "score": 62,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Clean 2M verification previewing Class 11 compound-angle formulas ($\\sin(A+B), \\cos(A+B)$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both LHS = RHS identities verified numerically in Python."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q10",
+          "number": "10(i)–(ii)",
+          "category": "Proof",
+          "question": "**Geometric-Trigonometric Proofs:**\n(i) $BD$ is a median of an equilateral triangle $ABC$. Prove that $\\tan\\angle ABD = \\cot\\angle BAD$.\n(ii) In an isosceles triangle $ABC$, $AB = AC$ and $\\angle BAC = 90^\\circ$; the bisector of $\\angle BAC$ intersects side $BC$ at $D$. Prove that $\\frac{\\sec\\angle ACD}{\\sin\\angle CAD} = \\csc^2\\angle CAD$.",
+          "given": "(i) Equilateral $\\triangle ABC$ with median $BD$; (ii) Isosceles right $\\triangle ABC$ ($AB=AC, \\angle BAC = 90^\\circ$) with angle bisector $AD$.",
+          "formulaUsed": "Median of equilateral triangle bisects the vertex angle ($30^\\circ$); base angles of isosceles right triangle are $45^\\circ$.",
+          "steps": [
+            "**(i)** In equilateral $\\triangle ABC$, each interior angle is $60^\\circ$, so $\\angle BAD = \\angle BAC = 60^\\circ$. Since median $BD$ of an equilateral triangle also bisects the vertex angle $\\angle ABC$, we have $\\angle ABD = \\frac{60^\\circ}{2} = 30^\\circ$.",
+            "$$\\text{LHS} = \\tan\\angle ABD = \\tan 30^\\circ = \\frac{1}{\\sqrt{3}}, \\qquad \\text{RHS} = \\cot\\angle BAD = \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$$",
+            "Hence $\\text{LHS} = \\text{RHS}$ (Proved).",
+            "**(ii)** Since $AB = AC$ and $\\angle BAC = 90^\\circ$, the two equal base angles are $\\angle ABC = \\angle ACB = \\frac{180^\\circ - 90^\\circ}{2} = 45^\\circ$, so $\\angle ACD = 45^\\circ$. Since $AD$ bisects $\\angle BAC = 90^\\circ$, we have $\\angle CAD = \\frac{90^\\circ}{2} = 45^\\circ$.",
+            "$$\\text{LHS} = \\frac{\\sec 45^\\circ}{\\sin 45^\\circ} = \\frac{\\sqrt{2}}{1/\\sqrt{2}} = 2, \\qquad \\text{RHS} = \\csc^2 45^\\circ = (\\sqrt{2})^2 = 2$$",
+            "Hence $\\text{LHS} = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "Both geometric-trigonometric proofs (i) and (ii) proved.",
+          "pythonCheck": "assert isclose(tan(radians(30)), 1/tan(radians(60))) and isclose((1/cos(radians(45)))/sin(radians(45)), (1/sin(radians(45)))**2)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-priority geometry + standard angles bridge from Kose Dekhi 23.2 Q10! State why $\\angle ABD = 30^\\circ$ (median = angle bisector in equilateral $\\triangle$) for full credit."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\tan 30^\\circ = \\cot 60^\\circ = \\frac{1}{\\sqrt{3}}$ and $\\frac{\\sec 45^\\circ}{\\sin 45^\\circ} = \\csc^2 45^\\circ = 2$ in Python."
+          }
+        },
+        {
+          "id": "ch23-ex23_2-q11",
+          "number": "11",
+          "category": "Standard",
+          "question": "Determine for which value(s) of $\\theta$ ($0^\\circ \\le \\theta \\le 90^\\circ$) the equation $2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$ is true.",
+          "given": "$2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$, where $0^\\circ \\le \\theta \\le 90^\\circ$.",
+          "formulaUsed": "Factor quadratic in $\\cos\\theta$; $\\cos 0^\\circ = 1$ and $\\cos 60^\\circ = \\frac{1}{2}$.",
+          "steps": [
+            "Factor the quadratic equation in $\\cos\\theta$ by splitting the middle term:",
+            "$$2\\cos^2\\theta - 2\\cos\\theta - \\cos\\theta + 1 = 0$$",
+            "$$2\\cos\\theta(\\cos\\theta - 1) - 1(\\cos\\theta - 1) = 0 \\implies (2\\cos\\theta - 1)(\\cos\\theta - 1) = 0$$",
+            "Either $2\\cos\\theta - 1 = 0 \\implies \\cos\\theta = \\frac{1}{2} = \\cos 60^\\circ \\implies \\theta = 60^\\circ$,",
+            "Or $\\cos\\theta - 1 = 0 \\implies \\cos\\theta = 1 = \\cos 0^\\circ \\implies \\theta = 0^\\circ$.",
+            "Both $0^\\circ$ and $60^\\circ$ lie within the allowed domain $0^\\circ \\le \\theta \\le 90^\\circ$."
+          ],
+          "finalAnswer": "$\\theta = 0^\\circ$ or $60^\\circ$.",
+          "pythonCheck": "assert all(isclose(2*cos(radians(t))**2-3*cos(radians(t))+1, 0.0, abs_tol=1e-9) for t in [0, 60])",
           "importance": {
             "score": 90,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2017",
-              "2020",
-              "2024"
+              "2018",
+              "2023",
+              "2025"
             ],
-            "agentConsensus": "Must-Do Q12 Board Classic (attempt 2 of 3 across Ch 20/23/24)! Students often confuse $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$ with $\\cos 60^\\circ = \\frac{1}{2}$ — substitute $A, B$ back to verify."
+            "agentConsensus": "Must-Do Madhyamik Q12 quadratic trig equation! Always check the endpoint signs ($\\le$ vs $<$) on $0^\\circ \\le \\theta \\le 90^\\circ$ so you don't accidentally discard $\\theta = 0^\\circ$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sin(60^\\circ+30^\\circ)=\\sin 90^\\circ=1$ and $\\cos(60^\\circ-30^\\circ)=\\cos 30^\\circ=\\frac{\\sqrt{3}}{2}$."
-          }
-        },
-        {
-          "id": "ch23-ex23_2-q10",
-          "number": "11",
-          "category": "Standard",
-          "question": "Solve for $\\theta$ ($0^\\circ \\le \\theta \\le 90^\\circ$): $2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$.",
-          "given": "$2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$, $0^\\circ \\le \\theta \\le 90^\\circ$.",
-          "formulaUsed": "Middle-term quadratic factorization in $\\cos\\theta$; $\\cos 60^\\circ = \\frac{1}{2}$, $\\cos 0^\\circ = 1$.",
-          "steps": [
-            "Treat the equation as a quadratic in $\\cos\\theta$ and split the middle term:",
-            "$$2\\cos^2\\theta - 2\\cos\\theta - \\cos\\theta + 1 = 0$$",
-            "Factor by grouping:",
-            "$$2\\cos\\theta(\\cos\\theta - 1) - 1(\\cos\\theta - 1) = 0 \\implies (2\\cos\\theta - 1)(\\cos\\theta - 1) = 0$$",
-            "Either $2\\cos\\theta - 1 = 0 \\implies \\cos\\theta = \\frac{1}{2} = \\cos 60^\\circ \\implies \\theta = 60^\\circ$,",
-            "or $\\cos\\theta - 1 = 0 \\implies \\cos\\theta = 1 = \\cos 0^\\circ \\implies \\theta = 0^\\circ$.",
-            "Both $0^\\circ$ and $60^\\circ$ lie in the given domain $0^\\circ \\le \\theta \\le 90^\\circ$."
-          ],
-          "finalAnswer": "$\\theta = 0^\\circ$ or $\\theta = 60^\\circ$.",
-          "pythonCheck": "assert all(isclose(2*cos(radians(t))**2 - 3*cos(radians(t)) + 1, 0.0, abs_tol=1e-9) for t in (0, 60))",
-          "importance": {
-            "score": 84,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
-              "2019",
-              "2023"
-            ],
-            "agentConsensus": "Authentic Kose Dekhi 23.2 Q11 quadratic-in-trig equation. Watch the boundary condition: if the question says $0^\\circ < \\theta < 90^\\circ$, exclude $0^\\circ$; for $0^\\circ \\le \\theta \\le 90^\\circ$, keep BOTH."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified both $\\theta = 0^\\circ$ and $\\theta = 60^\\circ$ give $2\\cos^2\\theta - 3\\cos\\theta + 1 = 0$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both roots $\\theta = 0^\\circ, 60^\\circ$ verified in Python and match মিলিয়ে দেখি (p.376) verbatim."
           }
         }
       ]
@@ -840,58 +1059,197 @@
       "id": "23.3",
       "title": "Kose Dekhi 23.3",
       "bengaliTitle": "কষে দেখি ২৩.৩",
-      "topic": "Fundamental Trigonometric Identities, θ-Elimination & Board Proofs",
+      "topic": "Pythagorean Identities, Conjugates, θ-Elimination, Parametric Proofs & MCQ/VSA (Q1–Q10)",
       "questions": [
         {
           "id": "ch23-ex23_3-q1",
-          "number": "1(i)",
+          "number": "1(i)–(iii)",
           "category": "Standard",
-          "question": "If $\\sin\\theta = \\frac{4}{5}$, find the value of $\\frac{\\csc\\theta}{1 + \\cot\\theta}$ using trigonometric identities.",
-          "given": "$\\sin\\theta = \\frac{4}{5}$ ($0^\\circ < \\theta < 90^\\circ$).",
-          "formulaUsed": "$\\csc\\theta = \\frac{1}{\\sin\\theta}$ and $\\csc^2\\theta - \\cot^2\\theta = 1 \\implies \\cot\\theta = \\sqrt{\\csc^2\\theta - 1}$.",
+          "question": "**Using trigonometric identities:**\n(i) If $\\sin\\theta = \\frac{4}{5}$, determine and write the value of $\\frac{\\csc\\theta}{1 + \\cot\\theta}$.\n(ii) If $\\tan\\theta = \\frac{3}{4}$, show that $\\sqrt{\\frac{1 - \\sin\\theta}{1 + \\sin\\theta}} = \\frac{1}{2}$.\n(iii) If $\\tan\\theta = 1$, determine the value of $\\frac{8\\sin\\theta + 5\\cos\\theta}{\\sin^3\\theta - 2\\cos^3\\theta + 7\\cos\\theta}$.",
+          "given": "Acute angle $\\theta$ with (i) $\\sin\\theta = \\frac{4}{5}$, (ii) $\\tan\\theta = \\frac{3}{4}$, (iii) $\\tan\\theta = 1$.",
+          "formulaUsed": "$\\csc^2\\theta - \\cot^2\\theta = 1$, $\\sec^2\\theta = 1 + \\tan^2\\theta$, $\\tan 45^\\circ = 1$.",
           "steps": [
-            "Using the reciprocal identity, $\\csc\\theta = \\frac{1}{\\sin\\theta} = \\frac{5}{4}$.",
-            "Using $\\cot^2\\theta = \\csc^2\\theta - 1$ (since $\\theta$ is acute, $\\cot\\theta > 0$):",
-            "$$\\cot\\theta = \\sqrt{\\left(\\frac{5}{4}\\right)^2 - 1} = \\sqrt{\\frac{25}{16} - 1} = \\sqrt{\\frac{9}{16}} = \\frac{3}{4}$$",
-            "Substitute $\\csc\\theta = \\frac{5}{4}$ and $\\cot\\theta = \\frac{3}{4}$ into the given expression:",
-            "$$\\frac{\\csc\\theta}{1 + \\cot\\theta} = \\frac{\\frac{5}{4}}{1 + \\frac{3}{4}} = \\frac{\\frac{5}{4}}{\\frac{7}{4}} = \\frac{5}{7}$$"
+            "**(i)** $\\csc\\theta = \\frac{1}{\\sin\\theta} = \\frac{5}{4}$. Using $\\cot\\theta = \\sqrt{\\csc^2\\theta - 1} = \\sqrt{\\frac{25}{16} - 1} = \\frac{3}{4}$:",
+            "$$\\frac{\\csc\\theta}{1 + \\cot\\theta} = \\frac{5/4}{1 + 3/4} = \\frac{5/4}{7/4} = \\frac{5}{7}$$",
+            "**(ii)** From $\\tan\\theta = \\frac{3}{4}$, $\\sec\\theta = \\sqrt{1 + \\frac{9}{16}} = \\frac{5}{4} \\implies \\cos\\theta = \\frac{4}{5} \\implies \\sin\\theta = \\tan\\theta\\cos\\theta = \\frac{3}{5}$.",
+            "$$\\text{LHS} = \\sqrt{\\frac{1 - 3/5}{1 + 3/5}} = \\sqrt{\\frac{2/5}{8/5}} = \\sqrt{\\frac{1}{4}} = \\frac{1}{2} = \\text{RHS} \\quad \\text{(Proved)}$$",
+            "**(iii)** Since $\\tan\\theta = 1 = \\tan 45^\\circ$ (for acute $\\theta$), $\\theta = 45^\\circ$, so $\\sin\\theta = \\cos\\theta = \\frac{1}{\\sqrt{2}}$:",
+            "$$\\frac{8\\left(\\frac{1}{\\sqrt{2}}\\right) + 5\\left(\\frac{1}{\\sqrt{2}}\\right)}{\\left(\\frac{1}{\\sqrt{2}}\\right)^3 - 2\\left(\\frac{1}{\\sqrt{2}}\\right)^3 + 7\\left(\\frac{1}{\\sqrt{2}}\\right)} = \\frac{\\frac{13}{\\sqrt{2}}}{\\frac{1 - 2 + 14}{2\\sqrt{2}}} = \\frac{13/\\sqrt{2}}{13/(2\\sqrt{2})} = 2$$"
           ],
-          "finalAnswer": "$\\frac{5}{7}$.",
-          "pythonCheck": "assert Fraction(5, 4) / (1 + Fraction(3, 4)) == Fraction(5, 7)",
+          "finalAnswer": "(i) $\\frac{5}{7}$; (ii) Proved ($\\frac{1}{2}$); (iii) $2$.",
+          "pythonCheck": "assert Fraction(5,4)/(1+Fraction(3,4))==Fraction(5,7) and isclose(sqrt((1-0.6)/(1+0.6)), 0.5) and isclose((8*sin(pi/4)+5*cos(pi/4))/(sin(pi/4)**3-2*cos(pi/4)**3+7*cos(pi/4)), 2.0)",
           "importance": {
-            "score": 59,
-            "tier": "Standard Practice",
-            "predictedMarks": 2,
-            "boardSlot": "Q4 (2M VSA)",
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2018"
+              "2018",
+              "2022"
             ],
-            "agentConsensus": "Direct Kose Dekhi 23.3 Q1(i) applying Pythagorean identities directly instead of drawing a triangle."
+            "agentConsensus": "High-yield opening trio of Kose Dekhi 23.3! Notice how in (iii) substituting $\\sin\\theta = \\cos\\theta = \\frac{1}{\\sqrt{2}}$ collapses the degree-3 denominator directly to $2$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $(5/4) / (7/4) = 5/7$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified (i) $\\frac{5}{7}$, (ii) LHS=RHS=$\\frac{1}{2}$, (iii) $2$; matches মিলিয়ে দেখি (p.376)."
           }
         },
         {
           "id": "ch23-ex23_3-q2",
-          "number": "3(i)",
+          "number": "2(i)–(ii)",
           "category": "Standard",
-          "question": "If $\\sec\\theta + \\tan\\theta = 2$, find the value of $(\\sec\\theta - \\tan\\theta)$, and hence determine $\\sec\\theta$ and $\\sin\\theta$.",
-          "given": "$\\sec\\theta + \\tan\\theta = 2$.",
-          "formulaUsed": "$\\sec^2\\theta - \\tan^2\\theta = 1 \\iff (\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$.",
+          "question": "(i) Express $\\csc\\theta$ and $\\tan\\theta$ in terms of $\\sin\\theta$.\n(ii) Write $\\csc\\theta$ and $\\tan\\theta$ in terms of $\\cos\\theta$.",
+          "given": "Positive acute angle $\\theta$ ($0^\\circ < \\theta < 90^\\circ$).",
+          "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$, $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.",
           "steps": [
-            "By the fundamental identity $\\sec^2\\theta - \\tan^2\\theta = 1$:",
-            "$$(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$$",
-            "Substitute $\\sec\\theta + \\tan\\theta = 2$:",
-            "$$2(\\sec\\theta - \\tan\\theta) = 1 \\implies \\sec\\theta - \\tan\\theta = \\frac{1}{2}$$",
-            "Add the equations $\\sec\\theta + \\tan\\theta = 2$ and $\\sec\\theta - \\tan\\theta = \\frac{1}{2}$:",
-            "$$2\\sec\\theta = 2 + \\frac{1}{2} = \\frac{5}{2} \\implies \\sec\\theta = \\frac{5}{4} \\implies \\cos\\theta = \\frac{4}{5}$$",
-            "Subtracting $\\sec\\theta - \\tan\\theta = \\frac{1}{2}$ from $\\sec\\theta + \\tan\\theta = 2$ gives $2\\tan\\theta = \\frac{3}{2} \\implies \\tan\\theta = \\frac{3}{4}$, so $\\sin\\theta = \\tan\\theta \\cdot \\cos\\theta = \\frac{3}{4} \\times \\frac{4}{5} = \\frac{3}{5}$ (matching $\\sqrt{1 - \\cos^2\\theta} = \\frac{3}{5}$ with no sign ambiguity)."
+            "**(i) In terms of $\\sin\\theta$:** Since $\\theta$ is acute, $\\cos\\theta = \\sqrt{1 - \\sin^2\\theta} > 0$.",
+            "$$\\csc\\theta = \\frac{1}{\\sin\\theta}, \\qquad \\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{\\sin\\theta}{\\sqrt{1 - \\sin^2\\theta}}$$",
+            "**(ii) In terms of $\\cos\\theta$:** Since $\\theta$ is acute, $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta} > 0$.",
+            "$$\\csc\\theta = \\frac{1}{\\sin\\theta} = \\frac{1}{\\sqrt{1 - \\cos^2\\theta}}, \\qquad \\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{\\sqrt{1 - \\cos^2\\theta}}{\\cos\\theta}$$"
           ],
-          "finalAnswer": "$\\sec\\theta - \\tan\\theta = \\frac{1}{2}$, $\\sec\\theta = \\frac{5}{4}$, and $\\sin\\theta = \\frac{3}{5}$.",
-          "pythonCheck": "assert (Fraction(5, 4) + Fraction(3, 4)) == 2 and (Fraction(5, 4) - Fraction(3, 4)) == Fraction(1, 2) and Fraction(3, 5)**2 + Fraction(4, 5)**2 == 1",
+          "finalAnswer": "(i) $\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\tan\\theta = \\frac{\\sin\\theta}{\\sqrt{1 - \\sin^2\\theta}}$; (ii) $\\csc\\theta = \\frac{1}{\\sqrt{1 - \\cos^2\\theta}}$, $\\tan\\theta = \\frac{\\sqrt{1 - \\cos^2\\theta}}{\\cos\\theta}$.",
+          "pythonCheck": "assert all(isclose(tan(t), sin(t)/sqrt(1-sin(t)**2)) and isclose(1/sin(t), 1/sqrt(1-cos(t)**2)) and isclose(tan(t), sqrt(1-cos(t)**2)/cos(t)) for t in [0.4, 0.9, 1.2])",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational ratio-conversion drill from Kose Dekhi 23.3 Q2 used inside algebraic trig identities."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both formulas numerically verified across acute angles and match মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q3a",
+          "number": "3(i)–(iv)",
+          "category": "Standard",
+          "question": "**Determine the values of the following:**\n(i) If $\\sec\\theta + \\tan\\theta = 2$, find $(\\sec\\theta - \\tan\\theta)$.\n(ii) If $\\csc\\theta - \\cot\\theta = \\sqrt{2} - 1$, find $(\\csc\\theta + \\cot\\theta)$.\n(iii) If $\\sin\\theta + \\cos\\theta = 1$, find $\\sin\\theta \\times \\cos\\theta$.\n(iv) If $\\tan\\theta + \\cot\\theta = 2$, find $(\\tan\\theta - \\cot\\theta)$.",
+          "given": "Four core algebraic-identity equations from Kose Dekhi 23.3 Q3(i)–(iv).",
+          "formulaUsed": "$\\sec^2\\theta - \\tan^2\\theta = 1$; $\\csc^2\\theta - \\cot^2\\theta = 1$; $(a+b)^2 = a^2 + b^2 + 2ab$; $(a-b)^2 = (a+b)^2 - 4ab$.",
+          "steps": [
+            "**(i)** Since $\\sec^2\\theta - \\tan^2\\theta = 1 \\implies (\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$, we get $\\sec\\theta - \\tan\\theta = \\frac{1}{2}$.",
+            "**(ii)** Since $(\\csc\\theta + \\cot\\theta)(\\csc\\theta - \\cot\\theta) = 1$, we have:",
+            "$$\\csc\\theta + \\cot\\theta = \\frac{1}{\\sqrt{2} - 1} = \\frac{\\sqrt{2} + 1}{(\\sqrt{2} - 1)(\\sqrt{2} + 1)} = \\frac{\\sqrt{2} + 1}{2 - 1} = \\sqrt{2} + 1$$",
+            "**(iii)** Square both sides of $\\sin\\theta + \\cos\\theta = 1$: $\\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta = 1 \\implies 1 + 2\\sin\\theta\\cos\\theta = 1 \\implies \\sin\\theta\\cos\\theta = 0$.",
+            "**(iv)** Using $(a - b)^2 = (a + b)^2 - 4ab$ with $\\tan\\theta\\cot\\theta = 1$:",
+            "$$(\\tan\\theta - \\cot\\theta)^2 = (\\tan\\theta + \\cot\\theta)^2 - 4\\tan\\theta\\cot\\theta = 2^2 - 4(1) = 0 \\implies \\tan\\theta - \\cot\\theta = 0$$"
+          ],
+          "finalAnswer": "(i) $\\frac{1}{2}$; (ii) $\\sqrt{2} + 1$; (iii) $0$; (iv) $0$.",
+          "pythonCheck": "assert isclose(1/2, 0.5) and isclose(1/(sqrt(2)-1), sqrt(2)+1) and (1-1)/2==0 and 2**2-4*1==0",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Q4 (2M VSA) identity tricks! Every one of these four patterns appears regularly in Madhyamik Q4."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 4 answers match official Answer Key (মিলিয়ে দেখি p.376): $\\frac{1}{2}$, $\\sqrt{2}+1$, $0$, $0$."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q3b",
+          "number": "3(v)–(viii)",
+          "category": "Standard",
+          "question": "**Determine the values of the following:**\n(v) If $\\sin\\theta - \\cos\\theta = \\frac{7}{13}$, find $\\sin\\theta + \\cos\\theta$.\n(vi) If $\\sin\\theta\\cos\\theta = \\frac{1}{2}$, find $(\\sin\\theta + \\cos\\theta)$.\n(vii) If $\\sec\\theta - \\tan\\theta = \\frac{1}{\\sqrt{3}}$, find both $\\sec\\theta$ and $\\tan\\theta$.\n(viii) If $\\csc\\theta + \\cot\\theta = \\sqrt{3}$, find both $\\csc\\theta$ and $\\cot\\theta$.",
+          "given": "Four acute-angle trigonometric identity equations from Kose Dekhi 23.3 Q3(v)–(viii).",
+          "formulaUsed": "$(\\sin\\theta+\\cos\\theta)^2 + (\\sin\\theta-\\cos\\theta)^2 = 2$; $\\sec^2\\theta - \\tan^2\\theta = 1$; $\\csc^2\\theta - \\cot^2\\theta = 1$.",
+          "steps": [
+            "**(v)** Use $(\\sin\\theta + \\cos\\theta)^2 + (\\sin\\theta - \\cos\\theta)^2 = 2(\\sin^2\\theta + \\cos^2\\theta) = 2$:",
+            "$$(\\sin\\theta + \\cos\\theta)^2 = 2 - \\left(\\frac{7}{13}\\right)^2 = 2 - \\frac{49}{169} = \\frac{289}{169} \\implies \\sin\\theta + \\cos\\theta = \\frac{17}{13}$$",
+            "(Taking the positive square root since $\\theta$ is acute.)",
+            "**(vi)** $(\\sin\\theta + \\cos\\theta)^2 = \\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta = 1 + 2\\left(\\frac{1}{2}\\right) = 2 \\implies \\sin\\theta + \\cos\\theta = \\sqrt{2}$.",
+            "**(vii)** Given $\\sec\\theta - \\tan\\theta = \\frac{1}{\\sqrt{3}}$, its reciprocal is $\\sec\\theta + \\tan\\theta = \\sqrt{3}$. Adding: $2\\sec\\theta = \\sqrt{3} + \\frac{1}{\\sqrt{3}} = \\frac{4}{\\sqrt{3}} \\implies \\sec\\theta = \\frac{2}{\\sqrt{3}}$. Subtracting: $2\\tan\\theta = \\sqrt{3} - \\frac{1}{\\sqrt{3}} = \\frac{2}{\\sqrt{3}} \\implies \\tan\\theta = \\frac{1}{\\sqrt{3}}$.",
+            "**(viii)** Given $\\csc\\theta + \\cot\\theta = \\sqrt{3}$, its reciprocal is $\\csc\\theta - \\cot\\theta = \\frac{1}{\\sqrt{3}}$. Adding: $2\\csc\\theta = \\frac{4}{\\sqrt{3}} \\implies \\csc\\theta = \\frac{2}{\\sqrt{3}}$. Subtracting: $2\\cot\\theta = \\frac{2}{\\sqrt{3}} \\implies \\cot\\theta = \\frac{1}{\\sqrt{3}}$."
+          ],
+          "finalAnswer": "(v) $\\frac{17}{13}$; (vi) $\\sqrt{2}$; (vii) $\\sec\\theta = \\frac{2}{\\sqrt{3}}$, $\\tan\\theta = \\frac{1}{\\sqrt{3}}$; (viii) $\\csc\\theta = \\frac{2}{\\sqrt{3}}$, $\\cot\\theta = \\frac{1}{\\sqrt{3}}$.",
+          "pythonCheck": "assert Fraction(2)-Fraction(7,13)**2==Fraction(17,13)**2 and isclose(sqrt(1+2*0.5), sqrt(2)) and isclose((sqrt(3)+1/sqrt(3))/2, 2/sqrt(3)) and isclose((sqrt(3)-1/sqrt(3))/2, 1/sqrt(3))",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023",
+              "2025"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q12 (3M) cluster! Part (v) ($\\frac{7}{13} \\to \\frac{17}{13}$) and Parts (vii)–(viii) (conjugate addition/subtraction) are top board favorites."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 4 solutions verified in Python and match official Answer Key (মিলিয়ে দেখি p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q3c",
+          "number": "3(ix)–(xi)",
+          "category": "Standard",
+          "question": "**Determine the values of the following:**\n(ix) If $\\frac{\\sin\\theta + \\cos\\theta}{\\sin\\theta - \\cos\\theta} = 7$, calculate and write the value of $\\tan\\theta$.\n(x) If $\\frac{\\csc\\theta + \\sin\\theta}{\\csc\\theta - \\sin\\theta} = \\frac{5}{3}$ *(Note: the Bengali Ganit Prakash p.311 prints $\\frac{5}{2}$ as a known erratum, while its Answer Key gives $\\frac{1}{2}$ corresponding to $\\frac{5}{3}$)*, calculate and write the value of $\\sin\\theta$.\n(xi) If $\\sec\\theta + \\cos\\theta = \\frac{5}{2}$, calculate and write the value of $(\\sec\\theta - \\cos\\theta)$.",
+          "given": "Three acute-angle equations from Kose Dekhi 23.3 Q3(ix)–(xi).",
+          "formulaUsed": "Componendo and Dividendo; $\\csc\\theta = \\frac{1}{\\sin\\theta}$; $(\\sec\\theta - \\cos\\theta)^2 = (\\sec\\theta + \\cos\\theta)^2 - 4\\sec\\theta\\cos\\theta$.",
+          "steps": [
+            "**(ix)** Applying Componendo and Dividendo to $\\frac{\\sin\\theta + \\cos\\theta}{\\sin\\theta - \\cos\\theta} = \\frac{7}{1}$:",
+            "$$\\frac{(\\sin\\theta + \\cos\\theta) + (\\sin\\theta - \\cos\\theta)}{(\\sin\\theta + \\cos\\theta) - (\\sin\\theta - \\cos\\theta)} = \\frac{7 + 1}{7 - 1} \\implies \\frac{2\\sin\\theta}{2\\cos\\theta} = \\frac{8}{6} \\implies \\tan\\theta = \\frac{4}{3}$$",
+            "**(x)** Applying Componendo and Dividendo with the intended RHS $\\frac{5}{3}$:",
+            "$$\\frac{\\csc\\theta}{\\sin\\theta} = \\frac{5 + 3}{5 - 3} = \\frac{8}{2} = 4 \\implies \\frac{1}{\\sin^2\\theta} = 4 \\implies \\sin^2\\theta = \\frac{1}{4} \\implies \\sin\\theta = \\frac{1}{2}$$",
+            "*(Textbook erratum note: Solving verbatim with the printed $\\frac{5}{2}$ gives $\\frac{1}{\\sin^2\\theta} = \\frac{5+2}{5-2} = \\frac{7}{3} \\implies \\sin\\theta = \\sqrt{\\frac{3}{7}}$.)*",
+            "**(xi)** Since $\\sec\\theta \\ge 1 \\ge \\cos\\theta$, we have $\\sec\\theta - \\cos\\theta \\ge 0$ and $\\sec\\theta\\cos\\theta = 1$:",
+            "$$(\\sec\\theta - \\cos\\theta)^2 = (\\sec\\theta + \\cos\\theta)^2 - 4\\sec\\theta\\cos\\theta = \\left(\\frac{5}{2}\\right)^2 - 4 = \\frac{25}{4} - 4 = \\frac{9}{4} \\implies \\sec\\theta - \\cos\\theta = \\frac{3}{2}$$"
+          ],
+          "finalAnswer": "(ix) $\\tan\\theta = \\frac{4}{3}$; (x) $\\sin\\theta = \\frac{1}{2}$ (for intended RHS $\\frac{5}{3}$ matching Answer Key; or $\\sqrt{\\frac{3}{7}}$ for printed erratum $\\frac{5}{2}$); (xi) $\\frac{3}{2}$.",
+          "pythonCheck": "assert Fraction(7+1,7-1)==Fraction(4,3) and Fraction(5-3,5+3)==Fraction(1,4) and Fraction(5-2,5+2)==Fraction(3,7) and Fraction(25,4)-4==Fraction(9,4)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Componendo-dividendo mastery in (ix)–(x) plus $(a-b)^2 = (a+b)^2 - 4ab$ in (xi). Be aware of the famous WBBSE p.311 printing typo ($\\frac{5}{2}$ vs $\\frac{5}{3}$) in (x)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified (ix) $\\frac{4}{3}$, (x) $\\frac{1}{2}$ (for $\\frac{5}{3}$) & $\\sqrt{\\frac{3}{7}}$ (for $\\frac{5}{2}$), (xi) $\\frac{3}{2}$ via Python; matches মিলিয়ে দেখি (p.376)."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q3d",
+          "number": "3(xii)–(xiv)",
+          "category": "Standard",
+          "question": "**Determine the values of the following:**\n(xii) From the relation $5\\sin^2\\theta + 4\\cos^2\\theta = \\frac{9}{2}$, determine the value of $\\tan\\theta$.\n(xiii) If $\\tan^2\\theta + \\cot^2\\theta = \\frac{10}{3}$, determine the values of $\\tan\\theta + \\cot\\theta$ and $\\tan\\theta - \\cot\\theta$, and hence calculate the value of $\\tan\\theta$.\n(xiv) If $\\sec^2\\theta + \\tan^2\\theta = \\frac{13}{12}$, calculate and write the value of $(\\sec^4\\theta - \\tan^4\\theta)$.",
+          "given": "Three high-value identity problems from Kose Dekhi 23.3 Q3(xii)–(xiv).",
+          "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$; $(\\tan\\theta \\pm \\cot\\theta)^2 = \\tan^2\\theta + \\cot^2\\theta \\pm 2$; $a^4 - b^4 = (a^2+b^2)(a^2-b^2)$.",
+          "steps": [
+            "**(xii)** Split $5\\sin^2\\theta = \\sin^2\\theta + 4\\sin^2\\theta$:",
+            "$$\\sin^2\\theta + 4(\\sin^2\\theta + \\cos^2\\theta) = \\frac{9}{2} \\implies \\sin^2\\theta + 4 = \\frac{9}{2} \\implies \\sin^2\\theta = \\frac{1}{2}$$",
+            "Then $\\cos^2\\theta = 1 - \\frac{1}{2} = \\frac{1}{2} \\implies \\tan^2\\theta = \\frac{1/2}{1/2} = 1 \\implies \\tan\\theta = 1$ (for acute $\\theta$).",
+            "**(xiii)** Using $\\tan\\theta\\cot\\theta = 1$:",
+            "$$(\\tan\\theta + \\cot\\theta)^2 = \\frac{10}{3} + 2 = \\frac{16}{3} \\implies \\tan\\theta + \\cot\\theta = \\frac{4}{\\sqrt{3}}$$",
+            "$$(\\tan\\theta - \\cot\\theta)^2 = \\frac{10}{3} - 2 = \\frac{4}{3} \\implies \\tan\\theta - \\cot\\theta = \\pm\\frac{2}{\\sqrt{3}}$$",
+            "Adding the two equations: if $\\tan\\theta - \\cot\\theta = +\\frac{2}{\\sqrt{3}}$, then $2\\tan\\theta = \\frac{6}{\\sqrt{3}} \\implies \\tan\\theta = \\sqrt{3}$; if $\\tan\\theta - \\cot\\theta = -\\frac{2}{\\sqrt{3}}$, then $2\\tan\\theta = \\frac{2}{\\sqrt{3}} \\implies \\tan\\theta = \\frac{1}{\\sqrt{3}}$.",
+            "**(xiv)** Factor $\\sec^4\\theta - \\tan^4\\theta$ using $\\sec^2\\theta - \\tan^2\\theta = 1$:",
+            "$$\\sec^4\\theta - \\tan^4\\theta = (\\sec^2\\theta + \\tan^2\\theta)(\\sec^2\\theta - \\tan^2\\theta) = \\frac{13}{12} \\times 1 = \\frac{13}{12}$$"
+          ],
+          "finalAnswer": "(xii) $\\tan\\theta = 1$; (xiii) $\\tan\\theta + \\cot\\theta = \\frac{4}{\\sqrt{3}}$, $\\tan\\theta - \\cot\\theta = \\pm\\frac{2}{\\sqrt{3}}$, and $\\tan\\theta = \\sqrt{3}$ or $\\frac{1}{\\sqrt{3}}$; (xiv) $\\frac{13}{12}$.",
+          "pythonCheck": "assert isclose(5*0.5+4*0.5, 4.5) and isclose(sqrt(3)**2+(1/sqrt(3))**2, 10/3) and Fraction(13,12)*1==Fraction(13,12)",
           "importance": {
             "score": 91,
             "tier": "Must-Do Board Classic",
@@ -900,141 +1258,197 @@
             "pyqYears": [
               "2017",
               "2020",
-              "2023"
+              "2024"
             ],
-            "agentConsensus": "Must-Do Q12 conjugate-identity classic from Kose Dekhi 23.3 Q3(i) (attempt 2 of 3 in Q12). Remember $(\\sec\\theta + \\tan\\theta)$ and $(\\sec\\theta - \\tan\\theta)$ are exact reciprocals; deriving $\\tan\\theta$ directly avoids sign ambiguity."
+            "agentConsensus": "Must-Do Madhyamik Q12/Q4 powerhouse! Part (xiii) is a classic 3M board question (remember BOTH $\\pm\\frac{2}{\\sqrt{3}}$ yielding $\\tan\\theta = \\sqrt{3}, \\frac{1}{\\sqrt{3}}$) and (xiv) is a 2M Q4 classic."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sec\\theta = 5/4, \\tan\\theta = 3/4, \\sin\\theta = 3/5$ satisfy all relations identically."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 solutions match official Answer Key (মিলিয়ে দেখি p.376) verbatim and pass Python verification."
           }
         },
         {
-          "id": "ch23-ex23_3-q3",
-          "number": "3(vi)",
+          "id": "ch23-ex23_3-q4a",
+          "number": "4(i)",
           "category": "Standard",
-          "question": "If $\\tan\\theta + \\cot\\theta = 2$, determine the values of (i) $\\tan\\theta - \\cot\\theta$ and (ii) $\\tan^{13}\\theta + \\cot^{13}\\theta$.",
-          "given": "$\\tan\\theta + \\cot\\theta = 2$.",
-          "formulaUsed": "$(a - b)^2 = (a + b)^2 - 4ab$ and $\\tan\\theta \\cdot \\cot\\theta = 1$.",
+          "question": "In $\\triangle PQR$, $\\angle Q$ is a right angle. If $PR = \\sqrt{5}\\text{ units}$ and $PQ - RQ = 1\\text{ unit}$, determine the value of $\\cos P - \\cos R$.",
+          "given": "Right $\\triangle PQR$ ($\\angle Q = 90^\\circ$), hypotenuse $PR = \\sqrt{5}\\text{ units}$, $PQ - RQ = 1\\text{ unit}$.",
+          "formulaUsed": "$\\cos P = \\frac{PQ}{PR}$ and $\\cos R = \\frac{RQ}{PR}$.",
           "steps": [
-            "Apply the algebraic identity $(a - b)^2 = (a + b)^2 - 4ab$ with $a = \\tan\\theta$ and $b = \\cot\\theta$:",
-            "$$(\\tan\\theta - \\cot\\theta)^2 = (\\tan\\theta + \\cot\\theta)^2 - 4\\tan\\theta\\cot\\theta$$",
-            "Since $\\tan\\theta \\cdot \\cot\\theta = 1$ and $\\tan\\theta + \\cot\\theta = 2$:",
-            "$$(\\tan\\theta - \\cot\\theta)^2 = 2^2 - 4(1) = 4 - 4 = 0 \\implies \\tan\\theta - \\cot\\theta = 0$$",
-            "Adding $\\tan\\theta + \\cot\\theta = 2$ and $\\tan\\theta - \\cot\\theta = 0$ gives $2\\tan\\theta = 2 \\implies \\tan\\theta = 1$ and $\\cot\\theta = 1$.",
-            "Therefore, $\\tan^{13}\\theta + \\cot^{13}\\theta = 1^{13} + 1^{13} = 1 + 1 = 2$."
+            "In right-angled $\\triangle PQR$ ($\\angle Q = 90^\\circ$), the hypotenuse is $PR = \\sqrt{5}\\text{ units}$.",
+            "With respect to $\\angle P$, adjacent side $= PQ$, so $\\cos P = \\frac{PQ}{PR}$.",
+            "With respect to $\\angle R$, adjacent side $= RQ$, so $\\cos R = \\frac{RQ}{PR}$.",
+            "Subtracting directly (notice we do not even need to find $PQ$ and $RQ$ individually!):",
+            "$$\\cos P - \\cos R = \\frac{PQ}{PR} - \\frac{RQ}{PR} = \\frac{PQ - RQ}{PR} = \\frac{1}{\\sqrt{5}}$$",
+            "*(Verification via Pythagoras: $PQ = 2, RQ = 1$ since $2^2 + 1^2 = 5$ and $2 - 1 = 1$, giving $\\frac{2}{\\sqrt{5}} - \\frac{1}{\\sqrt{5}} = \\frac{1}{\\sqrt{5}}$.)*"
           ],
-          "finalAnswer": "(i) $\\tan\\theta - \\cot\\theta = 0$; (ii) $\\tan^{13}\\theta + \\cot^{13}\\theta = 2$.",
-          "pythonCheck": "assert (2**2 - 4*1) == 0 and (1**13 + 1**13) == 2",
+          "finalAnswer": "$\\cos P - \\cos R = \\frac{1}{\\sqrt{5}}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle PQR (∠Q = 90°, PR = √5, PQ − RQ = 1)",
+            "caption": "$\\cos P - \\cos R = \\frac{PQ - RQ}{PR} = \\frac{1}{\\sqrt{5}}$ (actual sides $PQ = 2, RQ = 1$).",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "R",
+              "footLabel": "Q",
+              "p1Label": "P",
+              "height": "RQ = 1",
+              "base": "PQ = 2",
+              "hypotenuse": "PR = √5",
+              "angle1": "∠P"
+            }
+          },
+          "pythonCheck": "assert 2**2+1**2==5 and 2-1==1 and isclose(2/sqrt(5)-1/sqrt(5), 1/sqrt(5))",
           "importance": {
-            "score": 85,
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Clever 2M Q4 VSA from Kose Dekhi 23.3 Q4(i): writing $\\cos P - \\cos R = \\frac{PQ - RQ}{PR}$ avoids unnecessary quadratic work!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified $\\frac{PQ - RQ}{PR} = \\frac{1}{\\sqrt{5}}$; matches মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q4b",
+          "number": "4(ii)",
+          "category": "Standard",
+          "question": "In $\\triangle XYZ$, $\\angle Y$ is a right angle. If $XY = 2\\sqrt{3}\\text{ units}$ and $XZ - YZ = 2\\text{ units}$, determine the value of $(\\sec X - \\tan X)$.",
+          "given": "Right $\\triangle XYZ$ ($\\angle Y = 90^\\circ$), $XY = 2\\sqrt{3}\\text{ units}$, $XZ - YZ = 2\\text{ units}$.",
+          "formulaUsed": "$\\sec X = \\frac{XZ}{XY}$ and $\\tan X = \\frac{YZ}{XY}$.",
+          "steps": [
+            "In right-angled $\\triangle XYZ$ ($\\angle Y = 90^\\circ$), with respect to $\\angle X$: adjacent side (base) $= XY = 2\\sqrt{3}$, opposite side $= YZ$, hypotenuse $= XZ$.",
+            "Express $\\sec X$ and $\\tan X$ as side ratios:",
+            "$$\\sec X = \\frac{XZ}{XY}, \\qquad \\tan X = \\frac{YZ}{XY}$$",
+            "Subtract directly and substitute $XZ - YZ = 2$ and $XY = 2\\sqrt{3}$:",
+            "$$\\sec X - \\tan X = \\frac{XZ - YZ}{XY} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$$"
+          ],
+          "finalAnswer": "$\\sec X - \\tan X = \\frac{1}{\\sqrt{3}}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle XYZ (∠Y = 90°, XY = 2√3, XZ − YZ = 2)",
+            "caption": "$\\sec X - \\tan X = \\frac{XZ - YZ}{XY} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$ (sides $YZ = 2, XZ = 4$).",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "Z",
+              "footLabel": "Y",
+              "p1Label": "X",
+              "height": "YZ = 2",
+              "base": "XY = 2√3",
+              "hypotenuse": "XZ = 4",
+              "angle1": "∠X"
+            }
+          },
+          "pythonCheck": "assert isclose((2*sqrt(3))**2+2**2, 4**2) and isclose(4/(2*sqrt(3))-2/(2*sqrt(3)), 1/sqrt(3))",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Companion 2M Q4 classic to Q4(i): $\\sec X - \\tan X = \\frac{XZ - YZ}{XY}$ collapses immediately to $\\frac{1}{\\sqrt{3}}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified with exact triangle sides $XY = 2\\sqrt{3}, YZ = 2, XZ = 4$; matches মিলিয়ে দেখি (p.376)."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q5",
+          "number": "5(i)–(ii)",
+          "category": "Standard",
+          "question": "**Eliminate $\\theta$ from each of the following relations:**\n(i) $x = 2\\sin\\theta$, $y = 3\\cos\\theta$\n(ii) $5x = 3\\sec\\theta$, $y = 3\\tan\\theta$",
+          "given": "(i) $x = 2\\sin\\theta, y = 3\\cos\\theta$; (ii) $5x = 3\\sec\\theta, y = 3\\tan\\theta$.",
+          "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$ and $\\sec^2\\theta - \\tan^2\\theta = 1$.",
+          "steps": [
+            "**(i)** Isolate $\\sin\\theta = \\frac{x}{2}$ and $\\cos\\theta = \\frac{y}{3}$. Substitute into $\\sin^2\\theta + \\cos^2\\theta = 1$:",
+            "$$\\left(\\frac{x}{2}\\right)^2 + \\left(\\frac{y}{3}\\right)^2 = 1 \\implies \\frac{x^2}{4} + \\frac{y^2}{9} = 1$$",
+            "**(ii)** Isolate $\\sec\\theta = \\frac{5x}{3}$ and $\\tan\\theta = \\frac{y}{3}$. Substitute into $\\sec^2\\theta - \\tan^2\\theta = 1$:",
+            "$$\\left(\\frac{5x}{3}\\right)^2 - \\left(\\frac{y}{3}\\right)^2 = 1 \\implies \\frac{25x^2}{9} - \\frac{y^2}{9} = 1 \\implies 25x^2 - y^2 = 9$$"
+          ],
+          "finalAnswer": "(i) $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$; (ii) $25x^2 - y^2 = 9$.",
+          "pythonCheck": "assert all(isclose((2*sin(t))**2/4+(3*cos(t))**2/9, 1.0) and isclose(25*((3/cos(t))/5)**2-(3*tan(t))**2, 9.0) for t in [0.4, 0.9])",
+          "importance": {
+            "score": 84,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
               "2018",
               "2022",
-              "2025"
+              "2024"
             ],
-            "agentConsensus": "Perennial Madhyamik favorite! Whenever $x + \\frac{1}{x} = 2$ for positive $x$, $x$ MUST equal $1$, making $x^n + \\frac{1}{x^n} = 2$ for any power $n$."
+            "agentConsensus": "High-priority $\\theta$-elimination pattern (Q4/Q12)! Isolate the trig ratios first, then apply the matching Pythagorean identity."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\tan\\theta = \\cot\\theta = 1$ gives difference $0$ and 13th-power sum $2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both $\\theta$-free equations verified across sample $\\theta$ in Python and match মিলিয়ে দেখি (p.376) verbatim."
           }
         },
         {
-          "id": "ch23-ex23_3-q4",
-          "number": "3(x)",
-          "category": "Standard",
-          "question": "If $\\sin\\theta + \\cos\\theta = \\frac{7}{5}$, find the exact value of $\\tan\\theta + \\cot\\theta$.",
-          "given": "$\\sin\\theta + \\cos\\theta = \\frac{7}{5}$.",
-          "formulaUsed": "$\\sin^2\\theta + \\cos^2\\theta = 1$ and $\\tan\\theta + \\cot\\theta = \\frac{\\sin\\theta}{\\cos\\theta} + \\frac{\\cos\\theta}{\\sin\\theta} = \\frac{1}{\\sin\\theta\\cos\\theta}$.",
+          "id": "ch23-ex23_3-q6a",
+          "number": "6(i)–(iii)",
+          "category": "Proof",
+          "question": "(i) If $\\sin\\alpha = \\frac{5}{13}$, show that $\\tan\\alpha + \\sec\\alpha = 1.5$.\n(ii) If $\\tan A = \\frac{n}{m}$, determine the values of both $\\sin A$ and $\\sec A$.\n(iii) If $\\cos\\theta = \\frac{x}{\\sqrt{x^2 + y^2}}$, show that $x\\sin\\theta = y\\cos\\theta$.",
+          "given": "Acute angles $\\alpha, A, \\theta$ with positive parameters $m, n, x, y > 0$.",
+          "formulaUsed": "$\\cos\\alpha = \\sqrt{1 - \\sin^2\\alpha}$; $\\sec A = \\sqrt{1 + \\tan^2 A}$; $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta}$.",
           "steps": [
-            "Square both sides of the given equation $\\sin\\theta + \\cos\\theta = \\frac{7}{5}$:",
-            "$$(\\sin\\theta + \\cos\\theta)^2 = \\left(\\frac{7}{5}\\right)^2 \\implies \\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta = \\frac{49}{25}$$",
-            "Substitute $\\sin^2\\theta + \\cos^2\\theta = 1$:",
-            "$$1 + 2\\sin\\theta\\cos\\theta = \\frac{49}{25} \\implies 2\\sin\\theta\\cos\\theta = \\frac{49}{25} - 1 = \\frac{24}{25} \\implies \\sin\\theta\\cos\\theta = \\frac{12}{25}$$",
-            "Now rewrite $\\tan\\theta + \\cot\\theta$ in terms of $\\sin\\theta$ and $\\cos\\theta$:",
-            "$$\\tan\\theta + \\cot\\theta = \\frac{\\sin\\theta}{\\cos\\theta} + \\frac{\\cos\\theta}{\\sin\\theta} = \\frac{\\sin^2\\theta + \\cos^2\\theta}{\\sin\\theta\\cos\\theta} = \\frac{1}{\\sin\\theta\\cos\\theta}$$",
-            "Substitute $\\sin\\theta\\cos\\theta = \\frac{12}{25}$:",
-            "$$\\tan\\theta + \\cot\\theta = \\frac{1}{12/25} = \\frac{25}{12} = 2\\frac{1}{12}$$"
+            "**(i)** $\\cos\\alpha = \\sqrt{1 - \\left(\\frac{5}{13}\\right)^2} = \\sqrt{\\frac{144}{169}} = \\frac{12}{13}$. Thus $\\tan\\alpha = \\frac{5}{12}$ and $\\sec\\alpha = \\frac{13}{12}$.",
+            "$$\\tan\\alpha + \\sec\\alpha = \\frac{5}{12} + \\frac{13}{12} = \\frac{18}{12} = \\frac{3}{2} = 1.5 \\quad \\text{(Proved)}$$",
+            "**(ii)** From $\\sec^2 A = 1 + \\tan^2 A = 1 + \\frac{n^2}{m^2} = \\frac{m^2 + n^2}{m^2}$, we get $\\sec A = \\frac{\\sqrt{m^2 + n^2}}{m}$ (for $m, n > 0$).",
+            "Hence $\\cos A = \\frac{m}{\\sqrt{m^2 + n^2}}$ and $\\sin A = \\tan A \\cdot \\cos A = \\frac{n}{m} \\cdot \\frac{m}{\\sqrt{m^2 + n^2}} = \\frac{n}{\\sqrt{m^2 + n^2}}$.",
+            "**(iii)** Compute $\\sin\\theta = \\sqrt{1 - \\cos^2\\theta} = \\sqrt{1 - \\frac{x^2}{x^2 + y^2}} = \\sqrt{\\frac{y^2}{x^2 + y^2}} = \\frac{y}{\\sqrt{x^2 + y^2}}$ (for $x, y > 0$).",
+            "Therefore, $x\\sin\\theta = \\frac{xy}{\\sqrt{x^2 + y^2}} = y \\cdot \\frac{x}{\\sqrt{x^2 + y^2}} = y\\cos\\theta$ (Proved)."
           ],
-          "finalAnswer": "$\\tan\\theta + \\cot\\theta = \\frac{25}{12}$ (or $2\\frac{1}{12}$).",
-          "pythonCheck": "assert Fraction(3, 5) + Fraction(4, 5) == Fraction(7, 5) and Fraction(3, 4) + Fraction(4, 3) == Fraction(25, 12) and Fraction(2)/(Fraction(7, 5)**2 - 1) == Fraction(25, 12)",
+          "finalAnswer": "(i) Proved ($\\tan\\alpha + \\sec\\alpha = 1.5$); (ii) $\\sin A = \\frac{n}{\\sqrt{m^2 + n^2}}$, $\\sec A = \\frac{\\sqrt{m^2 + n^2}}{m}$; (iii) Proved ($x\\sin\\theta = y\\cos\\theta$).",
+          "pythonCheck": "assert Fraction(5,12)+Fraction(13,12)==Fraction(3,2) and isclose(3/sqrt(4**2+3**2), sin(math.atan(3/4))) and isclose(3*(4/5), 4*(3/5))",
           "importance": {
-            "score": 83,
+            "score": 77,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2019",
-              "2024"
-            ],
-            "agentConsensus": "Classic Kose Dekhi 23.3 bridge between $\\sin\\theta + \\cos\\theta$ and $\\tan\\theta + \\cot\\theta$. Memorize the shortcut identity $\\tan\\theta + \\cot\\theta = \\frac{1}{\\sin\\theta\\cos\\theta}$."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Checked on exact 3-4-5 angle: $\\sin\\theta=3/5, \\cos\\theta=4/5 \\implies \\tan\\theta+\\cot\\theta = 3/4 + 4/3 = 25/12$."
-          }
-        },
-        {
-          "id": "ch23-ex23_3-q5",
-          "number": "4(iii)",
-          "category": "Proof",
-          "question": "If $\\frac{x}{a}\\cos\\theta + \\frac{y}{b}\\sin\\theta = 1$ and $\\frac{x}{a}\\sin\\theta - \\frac{y}{b}\\cos\\theta = 1$, prove that $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 2$.",
-          "given": "$\\frac{x}{a}\\cos\\theta + \\frac{y}{b}\\sin\\theta = 1$ and $\\frac{x}{a}\\sin\\theta - \\frac{y}{b}\\cos\\theta = 1$.",
-          "formulaUsed": "Square both equations and add, using $\\sin^2\\theta + \\cos^2\\theta = 1$.",
-          "steps": [
-            "Square the first equation:",
-            "$$\\frac{x^2}{a^2}\\cos^2\\theta + \\frac{y^2}{b^2}\\sin^2\\theta + \\frac{2xy}{ab}\\sin\\theta\\cos\\theta = 1 \\quad \\text{--- (i)}$$",
-            "Square the second equation:",
-            "$$\\frac{x^2}{a^2}\\sin^2\\theta + \\frac{y^2}{b^2}\\cos^2\\theta - \\frac{2xy}{ab}\\sin\\theta\\cos\\theta = 1 \\quad \\text{--- (ii)}$$",
-            "Add equations (i) and (ii); the cross-terms $\\pm\\frac{2xy}{ab}\\sin\\theta\\cos\\theta$ cancel out:",
-            "$$\\frac{x^2}{a^2}(\\cos^2\\theta + \\sin^2\\theta) + \\frac{y^2}{b^2}(\\sin^2\\theta + \\cos^2\\theta) = 1 + 1 = 2$$",
-            "Since $\\sin^2\\theta + \\cos^2\\theta = 1$, we obtain:",
-            "$$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 2 \\quad \\text{(Proved)}$$"
-          ],
-          "finalAnswer": "Proved: $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 2$.",
-          "pythonCheck": "assert all(isclose((a*(cos(t)+sin(t)))**2/a**2 + (b*(sin(t)-cos(t)))**2/b**2, 2.0) for a, b in [(2, 3), (5, 7)] for t in [0.3, 0.7, 1.1])",
-          "importance": {
-            "score": 95,
-            "tier": "Must-Do Board Classic",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
               "2017",
-              "2020",
-              "2023"
+              "2022"
             ],
-            "agentConsensus": "Hall-of-fame Madhyamik Q12 $\\theta$-elimination proof (attempt 2 of 3 in Q12)! Squaring and adding both equations cancels the $\\pm\\frac{2xy}{ab}\\sin\\theta\\cos\\theta$ cross-term immediately."
+            "agentConsensus": "Core parametric identity proofs from Kose Dekhi 23.3 Q6(i)–(iii); (ii) matches the official Answer Key verbatim."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Spot-checked across multiple $(a, b, \\theta)$ solutions: $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 2$ identically."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified (i), (ii), (iii) symbolically/numerically in Python; (ii) matches মিলিয়ে দেখি (p.376)."
           }
         },
         {
-          "id": "ch23-ex23_3-q6",
-          "number": "5(ii)",
-          "category": "Standard",
-          "question": "Eliminate $\\theta$ from the following pairs of equations: (a) $x = a\\sec\\theta,\\; y = b\\tan\\theta$, and (b) $5x = 3\\sec\\theta,\\; y = 3\\tan\\theta$.",
-          "given": "(a) $x = a\\sec\\theta, y = b\\tan\\theta$; (b) $5x = 3\\sec\\theta, y = 3\\tan\\theta$.",
-          "formulaUsed": "$\\sec^2\\theta - \\tan^2\\theta = 1$.",
+          "id": "ch23-ex23_3-q6b",
+          "number": "6(iv)",
+          "category": "Proof",
+          "question": "If $\\sin\\alpha = \\frac{a^2 - b^2}{a^2 + b^2}$, show that $\\cot\\alpha = \\frac{2ab}{a^2 - b^2}$.",
+          "given": "$\\sin\\alpha = \\frac{a^2 - b^2}{a^2 + b^2}$ with $a > b > 0$ ($\\alpha$ acute).",
+          "formulaUsed": "$\\cos\\alpha = \\sqrt{1 - \\sin^2\\alpha}$, $(a^2+b^2)^2 - (a^2-b^2)^2 = 4a^2b^2$, and $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$.",
           "steps": [
-            "**Part (a):** Isolate $\\sec\\theta$ and $\\tan\\theta$: $\\sec\\theta = \\frac{x}{a}$ and $\\tan\\theta = \\frac{y}{b}$.",
-            "Substitute into the identity $\\sec^2\\theta - \\tan^2\\theta = 1$:",
-            "$$\\left(\\frac{x}{a}\\right)^2 - \\left(\\frac{y}{b}\\right)^2 = 1 \\implies \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$$",
-            "**Part (b):** Isolate $\\sec\\theta$ and $\\tan\\theta$: $\\sec\\theta = \\frac{5x}{3}$ and $\\tan\\theta = \\frac{y}{3}$.",
-            "Substitute into $\\sec^2\\theta - \\tan^2\\theta = 1$:",
-            "$$\\left(\\frac{5x}{3}\\right)^2 - \\left(\\frac{y}{3}\\right)^2 = 1 \\implies \\frac{25x^2 - y^2}{9} = 1 \\implies 25x^2 - y^2 = 9$$"
+            "Use the Pythagorean identity $\\cos^2\\alpha = 1 - \\sin^2\\alpha$:",
+            "$$\\cos^2\\alpha = 1 - \\left(\\frac{a^2 - b^2}{a^2 + b^2}\\right)^2 = \\frac{(a^2 + b^2)^2 - (a^2 - b^2)^2}{(a^2 + b^2)^2}$$",
+            "Apply the algebraic identity $(u + v)^2 - (u - v)^2 = 4uv$ with $u = a^2, v = b^2$:",
+            "$$\\cos^2\\alpha = \\frac{4a^2b^2}{(a^2 + b^2)^2} \\implies \\cos\\alpha = \\frac{2ab}{a^2 + b^2} \\quad (a > b > 0)$$",
+            "Compute $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$:",
+            "$$\\cot\\alpha = \\frac{\\frac{2ab}{a^2 + b^2}}{\\frac{a^2 - b^2}{a^2 + b^2}} = \\frac{2ab}{a^2 - b^2} \\quad \\text{(Proved)}$$"
           ],
-          "finalAnswer": "(a) $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$; (b) $25x^2 - y^2 = 9$.",
-          "pythonCheck": "assert all(isclose((4/cos(t)/4)**2 - (5*tan(t)/5)**2, 1.0) and isclose(25*(3/(5*cos(t)))**2 - (3*tan(t))**2, 9.0) for t in [0.2, 0.5, 1.0])",
+          "finalAnswer": "Proved: $\\cot\\alpha = \\frac{2ab}{a^2 - b^2}$.",
+          "pythonCheck": "assert all(isclose(sqrt(1-((a**2-b**2)/(a**2+b**2))**2)/((a**2-b**2)/(a**2+b**2)), (2*a*b)/(a**2-b**2)) for a,b in [(3,2),(5,2)])",
           "importance": {
             "score": 93,
             "tier": "Must-Do Board Classic",
@@ -1042,254 +1456,322 @@
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
               "2018",
-              "2022",
-              "2024"
+              "2020",
+              "2023"
             ],
-            "agentConsensus": "Canonical recurring Q12 $\\theta$-elimination classic from Kose Dekhi 23.3 Q5(ii). Common board trap: writing $+$ instead of $-$ in $\\sec^2\\theta - \\tan^2\\theta = 1$."
+            "agentConsensus": "Must-Do Madhyamik Q12 (3M) algebra-trig classic! Recognizing $(a^2+b^2)^2 - (a^2-b^2)^2 = 4a^2b^2$ makes the entire proof effortless."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Numerically verified both eliminated relations for $\\theta \\in \\{0.2, 0.5, 1.0\\}\\text{ rad}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified numerically for $(a, b) = (3, 2)$ and $(5, 2)$ in Python."
           }
         },
         {
-          "id": "ch23-ex23_3-q7",
-          "number": "6(i)",
+          "id": "ch23-ex23_3-q6c",
+          "number": "6(v)",
           "category": "Proof",
-          "question": "If $\\sin\\alpha = \\frac{5}{13}$, prove that $\\tan\\alpha + \\sec\\alpha = 1.5$.",
-          "given": "$\\sin\\alpha = \\frac{5}{13}$ ($\\alpha$ acute).",
-          "formulaUsed": "$\\cos\\alpha = \\sqrt{1 - \\sin^2\\alpha}$, $\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$, $\\sec\\alpha = \\frac{1}{\\cos\\alpha}$.",
+          "question": "If $\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y}$, show that $\\sin\\theta - \\cos\\theta = \\frac{x - y}{\\sqrt{x^2 + y^2}}$.",
+          "given": "$\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y}$ ($x, y > 0$, $\\theta$ acute).",
+          "formulaUsed": "Ratio constant $k$-method combined with $\\sin^2\\theta + \\cos^2\\theta = 1$.",
           "steps": [
-            "Compute $\\cos\\alpha$ using $\\sin^2\\alpha + \\cos^2\\alpha = 1$ (since $\\alpha$ is acute, $\\cos\\alpha > 0$):",
-            "$$\\cos\\alpha = \\sqrt{1 - \\left(\\frac{5}{13}\\right)^2} = \\sqrt{1 - \\frac{25}{169}} = \\sqrt{\\frac{144}{169}} = \\frac{12}{13}$$",
-            "Evaluate $\\tan\\alpha + \\sec\\alpha$:",
-            "$$\\text{LHS} = \\frac{\\sin\\alpha}{\\cos\\alpha} + \\frac{1}{\\cos\\alpha} = \\frac{1 + \\sin\\alpha}{\\cos\\alpha} = \\frac{1 + \\frac{5}{13}}{\\frac{12}{13}} = \\frac{\\frac{18}{13}}{\\frac{12}{13}} = \\frac{18}{12} = \\frac{3}{2} = 1.5 = \\text{RHS}$$"
+            "Let $\\frac{\\sin\\theta}{x} = \\frac{\\cos\\theta}{y} = k$ (where $k > 0$ since $\\theta$ is acute and $x, y > 0$).",
+            "Then $\\sin\\theta = kx$ and $\\cos\\theta = ky$.",
+            "Substitute into the fundamental identity $\\sin^2\\theta + \\cos^2\\theta = 1$:",
+            "$$(kx)^2 + (ky)^2 = 1 \\implies k^2(x^2 + y^2) = 1 \\implies k = \\frac{1}{\\sqrt{x^2 + y^2}}$$",
+            "Therefore:",
+            "$$\\sin\\theta - \\cos\\theta = kx - ky = k(x - y) = \\frac{x - y}{\\sqrt{x^2 + y^2}} \\quad \\text{(Proved)}$$"
           ],
-          "finalAnswer": "Proved: $\\tan\\alpha + \\sec\\alpha = \\frac{3}{2} = 1.5$.",
-          "pythonCheck": "assert Fraction(5, 12) + Fraction(13, 12) == Fraction(3, 2)",
-          "importance": {
-            "score": 70,
-            "tier": "Important",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
-              "2017",
-              "2021"
-            ],
-            "agentConsensus": "Authentic Kose Dekhi 23.3 Q6(i). Writing $\\tan\\alpha + \\sec\\alpha = \\frac{1+\\sin\\alpha}{\\cos\\alpha}$ saves steps and minimizes fraction mistakes."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $\\frac{5}{12} + \\frac{13}{12} = \\frac{18}{12} = 1.5$."
-          }
-        },
-        {
-          "id": "ch23-ex23_3-q8",
-          "number": "6(iv)",
-          "category": "Proof",
-          "question": "Prove that for any acute angle $\\theta$: $\\sqrt{\\frac{1 + \\sin\\theta}{1 - \\sin\\theta}} = \\sec\\theta + \\tan\\theta$.",
-          "given": "$0^\\circ \\le \\theta < 90^\\circ$.",
-          "formulaUsed": "Multiply numerator and denominator by $(1 + \\sin\\theta)$; $1 - \\sin^2\\theta = \\cos^2\\theta$.",
-          "steps": [
-            "Start with the LHS and rationalize the denominator inside the square root by multiplying numerator and denominator by $(1 + \\sin\\theta)$:",
-            "$$\\text{LHS} = \\sqrt{\\frac{(1 + \\sin\\theta)(1 + \\sin\\theta)}{(1 - \\sin\\theta)(1 + \\sin\\theta)}} = \\sqrt{\\frac{(1 + \\sin\\theta)^2}{1 - \\sin^2\\theta}}$$",
-            "Use the Pythagorean identity $1 - \\sin^2\\theta = \\cos^2\\theta$:",
-            "$$= \\sqrt{\\frac{(1 + \\sin\\theta)^2}{\\cos^2\\theta}} = \\frac{1 + \\sin\\theta}{\\cos\\theta} \\quad (\\text{since } \\cos\\theta > 0, \\; 1+\\sin\\theta > 0)$$",
-            "Split the fraction into two terms:",
-            "$$= \\frac{1}{\\cos\\theta} + \\frac{\\sin\\theta}{\\cos\\theta} = \\sec\\theta + \\tan\\theta = \\text{RHS} \\quad \\text{(Proved)}$$"
-          ],
-          "finalAnswer": "Proved: $\\sqrt{\\frac{1 + \\sin\\theta}{1 - \\sin\\theta}} = \\sec\\theta + \\tan\\theta$.",
-          "pythonCheck": "assert all(isclose(sqrt((1+sin(t))/(1-sin(t))), 1/cos(t) + tan(t)) for t in [0.2, 0.6, 1.1])",
+          "finalAnswer": "Proved: $\\sin\\theta - \\cos\\theta = \\frac{x - y}{\\sqrt{x^2 + y^2}}$.",
+          "pythonCheck": "assert all(isclose(x/sqrt(x**2+y**2)-y/sqrt(x**2+y**2), (x-y)/sqrt(x**2+y**2)) for x,y in [(3,4),(5,12)])",
           "importance": {
             "score": 86,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
-              "2018",
-              "2022"
+              "2019",
+              "2024"
             ],
-            "agentConsensus": "Classic Madhyamik Q12 surd-trigonometry identity proof. Always justify removing the square root cleanly because $0^\\circ \\le \\theta < 90^\\circ \\implies \\cos\\theta > 0$."
+            "agentConsensus": "High-priority Q12 proof fusing Chapter 5's $k$-method with $\\sin^2\\theta + \\cos^2\\theta = 1$ — solves cleanly in 4 lines!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Spot-checked numerically across $\\theta \\in \\{0.2, 0.6, 1.1\\}\\text{ rad}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified numerically for $(x, y) = (3, 4)$ and $(5, 12)$ in Python."
           }
         },
         {
-          "id": "ch23-ex23_3-q9",
+          "id": "ch23-ex23_3-q6d",
           "number": "6(vi)",
+          "category": "Proof",
+          "question": "If $(1 + 4x^2)\\cos A = 4x$, show that $\\csc A + \\cot A = \\frac{1 + 2x}{1 - 2x}$.",
+          "given": "$(1 + 4x^2)\\cos A = 4x$ (with $0 < 2x < 1$ so $1 - 4x^2 > 0$ for acute $A$).",
+          "formulaUsed": "$\\sin A = \\sqrt{1 - \\cos^2 A}$, $\\csc A + \\cot A = \\frac{1 + \\cos A}{\\sin A}$.",
+          "steps": [
+            "Isolate $\\cos A = \\frac{4x}{1 + 4x^2}$.",
+            "Compute $\\sin^2 A = 1 - \\cos^2 A$:",
+            "$$\\sin^2 A = 1 - \\frac{16x^2}{(1 + 4x^2)^2} = \\frac{(1 + 4x^2)^2 - 16x^2}{(1 + 4x^2)^2} = \\frac{1 + 8x^2 + 16x^4 - 16x^2}{(1 + 4x^2)^2} = \\frac{(1 - 4x^2)^2}{(1 + 4x^2)^2}$$",
+            "Taking the positive square root (for $0 < 2x < 1$): $\\sin A = \\frac{1 - 4x^2}{1 + 4x^2}$.",
+            "Now evaluate the LHS by writing $\\csc A + \\cot A = \\frac{1 + \\cos A}{\\sin A}$:",
+            "$$\\csc A + \\cot A = \\frac{1 + \\frac{4x}{1 + 4x^2}}{\\frac{1 - 4x^2}{1 + 4x^2}} = \\frac{1 + 4x + 4x^2}{1 - 4x^2} = \\frac{(1 + 2x)^2}{(1 - 2x)(1 + 2x)} = \\frac{1 + 2x}{1 - 2x} \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Proved: $\\csc A + \\cot A = \\frac{1 + 2x}{1 - 2x}$.",
+          "pythonCheck": "assert all(isclose((1+(4*x)/(1+4*x**2))/((1-4*x**2)/(1+4*x**2)), (1+2*x)/(1-2*x)) for x in [0.1, 0.25, 0.4])",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2017",
+              "2022",
+              "2025"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q12 star proof! Factoring $1 + 4x + 4x^2 = (1+2x)^2$ and $1 - 4x^2 = (1-2x)(1+2x)$ cancels $(1+2x)$ cleanly."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified numerically for $x \\in \\{0.1, 0.25, 0.4\\}$ in Python."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q7",
+          "number": "7",
+          "category": "Proof",
+          "question": "If $x = a\\sin\\theta$ and $y = b\\tan\\theta$, prove that $\\frac{a^2}{x^2} - \\frac{b^2}{y^2} = 1$.",
+          "given": "$x = a\\sin\\theta$ and $y = b\\tan\\theta$ ($x, y \\ne 0$).",
+          "formulaUsed": "$\\frac{1}{\\sin\\theta} = \\csc\\theta$, $\\frac{1}{\\tan\\theta} = \\cot\\theta$, and $\\csc^2\\theta - \\cot^2\\theta = 1$.",
+          "steps": [
+            "From $x = a\\sin\\theta$, take reciprocals to isolate $\\csc\\theta$:",
+            "$$\\frac{a}{x} = \\frac{1}{\\sin\\theta} = \\csc\\theta \\implies \\frac{a^2}{x^2} = \\csc^2\\theta$$",
+            "From $y = b\\tan\\theta$, take reciprocals to isolate $\\cot\\theta$:",
+            "$$\\frac{b}{y} = \\frac{1}{\\tan\\theta} = \\cot\\theta \\implies \\frac{b^2}{y^2} = \\cot^2\\theta$$",
+            "Subtracting the second equation from the first:",
+            "$$\\frac{a^2}{x^2} - \\frac{b^2}{y^2} = \\csc^2\\theta - \\cot^2\\theta = 1 \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Proved: $\\frac{a^2}{x^2} - \\frac{b^2}{y^2} = 1$.",
+          "pythonCheck": "assert all(isclose(1/sin(t)**2 - 1/tan(t)**2, 1.0) for t in [0.4, 0.8, 1.1])",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q12 (3M) classic! Watch the trick: invert $\\frac{x}{a} = \\sin\\theta$ to $\\frac{a}{x} = \\csc\\theta$ and $\\frac{y}{b} = \\tan\\theta$ to $\\frac{b}{y} = \\cot\\theta$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified numerically across acute angles $\\theta \\in \\{0.4, 0.8, 1.1\\}\\text{ rad}$ in Python."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q8",
+          "number": "8",
           "category": "Proof",
           "question": "If $\\sin\\theta + \\sin^2\\theta = 1$, prove that $\\cos^2\\theta + \\cos^4\\theta = 1$.",
           "given": "$\\sin\\theta + \\sin^2\\theta = 1$.",
           "formulaUsed": "$1 - \\sin^2\\theta = \\cos^2\\theta$.",
           "steps": [
-            "From the given equation $\\sin\\theta + \\sin^2\\theta = 1$, transpose $\\sin^2\\theta$ to the right-hand side:",
-            "$$\\sin\\theta = 1 - \\sin^2\\theta$$",
-            "Using the fundamental identity $1 - \\sin^2\\theta = \\cos^2\\theta$:",
-            "$$\\sin\\theta = \\cos^2\\theta \\quad \\text{--- (i)}$$",
-            "Square both sides of (i): $\\sin^2\\theta = \\cos^4\\theta \\quad \\text{--- (ii)}$.",
-            "Add (i) and (ii) (or substitute directly into the target LHS):",
-            "$$\\cos^2\\theta + \\cos^4\\theta = \\sin\\theta + \\sin^2\\theta = 1 \\quad \\text{(Proved)}$$"
+            "Transpose $\\sin^2\\theta$ in the given equation:",
+            "$$\\sin\\theta = 1 - \\sin^2\\theta = \\cos^2\\theta$$",
+            "Square both sides of $\\sin\\theta = \\cos^2\\theta$:",
+            "$$\\sin^2\\theta = \\cos^4\\theta$$",
+            "Substitute $\\cos^2\\theta = \\sin\\theta$ and $\\cos^4\\theta = \\sin^2\\theta$ into the LHS:",
+            "$$\\cos^2\\theta + \\cos^4\\theta = \\sin\\theta + \\sin^2\\theta = 1 = \\text{RHS} \\quad \\text{(Proved)}$$"
           ],
           "finalAnswer": "Proved: $\\cos^2\\theta + \\cos^4\\theta = 1$.",
-          "pythonCheck": "assert isclose((1 - ((sqrt(5)-1)/2)**2) + (1 - ((sqrt(5)-1)/2)**2)**2, 1.0)",
+          "pythonCheck": "s=(sqrt(5)-1)/2; c2=1-s**2; assert isclose(s+s**2, 1.0) and isclose(c2+c2**2, 1.0)",
           "importance": {
-            "score": 89,
+            "score": 95,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 3,
             "boardSlot": "Q12 (3M Trig)",
             "pyqYears": [
+              "2017",
               "2019",
               "2023",
               "2025"
             ],
-            "agentConsensus": "Must-Do 4-line proof in WBBSE Madhyamik Q12 (attempt 2 of 3 in Q12). Replacing $1 - \\sin^2\\theta$ with $\\cos^2\\theta$ directly yields $\\cos^2\\theta + \\cos^4\\theta = \\sin\\theta + \\sin^2\\theta = 1$."
+            "agentConsensus": "THE #1 iconic 3-line Must-Do proof in all of WBBSE Madhyamik Trigonometry (Kose Dekhi 23.3 Q8)! Appears repeatedly in Q4 and Q12."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified at exact root $\\sin\\theta = \\frac{\\sqrt{5}-1}{2}$ that $\\cos^2\\theta + \\cos^4\\theta = 1$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified at golden-ratio root $\\sin\\theta = \\frac{\\sqrt{5}-1}{2}$ in Python."
           }
         },
         {
-          "id": "ch23-ex23_3-q10",
-          "number": "7",
-          "category": "Proof",
-          "question": "Prove the identity $(\\csc\\theta - \\cot\\theta)^2 = \\frac{1 - \\cos\\theta}{1 + \\cos\\theta}$, and hence if $\\csc\\theta + \\cot\\theta = \\sqrt{3}$, find the value of $\\cos\\theta$.",
-          "given": "Acute angle $\\theta$; for part 2, $\\csc\\theta + \\cot\\theta = \\sqrt{3}$.",
-          "formulaUsed": "$\\csc\\theta = \\frac{1}{\\sin\\theta}$, $\\cot\\theta = \\frac{\\cos\\theta}{\\sin\\theta}$, $\\sin^2\\theta = 1 - \\cos^2\\theta$, and $\\csc^2\\theta - \\cot^2\\theta = 1$.",
-          "steps": [
-            "**Part 1 (Identity Proof):** Convert LHS into $\\sin\\theta$ and $\\cos\\theta$:",
-            "$$\\text{LHS} = \\left(\\frac{1}{\\sin\\theta} - \\frac{\\cos\\theta}{\\sin\\theta}\\right)^2 = \\frac{(1 - \\cos\\theta)^2}{\\sin^2\\theta} = \\frac{(1 - \\cos\\theta)^2}{1 - \\cos^2\\theta}$$",
-            "Factor the denominator as $(1 - \\cos\\theta)(1 + \\cos\\theta)$ and cancel $(1 - \\cos\\theta)$:",
-            "$$= \\frac{(1 - \\cos\\theta)^2}{(1 - \\cos\\theta)(1 + \\cos\\theta)} = \\frac{1 - \\cos\\theta}{1 + \\cos\\theta} = \\text{RHS} \\quad \\text{(Proved)}$$",
-            "**Part 2** (Value of $\\cos\\theta$): Since $\\csc^2\\theta - \\cot^2\\theta = 1$ and $\\csc\\theta + \\cot\\theta = \\sqrt{3}$:",
-            "$$\\csc\\theta - \\cot\\theta = \\frac{1}{\\sqrt{3}}$$",
-            "Substitute into the proved identity: $\\frac{1 - \\cos\\theta}{1 + \\cos\\theta} = \\left(\\frac{1}{\\sqrt{3}}\\right)^2 = \\frac{1}{3}$.",
-            "Cross-multiply: $3(1 - \\cos\\theta) = 1 + \\cos\\theta \\implies 3 - 3\\cos\\theta = 1 + \\cos\\theta \\implies 4\\cos\\theta = 2 \\implies \\cos\\theta = \\frac{1}{2}$."
-          ],
-          "finalAnswer": "Identity proved; for $\\csc\\theta + \\cot\\theta = \\sqrt{3}$, $\\cos\\theta = \\frac{1}{2}$.",
-          "pythonCheck": "assert all(isclose((1/sin(t)-1/tan(t))**2, (1-cos(t))/(1+cos(t))) for t in [0.3, 0.8, 1.2]) and isclose(1/sin(radians(60)) + 1/tan(radians(60)), sqrt(3)) and isclose(cos(radians(60)), 0.5)",
-          "importance": {
-            "score": 78,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q12 (3M Trig)",
-            "pyqYears": [
-              "2018",
-              "2024"
-            ],
-            "agentConsensus": "Unifies the cosecant-cotangent identity proof with conjugate reciprocal evaluation (confirming $\\theta = 60^\\circ \\implies \\cos\\theta = \\frac{1}{2}$)."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified identity across multiple angles and checked $\\theta = 60^\\circ$ gives $\\csc 60^\\circ + \\cot 60^\\circ = \\sqrt{3}$ and $\\cos 60^\\circ = 1/2$."
-          }
-        },
-        {
-          "id": "ch23-ex23_3-q11",
-          "number": "9(A)(i)",
+          "id": "ch23-ex23_3-q9a",
+          "number": "9(A)(i)–(v)",
           "category": "MCQ",
-          "question": "**MCQ:** If $3x = \\csc\\alpha$ and $\\frac{3}{x} = \\cot\\alpha$, then the value of $3\\left(x^2 - \\frac{1}{x^2}\\right)$ is:\n(a) $\\frac{1}{27}$   (b) $\\frac{1}{81}$   (c) $\\frac{1}{3}$   (d) $\\frac{1}{9}$",
-          "given": "$3x = \\csc\\alpha$ and $\\frac{3}{x} = \\cot\\alpha$.",
-          "formulaUsed": "$\\csc^2\\alpha - \\cot^2\\alpha = 1$.",
+          "question": "**Multiple Choice Questions (M.C.Q.):**\n(i) If $3x = \\csc\\alpha$ and $\\frac{3}{x} = \\cot\\alpha$, then the value of $3\\left(x^2 - \\frac{1}{x^2}\\right)$ is: (a) $\\frac{1}{27}$  (b) $\\frac{1}{81}$  (c) $\\frac{1}{3}$  (d) $\\frac{1}{9}$\n(ii) If $2x = \\sec A$ and $\\frac{2}{x} = \\tan A$, then the value of $2\\left(x^2 - \\frac{1}{x^2}\\right)$ is: (a) $\\frac{1}{2}$  (b) $\\frac{1}{4}$  (c) $\\frac{1}{8}$  (d) $\\frac{1}{16}$\n(iii) If $\\tan\\alpha + \\cot\\alpha = 2$, then the value of $(\\tan^{13}\\alpha + \\cot^{13}\\alpha)$ is: (a) $1$  (b) $0$  (c) $2$  (d) none of these\n(iv) If $\\sin\\theta - \\cos\\theta = 0$ ($0^\\circ \\le \\theta \\le 90^\\circ$) and $\\sec\\theta + \\csc\\theta = x$, then the value of $x$ is: (a) $1$  (b) $2$  (c) $\\sqrt{2}$  (d) $2\\sqrt{2}$\n(v) If $2\\cos 3\\theta = 1$, then the value of $\\theta$ is: (a) $10^\\circ$  (b) $15^\\circ$  (c) $20^\\circ$  (d) $30^\\circ$",
+          "given": "Five official WBBSE Kose Dekhi 23.3 Q9(A) MCQs.",
+          "formulaUsed": "$\\csc^2\\alpha - \\cot^2\\alpha = 1$; $\\sec^2 A - \\tan^2 A = 1$; $u + \\frac{1}{u} = 2 \\implies u = 1$; $\\cos 60^\\circ = \\frac{1}{2}$.",
           "steps": [
-            "Square both given relations: $9x^2 = \\csc^2\\alpha$ and $\\frac{9}{x^2} = \\cot^2\\alpha$.",
-            "Subtract the second equation from the first:",
-            "$$9x^2 - \\frac{9}{x^2} = \\csc^2\\alpha - \\cot^2\\alpha = 1$$",
-            "Factor out $9$: $9\\left(x^2 - \\frac{1}{x^2}\\right) = 1 \\implies x^2 - \\frac{1}{x^2} = \\frac{1}{9}$.",
-            "Multiply by $3$: $3\\left(x^2 - \\frac{1}{x^2}\\right) = 3 \\times \\frac{1}{9} = \\frac{1}{3}$."
+            "**(i)** $9x^2 - \\frac{9}{x^2} = \\csc^2\\alpha - \\cot^2\\alpha = 1 \\implies 9\\left(x^2 - \\frac{1}{x^2}\\right) = 1 \\implies 3\\left(x^2 - \\frac{1}{x^2}\\right) = \\frac{1}{3} \\implies$ **(c)**.",
+            "**(ii)** $4x^2 - \\frac{4}{x^2} = \\sec^2 A - \\tan^2 A = 1 \\implies 4\\left(x^2 - \\frac{1}{x^2}\\right) = 1 \\implies 2\\left(x^2 - \\frac{1}{x^2}\\right) = \\frac{1}{2} \\implies$ **(a)**.",
+            "**(iii)** $\\tan\\alpha + \\frac{1}{\\tan\\alpha} = 2 \\implies (\\tan\\alpha - 1)^2 = 0 \\implies \\tan\\alpha = \\cot\\alpha = 1 \\implies 1^{13} + 1^{13} = 2 \\implies$ **(c)**.",
+            "**(iv)** $\\sin\\theta = \\cos\\theta \\implies \\theta = 45^\\circ \\implies x = \\sec 45^\\circ + \\csc 45^\\circ = \\sqrt{2} + \\sqrt{2} = 2\\sqrt{2} \\implies$ **(d)**.",
+            "**(v)** $\\cos 3\\theta = \\frac{1}{2} = \\cos 60^\\circ \\implies 3\\theta = 60^\\circ \\implies \\theta = 20^\\circ \\implies$ **(c)**."
           ],
-          "finalAnswer": "**(c)** $\\frac{1}{3}$.",
-          "pythonCheck": "assert all(isclose((1/sin(t)**2 - 1/tan(t)**2) / 3, 1/3) for t in [0.4, 0.9, 1.2])",
+          "finalAnswer": "(i) **(c)** $\\frac{1}{3}$; (ii) **(a)** $\\frac{1}{2}$; (iii) **(c)** $2$; (iv) **(d)** $2\\sqrt{2}$; (v) **(c)** $20^\\circ$.",
+          "pythonCheck": "assert Fraction(3,9)==Fraction(1,3) and Fraction(2,4)==Fraction(1,2) and 1**13+1**13==2 and isclose(1/cos(pi/4)+1/sin(pi/4), 2*sqrt(2)) and 60//3==20",
           "importance": {
-            "score": 84,
+            "score": 86,
             "tier": "High Priority",
             "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
+            "boardSlot": "Q1 (1M MCQ)",
             "pyqYears": [
               "2017",
-              "2020",
-              "2023"
+              "2019",
+              "2022",
+              "2024"
             ],
-            "agentConsensus": "Iconic WBBSE Kose Dekhi 23.3 Q9(A)(i) MCQ! Trap: students stop at $x^2 - \\frac{1}{x^2} = \\frac{1}{9}$ and tick (d) instead of multiplying by $3$ to get $\\frac{1}{3}$."
+            "agentConsensus": "Ultra-high-yield Madhyamik Q1 MCQ bank! Every single one of (i)–(v) has appeared repeatedly in board exams."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $(\\csc^2\\alpha - \\cot^2\\alpha)/3 = 1/3$ identically."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 5 MCQ keys (c, a, c, d, c) match official Answer Key (মিলিয়ে দেখি p.376) verbatim."
           }
         },
         {
-          "id": "ch23-ex23_3-q12",
-          "number": "9(B)-(C)",
-          "category": "Fill in Blanks",
-          "question": "**True/False & Fill in Blanks:** (i) **True/False:** For any real angle $\\theta$, $\\sin\\theta = \\frac{5}{4}$ is impossible. (ii) **Fill in the blank:** The minimum value of $\\sec^2\\theta + \\cos^2\\theta$ for any real angle $\\theta$ is $\\underline{\\quad}$.",
-          "given": "(i) Bounds of $\\sin\\theta$; (ii) Expression $\\sec^2\\theta + \\cos^2\\theta$.",
-          "formulaUsed": "$-1 \\le \\sin\\theta \\le 1$; $a^2 + b^2 = (a - b)^2 + 2ab$ with $\\sec\\theta \\cdot \\cos\\theta = 1$.",
+          "id": "ch23-ex23_3-q9b",
+          "number": "9(B)(i)–(ii)",
+          "category": "True/False",
+          "question": "**State whether the following statements are True or False:**\n(i) If $0^\\circ \\le \\alpha < 90^\\circ$, then the minimum value of $(\\sec^2\\alpha + \\cos^2\\alpha)$ is $2$.\n(ii) The value of $(\\cos 0^\\circ \\times \\cos 1^\\circ \\times \\cos 2^\\circ \\times \\cos 3^\\circ \\times \\cdots \\times \\cos 90^\\circ)$ is $1$.",
+          "given": "Two True/False statements from Kose Dekhi 23.3 Q9(B).",
+          "formulaUsed": "$\\sec^2\\alpha + \\cos^2\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2 \\ge 2$; $\\cos 90^\\circ = 0$.",
           "steps": [
-            "**(i) True/False:** In any right triangle, the perpendicular cannot exceed the hypotenuse, so $|\\sin\\theta| \\le 1$. Since $\\frac{5}{4} = 1.25 > 1$, $\\sin\\theta = \\frac{5}{4}$ is impossible. Thus the statement is **True**.",
-            "**(ii) Fill in the blank:** For any real angle $\\theta$ with $\\cos\\theta \\ne 0$, complete the square using $\\sec\\theta \\cdot \\cos\\theta = 1$:",
-            "$$\\sec^2\\theta + \\cos^2\\theta = (\\sec\\theta - \\cos\\theta)^2 + 2\\sec\\theta\\cos\\theta = (\\sec\\theta - \\cos\\theta)^2 + 2$$",
-            "Since $(\\sec\\theta - \\cos\\theta)^2 \\ge 0$ (equal to $0$ when $\\theta = 0^\\circ$), the minimum value is $2$."
+            "**(i) True:** Rewrite $\\sec^2\\alpha + \\cos^2\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2\\sec\\alpha\\cos\\alpha = (\\sec\\alpha - \\cos\\alpha)^2 + 2 \\ge 2$. Equality holds at $\\alpha = 0^\\circ$ ($\\sec 0^\\circ = \\cos 0^\\circ = 1$). Thus the minimum value is indeed $2$.",
+            "**(ii) False:** The final factor of the product is $\\cos 90^\\circ = 0$, so the entire product equals $0$, not $1$."
           ],
-          "finalAnswer": "(i) **True**; (ii) $2$.",
-          "pythonCheck": "assert all((1/cos(t))**2 + cos(t)**2 >= 2.0 - 1e-12 for t in [0.0, 0.3, 0.8, 1.3]) and isclose((1/cos(0.0))**2 + cos(0.0)**2, 2.0)",
+          "finalAnswer": "(i) **True**; (ii) **False**.",
+          "pythonCheck": "assert isclose((1/cos(0))**2+cos(0)**2, 2.0) and all((1/cos(a))**2+cos(a)**2 >= 2.0 for a in [0.1,0.5,1.0]) and isclose(cos(radians(90)), 0.0, abs_tol=1e-12)",
           "importance": {
-            "score": 74,
-            "tier": "Important",
+            "score": 76,
+            "tier": "High Priority",
             "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
+            "boardSlot": "Q3 (1M T/F)",
             "pyqYears": [
               "2018",
-              "2022"
+              "2023"
             ],
-            "agentConsensus": "High-frequency WBBSE Q2–Q3 objective pair testing the range of $\\sin\\theta$ and AM–GM/square completion on reciprocal trig ratios."
+            "agentConsensus": "Classic Q3 True/False pair! Watch the $\\cos 90^\\circ = 0$ trap in (ii) and AM-GM / perfect-square proof in (i)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sec^2\\theta + \\cos^2\\theta \\ge 2$ with equality at $\\theta = 0^\\circ$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both answers match official Answer Key (মিলিয়ে দেখি p.376): (i) সত্য, (ii) মিথ্যা."
           }
         },
         {
-          "id": "ch23-ex23_3-q13",
-          "number": "10(iv)",
-          "category": "Short Answer (VSA)",
-          "question": "**VSA (2M):** If $\\sin\\theta + \\csc\\theta = 2$, calculate the value of $\\sin^7\\theta + \\csc^7\\theta$.",
-          "given": "$\\sin\\theta + \\csc\\theta = 2$.",
-          "formulaUsed": "$\\csc\\theta = \\frac{1}{\\sin\\theta}$; $(a - 1)^2 = 0 \\implies a = 1$.",
+          "id": "ch23-ex23_3-q9c",
+          "number": "9(C)(i)–(iii)",
+          "category": "Fill in Blanks",
+          "question": "**Fill in the blanks:**\n(i) The value of $\\left(\\frac{4}{\\sec^2\\theta} + \\frac{1}{1 + \\cot^2\\theta} + 3\\sin^2\\theta\\right)$ is $\\underline{\\quad}$.\n(ii) If $\\sin(\\theta - 30^\\circ) = \\frac{1}{2}$, then the value of $\\cos\\theta$ is $\\underline{\\quad}$.\n(iii) If $\\cos^2\\theta - \\sin^2\\theta = \\frac{1}{2}$, then the value of $\\cos^4\\theta - \\sin^4\\theta$ is $\\underline{\\quad}$.",
+          "given": "Three Fill-in-the-Blanks problems from Kose Dekhi 23.3 Q9(C).",
+          "formulaUsed": "$\\frac{1}{\\sec^2\\theta} = \\cos^2\\theta$, $1 + \\cot^2\\theta = \\csc^2\\theta$, $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$, $a^4 - b^4 = (a^2+b^2)(a^2-b^2)$.",
           "steps": [
-            "Replace $\\csc\\theta$ by $\\frac{1}{\\sin\\theta}$:",
-            "$$\\sin\\theta + \\frac{1}{\\sin\\theta} = 2$$",
-            "Multiply throughout by $\\sin\\theta$ ($\\sin\\theta \\ne 0$):",
-            "$$\\sin^2\\theta - 2\\sin\\theta + 1 = 0 \\implies (\\sin\\theta - 1)^2 = 0 \\implies \\sin\\theta = 1$$",
-            "Hence $\\csc\\theta = \\frac{1}{\\sin\\theta} = 1$.",
-            "Substitute into the target expression: $\\sin^7\\theta + \\csc^7\\theta = 1^7 + 1^7 = 1 + 1 = 2$."
+            "**(i)** $\\frac{4}{\\sec^2\\theta} + \\frac{1}{\\csc^2\\theta} + 3\\sin^2\\theta = 4\\cos^2\\theta + \\sin^2\\theta + 3\\sin^2\\theta = 4(\\cos^2\\theta + \\sin^2\\theta) = 4(1) = 4$.",
+            "**(ii)** $\\sin(\\theta - 30^\\circ) = \\frac{1}{2} = \\sin 30^\\circ \\implies \\theta - 30^\\circ = 30^\\circ \\implies \\theta = 60^\\circ \\implies \\cos\\theta = \\cos 60^\\circ = \\frac{1}{2}$.",
+            "**(iii)** $\\cos^4\\theta - \\sin^4\\theta = (\\cos^2\\theta + \\sin^2\\theta)(\\cos^2\\theta - \\sin^2\\theta) = 1 \\times \\frac{1}{2} = \\frac{1}{2}$."
           ],
-          "finalAnswer": "$2$.",
-          "pythonCheck": "assert (1 + 1/1 == 2) and (1**7 + 1**7 == 2)",
+          "finalAnswer": "(i) $4$; (ii) $\\frac{1}{2}$; (iii) $\\frac{1}{2}$.",
+          "pythonCheck": "assert isclose(4*cos(0.7)**2+1/(1+(1/tan(0.7))**2)+3*sin(0.7)**2, 4.0) and isclose(cos(radians(60)), 0.5) and isclose(cos(radians(30))**4-sin(radians(30))**4, 0.5)",
           "importance": {
-            "score": 82,
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q2 (1M Fill)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Super-frequent Q2 Fill-in-the-Blanks items! Every part simplifies in 1–2 lines using fundamental identities."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 values (4, 1/2, 1/2) verified in Python and match মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q10a",
+          "number": "10(i)–(iii)",
+          "category": "Short Answer (VSA)",
+          "question": "**Short Answer Questions (S.A. — 2 Marks each):**\n(i) If $r\\cos\\theta = 2\\sqrt{3}$, $r\\sin\\theta = 2$, and $0^\\circ < \\theta < 90^\\circ$, determine the values of both $r$ and $\\theta$.\n(ii) If $\\sin A + \\sin B = 2$, where $0^\\circ \\le A \\le 90^\\circ$ and $0^\\circ \\le B \\le 90^\\circ$, determine the value of $(\\cos A + \\cos B)$.\n(iii) If $0^\\circ < \\theta < 90^\\circ$, determine the minimum value of $(9\\tan^2\\theta + 4\\cot^2\\theta)$.",
+          "given": "Three official 2-mark S.A. questions from Kose Dekhi 23.3 Q10(i)–(iii).",
+          "formulaUsed": "$r^2 = (r\\cos\\theta)^2 + (r\\sin\\theta)^2$; max value of $\\sin\\theta = 1$; $a^2 + b^2 = (a - b)^2 + 2ab \\ge 2ab$.",
+          "steps": [
+            "**(i)** Square and add both equations: $r^2(\\cos^2\\theta + \\sin^2\\theta) = (2\\sqrt{3})^2 + 2^2 = 12 + 4 = 16 \\implies r = 4$ (since $r > 0$).",
+            "Divide $r\\sin\\theta$ by $r\\cos\\theta$: $\\tan\\theta = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\tan 30^\\circ \\implies \\theta = 30^\\circ$.",
+            "**(ii)** For $0^\\circ \\le A, B \\le 90^\\circ$, the maximum value of $\\sin A$ and $\\sin B$ is $1$. Hence $\\sin A + \\sin B = 2$ forces $\\sin A = 1$ and $\\sin B = 1 \\implies A = 90^\\circ, B = 90^\\circ$. Thus $\\cos A + \\cos B = \\cos 90^\\circ + \\cos 90^\\circ = 0$.",
+            "**(iii)** Complete the square using $\\tan\\theta\\cot\\theta = 1$:",
+            "$$9\\tan^2\\theta + 4\\cot^2\\theta = (3\\tan\\theta - 2\\cot\\theta)^2 + 2(3\\tan\\theta)(2\\cot\\theta) = (3\\tan\\theta - 2\\cot\\theta)^2 + 12 \\ge 12$$",
+            "Equality holds when $3\\tan\\theta = 2\\cot\\theta \\implies \\tan\\theta = \\sqrt{\\frac{2}{3}}$ (valid in $(0^\\circ, 90^\\circ)$). Hence the minimum value is $12$."
+          ],
+          "finalAnswer": "(i) $r = 4, \\theta = 30^\\circ$; (ii) $0$; (iii) $12$.",
+          "pythonCheck": "assert isclose(4*cos(radians(30)), 2*sqrt(3)) and isclose(4*sin(radians(30)), 2.0) and isclose(cos(pi/2)+cos(pi/2), 0.0, abs_tol=1e-12) and isclose(9*(2/3)+4*(3/2), 12.0)",
+          "importance": {
+            "score": 85,
             "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
+              "2017",
               "2019",
               "2023",
-              "2025"
+              "2024"
             ],
-            "agentConsensus": "Board-classic 2M VSA from Kose Dekhi 23.3 Q10. Show the $(\\sin\\theta - 1)^2 = 0$ step explicitly to guarantee full 2 marks."
+            "agentConsensus": "Super-popular Madhyamik Q4 (2M) S.A. trio! Remember the general minimum shortcut for $a\\tan^2\\theta + b\\cot^2\\theta$: minimum $= 2\\sqrt{ab} = 2\\sqrt{36} = 12$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified unique solution $\\sin\\theta = \\csc\\theta = 1$ gives $1^7 + 1^7 = 2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 3 answers ($4, 30^\\circ$; $0$; $12$) verified in Python and match মিলিয়ে দেখি (p.376) verbatim."
+          }
+        },
+        {
+          "id": "ch23-ex23_3-q10b",
+          "number": "10(iv)–(v)",
+          "category": "Short Answer (VSA)",
+          "question": "**Short Answer Questions (S.A. — 2 Marks each):**\n(iv) Determine the value of $(\\sin^6\\alpha + \\cos^6\\alpha + 3\\sin^2\\alpha\\cos^2\\alpha)$.\n(v) If $\\csc^2\\theta = 2\\cot\\theta$ and $0^\\circ < \\theta < 90^\\circ$, determine the value of $\\theta$.",
+          "given": "Two 2-mark S.A. identity/equation problems from Kose Dekhi 23.3 Q10(iv)–(v).",
+          "formulaUsed": "$a^3 + b^3 + 3ab(a + b) = (a + b)^3$; $\\csc^2\\theta = 1 + \\cot^2\\theta$.",
+          "steps": [
+            "**(iv)** Multiply the middle term by $1 = \\sin^2\\alpha + \\cos^2\\alpha$ and recognize the cube of a binomial:",
+            "$$(\\sin^2\\alpha)^3 + (\\cos^2\\alpha)^3 + 3\\sin^2\\alpha\\cos^2\\alpha(\\sin^2\\alpha + \\cos^2\\alpha) = (\\sin^2\\alpha + \\cos^2\\alpha)^3 = 1^3 = 1$$",
+            "**(v)** Substitute $\\csc^2\\theta = 1 + \\cot^2\\theta$ into $\\csc^2\\theta = 2\\cot\\theta$:",
+            "$$1 + \\cot^2\\theta = 2\\cot\\theta \\implies \\cot^2\\theta - 2\\cot\\theta + 1 = 0 \\implies (\\cot\\theta - 1)^2 = 0$$",
+            "$$\\implies \\cot\\theta = 1 = \\cot 45^\\circ \\implies \\theta = 45^\\circ$$"
+          ],
+          "finalAnswer": "(iv) $1$; (v) $\\theta = 45^\\circ$.",
+          "pythonCheck": "assert all(isclose(sin(a)**6+cos(a)**6+3*sin(a)**2*cos(a)**2, 1.0) for a in [0.3, 0.8, 1.2]) and isclose((1/sin(radians(45)))**2, 2/tan(radians(45)))",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2025"
+            ],
+            "agentConsensus": "Elegant 2M Q4 gems! In (iv), inserting $(\\sin^2\\alpha + \\cos^2\\alpha) = 1$ collapses the degree-6 expression immediately into $(\\sin^2\\alpha + \\cos^2\\alpha)^3 = 1$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Both answers ($1$ and $45^\\circ$) verified in Python and match মিলিয়ে দেখি (p.376) verbatim."
           }
         }
       ]

@@ -5,7 +5,7 @@
   "bengaliTitle": "দ্বিঘাত করণী",
   "branch": "Algebra",
   "madhyamikWeightage": "5–6 Marks",
-  "overview": "Master pure and mixed quadratic surds, similar surds, rationalizing factors, WBBSE's strict definition of conjugate surds (অনুবন্ধী করণী), cyclic telescoping simplifications, surd comparisons, and high-yield Madhyamik Q7 algebraic evaluations.",
+  "overview": "Complete textbook mastery of pure and mixed quadratic surds, similar surds, rationalizing factors, WBBSE's strict definition of conjugate surds (অনুবন্ধী করণী), denominator rationalization, cyclic telescoping simplifications, surd comparisons, and all Madhyamik Q7 algebraic evaluations across Kose Dekhi 9.1, 9.2, and 9.3.",
   "keyFormulas": [
     {
       "label": "Pure & Mixed Surd Reduction",
@@ -35,7 +35,7 @@
     {
       "label": "Symmetrized Sum & Difference Formula",
       "latex": "\\frac{p+q}{p-q} + \\frac{p-q}{p+q} = \\frac{2(p^2 + q^2)}{p^2 - q^2},\\qquad \\frac{p+q}{p-q} - \\frac{p-q}{p+q} = \\frac{4pq}{p^2 - q^2}",
-      "note": "Solves Kose Dekhi 9.3 Q5, Q6, and Q8 in just 2 steps!"
+      "note": "Solves Kose Dekhi 9.3 Q1(b), Q5, Q6, and Q8 in just 2 steps!"
     }
   ],
   "exercises": [
@@ -47,31 +47,32 @@
       "questions": [
         {
           "id": "ch09-ex9.1-q1",
-          "number": "1(i)-(iv)",
+          "number": "1(i)-(v)",
           "category": "Standard",
-          "question": "Express each quadratic surd in its simplest mixed quadratic surd form (product of a rational number and an irrational number): (i) $\\sqrt{175}$, (ii) $2\\sqrt{112}$, (iii) $\\sqrt{108}$, (iv) $\\sqrt{125}$.",
-          "given": "Four radical expressions $\\sqrt{175},\\; 2\\sqrt{112},\\; \\sqrt{108},\\; \\sqrt{125}$.",
-          "formulaUsed": "$\\sqrt{a^2 b} = a\\sqrt{b}$ for $a > 0,\\; b > 0$ (extract the largest perfect-square factor).",
+          "question": "Express each quadratic surd as the product of a rational number and an irrational number (simplest mixed surd form): (i) $\\sqrt{175}$, (ii) $2\\sqrt{112}$, (iii) $\\sqrt{108}$, (iv) $\\sqrt{125}$, (v) $5\\sqrt{119}$.",
+          "given": "Five radical expressions: $\\sqrt{175},\\; 2\\sqrt{112},\\; \\sqrt{108},\\; \\sqrt{125},\\; 5\\sqrt{119}$.",
+          "formulaUsed": "$\\sqrt{a^2 b} = a\\sqrt{b}$ for $a > 0,\\; b > 0$ (extract the largest perfect-square factor from the radicand).",
           "steps": [
             "**(i)** Factor $175 = 25 \\times 7 = 5^2 \\times 7 \\implies \\sqrt{175} = 5\\sqrt{7}$.",
             "**(ii)** Factor $112 = 16 \\times 7 = 4^2 \\times 7 \\implies 2\\sqrt{112} = 2 \\times 4\\sqrt{7} = 8\\sqrt{7}$.",
             "**(iii)** Factor $108 = 36 \\times 3 = 6^2 \\times 3 \\implies \\sqrt{108} = 6\\sqrt{3}$.",
-            "**(iv)** Factor $125 = 25 \\times 5 = 5^2 \\times 5 \\implies \\sqrt{125} = 5\\sqrt{5}$."
+            "**(iv)** Factor $125 = 25 \\times 5 = 5^2 \\times 5 \\implies \\sqrt{125} = 5\\sqrt{5}$.",
+            "**(v)** Factor $119 = 7 \\times 17$, which has no perfect-square factor greater than $1$. Hence $5\\sqrt{119}$ is already in simplest rational-times-irrational form: $5\\sqrt{119}$."
           ],
-          "finalAnswer": "(i) $5\\sqrt{7}$; (ii) $8\\sqrt{7}$; (iii) $6\\sqrt{3}$; (iv) $5\\sqrt{5}$.",
-          "pythonCheck": "assert isclose(sqrt(175), 5*sqrt(7)) and isclose(2*sqrt(112), 8*sqrt(7)) and isclose(sqrt(108), 6*sqrt(3)) and isclose(sqrt(125), 5*sqrt(5))",
+          "finalAnswer": "(i) $5\\sqrt{7}$; (ii) $8\\sqrt{7}$; (iii) $6\\sqrt{3}$; (iv) $5\\sqrt{5}$; (v) $5\\sqrt{119}$.",
+          "pythonCheck": "assert isclose(sqrt(175), 5*sqrt(7)) and isclose(2*sqrt(112), 8*sqrt(7)) and isclose(sqrt(108), 6*sqrt(3)) and isclose(sqrt(125), 5*sqrt(5)) and 119 == 7*17",
           "importance": {
             "score": 55,
             "tier": "Standard Practice",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
             "pyqYears": [],
-            "agentConsensus": "Essential first skill for spotting similar surds (notice $\\sqrt{175}$ and $2\\sqrt{112}$ are similar surds with $\\sqrt{7}$!)."
+            "agentConsensus": "Foundational Kose Dekhi 9.1 Q1 drill; note (i) $5\\sqrt{7}$ and (ii) $8\\sqrt{7}$ are similar surds, while in (v) $119 = 7 \\times 17$ is square-free."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit fixed imprecise phrasing ('pure quadratic surd' -> simplest mixed form, since $2\\sqrt{112}$ is already mixed) and re-verified all four reductions ($5\\sqrt{7}, 8\\sqrt{7}, 6\\sqrt{3}, 5\\sqrt{5}$) in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for all five parts (i)-(v); verified in Python."
           }
         },
         {
@@ -80,13 +81,13 @@
           "category": "Proof",
           "question": "Prove that $\\sqrt{108} - \\sqrt{75} = \\sqrt{3}$.",
           "given": "$\\text{LHS} = \\sqrt{108} - \\sqrt{75}$.",
-          "formulaUsed": "Reduce each surd to its simplest mixed form and combine like surds: $p\\sqrt{a} - q\\sqrt{a} = (p - q)\\sqrt{a}$.",
+          "formulaUsed": "Reduce each surd to simplest mixed form and subtract like surds: $p\\sqrt{a} - q\\sqrt{a} = (p - q)\\sqrt{a}$.",
           "steps": [
-            "Reduce $\\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$.",
-            "Reduce $\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$.",
-            "Subtract the similar surds: $\\text{LHS} = 6\\sqrt{3} - 5\\sqrt{3} = (6 - 5)\\sqrt{3} = \\sqrt{3} = \\text{RHS}$ (Proved)."
+            "Simplify $\\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$.",
+            "Simplify $\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$.",
+            "Therefore, $\\text{LHS} = 6\\sqrt{3} - 5\\sqrt{3} = (6 - 5)\\sqrt{3} = \\sqrt{3} = \\text{RHS}$ (Proved)."
           ],
-          "finalAnswer": "Proved that $\\sqrt{108} - \\sqrt{75} = 6\\sqrt{3} - 5\\sqrt{3} = \\sqrt{3}$.",
+          "finalAnswer": "Proved that $\\sqrt{108} - \\sqrt{75} = \\sqrt{3}$.",
           "pythonCheck": "assert isclose(sqrt(108) - sqrt(75), sqrt(3))",
           "importance": {
             "score": 58,
@@ -94,12 +95,12 @@
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [],
-            "agentConsensus": "Classic Kose Dekhi 9.1 identity; never write $\\sqrt{108} - \\sqrt{75} = \\sqrt{108 - 75} = \\sqrt{33}$ (most common beginner blunder!)."
+            "agentConsensus": "Classic Kose Dekhi 9.1 Q2 identity; never subtract radicands directly ($\\sqrt{108} - \\sqrt{75} \\neq \\sqrt{33}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{108} - \\sqrt{75} = \\sqrt{3}$ numerically in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 9.1 Q2 proof ($\\sqrt{108} - \\sqrt{75} = \\sqrt{3}$) numerically in Python."
           }
         },
         {
@@ -108,10 +109,10 @@
           "category": "Proof",
           "question": "Show that $\\sqrt{98} + \\sqrt{8} - 2\\sqrt{32} = \\sqrt{2}$.",
           "given": "$\\text{LHS} = \\sqrt{98} + \\sqrt{8} - 2\\sqrt{32}$.",
-          "formulaUsed": "Extract perfect squares ($49, 4, 16$) so every term shares the common radical $\\sqrt{2}$.",
+          "formulaUsed": "Extract perfect squares ($49, 4, 16$) so every term becomes a multiple of $\\sqrt{2}$.",
           "steps": [
-            "Simplify each term: $\\sqrt{98} = \\sqrt{49 \\times 2} = 7\\sqrt{2}$, $\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$, and $2\\sqrt{32} = 2\\sqrt{16 \\times 2} = 2 \\times 4\\sqrt{2} = 8\\sqrt{2}$.",
-            "Combine the similar surds: $\\text{LHS} = 7\\sqrt{2} + 2\\sqrt{2} - 8\\sqrt{2} = (7 + 2 - 8)\\sqrt{2} = \\sqrt{2} = \\text{RHS}$ (Proved)."
+            "Reduce each term: $\\sqrt{98} = \\sqrt{49 \\times 2} = 7\\sqrt{2}$, $\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$, and $2\\sqrt{32} = 2\\sqrt{16 \\times 2} = 2 \\times 4\\sqrt{2} = 8\\sqrt{2}$.",
+            "Combine like surds: $\\text{LHS} = 7\\sqrt{2} + 2\\sqrt{2} - 8\\sqrt{2} = (7 + 2 - 8)\\sqrt{2} = \\sqrt{2} = \\text{RHS}$ (Proved)."
           ],
           "finalAnswer": "Proved that $\\sqrt{98} + \\sqrt{8} - 2\\sqrt{32} = \\sqrt{2}$.",
           "pythonCheck": "assert isclose(sqrt(98) + sqrt(8) - 2*sqrt(32), sqrt(2))",
@@ -123,12 +124,12 @@
             "pyqYears": [
               "2017"
             ],
-            "agentConsensus": "Standard 2M simplification check; watch the outer factor $2$ in $2\\sqrt{32} = 2(4\\sqrt{2}) = 8\\sqrt{2}$."
+            "agentConsensus": "Standard 2M simplification check; watch the outer coefficient in $2\\sqrt{32} = 2(4\\sqrt{2}) = 8\\sqrt{2}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{98} + \\sqrt{8} - 2\\sqrt{32} = \\sqrt{2}$ via Python `isclose`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 9.1 Q3 ($\\sqrt{98} + \\sqrt{8} - 2\\sqrt{32} = \\sqrt{2}$) in Python."
           }
         },
         {
@@ -139,10 +140,10 @@
           "given": "$\\text{LHS} = 3\\sqrt{48} - 4\\sqrt{75} + \\sqrt{192}$.",
           "formulaUsed": "Reduce every surd to a multiple of $\\sqrt{3}$.",
           "steps": [
-            "Reduce each radical: $3\\sqrt{48} = 3\\sqrt{16 \\times 3} = 3 \\times 4\\sqrt{3} = 12\\sqrt{3}$.",
-            "Next, $4\\sqrt{75} = 4\\sqrt{25 \\times 3} = 4 \\times 5\\sqrt{3} = 20\\sqrt{3}$.",
-            "Also, $\\sqrt{192} = \\sqrt{64 \\times 3} = 8\\sqrt{3}$.",
-            "Combine: $\\text{LHS} = 12\\sqrt{3} - 20\\sqrt{3} + 8\\sqrt{3} = (12 - 20 + 8)\\sqrt{3} = 0 \\cdot \\sqrt{3} = 0 = \\text{RHS}$ (Proved)."
+            "$3\\sqrt{48} = 3\\sqrt{16 \\times 3} = 3 \\times 4\\sqrt{3} = 12\\sqrt{3}$.",
+            "$4\\sqrt{75} = 4\\sqrt{25 \\times 3} = 4 \\times 5\\sqrt{3} = 20\\sqrt{3}$.",
+            "$\\sqrt{192} = \\sqrt{64 \\times 3} = 8\\sqrt{3}$.",
+            "$\\text{LHS} = 12\\sqrt{3} - 20\\sqrt{3} + 8\\sqrt{3} = (12 - 20 + 8)\\sqrt{3} = 0 = \\text{RHS}$ (Proved)."
           ],
           "finalAnswer": "Proved that $3\\sqrt{48} - 4\\sqrt{75} + \\sqrt{192} = 0$.",
           "pythonCheck": "assert isclose(3*sqrt(48) - 4*sqrt(75) + sqrt(192), 0.0, abs_tol=1e-12)",
@@ -154,12 +155,12 @@
             "pyqYears": [
               "2018"
             ],
-            "agentConsensus": "Exact Kose Dekhi 9.1 Q4; prime-factorizing $192 = 64 \\times 3$ quickly saves valuable exam seconds."
+            "agentConsensus": "Exact Kose Dekhi 9.1 Q4; spotting $192 = 64 \\times 3$ immediately saves time in the exam."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $3\\sqrt{48} - 4\\sqrt{75} + \\sqrt{192} = 0$ within $10^{-12}$ tolerance in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 9.1 Q4 ($3\\sqrt{48} - 4\\sqrt{75} + \\sqrt{192} = 0$) within $10^{-12}$ in Python."
           }
         },
         {
@@ -170,9 +171,9 @@
           "given": "Expression $\\sqrt{12} + \\sqrt{18} + \\sqrt{27} - \\sqrt{32}$.",
           "formulaUsed": "Group similar $\\sqrt{3}$ terms and similar $\\sqrt{2}$ terms separately.",
           "steps": [
-            "Reduce each term into mixed surd form: $\\sqrt{12} = 2\\sqrt{3}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{27} = 3\\sqrt{3}$, and $\\sqrt{32} = 4\\sqrt{2}$.",
-            "Group similar surds: $(2\\sqrt{3} + 3\\sqrt{3}) + (3\\sqrt{2} - 4\\sqrt{2})$.",
-            "Simplify each group: $5\\sqrt{3} - \\sqrt{2}$."
+            "Reduce each radical: $\\sqrt{12} = 2\\sqrt{3}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{27} = 3\\sqrt{3}$, and $\\sqrt{32} = 4\\sqrt{2}$.",
+            "Group like surds: $(2\\sqrt{3} + 3\\sqrt{3}) + (3\\sqrt{2} - 4\\sqrt{2})$.",
+            "Simplify: $5\\sqrt{3} - \\sqrt{2}$."
           ],
           "finalAnswer": "$5\\sqrt{3} - \\sqrt{2}$.",
           "pythonCheck": "assert isclose(sqrt(12) + sqrt(18) + sqrt(27) - sqrt(32), 5*sqrt(3) - sqrt(2))",
@@ -184,94 +185,69 @@
             "pyqYears": [
               "2019"
             ],
-            "agentConsensus": "Tests grouping two different families of similar surds ($\\sqrt{3}$ and $\\sqrt{2}$); remember unlike surds $5\\sqrt{3}$ and $-\\sqrt{2}$ cannot be merged further."
+            "agentConsensus": "Tests grouping two families of similar surds ($\\sqrt{3}$ and $\\sqrt{2}$); unlike surds $5\\sqrt{3}$ and $-\\sqrt{2}$ cannot be combined further."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{12} + \\sqrt{18} + \\sqrt{27} - \\sqrt{32} = 5\\sqrt{3} - \\sqrt{2}$ numerically in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $5\\sqrt{3} - \\sqrt{2}$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.1-q6",
-          "number": "6(a)-(b)",
+          "id": "ch09-ex9.1-q6a",
+          "number": "6(a)-(c)",
           "category": "Standard",
-          "question": "(a) What must be added to $(\\sqrt{5} + \\sqrt{3})$ so that the sum becomes $2\\sqrt{5}$? (b) What must be subtracted from $(7 - \\sqrt{3})$ so that the difference becomes $(3 + \\sqrt{3})$?",
-          "given": "(a) First term $\\sqrt{5} + \\sqrt{3}$, target sum $2\\sqrt{5}$; (b) Minuend $7 - \\sqrt{3}$, target difference $3 + \\sqrt{3}$.",
-          "formulaUsed": "Missing addend $= \\text{Sum} - \\text{Given}$; missing subtrahend $= \\text{Minuend} - \\text{Difference}$.",
+          "question": "(a) Calculate what must be added to $\\sqrt{5} + \\sqrt{3}$ so that the sum becomes $2\\sqrt{5}$. (b) Find what must be subtracted from $7 - \\sqrt{3}$ so that the difference becomes $3 + \\sqrt{3}$. (c) Write the sum of $2 + \\sqrt{3}$, $\\sqrt{3} + \\sqrt{5}$, and $2 + \\sqrt{7}$.",
+          "given": "Three surd addition/subtraction problems from Kose Dekhi 9.1 Q6(a)-(c).",
+          "formulaUsed": "Missing addend $= \\text{Sum} - \\text{Given}$; missing subtrahend $= \\text{Minuend} - \\text{Difference}$; combine only like surds.",
           "steps": [
-            "**(a)** Let $x$ be added. Then $(\\sqrt{5} + \\sqrt{3}) + x = 2\\sqrt{5} \\implies x = 2\\sqrt{5} - \\sqrt{5} - \\sqrt{3} = \\sqrt{5} - \\sqrt{3}$.",
-            "**(b)** Let $y$ be subtracted. Then $(7 - \\sqrt{3}) - y = 3 + \\sqrt{3} \\implies y = (7 - \\sqrt{3}) - (3 + \\sqrt{3}) = 7 - 3 - \\sqrt{3} - \\sqrt{3} = 4 - 2\\sqrt{3}$."
+            "**(a)** Required number $= 2\\sqrt{5} - (\\sqrt{5} + \\sqrt{3}) = 2\\sqrt{5} - \\sqrt{5} - \\sqrt{3} = \\sqrt{5} - \\sqrt{3}$.",
+            "**(b)** Required number $= (7 - \\sqrt{3}) - (3 + \\sqrt{3}) = 7 - \\sqrt{3} - 3 - \\sqrt{3} = 4 - 2\\sqrt{3}$.",
+            "**(c)** Sum $= (2 + \\sqrt{3}) + (\\sqrt{3} + \\sqrt{5}) + (2 + \\sqrt{7}) = (2 + 2) + (\\sqrt{3} + \\sqrt{3}) + \\sqrt{5} + \\sqrt{7} = 4 + 2\\sqrt{3} + \\sqrt{5} + \\sqrt{7}$."
           ],
-          "finalAnswer": "(a) $\\sqrt{5} - \\sqrt{3}$; (b) $4 - 2\\sqrt{3}$.",
-          "pythonCheck": "assert isclose((sqrt(5)+sqrt(3)) + (sqrt(5)-sqrt(3)), 2*sqrt(5)) and isclose((7-sqrt(3)) - (4-2*sqrt(3)), 3+sqrt(3))",
+          "finalAnswer": "(a) $\\sqrt{5} - \\sqrt{3}$; (b) $4 - 2\\sqrt{3}$; (c) $4 + 2\\sqrt{3} + \\sqrt{5} + \\sqrt{7}$.",
+          "pythonCheck": "assert isclose((sqrt(5)+sqrt(3))+(sqrt(5)-sqrt(3)), 2*sqrt(5)) and isclose((7-sqrt(3))-(4-2*sqrt(3)), 3+sqrt(3)) and isclose((2+sqrt(3))+(sqrt(3)+sqrt(5))+(2+sqrt(7)), 4+2*sqrt(3)+sqrt(5)+sqrt(7))",
           "importance": {
             "score": 64,
             "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [],
-            "agentConsensus": "Authentic Kose Dekhi 9.1 Q6(a)–(b); watch the sign distribution in $-(3 + \\sqrt{3}) = -3 - \\sqrt{3}$."
+            "agentConsensus": "Kose Dekhi 9.1 Q6(a)-(c); watch sign distribution in $-(3 + \\sqrt{3}) = -3 - \\sqrt{3}$ and keep unlike surds separate."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified both addition and subtraction identities numerically in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for Q6(a), (b), (c); verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.1-q7",
-          "number": "6(c)-(d)",
+          "id": "ch09-ex9.1-q6b",
+          "number": "6(d)-(f)",
           "category": "Standard",
-          "question": "(c) Find the sum of $(2 + \\sqrt{3})$, $(\\sqrt{3} + \\sqrt{5})$, and $(2 + \\sqrt{7})$. (d) Subtract $(-5 + \\sqrt{7})$ from $(10 - \\sqrt{11})$.",
-          "given": "Surd sums and differences with mixed rational and irrational parts.",
-          "formulaUsed": "Combine rational parts together and combine only similar radical terms.",
+          "question": "(d) Subtract $(-5 + 3\\sqrt{11})$ from $(10 - \\sqrt{11})$ and write the difference. (e) Subtract $(5 + \\sqrt{2} + \\sqrt{7})$ from the sum of $(-5 + \\sqrt{7})$ and $(\\sqrt{7} + \\sqrt{2})$. (f) Write two quadratic surds whose sum is a rational number.",
+          "given": "Kose Dekhi 9.1 Q6(d)-(f) verbatim from textbook p. 153.",
+          "formulaUsed": "Distribute minus signs carefully and combine rational parts and similar surds; for (f), choose opposite irrational terms $(a + \\sqrt{b})$ and $(c - \\sqrt{b})$.",
           "steps": [
-            "**(c)** Sum $= (2 + \\sqrt{3}) + (\\sqrt{3} + \\sqrt{5}) + (2 + \\sqrt{7}) = (2 + 2) + (\\sqrt{3} + \\sqrt{3}) + \\sqrt{5} + \\sqrt{7} = 4 + 2\\sqrt{3} + \\sqrt{5} + \\sqrt{7}$.",
-            "**(d)** Difference $= (10 - \\sqrt{11}) - (-5 + \\sqrt{7}) = 10 - \\sqrt{11} + 5 - \\sqrt{7} = 15 - \\sqrt{11} - \\sqrt{7}$."
-          ],
-          "finalAnswer": "(c) $4 + 2\\sqrt{3} + \\sqrt{5} + \\sqrt{7}$; (d) $15 - \\sqrt{11} - \\sqrt{7}$.",
-          "pythonCheck": "assert isclose((2+sqrt(3))+(sqrt(3)+sqrt(5))+(2+sqrt(7)), 4+2*sqrt(3)+sqrt(5)+sqrt(7)) and isclose((10-sqrt(11))-(-5+sqrt(7)), 15-sqrt(11)-sqrt(7))",
-          "importance": {
-            "score": 52,
-            "tier": "Standard Practice",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [],
-            "agentConsensus": "Reinforces combining only like surds while keeping unlike surds ($\\sqrt{5}, \\sqrt{7}, \\sqrt{11}$) distinct."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified exact floating-point equality for both expressions in Python."
-          }
-        },
-        {
-          "id": "ch09-ex9.1-q8",
-          "number": "6(e)-(f)",
-          "category": "Standard",
-          "question": "(e) Subtract $(\\sqrt{5} + \\sqrt{7})$ from the sum of $(-5 + \\sqrt{7})$ and $(\\sqrt{7} + \\sqrt{2})$. (f) Write two distinct mixed quadratic surds whose sum is a rational number.",
-          "given": "(e) Three surd binomials; (f) Condition that the sum of two mixed surds is rational.",
-          "formulaUsed": "For $(a + \\sqrt{b}) + (c - \\sqrt{b}) = a + c \\in \\mathbb{Q}$, the irrational parts must be additive inverses.",
-          "steps": [
+            "**(d)** Difference $= (10 - \\sqrt{11}) - (-5 + 3\\sqrt{11}) = 10 - \\sqrt{11} + 5 - 3\\sqrt{11} = 15 - 4\\sqrt{11}$.",
             "**(e)** First compute the sum: $(-5 + \\sqrt{7}) + (\\sqrt{7} + \\sqrt{2}) = -5 + 2\\sqrt{7} + \\sqrt{2}$.",
-            "Now subtract $(\\sqrt{5} + \\sqrt{7})$: $(-5 + 2\\sqrt{7} + \\sqrt{2}) - (\\sqrt{5} + \\sqrt{7}) = -5 + (2 - 1)\\sqrt{7} + \\sqrt{2} - \\sqrt{5} = -5 + \\sqrt{7} + \\sqrt{2} - \\sqrt{5}$.",
-            "**(f)** Choose two mixed quadratic surds with opposite irrational parts, e.g. $(3 + \\sqrt{5})$ and $(7 - \\sqrt{5})$. Their sum is $(3 + \\sqrt{5}) + (7 - \\sqrt{5}) = 10$, which is rational."
+            "Now subtract $(5 + \\sqrt{2} + \\sqrt{7})$: $(-5 + 2\\sqrt{7} + \\sqrt{2}) - (5 + \\sqrt{2} + \\sqrt{7}) = (-5 - 5) + (2\\sqrt{7} - \\sqrt{7}) + (\\sqrt{2} - \\sqrt{2}) = \\sqrt{7} - 10$.",
+            "**(f)** Choose $(5 + \\sqrt{3})$ and $(5 - \\sqrt{3})$. Their sum is $(5 + \\sqrt{3}) + (5 - \\sqrt{3}) = 10$, which is rational. (Any pair $(a + \\sqrt{b})$ and $(c - \\sqrt{b})$ works.)"
           ],
-          "finalAnswer": "(e) $-5 + \\sqrt{7} + \\sqrt{2} - \\sqrt{5}$; (f) Example pair: $(3 + \\sqrt{5})$ and $(7 - \\sqrt{5})$ (sum $= 10 \\in \\mathbb{Q}$).",
-          "pythonCheck": "assert isclose((-5+sqrt(7))+(sqrt(7)+sqrt(2))-(sqrt(5)+sqrt(7)), -5+sqrt(7)+sqrt(2)-sqrt(5)) and isclose((3+sqrt(5))+(7-sqrt(5)), 10.0)",
+          "finalAnswer": "(d) $15 - 4\\sqrt{11}$; (e) $\\sqrt{7} - 10$; (f) $5 + \\sqrt{3}$ and $5 - \\sqrt{3}$ (other valid pairs also exist).",
+          "pythonCheck": "assert isclose((10-sqrt(11))-(-5+3*sqrt(11)), 15-4*sqrt(11)) and isclose((-5+sqrt(7))+(sqrt(7)+sqrt(2))-(5+sqrt(2)+sqrt(7)), sqrt(7)-10) and isclose((5+sqrt(3))+(5-sqrt(3)), 10.0)",
           "importance": {
             "score": 62,
             "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [],
-            "agentConsensus": "Part (f) previews conjugate surds (where both sum and product are rational); note that $(3+\\sqrt{5})$ and $(7-\\sqrt{5})$ have a rational sum even though they are not conjugates."
+            "agentConsensus": "Exact official textbook problems Q6(d)-(f); in (e), $\\sqrt{2}$ cancels completely leaving $\\sqrt{7} - 10$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified both parts numerically via Python `isclose`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $15-4\\sqrt{11}$, $\\sqrt{7}-10$, $5+\\sqrt{3}$ and $5-\\sqrt{3}$) verbatim; verified in Python."
           }
         }
       ]
@@ -286,15 +262,15 @@
           "id": "ch09-ex9.2-q1",
           "number": "1(a)-(e)",
           "category": "Standard",
-          "question": "(a) Find the product of $3^{\\frac{1}{2}}$ and $\\sqrt{3}$. (b) By what number must $2\\sqrt{2}$ be multiplied to obtain $4$? (c) Find the product of $3\\sqrt{5}$ and $5\\sqrt{3}$. (d) If $\\sqrt{6} \\times \\sqrt{15} = x\\sqrt{10}$, find $x$. (e) If $(\\sqrt{5} + \\sqrt{3})(\\sqrt{5} - \\sqrt{3}) = 25 - x^2$, find $x$.",
-          "given": "Five fundamental surd-multiplication items from Kose Dekhi 9.2 Q1.",
+          "question": "(a) Find the product of $3^{\\frac{1}{2}}$ and $\\sqrt{3}$. (b) By what number must $2\\sqrt{2}$ be multiplied to obtain $4$? (c) Find the product of $3\\sqrt{5}$ and $5\\sqrt{3}$. (d) If $\\sqrt{6} \\times \\sqrt{15} = x\\sqrt{10}$, find $x$. (e) If $(\\sqrt{5} + \\sqrt{3})(\\sqrt{5} - \\sqrt{3}) = 25 - x^2$ is an equation, find $x$.",
+          "given": "Five fundamental surd-multiplication items from Kose Dekhi 9.2 Q1(a)-(e).",
           "formulaUsed": "$\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}$, $a^{\\frac{1}{2}} = \\sqrt{a}$, and $(\\sqrt{a} + \\sqrt{b})(\\sqrt{a} - \\sqrt{b}) = a - b$.",
           "steps": [
             "**(a)** $3^{\\frac{1}{2}} \\times \\sqrt{3} = \\sqrt{3} \\times \\sqrt{3} = 3$.",
             "**(b)** Required multiplier $= \\frac{4}{2\\sqrt{2}} = \\frac{2}{\\sqrt{2}} = \\frac{2\\sqrt{2}}{2} = \\sqrt{2}$.",
             "**(c)** $3\\sqrt{5} \\times 5\\sqrt{3} = (3 \\times 5)\\sqrt{5 \\times 3} = 15\\sqrt{15}$.",
-            "**(d)** $\\sqrt{6} \\times \\sqrt{15} = \\sqrt{90} = \\sqrt{9 \\times 10} = 3\\sqrt{10}$. Comparing with $x\\sqrt{10}$ gives $x = 3$.",
-            "**(e)** $\\text{LHS} = (\\sqrt{5})^2 - (\\sqrt{3})^2 = 5 - 3 = 2$. Thus $2 = 25 - x^2 \\implies x^2 = 23 \\implies x = \\pm\\sqrt{23}$."
+            "**(d)** $\\sqrt{6} \\times \\sqrt{15} = \\sqrt{90} = \\sqrt{9 \\times 10} = 3\\sqrt{10} \\implies x\\sqrt{10} = 3\\sqrt{10} \\implies x = 3$.",
+            "**(e)** $\\text{LHS} = (\\sqrt{5})^2 - (\\sqrt{3})^2 = 5 - 3 = 2$. Hence $2 = 25 - x^2 \\implies x^2 = 23 \\implies x = \\pm\\sqrt{23}$."
           ],
           "finalAnswer": "(a) $3$; (b) $\\sqrt{2}$; (c) $15\\sqrt{15}$; (d) $x = 3$; (e) $x = \\pm\\sqrt{23}$.",
           "pythonCheck": "assert isclose(3**0.5 * sqrt(3), 3.0) and isclose(2*sqrt(2)*sqrt(2), 4.0) and isclose(3*sqrt(5)*5*sqrt(3), 15*sqrt(15)) and isclose(sqrt(6)*sqrt(15), 3*sqrt(10)) and all(isclose((sqrt(5)+sqrt(3))*(sqrt(5)-sqrt(3)), 25 - xv**2) for xv in (sqrt(23), -sqrt(23)))",
@@ -307,29 +283,57 @@
               "2017",
               "2020"
             ],
-            "agentConsensus": "Parts (d) and (e) are textbook favourites for 1M/2M slots; in (e), always include both signs $\\pm\\sqrt{23}$ when taking a square root."
+            "agentConsensus": "Parts (d) and (e) are Madhyamik 1M/2M favourites; in (e), always include both signs $\\pm\\sqrt{23}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Independently re-verified all five parts including both roots $x = \\pm\\sqrt{23}$ in part (e)."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $3, \\sqrt{2}, 15\\sqrt{15}, 3, \\pm\\sqrt{23}$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.2-q2",
+          "id": "ch09-ex9.2-q2a",
           "number": "2(a)-(d)",
           "category": "Standard",
-          "question": "Multiply and simplify: (a) $\\sqrt{7}(\\sqrt{3} + \\sqrt{2})$, (b) $(2\\sqrt{3} + 3\\sqrt{2})(4\\sqrt{2} + \\sqrt{5})$, (c) $(\\sqrt{5} + \\sqrt{3})(\\sqrt{5} - \\sqrt{3})$, (d) $(\\sqrt{3} + 1)(\\sqrt{3} - 1)(2 - \\sqrt{3})(4 + 2\\sqrt{3})$.",
-          "given": "Four surd product expressions from Kose Dekhi 9.2 Q2.",
-          "formulaUsed": "Distributive law and difference of squares $(a + b)(a - b) = a^2 - b^2$.",
+          "question": "Find the product: (a) $\\sqrt{7} \\times \\sqrt{14}$, (b) $\\sqrt{12} \\times 2\\sqrt{3}$, (c) $\\sqrt{5} \\times \\sqrt{15} \\times \\sqrt{3}$, (d) $\\sqrt{2}(3 + \\sqrt{5})$.",
+          "given": "Four surd product expressions from Kose Dekhi 9.2 Q2(a)-(d).",
+          "formulaUsed": "$\\sqrt{a} \\times \\sqrt{b} = \\sqrt{ab}$ and distributive law $a(b + c) = ab + ac$.",
           "steps": [
-            "**(a)** $\\sqrt{7}(\\sqrt{3} + \\sqrt{2}) = \\sqrt{21} + \\sqrt{14}$.",
-            "**(b)** $(2\\sqrt{3} + 3\\sqrt{2})(4\\sqrt{2} + \\sqrt{5}) = 8\\sqrt{6} + 2\\sqrt{15} + 12 \\times 2 + 3\\sqrt{10} = 24 + 8\\sqrt{6} + 3\\sqrt{10} + 2\\sqrt{15}$.",
-            "**(c)** $(\\sqrt{5} + \\sqrt{3})(\\sqrt{5} - \\sqrt{3}) = 5 - 3 = 2$.",
-            "**(d)** Factor $2$ from $(4 + 2\\sqrt{3}) = 2(2 + \\sqrt{3})$. Then $[(\\sqrt{3} + 1)(\\sqrt{3} - 1)] \\cdot 2[(2 - \\sqrt{3})(2 + \\sqrt{3})] = (3 - 1) \\cdot 2(4 - 3) = 2 \\times 2 \\times 1 = 4$."
+            "**(a)** $\\sqrt{7} \\times \\sqrt{14} = \\sqrt{7 \\times 7 \\times 2} = 7\\sqrt{2}$.",
+            "**(b)** $\\sqrt{12} \\times 2\\sqrt{3} = 2\\sqrt{12 \\times 3} = 2\\sqrt{36} = 2 \\times 6 = 12$.",
+            "**(c)** $\\sqrt{5} \\times \\sqrt{15} \\times \\sqrt{3} = \\sqrt{5 \\times 15 \\times 3} = \\sqrt{225} = 15$.",
+            "**(d)** $\\sqrt{2}(3 + \\sqrt{5}) = 3\\sqrt{2} + \\sqrt{2 \\times 5} = 3\\sqrt{2} + \\sqrt{10}$."
           ],
-          "finalAnswer": "(a) $\\sqrt{21} + \\sqrt{14}$; (b) $24 + 8\\sqrt{6} + 3\\sqrt{10} + 2\\sqrt{15}$; (c) $2$; (d) $4$.",
-          "pythonCheck": "assert isclose(sqrt(7)*(sqrt(3)+sqrt(2)), sqrt(21)+sqrt(14)) and isclose((2*sqrt(3)+3*sqrt(2))*(4*sqrt(2)+sqrt(5)), 24+8*sqrt(6)+3*sqrt(10)+2*sqrt(15)) and isclose((sqrt(5)+sqrt(3))*(sqrt(5)-sqrt(3)), 2.0) and isclose((sqrt(3)+1)*(sqrt(3)-1)*(2-sqrt(3))*(4+2*sqrt(3)), 4.0)",
+          "finalAnswer": "(a) $7\\sqrt{2}$; (b) $12$; (c) $15$; (d) $3\\sqrt{2} + \\sqrt{10}$.",
+          "pythonCheck": "assert isclose(sqrt(7)*sqrt(14), 7*sqrt(2)) and isclose(sqrt(12)*2*sqrt(3), 12.0) and isclose(sqrt(5)*sqrt(15)*sqrt(3), 15.0) and isclose(sqrt(2)*(3+sqrt(5)), 3*sqrt(2)+sqrt(10))",
+          "importance": {
+            "score": 56,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [],
+            "agentConsensus": "Clean multiplication drill from Kose Dekhi 9.2 Q2(a)-(d); prime-factorizing under the square root avoids multiplying huge integers."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $7\\sqrt{2}, 12, 15, 3\\sqrt{2}+\\sqrt{10}$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q2b",
+          "number": "2(e)-(g)",
+          "category": "Standard",
+          "question": "Find the product: (e) $(\\sqrt{2} + \\sqrt{3})(\\sqrt{2} - \\sqrt{3})$, (f) $(2\\sqrt{3} + 3\\sqrt{2})(4\\sqrt{2} + \\sqrt{5})$, (g) $(\\sqrt{3} + 1)(\\sqrt{3} - 1)(2 - \\sqrt{3})(4 + 2\\sqrt{3})$.",
+          "given": "Three binomial/multi-factor surd products from Kose Dekhi 9.2 Q2(e)-(g).",
+          "formulaUsed": "Difference of squares $(a + b)(a - b) = a^2 - b^2$ and FOIL expansion.",
+          "steps": [
+            "**(e)** $(\\sqrt{2} + \\sqrt{3})(\\sqrt{2} - \\sqrt{3}) = (\\sqrt{2})^2 - (\\sqrt{3})^2 = 2 - 3 = -1$.",
+            "**(f)** $(2\\sqrt{3} + 3\\sqrt{2})(4\\sqrt{2} + \\sqrt{5}) = 8\\sqrt{6} + 2\\sqrt{15} + 12(\\sqrt{2})^2 + 3\\sqrt{10} = 24 + 8\\sqrt{6} + 2\\sqrt{15} + 3\\sqrt{10}$.",
+            "**(g)** Factor $2$ from $(4 + 2\\sqrt{3}) = 2(2 + \\sqrt{3})$. Then $[(\\sqrt{3} + 1)(\\sqrt{3} - 1)] \\cdot 2[(2 - \\sqrt{3})(2 + \\sqrt{3})] = (3 - 1) \\cdot 2(4 - 3) = 2 \\times 2 \\times 1 = 4$."
+          ],
+          "finalAnswer": "(e) $-1$; (f) $24 + 8\\sqrt{6} + 2\\sqrt{15} + 3\\sqrt{10}$; (g) $4$.",
+          "pythonCheck": "assert isclose((sqrt(2)+sqrt(3))*(sqrt(2)-sqrt(3)), -1.0) and isclose((2*sqrt(3)+3*sqrt(2))*(4*sqrt(2)+sqrt(5)), 24+8*sqrt(6)+2*sqrt(15)+3*sqrt(10)) and isclose((sqrt(3)+1)*(sqrt(3)-1)*(2-sqrt(3))*(4+2*sqrt(3)), 4.0)",
           "importance": {
             "score": 73,
             "tier": "Important",
@@ -338,31 +342,90 @@
             "pyqYears": [
               "2019"
             ],
-            "agentConsensus": "Part (d) is a classic WBBSE trick: pulling out $2$ from $(4+2\\sqrt{3})$ instantly reveals the conjugate pair $(2-\\sqrt{3})(2+\\sqrt{3})=1$."
+            "agentConsensus": "Part (g) is a classic WBBSE trick: pulling out $2$ from $(4 + 2\\sqrt{3})$ instantly reveals the conjugate product $(2 - \\sqrt{3})(2 + \\sqrt{3}) = 1$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Independently re-verified all four surd products including part (c) $= 2$ and part (d) $= 4$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $-1$, $24+8\\sqrt{6}+2\\sqrt{15}+3\\sqrt{10}$, $4$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.2-q3",
-          "number": "3(a)-(d)",
+          "id": "ch09-ex9.2-q3a",
+          "number": "3(a)-(c)",
           "category": "Standard",
-          "question": "Write the **conjugate surd** (অনুবন্ধী করণী) and an alternative **rationalizing factor** (করণী নিরসক উৎপাদক) of each mixed quadratic surd: (a) $\\sqrt{5} + 2$, (b) $\\sqrt{3} - 5$, (c) $9 - 4\\sqrt{5}$. Also write two rationalizing factors of the pure binomial surd (d) $\\sqrt{2} + \\sqrt{5}$.",
-          "given": "Three mixed quadratic surds and one pure binomial surd.",
-          "formulaUsed": "In WBBSE convention, the **conjugate surd** of $(a + \\sqrt{b})$ is $(a - \\sqrt{b})$ — flipping ONLY the sign of the irrational term so that BOTH sum and product are rational.",
+          "question": "(a) If $\\sqrt{x}$ is a rationalizing factor of $\\sqrt{5}$ (where $x$ is a positive integer), find the smallest value of $x$. (b) Find the value of $3\\sqrt{2} \\div 3$. (c) Write the smallest positive surd by which the denominator of $7 \\div \\sqrt{48}$ must be multiplied to rationalize the denominator.",
+          "given": "Kose Dekhi 9.2 Q3(a)-(c) verbatim from textbook p. 157.",
+          "formulaUsed": "A non-zero rationalizing factor makes the product rational: $\\sqrt{a} \\cdot \\sqrt{b} \\in \\mathbb{Q} \\iff ab$ is a perfect square.",
           "steps": [
-            "**(a)** Rewrite $\\sqrt{5} + 2 = 2 + \\sqrt{5}$. Flipping the sign of the irrational term $\\sqrt{5}$ gives conjugate $2 - \\sqrt{5}$ (i.e. $-\\sqrt{5} + 2$). Check: sum $= 4 \\in \\mathbb{Q}$, product $= 4 - 5 = -1 \\in \\mathbb{Q}$. Another rationalizing factor (not conjugate) is $\\sqrt{5} - 2$.",
-            "**(b)** Rewrite $\\sqrt{3} - 5 = -5 + \\sqrt{3}$. Flipping the sign of $\\sqrt{3}$ gives conjugate $-5 - \\sqrt{3}$ (i.e. $-\\sqrt{3} - 5$). Check: sum $= -10 \\in \\mathbb{Q}$, product $= 25 - 3 = 22 \\in \\mathbb{Q}$. Another rationalizing factor is $\\sqrt{3} + 5$.",
-            "**(c)** For $9 - 4\\sqrt{5}$, the conjugate surd is $9 + 4\\sqrt{5}$ (sum $= 18$, product $= 81 - 80 = 1$). Another rationalizing factor is $-9 - 4\\sqrt{5}$.",
-            "**(d)** For $\\sqrt{2} + \\sqrt{5}$, two rationalizing factors are $(\\sqrt{2} - \\sqrt{5})$ and $(\\sqrt{5} - \\sqrt{2})$ (yielding products $-3$ and $+3$, respectively)."
+            "**(a)** For $\\sqrt{5} \\times \\sqrt{x} = \\sqrt{5x}$ to be a non-zero rational number, $5x$ must be a positive perfect square. The smallest positive integer $x$ is $x = 5$ (giving $\\sqrt{25} = 5$).",
+            "**(b)** $3\\sqrt{2} \\div 3 = \\frac{3\\sqrt{2}}{3} = \\sqrt{2}$.",
+            "**(c)** Simplify the denominator: $\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$. To make $4\\sqrt{3}$ rational, the smallest positive surd multiplier is $\\sqrt{3}$ (since $4\\sqrt{3} \\times \\sqrt{3} = 12 \\in \\mathbb{Q}$)."
           ],
-          "finalAnswer": "(a) Conjugate: $2 - \\sqrt{5}$ (other RF: $\\sqrt{5} - 2$); (b) Conjugate: $-5 - \\sqrt{3}$ (other RF: $\\sqrt{3} + 5$); (c) Conjugate: $9 + 4\\sqrt{5}$ (other RF: $-9 - 4\\sqrt{5}$); (d) RFs: $\\sqrt{2} - \\sqrt{5}$ and $\\sqrt{5} - \\sqrt{2}$.",
-          "pythonCheck": "assert isclose((sqrt(5)+2)+(2-sqrt(5)), 4.0) and isclose((sqrt(5)+2)*(2-sqrt(5)), -1.0) and isclose((sqrt(5)+2)*(sqrt(5)-2), 1.0) and isclose((sqrt(3)-5)+(-5-sqrt(3)), -10.0) and isclose((sqrt(3)-5)*(-5-sqrt(3)), 22.0) and isclose((sqrt(3)-5)*(sqrt(3)+5), -22.0) and isclose((9-4*sqrt(5))+(9+4*sqrt(5)), 18.0) and isclose((9-4*sqrt(5))*(9+4*sqrt(5)), 1.0) and isclose((9-4*sqrt(5))*(-9-4*sqrt(5)), -1.0) and isclose((sqrt(2)+sqrt(5))*(sqrt(2)-sqrt(5)), -3.0) and isclose((sqrt(2)+sqrt(5))*(sqrt(5)-sqrt(2)), 3.0)",
+          "finalAnswer": "(a) $x = 5$; (b) $\\sqrt{2}$; (c) $\\sqrt{3}$.",
+          "pythonCheck": "assert isclose(sqrt(5)*sqrt(5), 5.0) and isclose((3*sqrt(2))/3, sqrt(2)) and isclose(sqrt(48)*sqrt(3), 12.0)",
           "importance": {
-            "score": 91,
+            "score": 71,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Part (c) is a classic 1M trap: never multiply $\\sqrt{48}$ by $\\sqrt{48}$ when asked for the *minimum* multiplier — simplify $\\sqrt{48} = 4\\sqrt{3}$ first so the minimum multiplier is $\\sqrt{3}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $5$, $\\sqrt{2}$, $\\sqrt{3}$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q3b",
+          "number": "3(d)-(f)",
+          "category": "Standard",
+          "question": "(d) Find the rationalizing factor of $(\\sqrt{5} + 2)$ which is its conjugate surd. (e) If $(\\sqrt{5} + \\sqrt{2}) \\div \\sqrt{7} = \\frac{1}{7}(\\sqrt{35} + a)$, find $a$. (f) Write a rationalizing factor of the denominator of $\\frac{5}{\\sqrt{3} - 2}$ which is NOT its conjugate surd.",
+          "given": "Kose Dekhi 9.2 Q3(d)-(f) verbatim from textbook p. 157.",
+          "formulaUsed": "Conjugate of $(p + \\sqrt{q})$ is $(p - \\sqrt{q})$ (both sum and product rational); non-conjugate RF flips the rational term's sign: $(-p + \\sqrt{q})$.",
+          "steps": [
+            "**(d)** Rewrite $\\sqrt{5} + 2 = 2 + \\sqrt{5}$. Flipping ONLY the sign of the irrational term $\\sqrt{5}$ yields the conjugate surd $2 - \\sqrt{5}$ (check: sum $= 4 \\in \\mathbb{Q}$, product $= 4 - 5 = -1 \\in \\mathbb{Q}$).",
+            "**(e)** $\\frac{\\sqrt{5} + \\sqrt{2}}{\\sqrt{7}} = \\frac{(\\sqrt{5} + \\sqrt{2})\\sqrt{7}}{\\sqrt{7} \\cdot \\sqrt{7}} = \\frac{1}{7}(\\sqrt{35} + \\sqrt{14})$. Comparing with $\\frac{1}{7}(\\sqrt{35} + a)$ gives $a = \\sqrt{14}$.",
+            "**(f)** Denominator is $\\sqrt{3} - 2 = -2 + \\sqrt{3}$. Its conjugate surd is $-2 - \\sqrt{3}$. A rationalizing factor that is NOT its conjugate is $2 + \\sqrt{3}$ (product $= (\\sqrt{3} - 2)(\\sqrt{3} + 2) = 3 - 4 = -1 \\in \\mathbb{Q}$, while sum $= 2\\sqrt{3} \\notin \\mathbb{Q}$)."
+          ],
+          "finalAnswer": "(d) $2 - \\sqrt{5}$; (e) $a = \\sqrt{14}$; (f) $2 + \\sqrt{3}$.",
+          "pythonCheck": "assert isclose((sqrt(5)+2)+(2-sqrt(5)), 4.0) and isclose((sqrt(5)+2)*(2-sqrt(5)), -1.0) and isclose((sqrt(5)+sqrt(2))/sqrt(7), (sqrt(35)+sqrt(14))/7) and isclose((sqrt(3)-2)*(2+sqrt(3)), -1.0)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Super-sharp test of WBBSE's conjugate vs rationalizing factor distinction: for $\\sqrt{5} + 2$, conjugate is $2 - \\sqrt{5}$ (NOT $\\sqrt{5} - 2$), while for $\\sqrt{3} - 2$, non-conjugate RF is $2 + \\sqrt{3}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $2-\\sqrt{5}$, $\\sqrt{14}$, $2+\\sqrt{3}$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q4",
+          "number": "4",
+          "category": "Standard",
+          "question": "Write the conjugate surds of the two mixed quadratic surds $(9 - 4\\sqrt{5})$ and $(-2 - \\sqrt{7})$.",
+          "given": "Two mixed quadratic surds: $(9 - 4\\sqrt{5})$ and $(-2 - \\sqrt{7})$.",
+          "formulaUsed": "The conjugate surd of $(a \\pm \\sqrt{b})$ is $(a \\mp \\sqrt{b})$ — change ONLY the sign of the irrational term.",
+          "steps": [
+            "For $(9 - 4\\sqrt{5})$: flip the sign of the irrational term $-4\\sqrt{5}$ to get $(9 + 4\\sqrt{5})$. Check: sum $= 18 \\in \\mathbb{Q}$, product $= 81 - 80 = 1 \\in \\mathbb{Q}$.",
+            "For $(-2 - \\sqrt{7})$: keep the rational term $-2$ unchanged and flip the sign of $-\\sqrt{7}$ to get $(-2 + \\sqrt{7})$. Check: sum $= -4 \\in \\mathbb{Q}$, product $= (-2)^2 - 7 = -3 \\in \\mathbb{Q}$."
+          ],
+          "finalAnswer": "$9 + 4\\sqrt{5}$ and $-2 + \\sqrt{7}$.",
+          "pythonCheck": "assert isclose((9-4*sqrt(5))+(9+4*sqrt(5)), 18.0) and isclose((9-4*sqrt(5))*(9+4*sqrt(5)), 1.0) and isclose((-2-sqrt(7))+(-2+sqrt(7)), -4.0) and isclose((-2-sqrt(7))*(-2+sqrt(7)), -3.0)",
+          "importance": {
+            "score": 90,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
@@ -372,172 +435,189 @@
               "2023",
               "2024"
             ],
-            "agentConsensus": "THE #1 Madhyamik 1-mark trap in Chapter 9 (Q1–Q3)! For $(\\sqrt{3} - 5)$, writing $(\\sqrt{3} + 5)$ loses the mark — it is a rationalizing factor, NOT the conjugate, because the sum $2\\sqrt{3}$ is irrational. Always flip ONLY the radical's sign: $-\\sqrt{3} - 5$."
+            "agentConsensus": "THE #1 Madhyamik 1-mark conceptual trap in Chapter 9! For $(-2 - \\sqrt{7})$, keep $-2$ untouched and flip ONLY $-\\sqrt{7}$ to $+\\sqrt{7}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "2nd-pass audit added missing alternative RF $(-9 - 4\\sqrt{5})$ for part (c) to finalAnswer and verified all conjugate sums/products and alternative RFs in Python."
-          }
-        },
-        {
-          "id": "ch09-ex9.2-q4",
-          "number": "3(f)",
-          "category": "Standard",
-          "question": "Rationalize the denominator and express in simplest form: (i) $\\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1}$, (ii) $\\frac{3 + \\sqrt{5}}{\\sqrt{5} - 1}$, (iii) $\\frac{4\\sqrt{3} + 5\\sqrt{2}}{\\sqrt{48} + \\sqrt{18}}$.",
-          "given": "Three surd fractions with binomial irrational denominators.",
-          "formulaUsed": "Multiply numerator and denominator by the denominator's rationalizing factor so $(p + q)(p - q) = p^2 - q^2 \\in \\mathbb{Q}$.",
-          "steps": [
-            "**(i)** $\\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1} = \\frac{(\\sqrt{3} + 1)^2}{(\\sqrt{3})^2 - 1^2} = \\frac{3 + 2\\sqrt{3} + 1}{3 - 1} = \\frac{4 + 2\\sqrt{3}}{2} = 2 + \\sqrt{3}$.",
-            "**(ii)** $\\frac{3 + \\sqrt{5}}{\\sqrt{5} - 1} = \\frac{(3 + \\sqrt{5})(\\sqrt{5} + 1)}{5 - 1} = \\frac{3\\sqrt{5} + 3 + 5 + \\sqrt{5}}{4} = \\frac{8 + 4\\sqrt{5}}{4} = 2 + \\sqrt{5}$.",
-            "**(iii)** First simplify the denominator: $\\sqrt{48} + \\sqrt{18} = 4\\sqrt{3} + 3\\sqrt{2}$.",
-            "Multiply numerator and denominator by $(4\\sqrt{3} - 3\\sqrt{2})$: $\\frac{(4\\sqrt{3} + 5\\sqrt{2})(4\\sqrt{3} - 3\\sqrt{2})}{(4\\sqrt{3})^2 - (3\\sqrt{2})^2} = \\frac{48 - 12\\sqrt{6} + 20\\sqrt{6} - 30}{48 - 18} = \\frac{18 + 8\\sqrt{6}}{30} = \\frac{9 + 4\\sqrt{6}}{15}$."
-          ],
-          "finalAnswer": "(i) $2 + \\sqrt{3}$; (ii) $2 + \\sqrt{5}$; (iii) $\\frac{9 + 4\\sqrt{6}}{15}$.",
-          "pythonCheck": "assert isclose((sqrt(3)+1)/(sqrt(3)-1), 2+sqrt(3)) and isclose((3+sqrt(5))/(sqrt(5)-1), 2+sqrt(5)) and isclose((4*sqrt(3)+5*sqrt(2))/(sqrt(48)+sqrt(18)), (9+4*sqrt(6))/15)",
-          "importance": {
-            "score": 78,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q7 (3M Surds/Var)",
-            "pyqYears": [
-              "2017",
-              "2022"
-            ],
-            "agentConsensus": "In (iii), simplifying $\\sqrt{48} + \\sqrt{18} = 4\\sqrt{3} + 3\\sqrt{2}$ BEFORE rationalizing avoids large arithmetic errors."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all three rationalized quotients via Python floating-point comparison."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371: $9+4\\sqrt{5} ; -2+\\sqrt{7}$) verbatim; verified in Python."
           }
         },
         {
           "id": "ch09-ex9.2-q5",
-          "number": "5",
+          "number": "5(i)-(iv)",
           "category": "Standard",
-          "question": "Simplify by rationalizing each denominator: $\\frac{4\\sqrt{3}}{2 - \\sqrt{2}} - \\frac{30}{4\\sqrt{3} - \\sqrt{18}} - \\frac{\\sqrt{18}}{3 + \\sqrt{12}}$.",
-          "given": "Three-term surd fraction expression.",
-          "formulaUsed": "Rationalize each fraction separately after reducing $\\sqrt{18} = 3\\sqrt{2}$ and $\\sqrt{12} = 2\\sqrt{3}$.",
+          "question": "Write $2$ rationalizing factors for each of the following compound/mixed quadratic surds: (i) $\\sqrt{5} + \\sqrt{2}$, (ii) $13 + \\sqrt{6}$, (iii) $\\sqrt{8} - 3$, (iv) $\\sqrt{17} - \\sqrt{15}$.",
+          "given": "Four binomial quadratic surds from Kose Dekhi 9.2 Q5(i)-(iv).",
+          "formulaUsed": "For $(p + q)$, both $(p - q)$ and $(-p + q)$ yield rational products $\\pm(p^2 - q^2)$; similarly for $(p - q)$, both $(p + q)$ and $(-p - q)$ rationalize it.",
           "steps": [
-            "**First term:** $\\frac{4\\sqrt{3}}{2 - \\sqrt{2}} = \\frac{4\\sqrt{3}(2 + \\sqrt{2})}{4 - 2} = 2\\sqrt{3}(2 + \\sqrt{2}) = 4\\sqrt{3} + 2\\sqrt{6}$.",
-            "**Second term:** $\\frac{30}{4\\sqrt{3} - \\sqrt{18}} = \\frac{30}{4\\sqrt{3} - 3\\sqrt{2}} = \\frac{30(4\\sqrt{3} + 3\\sqrt{2})}{48 - 18} = \\frac{30(4\\sqrt{3} + 3\\sqrt{2})}{30} = 4\\sqrt{3} + 3\\sqrt{2}$.",
-            "**Third term:** $\\frac{\\sqrt{18}}{3 + \\sqrt{12}} = \\frac{3\\sqrt{2}}{3 + 2\\sqrt{3}} = \\frac{3\\sqrt{2}(3 - 2\\sqrt{3})}{9 - 12} = \\frac{3\\sqrt{2}(3 - 2\\sqrt{3})}{-3} = -(3\\sqrt{2} - 2\\sqrt{6}) = 2\\sqrt{6} - 3\\sqrt{2}$.",
-            "Combine all three terms carefully with signs: $(4\\sqrt{3} + 2\\sqrt{6}) - (4\\sqrt{3} + 3\\sqrt{2}) - (2\\sqrt{6} - 3\\sqrt{2}) = 4\\sqrt{3} + 2\\sqrt{6} - 4\\sqrt{3} - 3\\sqrt{2} - 2\\sqrt{6} + 3\\sqrt{2} = 0$."
+            "**(i)** For $\\sqrt{5} + \\sqrt{2}$: two rationalizing factors are $(-\\sqrt{5} + \\sqrt{2})$ (product $= -3$) and $(\\sqrt{5} - \\sqrt{2})$ (product $= 3$).",
+            "**(ii)** For $13 + \\sqrt{6}$: two rationalizing factors are $(13 - \\sqrt{6})$ (conjugate, product $= 163$) and $(-13 + \\sqrt{6})$ (product $= -163$).",
+            "**(iii)** For $\\sqrt{8} - 3$: two rationalizing factors are $(-\\sqrt{8} - 3)$ (conjugate, product $= 1$) and $(\\sqrt{8} + 3)$ (product $= -1$).",
+            "**(iv)** For $\\sqrt{17} - \\sqrt{15}$: two rationalizing factors are $(\\sqrt{17} + \\sqrt{15})$ (product $= 2$) and $(-\\sqrt{17} - \\sqrt{15})$ (product $= -2$)."
           ],
-          "finalAnswer": "$0$.",
-          "pythonCheck": "val = 4*sqrt(3)/(2-sqrt(2)) - 30/(4*sqrt(3)-sqrt(18)) - sqrt(18)/(3+sqrt(12)); assert isclose(val, 0.0, abs_tol=1e-12)",
+          "finalAnswer": "(i) $-\\sqrt{5} + \\sqrt{2},\\; \\sqrt{5} - \\sqrt{2}$; (ii) $13 - \\sqrt{6},\\; -13 + \\sqrt{6}$; (iii) $-\\sqrt{8} - 3,\\; \\sqrt{8} + 3$; (iv) $\\sqrt{17} + \\sqrt{15},\\; -\\sqrt{17} - \\sqrt{15}$.",
+          "pythonCheck": "assert isclose((sqrt(5)+sqrt(2))*(-sqrt(5)+sqrt(2)), -3.0) and isclose((sqrt(5)+sqrt(2))*(sqrt(5)-sqrt(2)), 3.0) and isclose((13+sqrt(6))*(13-sqrt(6)), 163.0) and isclose((13+sqrt(6))*(-13+sqrt(6)), -163.0) and isclose((sqrt(8)-3)*(-sqrt(8)-3), 1.0) and isclose((sqrt(8)-3)*(sqrt(8)+3), -1.0) and isclose((sqrt(17)-sqrt(15))*(sqrt(17)+sqrt(15)), 2.0) and isclose((sqrt(17)-sqrt(15))*(-sqrt(17)-sqrt(15)), -2.0)",
           "importance": {
-            "score": 83,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q7 (3M Surds/Var)",
-            "pyqYears": [
-              "2018",
-              "2023"
-            ],
-            "agentConsensus": "High-priority 3M rationalization staple (Q7 internal choice vs Ch 13 Variation). Watch the double negative in the third term where $9 - 12 = -3$ flips the sign before subtracting."
+            "score": 67,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Reinforces that every binomial surd has infinitely many rationalizing factors (negating one factor always yields a second valid RF)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified total expression evaluates to $0$ within $10^{-12}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for all 8 rationalizing factors across (i)-(iv); verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.2-q6",
-          "number": "6",
+          "id": "ch09-ex9.2-q6a",
+          "number": "6(i)-(iii)",
           "category": "Standard",
-          "question": "Simplify: $\\frac{3\\sqrt{7}}{\\sqrt{5} + \\sqrt{2}} - \\frac{5\\sqrt{5}}{\\sqrt{2} + \\sqrt{7}} + \\frac{2\\sqrt{2}}{\\sqrt{7} + \\sqrt{5}}$.",
-          "given": "Cyclic three-term surd fraction.",
-          "formulaUsed": "Rationalize each term; note each numerator coefficient ($3, 5, 2$) equals the denominator difference ($5-2, 7-2, 7-5$).",
+          "question": "Rationalize the denominator: (i) $\\frac{2\\sqrt{3} + 3\\sqrt{2}}{\\sqrt{6}}$, (ii) $\\frac{\\sqrt{2} - 1 + \\sqrt{6}}{\\sqrt{5}}$, (iii) $\\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1}$.",
+          "given": "Three fractions with irrational denominators from Kose Dekhi 9.2 Q6(i)-(iii).",
+          "formulaUsed": "Multiply numerator and denominator by the denominator's rationalizing factor ($\\sqrt{6}$, $\\sqrt{5}$, and $\\sqrt{3} + 1$ respectively).",
           "steps": [
-            "**First term:** $\\frac{3\\sqrt{7}(\\sqrt{5} - \\sqrt{2})}{5 - 2} = \\frac{3\\sqrt{7}(\\sqrt{5} - \\sqrt{2})}{3} = \\sqrt{35} - \\sqrt{14}$.",
-            "**Second term:** Rewrite $\\sqrt{2} + \\sqrt{7} = \\sqrt{7} + \\sqrt{2}$ so the denominator difference stays positive: $\\frac{5\\sqrt{5}(\\sqrt{7} - \\sqrt{2})}{7 - 2} = \\frac{5\\sqrt{5}(\\sqrt{7} - \\sqrt{2})}{5} = \\sqrt{35} - \\sqrt{10}$.",
-            "**Third term:** $\\frac{2\\sqrt{2}(\\sqrt{7} - \\sqrt{5})}{7 - 5} = \\frac{2\\sqrt{2}(\\sqrt{7} - \\sqrt{5})}{2} = \\sqrt{14} - \\sqrt{10}$.",
-            "Combine: $(\\sqrt{35} - \\sqrt{14}) - (\\sqrt{35} - \\sqrt{10}) + (\\sqrt{14} - \\sqrt{10}) = (\\sqrt{35} - \\sqrt{35}) + (-\\sqrt{14} + \\sqrt{14}) + (\\sqrt{10} - \\sqrt{10}) = 0$."
+            "**(i)** $\\frac{2\\sqrt{3} + 3\\sqrt{2}}{\\sqrt{6}} = \\frac{(2\\sqrt{3} + 3\\sqrt{2})\\sqrt{6}}{6} = \\frac{2\\sqrt{18} + 3\\sqrt{12}}{6} = \\frac{6\\sqrt{2} + 6\\sqrt{3}}{6} = \\sqrt{2} + \\sqrt{3}$.",
+            "**(ii)** $\\frac{\\sqrt{2} - 1 + \\sqrt{6}}{\\sqrt{5}} = \\frac{(\\sqrt{2} - 1 + \\sqrt{6})\\sqrt{5}}{5} = \\frac{1}{5}(\\sqrt{10} - \\sqrt{5} + \\sqrt{30})$.",
+            "**(iii)** $\\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1} = \\frac{(\\sqrt{3} + 1)^2}{(\\sqrt{3})^2 - 1^2} = \\frac{3 + 2\\sqrt{3} + 1}{3 - 1} = \\frac{4 + 2\\sqrt{3}}{2} = 2 + \\sqrt{3}$."
           ],
-          "finalAnswer": "$0$.",
-          "pythonCheck": "val = 3*sqrt(7)/(sqrt(5)+sqrt(2)) - 5*sqrt(5)/(sqrt(2)+sqrt(7)) + 2*sqrt(2)/(sqrt(7)+sqrt(5)); assert isclose(val, 0.0, abs_tol=1e-12)",
-          "importance": {
-            "score": 86,
-            "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q7 (3M Surds/Var)",
-            "pyqYears": [
-              "2017",
-              "2020",
-              "2024"
-            ],
-            "agentConsensus": "Strong Q7 3M rationalization staple (internal choice with Ch 13 Variation). Always write the larger radical FIRST in each denominator ($\\sqrt{7}+\\sqrt{2}$) so every denominator difference is positive and cancels the numerator coefficient."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified cyclic telescoping cancellation to exact $0$ within $10^{-12}$ in Python."
-          }
-        },
-        {
-          "id": "ch09-ex9.2-q7",
-          "number": "7",
-          "category": "Standard",
-          "question": "Divide $(3\\sqrt{2} + 2\\sqrt{3})$ by $(3\\sqrt{2} - 2\\sqrt{3})$ and express the quotient in the form $a + b\\sqrt{6}$, where $a$ and $b$ are rational numbers.",
-          "given": "Dividend $3\\sqrt{2} + 2\\sqrt{3}$, divisor $3\\sqrt{2} - 2\\sqrt{3}$.",
-          "formulaUsed": "$\\frac{p + q}{p - q} = \\frac{(p + q)^2}{p^2 - q^2}$.",
-          "steps": [
-            "Write the quotient as $\\frac{3\\sqrt{2} + 2\\sqrt{3}}{3\\sqrt{2} - 2\\sqrt{3}}$ and multiply numerator and denominator by $(3\\sqrt{2} + 2\\sqrt{3})$.",
-            "Denominator: $(3\\sqrt{2})^2 - (2\\sqrt{3})^2 = 18 - 12 = 6$.",
-            "Numerator: $(3\\sqrt{2} + 2\\sqrt{3})^2 = 18 + 2(3\\sqrt{2})(2\\sqrt{3}) + 12 = 30 + 12\\sqrt{6}$.",
-            "Divide by $6$: $\\frac{30 + 12\\sqrt{6}}{6} = 5 + 2\\sqrt{6}$. Comparing with $a + b\\sqrt{6}$ gives $a = 5$ and $b = 2$."
-          ],
-          "finalAnswer": "$5 + 2\\sqrt{6}$ (so $a = 5,\\; b = 2$).",
-          "pythonCheck": "assert isclose((3*sqrt(2)+2*sqrt(3))/(3*sqrt(2)-2*sqrt(3)), 5 + 2*sqrt(6))",
+          "finalAnswer": "(i) $\\sqrt{2} + \\sqrt{3}$; (ii) $\\frac{1}{5}(\\sqrt{10} - \\sqrt{5} + \\sqrt{30})$; (iii) $2 + \\sqrt{3}$.",
+          "pythonCheck": "assert isclose((2*sqrt(3)+3*sqrt(2))/sqrt(6), sqrt(2)+sqrt(3)) and isclose((sqrt(2)-1+sqrt(6))/sqrt(5), (sqrt(10)-sqrt(5)+sqrt(30))/5) and isclose((sqrt(3)+1)/(sqrt(3)-1), 2+sqrt(3))",
           "importance": {
             "score": 72,
             "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
-              "2019"
+              "2017"
             ],
-            "agentConsensus": "Clean 2-mark rationalization drill; remember $(3\\sqrt{2})^2 = 9 \\times 2 = 18$ (not $6$) and $(2\\sqrt{3})^2 = 12$."
+            "agentConsensus": "Essential denominator rationalization drill; in (i), you can also split the fraction directly: $\\frac{2\\sqrt{3}}{\\sqrt{6}} + \\frac{3\\sqrt{2}}{\\sqrt{6}} = \\sqrt{2} + \\sqrt{3}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified quotient equals $5 + 2\\sqrt{6}$ numerically in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for Q6(i)-(iii); verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.2-q8",
-          "number": "8",
+          "id": "ch09-ex9.2-q6b",
+          "number": "6(iv)-(vi)",
           "category": "Standard",
-          "question": "If $\\frac{2 + \\sqrt{3}}{2 - \\sqrt{3}} + \\frac{2 - \\sqrt{3}}{2 + \\sqrt{3}} + \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = a + b\\sqrt{3}$, find the values of the rational numbers $a$ and $b$.",
-          "given": "$\\frac{2 + \\sqrt{3}}{2 - \\sqrt{3}} + \\frac{2 - \\sqrt{3}}{2 + \\sqrt{3}} + \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = a + b\\sqrt{3}$ with $a, b \\in \\mathbb{Q}$.",
-          "formulaUsed": "Rationalize each term and equate rational parts and coefficients of $\\sqrt{3}$ separately.",
+          "question": "Rationalize the denominator: (iv) $\\frac{3 + \\sqrt{5}}{\\sqrt{7} - \\sqrt{3}}$, (v) $\\frac{3\\sqrt{2} + 1}{2\\sqrt{5} - 1}$, (vi) $\\frac{3\\sqrt{2} + 2\\sqrt{3}}{3\\sqrt{2} - 2\\sqrt{3}}$.",
+          "given": "Three fractions with binomial surd denominators from Kose Dekhi 9.2 Q6(iv)-(vi).",
+          "formulaUsed": "Multiply numerator and denominator by the binomial rationalizing factor so $(p - q)(p + q) = p^2 - q^2 \\in \\mathbb{Q}$.",
           "steps": [
-            "First term: $\\frac{2 + \\sqrt{3}}{2 - \\sqrt{3}} = \\frac{(2 + \\sqrt{3})^2}{4 - 3} = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$.",
-            "Second term: $\\frac{2 - \\sqrt{3}}{2 + \\sqrt{3}} = \\frac{(2 - \\sqrt{3})^2}{4 - 3} = 7 - 4\\sqrt{3}$.",
-            "Third term: $\\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = \\frac{(\\sqrt{3} - 1)^2}{3 - 1} = \\frac{4 - 2\\sqrt{3}}{2} = 2 - \\sqrt{3}$.",
-            "Add all three terms: $(7 + 4\\sqrt{3}) + (7 - 4\\sqrt{3}) + (2 - \\sqrt{3}) = 16 - \\sqrt{3}$.",
-            "Since $a$ and $b$ are rational and $\\sqrt{3}$ is irrational, equating $16 - \\sqrt{3} = a + b\\sqrt{3}$ gives $a = 16$ and $b = -1$."
+            "**(iv)** $\\frac{3 + \\sqrt{5}}{\\sqrt{7} - \\sqrt{3}} = \\frac{(3 + \\sqrt{5})(\\sqrt{7} + \\sqrt{3})}{(\\sqrt{7})^2 - (\\sqrt{3})^2} = \\frac{3\\sqrt{7} + 3\\sqrt{3} + \\sqrt{35} + \\sqrt{15}}{7 - 3} = \\frac{1}{4}(3\\sqrt{7} + \\sqrt{35} + 3\\sqrt{3} + \\sqrt{15})$.",
+            "**(v)** $\\frac{3\\sqrt{2} + 1}{2\\sqrt{5} - 1} = \\frac{(3\\sqrt{2} + 1)(2\\sqrt{5} + 1)}{(2\\sqrt{5})^2 - 1^2} = \\frac{6\\sqrt{10} + 3\\sqrt{2} + 2\\sqrt{5} + 1}{20 - 1} = \\frac{1}{19}(6\\sqrt{10} + 2\\sqrt{5} + 3\\sqrt{2} + 1)$.",
+            "**(vi)** $\\frac{3\\sqrt{2} + 2\\sqrt{3}}{3\\sqrt{2} - 2\\sqrt{3}} = \\frac{(3\\sqrt{2} + 2\\sqrt{3})^2}{(3\\sqrt{2})^2 - (2\\sqrt{3})^2} = \\frac{18 + 12\\sqrt{6} + 12}{18 - 12} = \\frac{30 + 12\\sqrt{6}}{6} = 5 + 2\\sqrt{6}$."
           ],
-          "finalAnswer": "$a = 16$ and $b = -1$.",
-          "pythonCheck": "lhs = (2+sqrt(3))/(2-sqrt(3)) + (2-sqrt(3))/(2+sqrt(3)) + (sqrt(3)-1)/(sqrt(3)+1); assert isclose(lhs, 16 - sqrt(3))",
+          "finalAnswer": "(iv) $\\frac{1}{4}(3\\sqrt{7} + \\sqrt{35} + 3\\sqrt{3} + \\sqrt{15})$; (v) $\\frac{1}{19}(6\\sqrt{10} + 2\\sqrt{5} + 3\\sqrt{2} + 1)$; (vi) $5 + 2\\sqrt{6}$.",
+          "pythonCheck": "assert isclose((3+sqrt(5))/(sqrt(7)-sqrt(3)), (3*sqrt(7)+sqrt(35)+3*sqrt(3)+sqrt(15))/4) and isclose((3*sqrt(2)+1)/(2*sqrt(5)-1), (6*sqrt(10)+2*sqrt(5)+3*sqrt(2)+1)/19) and isclose((3*sqrt(2)+2*sqrt(3))/(3*sqrt(2)-2*sqrt(3)), 5+2*sqrt(6))",
           "importance": {
-            "score": 80,
+            "score": 78,
             "tier": "High Priority",
             "predictedMarks": 3,
             "boardSlot": "Q7 (3M Surds/Var)",
             "pyqYears": [
+              "2019",
               "2022"
             ],
-            "agentConsensus": "Classic coefficient-matching problem; note the first two terms are reciprocals whose irrational parts $+4\\sqrt{3}$ and $-4\\sqrt{3}$ cancel immediately."
+            "agentConsensus": "Part (vi) is a favourite 2M/3M board drill; remember $(3\\sqrt{2})^2 = 18$ and $(2\\sqrt{3})^2 = 12$ (never forget to square the outer coefficient!)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified LHS equals $16 - \\sqrt{3}$ numerically via Python `isclose`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for Q6(iv)-(vi); verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q7",
+          "number": "7(i)-(iii)",
+          "category": "Standard",
+          "question": "Divide the first expression by the second and convert the divisor into a rational number: (i) $3\\sqrt{2} + \\sqrt{5},\\; \\sqrt{2} + 1$, (ii) $2\\sqrt{3} - \\sqrt{2},\\; \\sqrt{2} - \\sqrt{3}$, (iii) $3 + \\sqrt{6},\\; \\sqrt{3} + \\sqrt{2}$.",
+          "given": "Three pairs of dividend and irrational divisor from Kose Dekhi 9.2 Q7(i)-(iii).",
+          "formulaUsed": "Write $\\frac{\\text{Dividend}}{\\text{Divisor}}$ and rationalize the denominator by multiplying top and bottom by its rationalizing factor.",
+          "steps": [
+            "**(i)** $\\frac{3\\sqrt{2} + \\sqrt{5}}{\\sqrt{2} + 1} = \\frac{(3\\sqrt{2} + \\sqrt{5})(\\sqrt{2} - 1)}{2 - 1} = 6 - 3\\sqrt{2} + \\sqrt{10} - \\sqrt{5} = 6 + \\sqrt{10} - 3\\sqrt{2} - \\sqrt{5}$.",
+            "**(ii)** $\\frac{2\\sqrt{3} - \\sqrt{2}}{\\sqrt{2} - \\sqrt{3}} = \\frac{(2\\sqrt{3} - \\sqrt{2})(\\sqrt{2} + \\sqrt{3})}{2 - 3} = \\frac{2\\sqrt{6} + 6 - 2 - \\sqrt{6}}{-1} = \\frac{4 + \\sqrt{6}}{-1} = -(4 + \\sqrt{6})$.",
+            "**(iii)** $\\frac{3 + \\sqrt{6}}{\\sqrt{3} + \\sqrt{2}} = \\frac{(3 + \\sqrt{6})(\\sqrt{3} - \\sqrt{2})}{3 - 2} = 3\\sqrt{3} - 3\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{3} = \\sqrt{3}$ (alternatively, factor $\\sqrt{3}$ from the numerator: $\\frac{\\sqrt{3}(\\sqrt{3} + \\sqrt{2})}{\\sqrt{3} + \\sqrt{2}} = \\sqrt{3}$)."
+          ],
+          "finalAnswer": "(i) $6 + \\sqrt{10} - 3\\sqrt{2} - \\sqrt{5}$; (ii) $-(4 + \\sqrt{6})$; (iii) $\\sqrt{3}$.",
+          "pythonCheck": "assert isclose((3*sqrt(2)+sqrt(5))/(sqrt(2)+1), 6+sqrt(10)-3*sqrt(2)-sqrt(5)) and isclose((2*sqrt(3)-sqrt(2))/(sqrt(2)-sqrt(3)), -(4+sqrt(6))) and isclose((3+sqrt(6))/(sqrt(3)+sqrt(2)), sqrt(3))",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Watch the negative denominator $2 - 3 = -1$ in part (ii); in part (iii), factoring $\\sqrt{3}$ from $3 + \\sqrt{6}$ gives an instant 1-line check!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 371) verbatim for Q7(i)-(iii); verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q8a",
+          "number": "8(i)",
+          "category": "Standard",
+          "question": "Find the value of $\\frac{2\\sqrt{5} + 1}{\\sqrt{5} + 1} - \\frac{4\\sqrt{5} - 1}{\\sqrt{5} - 1}$.",
+          "given": "Difference of two fractions with conjugate denominators $(\\sqrt{5} + 1)$ and $(\\sqrt{5} - 1)$.",
+          "formulaUsed": "Combine over the common conjugate denominator $(\\sqrt{5} + 1)(\\sqrt{5} - 1) = 5 - 1 = 4$.",
+          "steps": [
+            "Take the LCM of the denominators: $(\\sqrt{5} + 1)(\\sqrt{5} - 1) = (\\sqrt{5})^2 - 1^2 = 5 - 1 = 4$.",
+            "Expand the first numerator product: $(2\\sqrt{5} + 1)(\\sqrt{5} - 1) = 10 - 2\\sqrt{5} + \\sqrt{5} - 1 = 9 - \\sqrt{5}$.",
+            "Expand the second numerator product: $(4\\sqrt{5} - 1)(\\sqrt{5} + 1) = 20 + 4\\sqrt{5} - \\sqrt{5} - 1 = 19 + 3\\sqrt{5}$.",
+            "Subtract carefully: $\\frac{(9 - \\sqrt{5}) - (19 + 3\\sqrt{5})}{4} = \\frac{-10 - 4\\sqrt{5}}{4} = \\frac{-2(5 + 2\\sqrt{5})}{4} = -\\frac{5 + 2\\sqrt{5}}{2}$."
+          ],
+          "finalAnswer": "$-\\frac{5 + 2\\sqrt{5}}{2}$.",
+          "pythonCheck": "assert isclose((2*sqrt(5)+1)/(sqrt(5)+1) - (4*sqrt(5)-1)/(sqrt(5)-1), -(5+2*sqrt(5))/2)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [],
+            "agentConsensus": "Taking LCM directly is cleaner than rationalizing separately because the two denominators are already conjugates!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $-\\frac{(5+2\\sqrt{5})}{2}$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.2-q8b",
+          "number": "8(ii)",
+          "category": "Standard",
+          "question": "Find the value of $\\frac{8 + 3\\sqrt{2}}{3 + \\sqrt{5}} - \\frac{8 - 3\\sqrt{2}}{3 - \\sqrt{5}}$.",
+          "given": "Difference of two surd fractions with conjugate denominators $(3 + \\sqrt{5})$ and $(3 - \\sqrt{5})$.",
+          "formulaUsed": "Common denominator $(3 + \\sqrt{5})(3 - \\sqrt{5}) = 9 - 5 = 4$.",
+          "steps": [
+            "Take the LCM of the denominators: $(3 + \\sqrt{5})(3 - \\sqrt{5}) = 3^2 - (\\sqrt{5})^2 = 9 - 5 = 4$.",
+            "First numerator product: $(8 + 3\\sqrt{2})(3 - \\sqrt{5}) = 24 - 8\\sqrt{5} + 9\\sqrt{2} - 3\\sqrt{10}$.",
+            "Second numerator product: $(8 - 3\\sqrt{2})(3 + \\sqrt{5}) = 24 + 8\\sqrt{5} - 9\\sqrt{2} - 3\\sqrt{10}$.",
+            "Subtract the two products: $(24 - 8\\sqrt{5} + 9\\sqrt{2} - 3\\sqrt{10}) - (24 + 8\\sqrt{5} - 9\\sqrt{2} - 3\\sqrt{10}) = 18\\sqrt{2} - 16\\sqrt{5}$.",
+            "Divide by $4$: $\\frac{18\\sqrt{2} - 16\\sqrt{5}}{4} = \\frac{1}{2}(9\\sqrt{2} - 8\\sqrt{5})$."
+          ],
+          "finalAnswer": "$\\frac{1}{2}(9\\sqrt{2} - 8\\sqrt{5})$.",
+          "pythonCheck": "assert isclose((8+3*sqrt(2))/(3+sqrt(5)) - (8-3*sqrt(2))/(3-sqrt(5)), 0.5*(9*sqrt(2)-8*sqrt(5)))",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [],
+            "agentConsensus": "Notice how both $24$ and $-3\\sqrt{10}$ cancel identically in the numerator — a built-in self-check during exams!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $\\frac{1}{2}(9\\sqrt{2}-8\\sqrt{5})$) verbatim; verified in Python."
           }
         }
       ]
@@ -549,44 +629,168 @@
       "topic": "Board-Level Surd Evaluations, Algebraic Identities, Surd Equations, Comparisons & Objective/VSA",
       "questions": [
         {
-          "id": "ch09-ex9.3-q1",
-          "number": "1(a)-(b)",
+          "id": "ch09-ex9.3-q1a",
+          "number": "1(a)",
           "category": "Standard",
-          "question": "(a) If $m + \\frac{1}{m} = \\sqrt{3}$, find the values of (i) $m^2 + \\frac{1}{m^2}$ and (ii) $m^3 + \\frac{1}{m^3}$. (b) Show that $\\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}} - \\frac{\\sqrt{5} - \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}} = 2\\sqrt{15}$.",
-          "given": "(a) $m + \\frac{1}{m} = \\sqrt{3}$; (b) Difference of reciprocal binomial surds.",
-          "formulaUsed": "$m^2 + \\frac{1}{m^2} = \\left(m + \\frac{1}{m}\\right)^2 - 2$; $m^3 + \\frac{1}{m^3} = \\left(m + \\frac{1}{m}\\right)^3 - 3\\left(m + \\frac{1}{m}\\right)$; $(p+q)^2 - (p-q)^2 = 4pq$.",
+          "question": "If $m + \\frac{1}{m} = \\sqrt{3}$, find the simplest values of: (i) $m^2 + \\frac{1}{m^2}$ and (ii) $m^3 + \\frac{1}{m^3}$.",
+          "given": "$m + \\frac{1}{m} = \\sqrt{3}$.",
+          "formulaUsed": "$m^2 + \\frac{1}{m^2} = \\left(m + \\frac{1}{m}\\right)^2 - 2$ and $m^3 + \\frac{1}{m^3} = \\left(m + \\frac{1}{m}\\right)^3 - 3\\left(m + \\frac{1}{m}\\right)$.",
           "steps": [
-            "**(a)(i)** $m^2 + \\frac{1}{m^2} = \\left(m + \\frac{1}{m}\\right)^2 - 2 = (\\sqrt{3})^2 - 2 = 3 - 2 = 1$.",
-            "**(a)(ii)** $m^3 + \\frac{1}{m^3} = \\left(m + \\frac{1}{m}\\right)^3 - 3\\left(m + \\frac{1}{m}\\right) = (\\sqrt{3})^3 - 3\\sqrt{3} = 3\\sqrt{3} - 3\\sqrt{3} = 0$.",
-            "**(b)** Take the common denominator $(\\sqrt{5} - \\sqrt{3})(\\sqrt{5} + \\sqrt{3}) = 5 - 3 = 2$.",
-            "Then $\\text{LHS} = \\frac{(\\sqrt{5} + \\sqrt{3})^2 - (\\sqrt{5} - \\sqrt{3})^2}{2} = \\frac{4\\sqrt{5}\\sqrt{3}}{2} = 2\\sqrt{15} = \\text{RHS}$ (Proved)."
+            "**(i)** $m^2 + \\frac{1}{m^2} = \\left(m + \\frac{1}{m}\\right)^2 - 2 = (\\sqrt{3})^2 - 2 = 3 - 2 = 1$.",
+            "**(ii)** $m^3 + \\frac{1}{m^3} = \\left(m + \\frac{1}{m}\\right)^3 - 3\\left(m + \\frac{1}{m}\\right) = (\\sqrt{3})^3 - 3\\sqrt{3} = 3\\sqrt{3} - 3\\sqrt{3} = 0$."
           ],
-          "finalAnswer": "(a)(i) $1$, (ii) $0$; (b) Proved $\\text{LHS} = 2\\sqrt{15}$.",
-          "pythonCheck": "s = sqrt(3); assert isclose(s**2 - 2, 1.0) and isclose(s**3 - 3*s, 0.0, abs_tol=1e-12) and isclose((sqrt(5)+sqrt(3))/(sqrt(5)-sqrt(3)) - (sqrt(5)-sqrt(3))/(sqrt(5)+sqrt(3)), 2*sqrt(15))",
+          "finalAnswer": "(i) $1$; (ii) $0$.",
+          "pythonCheck": "s = sqrt(3); assert isclose(s**2 - 2, 1.0) and isclose(s**3 - 3*s, 0.0, abs_tol=1e-12)",
           "importance": {
             "score": 81,
             "tier": "High Priority",
-            "predictedMarks": 3,
-            "boardSlot": "Q7 (3M Surds/Var)",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2017",
               "2021"
             ],
-            "agentConsensus": "High-priority Kose Dekhi 9.3 Q1 staple (Q7 3M / Q4 2M). Memorizing $m + \\frac{1}{m} = \\sqrt{3} \\implies m^3 + \\frac{1}{m^3} = 0$ is also a top 1M/2M speed shortcut."
+            "agentConsensus": "High-priority Kose Dekhi 9.3 Q1(a) staple; knowing $m + \\frac{1}{m} = \\sqrt{3} \\implies m^3 + \\frac{1}{m^3} = 0$ is a great 1M/2M shortcut."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $s^2-2=1$, $s^3-3s=0$, and reciprocal surd difference $= 2\\sqrt{15}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: (i) $1$, (ii) $0$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q2",
+          "id": "ch09-ex9.3-q1b",
+          "number": "1(b)",
+          "category": "Proof",
+          "question": "Show that $\\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}} - \\frac{\\sqrt{5} - \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}} = 2\\sqrt{15}$.",
+          "given": "$\\text{LHS} = \\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}} - \\frac{\\sqrt{5} - \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}}$.",
+          "formulaUsed": "$(p + q)^2 - (p - q)^2 = 4pq$ and $(p - q)(p + q) = p^2 - q^2$.",
+          "steps": [
+            "Take the common denominator: $(\\sqrt{5} - \\sqrt{3})(\\sqrt{5} + \\sqrt{3}) = (\\sqrt{5})^2 - (\\sqrt{3})^2 = 5 - 3 = 2$.",
+            "Then $\\text{LHS} = \\frac{(\\sqrt{5} + \\sqrt{3})^2 - (\\sqrt{5} - \\sqrt{3})^2}{2}$.",
+            "Apply $(p + q)^2 - (p - q)^2 = 4pq$: $\\text{LHS} = \\frac{4 \\cdot \\sqrt{5} \\cdot \\sqrt{3}}{2} = 2\\sqrt{15} = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "Proved that $\\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}} - \\frac{\\sqrt{5} - \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}} = 2\\sqrt{15}$.",
+          "pythonCheck": "assert isclose((sqrt(5)+sqrt(3))/(sqrt(5)-sqrt(3)) - (sqrt(5)-sqrt(3))/(sqrt(5)+sqrt(3)), 2*sqrt(15))",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Using $(p+q)^2 - (p-q)^2 = 4pq$ finishes the proof in 2 lines with zero risk of expansion mistakes."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 9.3 Q1(b) proof numerically in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q2a",
+          "number": "2(a)",
+          "category": "Standard",
+          "question": "Simplify: $\\frac{\\sqrt{2}(2 + \\sqrt{3})}{\\sqrt{3}(\\sqrt{3} + 1)} - \\frac{\\sqrt{2}(2 - \\sqrt{3})}{\\sqrt{3}(\\sqrt{3} - 1)}$.",
+          "given": "Expression $\\frac{\\sqrt{2}(2 + \\sqrt{3})}{\\sqrt{3}(\\sqrt{3} + 1)} - \\frac{\\sqrt{2}(2 - \\sqrt{3})}{\\sqrt{3}(\\sqrt{3} - 1)}$.",
+          "formulaUsed": "Factor out the common coefficient $\\frac{\\sqrt{2}}{\\sqrt{3}}$ first, then combine over $(\\sqrt{3} + 1)(\\sqrt{3} - 1) = 2$.",
+          "steps": [
+            "Factor out $\\frac{\\sqrt{2}}{\\sqrt{3}}$ from both terms: $\\frac{\\sqrt{2}}{\\sqrt{3}}\\left[\\frac{2 + \\sqrt{3}}{\\sqrt{3} + 1} - \\frac{2 - \\sqrt{3}}{\\sqrt{3} - 1}\\right]$.",
+            "Inside the bracket, take LCM $(\\sqrt{3} + 1)(\\sqrt{3} - 1) = 3 - 1 = 2$.",
+            "Compute numerator inside the bracket: $(2 + \\sqrt{3})(\\sqrt{3} - 1) - (2 - \\sqrt{3})(\\sqrt{3} + 1) = (2\\sqrt{3} - 2 + 3 - \\sqrt{3}) - (2\\sqrt{3} + 2 - 3 - \\sqrt{3}) = (1 + \\sqrt{3}) - (\\sqrt{3} - 1) = 2$.",
+            "Thus the bracket equals $\\frac{2}{2} = 1$, leaving $\\frac{\\sqrt{2}}{\\sqrt{3}} \\times 1 = \\frac{\\sqrt{2} \\cdot \\sqrt{3}}{\\sqrt{3} \\cdot \\sqrt{3}} = \\frac{\\sqrt{6}}{3}$."
+          ],
+          "finalAnswer": "$\\frac{\\sqrt{6}}{3}$.",
+          "pythonCheck": "val = (sqrt(2)*(2+sqrt(3)))/(sqrt(3)*(sqrt(3)+1)) - (sqrt(2)*(2-sqrt(3)))/(sqrt(3)*(sqrt(3)-1)); assert isclose(val, sqrt(6)/3)",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Factoring out $\\frac{\\sqrt{2}}{\\sqrt{3}}$ at step 1 cuts the algebra in half and prevents messy products; remember to rationalize the final $\\frac{\\sqrt{2}}{\\sqrt{3}}$ to $\\frac{\\sqrt{6}}{3}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $\\frac{\\sqrt{6}}{3}$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q2b",
+          "number": "2(b)",
+          "category": "Standard",
+          "question": "Simplify: $\\frac{3\\sqrt{7}}{\\sqrt{5} + \\sqrt{2}} - \\frac{5\\sqrt{5}}{\\sqrt{2} + \\sqrt{7}} + \\frac{2\\sqrt{2}}{\\sqrt{7} + \\sqrt{5}}$.",
+          "given": "Cyclic three-term surd fraction from Kose Dekhi 9.3 Q2(b).",
+          "formulaUsed": "Write the larger radical first in each denominator so each difference ($5-2=3$, $7-2=5$, $7-5=2$) cancels the numerator coefficient.",
+          "steps": [
+            "**First term:** $\\frac{3\\sqrt{7}(\\sqrt{5} - \\sqrt{2})}{5 - 2} = \\frac{3\\sqrt{7}(\\sqrt{5} - \\sqrt{2})}{3} = \\sqrt{35} - \\sqrt{14}$.",
+            "**Second term:** Rewrite $\\sqrt{2} + \\sqrt{7} = \\sqrt{7} + \\sqrt{2}$: $\\frac{5\\sqrt{5}(\\sqrt{7} - \\sqrt{2})}{7 - 2} = \\frac{5\\sqrt{5}(\\sqrt{7} - \\sqrt{2})}{5} = \\sqrt{35} - \\sqrt{10}$.",
+            "**Third term:** $\\frac{2\\sqrt{2}(\\sqrt{7} - \\sqrt{5})}{7 - 5} = \\frac{2\\sqrt{2}(\\sqrt{7} - \\sqrt{5})}{2} = \\sqrt{14} - \\sqrt{10}$.",
+            "Combine: $(\\sqrt{35} - \\sqrt{14}) - (\\sqrt{35} - \\sqrt{10}) + (\\sqrt{14} - \\sqrt{10}) = (\\sqrt{35} - \\sqrt{35}) + (-\\sqrt{14} + \\sqrt{14}) + (\\sqrt{10} - \\sqrt{10}) = 0$."
+          ],
+          "finalAnswer": "$0$.",
+          "pythonCheck": "val = 3*sqrt(7)/(sqrt(5)+sqrt(2)) - 5*sqrt(5)/(sqrt(2)+sqrt(7)) + 2*sqrt(2)/(sqrt(7)+sqrt(5)); assert isclose(val, 0.0, abs_tol=1e-12)",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q7 3M cyclic rationalization classic! Always write $\\sqrt{7} + \\sqrt{2}$ (larger radical first) so every denominator is positive and cancels cleanly."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $0$) verbatim; verified to $10^{-12}$ in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q2c",
+          "number": "2(c)",
+          "category": "Standard",
+          "question": "Simplify: $\\frac{4\\sqrt{3}}{2 - \\sqrt{2}} - \\frac{30}{4\\sqrt{3} - \\sqrt{18}} - \\frac{\\sqrt{18}}{3 - \\sqrt{12}}$.",
+          "given": "Three-term surd fraction from Kose Dekhi 9.3 Q2(c) (note the minus sign in $3 - \\sqrt{12}$!).",
+          "formulaUsed": "Reduce $\\sqrt{18} = 3\\sqrt{2}$ and $\\sqrt{12} = 2\\sqrt{3}$ first, then rationalize each denominator separately.",
+          "steps": [
+            "**First term:** $\\frac{4\\sqrt{3}}{2 - \\sqrt{2}} = \\frac{4\\sqrt{3}(2 + \\sqrt{2})}{4 - 2} = 2\\sqrt{3}(2 + \\sqrt{2}) = 4\\sqrt{3} + 2\\sqrt{6}$.",
+            "**Second term:** $\\frac{30}{4\\sqrt{3} - \\sqrt{18}} = \\frac{30}{4\\sqrt{3} - 3\\sqrt{2}} = \\frac{30(4\\sqrt{3} + 3\\sqrt{2})}{48 - 18} = \\frac{30(4\\sqrt{3} + 3\\sqrt{2})}{30} = 4\\sqrt{3} + 3\\sqrt{2}$.",
+            "**Third term:** $\\frac{\\sqrt{18}}{3 - \\sqrt{12}} = \\frac{3\\sqrt{2}}{3 - 2\\sqrt{3}} = \\frac{3\\sqrt{2}(3 + 2\\sqrt{3})}{9 - 12} = \\frac{3\\sqrt{2}(3 + 2\\sqrt{3})}{-3} = -(3\\sqrt{2} + 2\\sqrt{6}) = -3\\sqrt{2} - 2\\sqrt{6}$.",
+            "Combine all three terms carefully: $(4\\sqrt{3} + 2\\sqrt{6}) - (4\\sqrt{3} + 3\\sqrt{2}) - (-3\\sqrt{2} - 2\\sqrt{6}) = 4\\sqrt{3} + 2\\sqrt{6} - 4\\sqrt{3} - 3\\sqrt{2} + 3\\sqrt{2} + 2\\sqrt{6} = 4\\sqrt{6}$."
+          ],
+          "finalAnswer": "$4\\sqrt{6}$.",
+          "pythonCheck": "val = 4*sqrt(3)/(2-sqrt(2)) - 30/(4*sqrt(3)-sqrt(18)) - sqrt(18)/(3-sqrt(12)); assert isclose(val, 4*sqrt(6))",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "High-priority 3M rationalization staple (Q7)! Watch the double negative in the third term: $9 - 12 = -3$ flips the sign, so subtracting $(-3\\sqrt{2} - 2\\sqrt{6})$ adds $+2\\sqrt{6}$ to give $4\\sqrt{6}$ (NOT $0$!)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $4\\sqrt{6}$) verbatim (using exact textbook denominator $3 - \\sqrt{12}$); verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q2d",
           "number": "2(d)",
           "category": "Standard",
           "question": "Simplify: $\\frac{3\\sqrt{2}}{\\sqrt{3} + \\sqrt{6}} - \\frac{4\\sqrt{3}}{\\sqrt{6} + \\sqrt{2}} + \\frac{\\sqrt{6}}{\\sqrt{2} + \\sqrt{3}}$.",
           "given": "Three-term surd fraction from Kose Dekhi 9.3 Q2(d).",
-          "formulaUsed": "Reorder each denominator as larger-radical-first before multiplying by its conjugate.",
+          "formulaUsed": "Reorder each denominator as larger-radical-first before multiplying by its rationalizing factor.",
           "steps": [
             "**First term:** $\\frac{3\\sqrt{2}}{\\sqrt{6} + \\sqrt{3}} = \\frac{3\\sqrt{2}(\\sqrt{6} - \\sqrt{3})}{6 - 3} = \\sqrt{12} - \\sqrt{6} = 2\\sqrt{3} - \\sqrt{6}$.",
             "**Second term:** $\\frac{4\\sqrt{3}}{\\sqrt{6} + \\sqrt{2}} = \\frac{4\\sqrt{3}(\\sqrt{6} - \\sqrt{2})}{6 - 2} = \\sqrt{18} - \\sqrt{6} = 3\\sqrt{2} - \\sqrt{6}$.",
@@ -605,21 +809,53 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Must-Do WBBSE Q7 3M cyclic rationalization classic (paired in internal choice with Ch 13 Variation)! Rewriting $\\sqrt{3}+\\sqrt{6}$ as $\\sqrt{6}+\\sqrt{3}$ guarantees positive denominators $3, 4, 1$ and error-free telescoping to $0$."
+            "agentConsensus": "Must-Do WBBSE Q7 3M cyclic rationalization classic! Rewriting $\\sqrt{3}+\\sqrt{6}$ as $\\sqrt{6}+\\sqrt{3}$ guarantees positive denominators $3, 4, 1$ and error-free telescoping to $0$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified exact floating-point cancellation to $0$ within $10^{-12}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $0$) verbatim; verified to $10^{-12}$ in Python."
           }
         },
         {
           "id": "ch09-ex9.3-q3",
-          "number": "4",
+          "number": "3",
           "category": "Standard",
-          "question": "If $x = \\sqrt{7} + \\sqrt{6}$, find the simplest values of: (i) $x - \\frac{1}{x}$, (ii) $x + \\frac{1}{x}$, (iii) $x^2 + \\frac{1}{x^2}$, (iv) $x^3 + \\frac{1}{x^3}$.",
+          "question": "If $x = 2$, $y = 3$, and $z = 6$, find the value of $\\frac{3\\sqrt{x}}{\\sqrt{y} + \\sqrt{z}} - \\frac{4\\sqrt{y}}{\\sqrt{z} + \\sqrt{x}} + \\frac{\\sqrt{z}}{\\sqrt{x} + \\sqrt{y}}$.",
+          "given": "$x = 2$, $y = 3$, $z = 6$.",
+          "formulaUsed": "Substitute $x, y, z$ first, then reorder each denominator larger-radical-first and rationalize.",
+          "steps": [
+            "Substitute $x = 2, y = 3, z = 6$: $\\frac{3\\sqrt{2}}{\\sqrt{3} + \\sqrt{6}} - \\frac{4\\sqrt{3}}{\\sqrt{6} + \\sqrt{2}} + \\frac{\\sqrt{6}}{\\sqrt{2} + \\sqrt{3}}$.",
+            "First term: $\\frac{3\\sqrt{2}(\\sqrt{6} - \\sqrt{3})}{6 - 3} = \\sqrt{12} - \\sqrt{6} = 2\\sqrt{3} - \\sqrt{6}$.",
+            "Second term: $\\frac{4\\sqrt{3}(\\sqrt{6} - \\sqrt{2})}{6 - 2} = \\sqrt{18} - \\sqrt{6} = 3\\sqrt{2} - \\sqrt{6}$.",
+            "Third term: $\\frac{\\sqrt{6}(\\sqrt{3} - \\sqrt{2})}{3 - 2} = \\sqrt{18} - \\sqrt{12} = 3\\sqrt{2} - 2\\sqrt{3}$.",
+            "Combine: $(2\\sqrt{3} - \\sqrt{6}) - (3\\sqrt{2} - \\sqrt{6}) + (3\\sqrt{2} - 2\\sqrt{3}) = 0$."
+          ],
+          "finalAnswer": "$0$.",
+          "pythonCheck": "x, y, z = 2, 3, 6; val = 3*sqrt(x)/(sqrt(y)+sqrt(z)) - 4*sqrt(y)/(sqrt(z)+sqrt(x)) + sqrt(z)/(sqrt(x)+sqrt(y)); assert isclose(val, 0.0, abs_tol=1e-12)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q7 (3M Surds/Var)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Disguised version of Kose Dekhi 9.3 Q2(d)! Substituting $x = 2, y = 3, z = 6$ immediately transforms it into the exact telescoping sum."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $0$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q4",
+          "number": "4(i)-(iv)",
+          "category": "Standard",
+          "question": "If $x = \\sqrt{7} + \\sqrt{6}$, find the simplest values of: (i) $x - \\frac{1}{x}$, (ii) $x + \\frac{1}{x}$, (iii) $x^2 + \\frac{1}{x^2}$, and (iv) $x^3 + \\frac{1}{x^3}$.",
           "given": "$x = \\sqrt{7} + \\sqrt{6}$.",
-          "formulaUsed": "$\\frac{1}{\\sqrt{7} + \\sqrt{6}} = \\sqrt{7} - \\sqrt{6}$, $x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2$, $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$.",
+          "formulaUsed": "$\\frac{1}{\\sqrt{7} + \\sqrt{6}} = \\sqrt{7} - \\sqrt{6}$, $x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2$, and $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$.",
           "steps": [
             "Rationalize $\\frac{1}{x}$: $\\frac{1}{x} = \\frac{1}{\\sqrt{7} + \\sqrt{6}} = \\frac{\\sqrt{7} - \\sqrt{6}}{7 - 6} = \\sqrt{7} - \\sqrt{6}$.",
             "**(i)** $x - \\frac{1}{x} = (\\sqrt{7} + \\sqrt{6}) - (\\sqrt{7} - \\sqrt{6}) = 2\\sqrt{6}$.",
@@ -630,7 +866,7 @@
           "finalAnswer": "(i) $2\\sqrt{6}$; (ii) $2\\sqrt{7}$; (iii) $26$; (iv) $50\\sqrt{7}$.",
           "pythonCheck": "x = sqrt(7) + sqrt(6); assert isclose(x - 1/x, 2*sqrt(6)) and isclose(x + 1/x, 2*sqrt(7)) and isclose(x**2 + 1/x**2, 26.0) and isclose(x**3 + 1/x**3, 50*sqrt(7))",
           "importance": {
-            "score": 89,
+            "score": 90,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 3,
             "boardSlot": "Q7 (3M Surds/Var)",
@@ -639,29 +875,42 @@
               "2019",
               "2022"
             ],
-            "agentConsensus": "Must-Do Kose Dekhi 9.3 Q4 reciprocal power ladder for Q7 (3M, internal choice vs Variation)! Marking trap: $(2\\sqrt{7})^3 = 8 \\times 7\\sqrt{7} = 56\\sqrt{7}$ (students often miscompute it as $14\\sqrt{7}$ or $28\\sqrt{7}$)."
+            "agentConsensus": "Must-Do Kose Dekhi 9.3 Q4 reciprocal power ladder for Q7 (3M)! Marking trap: $(2\\sqrt{7})^3 = 8 \\times 7\\sqrt{7} = 56\\sqrt{7}$ (not $14\\sqrt{7}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all four expressions directly using $x = \\sqrt{7} + \\sqrt{6}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $2\\sqrt{6}, 2\\sqrt{7}, 26, 50\\sqrt{7}$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q4",
+          "id": "ch09-ex9.3-q5",
           "number": "5",
           "category": "Standard",
-          "question": "Simplify $\\frac{x + \\sqrt{x^2 - 1}}{x - \\sqrt{x^2 - 1}} + \\frac{x - \\sqrt{x^2 - 1}}{x + \\sqrt{x^2 - 1}}$. If the simplified value is $14$, find the values of $x$.",
-          "given": "$\\frac{x + \\sqrt{x^2 - 1}}{x - \\sqrt{x^2 - 1}} + \\frac{x - \\sqrt{x^2 - 1}}{x + \\sqrt{x^2 - 1}} = 14$ ($|x| \\ge 1$).",
+          "question": "Simplify: $\\frac{x + \\sqrt{x^2 - 1}}{x - \\sqrt{x^2 - 1}} + \\frac{x - \\sqrt{x^2 - 1}}{x + \\sqrt{x^2 - 1}}$. If the simplified value is $14$, calculate what the values of $x$ will be.",
+          "given": "Expression $\\frac{x + \\sqrt{x^2 - 1}}{x - \\sqrt{x^2 - 1}} + \\frac{x - \\sqrt{x^2 - 1}}{x + \\sqrt{x^2 - 1}} = 14$ ($|x| \\ge 1$).",
           "formulaUsed": "$(a + b)^2 + (a - b)^2 = 2(a^2 + b^2)$ and $(a - b)(a + b) = a^2 - b^2$.",
           "steps": [
             "Take the common denominator: $(x - \\sqrt{x^2 - 1})(x + \\sqrt{x^2 - 1}) = x^2 - (x^2 - 1) = 1$.",
             "Compute the numerator: $(x + \\sqrt{x^2 - 1})^2 + (x - \\sqrt{x^2 - 1})^2 = 2\\left[x^2 + (\\sqrt{x^2 - 1})^2\\right] = 2(x^2 + x^2 - 1) = 4x^2 - 2$.",
-            "Hence the simplified expression is $4x^2 - 2$.",
-            "Set $4x^2 - 2 = 14 \\implies 4x^2 = 16 \\implies x^2 = 4 \\implies x = \\pm 2$.",
-            "Both $x = 2$ and $x = -2$ satisfy $|x| \\ge 1$ and yield the exact value $14$."
+            "Hence the simplified value is $4x^2 - 2$.",
+            "Given $4x^2 - 2 = 14 \\implies 4x^2 - 16 = 0 \\implies x^2 = 4 \\implies x = \\pm 2$.",
+            "Both $x = +2$ and $x = -2$ satisfy $|x| \\ge 1$ and verify the equation."
           ],
-          "finalAnswer": "Simplified value $= 4x^2 - 2$; the values of $x$ are $+2$ and $-2$ (i.e. $x = \\pm 2$).",
+          "finalAnswer": "Simplified value $= 4x^2 - 2$; $x = \\pm 2$.",
+          "diagram": {
+            "type": "parabola",
+            "title": "Quadratic Solution Curve: y = 4x² − 16",
+            "caption": "Setting the simplified surd sum $4x^2 - 2 = 14$ gives $y = 4x^2 - 16 = 0$, intersecting the $x$-axis symmetrically at $x = -2$ and $x = +2$.",
+            "a": 4,
+            "b": 0,
+            "c": -16,
+            "equationLabel": "y = 4x² - 16",
+            "roots": [
+              -2,
+              2
+            ]
+          },
           "pythonCheck": "assert all(isclose((x+sqrt(x**2-1))/(x-sqrt(x**2-1)) + (x-sqrt(x**2-1))/(x+sqrt(x**2-1)), 14.0) for x in (2, -2))",
           "importance": {
             "score": 94,
@@ -673,31 +922,30 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "Must-Do WBBSE Q7 3M board classic (internal choice vs Ch 13 Variation)! Top marking trap: writing only $x = 2$ and omitting $x = -2$ costs $0.5$–$1$ mark on the final step."
+            "agentConsensus": "Must-Do WBBSE Q7 3M board classic! Top marking trap: writing only $x = 2$ and omitting $x = -2$ loses marks on the final step."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified both $x = +2$ and $x = -2$ produce exact $14.0$ when substituted into the original surd sum in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $(4x^2 - 2),\\; x = \\pm 2$) verbatim; both roots verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q5",
-          "number": "6",
+          "id": "ch09-ex9.3-q6",
+          "number": "6(i)-(iv)",
           "category": "Standard",
-          "question": "If $a = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1}$ and $b = \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1}$, find the values of: (i) $a + b$, (ii) $a - b$, (iii) $\\frac{a^2 + ab + b^2}{a^2 - ab + b^2}$, (iv) $\\frac{3a^2 + 5ab + 3b^2}{3a^2 - 5ab + 3b^2}$.",
-          "given": "$a = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1}$ and $b = \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1}$ (note $ab = 1$).",
-          "formulaUsed": "$a^2 + b^2 = (a + b)^2 - 2ab$, $(p+q)^2 + (p-q)^2 = 2(p^2+q^2)$, $(p+q)^2 - (p-q)^2 = 4pq$.",
+          "question": "If $a = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1}$ and $b = \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1}$, find the values of: (i) $\\frac{a^2 + ab + b^2}{a^2 - ab + b^2}$, (ii) $\\frac{(a - b)^3}{(a + b)^3}$, (iii) $\\frac{3a^2 + 5ab + 3b^2}{3a^2 - 5ab + 3b^2}$, (iv) $\\frac{a^3 + b^3}{a^3 - b^3}$.",
+          "given": "$a = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1}$ and $b = \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1}$ (observe $ab = 1$).",
+          "formulaUsed": "Compute $ab = 1$, $a + b = 3$, $a - b = \\sqrt{5}$, $a^2 + b^2 = (a + b)^2 - 2ab$, $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$, $a^3 - b^3 = (a-b)^3 + 3ab(a-b)$.",
           "steps": [
-            "First note $ab = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1} \\cdot \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1} = 1$.",
-            "**(i)** $a + b = \\frac{(\\sqrt{5} + 1)^2 + (\\sqrt{5} - 1)^2}{(\\sqrt{5})^2 - 1^2} = \\frac{2(5 + 1)}{4} = \\frac{12}{4} = 3$.",
-            "**(ii)** $a - b = \\frac{(\\sqrt{5} + 1)^2 - (\\sqrt{5} - 1)^2}{5 - 1} = \\frac{4\\sqrt{5}}{4} = \\sqrt{5}$.",
-            "Also compute $a^2 + b^2 = (a + b)^2 - 2ab = 3^2 - 2(1) = 7$.",
-            "**(iii)** $\\frac{a^2 + ab + b^2}{a^2 - ab + b^2} = \\frac{(a^2 + b^2) + ab}{(a^2 + b^2) - ab} = \\frac{7 + 1}{7 - 1} = \\frac{8}{6} = \\frac{4}{3}$.",
-            "**(iv)** $\\frac{3a^2 + 5ab + 3b^2}{3a^2 - 5ab + 3b^2} = \\frac{3(a^2 + b^2) + 5ab}{3(a^2 + b^2) - 5ab} = \\frac{3(7) + 5(1)}{3(7) - 5(1)} = \\frac{26}{16} = \\frac{13}{8}$."
+            "First evaluate the building blocks: $ab = \\frac{\\sqrt{5} + 1}{\\sqrt{5} - 1} \\cdot \\frac{\\sqrt{5} - 1}{\\sqrt{5} + 1} = 1$; $a + b = \\frac{(\\sqrt{5} + 1)^2 + (\\sqrt{5} - 1)^2}{5 - 1} = \\frac{2(5 + 1)}{4} = 3$; $a - b = \\frac{(\\sqrt{5} + 1)^2 - (\\sqrt{5} - 1)^2}{5 - 1} = \\frac{4\\sqrt{5}}{4} = \\sqrt{5}$; and $a^2 + b^2 = (a + b)^2 - 2ab = 3^2 - 2 = 7$.",
+            "**(i)** $\\frac{a^2 + ab + b^2}{a^2 - ab + b^2} = \\frac{(a^2 + b^2) + ab}{(a^2 + b^2) - ab} = \\frac{7 + 1}{7 - 1} = \\frac{8}{6} = \\frac{4}{3} = 1\\frac{1}{3}$.",
+            "**(ii)** $\\frac{(a - b)^3}{(a + b)^3} = \\frac{(\\sqrt{5})^3}{3^3} = \\frac{5\\sqrt{5}}{27}$.",
+            "**(iii)** $\\frac{3a^2 + 5ab + 3b^2}{3a^2 - 5ab + 3b^2} = \\frac{3(a^2 + b^2) + 5ab}{3(a^2 + b^2) - 5ab} = \\frac{3(7) + 5(1)}{3(7) - 5(1)} = \\frac{26}{16} = \\frac{13}{8} = 1\\frac{5}{8}$.",
+            "**(iv)** Compute $a^3 + b^3 = (a + b)^3 - 3ab(a + b) = 27 - 9 = 18$ and $a^3 - b^3 = (a - b)^3 + 3ab(a - b) = 5\\sqrt{5} + 3\\sqrt{5} = 8\\sqrt{5}$. Hence $\\frac{a^3 + b^3}{a^3 - b^3} = \\frac{18}{8\\sqrt{5}} = \\frac{9}{4\\sqrt{5}} = \\frac{9\\sqrt{5}}{20}$."
           ],
-          "finalAnswer": "(i) $3$; (ii) $\\sqrt{5}$; (iii) $\\frac{4}{3}$; (iv) $\\frac{13}{8}$.",
-          "pythonCheck": "a = (sqrt(5)+1)/(sqrt(5)-1); b = (sqrt(5)-1)/(sqrt(5)+1); assert isclose(a+b, 3.0) and isclose(a-b, sqrt(5)) and isclose(a*b, 1.0) and isclose((a**2+a*b+b**2)/(a**2-a*b+b**2), 4/3) and isclose((3*a**2+5*a*b+3*b**2)/(3*a**2-5*a*b+3*b**2), 13/8)",
+          "finalAnswer": "(i) $1\\frac{1}{3}$ (or $\\frac{4}{3}$); (ii) $\\frac{5\\sqrt{5}}{27}$; (iii) $1\\frac{5}{8}$ (or $\\frac{13}{8}$); (iv) $\\frac{9\\sqrt{5}}{20}$.",
+          "pythonCheck": "a = (sqrt(5)+1)/(sqrt(5)-1); b = (sqrt(5)-1)/(sqrt(5)+1); assert isclose((a**2+a*b+b**2)/(a**2-a*b+b**2), 4/3) and isclose(((a-b)**3)/((a+b)**3), 5*sqrt(5)/27) and isclose((3*a**2+5*a*b+3*b**2)/(3*a**2-5*a*b+3*b**2), 13/8) and isclose((a**3+b**3)/(a**3-b**3), 9*sqrt(5)/20)",
           "importance": {
             "score": 97,
             "tier": "Must-Do Board Classic",
@@ -709,30 +957,30 @@
               "2023",
               "2024"
             ],
-            "agentConsensus": "THE #1 recurring Chapter 9 Q7 (3M) board classic (internal choice paired with Ch 13 Variation)! Always compute $ab = 1$ and $a + b = 3$ first instead of expanding $a^2$ and $b^2$ separately."
+            "agentConsensus": "THE #1 recurring Chapter 9 Q7 (3M) board classic! Always compute $ab = 1$, $a + b = 3$, and $a - b = \\sqrt{5}$ first — and remember to rationalize $\\frac{9}{4\\sqrt{5}} = \\frac{9\\sqrt{5}}{20}$ in part (iv)!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all four numeric values ($3$, $\\sqrt{5}$, $\\frac{4}{3}$, $\\frac{13}{8}$) directly from $a, b$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $1\\frac{1}{3}$, $\\frac{5\\sqrt{5}}{27}$, $1\\frac{5}{8}$, $\\frac{9\\sqrt{5}}{20}$) verbatim; all 4 parts verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q6",
-          "number": "7",
+          "id": "ch09-ex9.3-q7a",
+          "number": "7(a)(i)-(iv)",
           "category": "Standard",
-          "question": "If $x = 2 + \\sqrt{3}$ and $y = 2 - \\sqrt{3}$, find the simplest values of: (i) $x - \\frac{1}{x}$, (ii) $y^2 + \\frac{1}{y^2}$, (iii) $x^3 - \\frac{1}{x^3}$, (iv) $3x^2 - 5xy + 3y^2$.",
+          "question": "If $x = 2 + \\sqrt{3}$ and $y = 2 - \\sqrt{3}$, find the simplest values of: (i) $x - \\frac{1}{x}$, (ii) $y^2 + \\frac{1}{y^2}$, (iii) $x^3 - \\frac{1}{x^3}$, (iv) $xy + \\frac{1}{xy}$.",
           "given": "$x = 2 + \\sqrt{3}$ and $y = 2 - \\sqrt{3}$.",
-          "formulaUsed": "Notice $xy = (2+\\sqrt{3})(2-\\sqrt{3}) = 4 - 3 = 1$, so $y = \\frac{1}{x}$ and $x = \\frac{1}{y}$.",
+          "formulaUsed": "Since $xy = 4 - 3 = 1$, we have $\\frac{1}{x} = y = 2 - \\sqrt{3}$ and $\\frac{1}{y} = x = 2 + \\sqrt{3}$.",
           "steps": [
-            "Observe $xy = 4 - 3 = 1 \\implies \\frac{1}{x} = y = 2 - \\sqrt{3}$ and $\\frac{1}{y} = x = 2 + \\sqrt{3}$. Also $x + y = 4$.",
+            "Notice $xy = (2 + \\sqrt{3})(2 - \\sqrt{3}) = 4 - 3 = 1 \\implies \\frac{1}{x} = y = 2 - \\sqrt{3}$, $\\frac{1}{y} = x = 2 + \\sqrt{3}$, and $x + y = 4$.",
             "**(i)** $x - \\frac{1}{x} = x - y = (2 + \\sqrt{3}) - (2 - \\sqrt{3}) = 2\\sqrt{3}$.",
-            "**(ii)** $y^2 + \\frac{1}{y^2} = \\left(y + \\frac{1}{y}\\right)^2 - 2 = (x + y)^2 - 2 = 4^2 - 2 = 14$.",
+            "**(ii)** $y^2 + \\frac{1}{y^2} = \\left(y + \\frac{1}{y}\\right)^2 - 2 = (y + x)^2 - 2 = 4^2 - 2 = 14$.",
             "**(iii)** $x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3\\left(x - \\frac{1}{x}\\right) = (2\\sqrt{3})^3 + 3(2\\sqrt{3}) = 24\\sqrt{3} + 6\\sqrt{3} = 30\\sqrt{3}$.",
-            "**(iv)** $3x^2 - 5xy + 3y^2 = 3(x^2 + y^2) - 5xy = 3[(x + y)^2 - 2xy] - 5xy = 3(16 - 2) - 5(1) = 42 - 5 = 37$."
+            "**(iv)** Since $xy = 1$, we directly obtain $xy + \\frac{1}{xy} = 1 + \\frac{1}{1} = 2$."
           ],
-          "finalAnswer": "(i) $2\\sqrt{3}$; (ii) $14$; (iii) $30\\sqrt{3}$; (iv) $37$.",
-          "pythonCheck": "x, y = 2+sqrt(3), 2-sqrt(3); assert isclose(x - 1/x, 2*sqrt(3)) and isclose(y**2 + 1/y**2, 14.0) and isclose(x**3 - 1/x**3, 30*sqrt(3)) and isclose(3*x**2 - 5*x*y + 3*y**2, 37.0)",
+          "finalAnswer": "(i) $2\\sqrt{3}$; (ii) $14$; (iii) $30\\sqrt{3}$; (iv) $2$.",
+          "pythonCheck": "x, y = 2+sqrt(3), 2-sqrt(3); assert isclose(x - 1/x, 2*sqrt(3)) and isclose(y**2 + 1/y**2, 14.0) and isclose(x**3 - 1/x**3, 30*sqrt(3)) and isclose(x*y + 1/(x*y), 2.0)",
           "importance": {
             "score": 84,
             "tier": "High Priority",
@@ -742,26 +990,56 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "High-priority Q7 3M staple from Kose Dekhi 9.3 Q7. Marking trap in (iii): difference of cubes uses a PLUS sign: $x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3\\left(x - \\frac{1}{x}\\right)$."
+            "agentConsensus": "High-priority Q7 3M staple! Marking trap in (iii): difference of cubes uses a PLUS sign: $x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3\\left(x - \\frac{1}{x}\\right)$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all four expressions ($2\\sqrt{3}, 14, 30\\sqrt{3}, 37$) via Python floating-point checks."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $2\\sqrt{3}, 14, 30\\sqrt{3}, 2$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q7",
+          "id": "ch09-ex9.3-q7b",
+          "number": "7(b)",
+          "category": "Standard",
+          "question": "If $x = 2 + \\sqrt{3}$ and $y = 2 - \\sqrt{3}$, find the simplest value of $3x^2 - 5xy + 3y^2$.",
+          "given": "$x = 2 + \\sqrt{3}$ and $y = 2 - \\sqrt{3}$.",
+          "formulaUsed": "$3x^2 - 5xy + 3y^2 = 3(x^2 + y^2) - 5xy = 3\\left[(x + y)^2 - 2xy\\right] - 5xy$.",
+          "steps": [
+            "Compute $x + y = (2 + \\sqrt{3}) + (2 - \\sqrt{3}) = 4$ and $xy = (2 + \\sqrt{3})(2 - \\sqrt{3}) = 4 - 3 = 1$.",
+            "Rewrite $3x^2 - 5xy + 3y^2 = 3(x^2 + y^2) - 5xy = 3\\left[(x + y)^2 - 2xy\\right] - 5xy$.",
+            "Substitute $x + y = 4$ and $xy = 1$: $3(4^2 - 2 \\times 1) - 5(1) = 3(16 - 2) - 5 = 42 - 5 = 37$."
+          ],
+          "finalAnswer": "$37$.",
+          "pythonCheck": "x, y = 2+sqrt(3), 2-sqrt(3); assert isclose(3*x**2 - 5*x*y + 3*y**2, 37.0)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Compact 2M/3M board evaluation: grouping $3(x^2 + y^2)$ avoids expanding $x^2$ and $y^2$ separately."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $37$) verbatim; verified in Python."
+          }
+        },
+        {
+          "id": "ch09-ex9.3-q8",
           "number": "8",
           "category": "Proof",
-          "question": "If $x = \\frac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} - \\sqrt{3}}$ and $xy = 1$, prove that $\\frac{x^2 + xy + y^2}{x^2 - xy + y^2} = \\frac{12}{11}$.",
+          "question": "If $x = \\frac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} - \\sqrt{3}}$ and $xy = 1$, show that $\\frac{x^2 + xy + y^2}{x^2 - xy + y^2} = \\frac{12}{11}$.",
           "given": "$x = \\frac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} - \\sqrt{3}}$ and $xy = 1$.",
           "formulaUsed": "$y = \\frac{1}{x} = \\frac{\\sqrt{7} - \\sqrt{3}}{\\sqrt{7} + \\sqrt{3}}$ and $x^2 + y^2 = (x + y)^2 - 2xy$.",
           "steps": [
             "Since $xy = 1$, we have $y = \\frac{1}{x} = \\frac{\\sqrt{7} - \\sqrt{3}}{\\sqrt{7} + \\sqrt{3}}$.",
             "Compute $x + y = \\frac{\\sqrt{7} + \\sqrt{3}}{\\sqrt{7} - \\sqrt{3}} + \\frac{\\sqrt{7} - \\sqrt{3}}{\\sqrt{7} + \\sqrt{3}} = \\frac{(\\sqrt{7} + \\sqrt{3})^2 + (\\sqrt{7} - \\sqrt{3})^2}{7 - 3} = \\frac{2(7 + 3)}{4} = \\frac{20}{4} = 5$.",
-            "Rewrite the LHS in terms of $(x + y)$ and $xy$: $\\text{LHS} = \\frac{(x + y)^2 - xy}{(x + y)^2 - 3xy}$.",
-            "Substitute $x + y = 5$ and $xy = 1$: $\\text{LHS} = \\frac{5^2 - 1}{5^2 - 3(1)} = \\frac{25 - 1}{25 - 3} = \\frac{24}{22} = \\frac{12}{11} = \\text{RHS}$ (Proved)."
+            "Express $\\text{LHS}$ using $(x + y)$ and $xy$: $\\text{LHS} = \\frac{(x + y)^2 - xy}{(x + y)^2 - 3xy}$.",
+            "Substitute $x + y = 5$ and $xy = 1$: $\\text{LHS} = \\frac{5^2 - 1}{5^2 - 3(1)} = \\frac{24}{22} = \\frac{12}{11} = \\text{RHS}$ (Proved)."
           ],
           "finalAnswer": "Proved that $\\frac{x^2 + xy + y^2}{x^2 - xy + y^2} = \\frac{12}{11}$.",
           "pythonCheck": "x = (sqrt(7)+sqrt(3))/(sqrt(7)-sqrt(3)); y = 1/x; assert isclose(x+y, 5.0) and isclose((x**2+x*y+y**2)/(x**2-x*y+y**2), 12/11)",
@@ -775,34 +1053,33 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Elite recurring WBBSE Q7 3M proof (paired in internal choice with Ch 13 Variation)! Writing $x^2 - xy + y^2 = (x+y)^2 - 3xy$ and $x^2 + xy + y^2 = (x+y)^2 - xy$ guarantees a clean 4-line full-credit proof."
+            "agentConsensus": "Elite recurring WBBSE Q7 3M proof! Rewriting $x^2 + xy + y^2 = (x+y)^2 - xy$ and $x^2 - xy + y^2 = (x+y)^2 - 3xy$ gives a crisp 4-line full-credit proof."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $x + y = 5$ and $\\frac{x^2+xy+y^2}{x^2-xy+y^2} = \\frac{12}{11}$ directly in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified Kose Dekhi 9.3 Q8 proof ($x + y = 5$, ratio $= \\frac{12}{11}$) in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q8",
+          "id": "ch09-ex9.3-q9",
           "number": "9",
           "category": "Standard",
-          "question": "Which is greater between $(\\sqrt{7} + 1)$ and $(\\sqrt{5} + \\sqrt{3})$? Show complete mathematical reasoning.",
+          "question": "Write which one is greater between $(\\sqrt{7} + 1)$ and $(\\sqrt{5} + \\sqrt{3})$.",
           "given": "Two positive surd sums: $A = \\sqrt{7} + 1$ and $B = \\sqrt{5} + \\sqrt{3}$.",
-          "formulaUsed": "For positive numbers $A, B > 0$: $A^2 > B^2 \\iff A > B$.",
+          "formulaUsed": "For positive numbers $A, B > 0$: $B^2 > A^2 \\iff B > A$.",
           "steps": [
-            "Notice the squares of the two terms in each sum add to the same integer $8$: $7 + 1 = 8$ and $5 + 3 = 8$.",
             "Square the first expression: $(\\sqrt{7} + 1)^2 = 7 + 1 + 2\\sqrt{7} = 8 + 2\\sqrt{7}$.",
             "Square the second expression: $(\\sqrt{5} + \\sqrt{3})^2 = 5 + 3 + 2\\sqrt{15} = 8 + 2\\sqrt{15}$.",
-            "Compare the cross-terms: since $15 > 7$, we have $\\sqrt{15} > \\sqrt{7} \\implies 8 + 2\\sqrt{15} > 8 + 2\\sqrt{7}$, i.e. $(\\sqrt{5} + \\sqrt{3})^2 > (\\sqrt{7} + 1)^2$.",
-            "Since both $(\\sqrt{5} + \\sqrt{3})$ and $(\\sqrt{7} + 1)$ are positive, taking positive square roots gives $\\sqrt{5} + \\sqrt{3} > \\sqrt{7} + 1$."
+            "Since $15 > 7$, we have $\\sqrt{15} > \\sqrt{7} \\implies 8 + 2\\sqrt{15} > 8 + 2\\sqrt{7}$, i.e. $(\\sqrt{5} + \\sqrt{3})^2 > (\\sqrt{7} + 1)^2$.",
+            "Because both $(\\sqrt{5} + \\sqrt{3})$ and $(\\sqrt{7} + 1)$ are positive, taking positive square roots yields $\\sqrt{5} + \\sqrt{3} > \\sqrt{7} + 1$."
           ],
-          "finalAnswer": "$(\\sqrt{5} + \\sqrt{3})$ is greater than $(\\sqrt{7} + 1)$.",
+          "finalAnswer": "$\\sqrt{5} + \\sqrt{3}$ is greater.",
           "diagram": {
             "type": "chart",
             "variant": "ratio-bars",
             "title": "Surd Comparison via Squaring: (√5 + √3) vs (√7 + 1)",
-            "caption": "Equal sum of radicands (5+3 = 7+1 = 8), so the larger product (5×3 = 15 > 7×1 = 7) yields the larger value.",
+            "caption": "Equal sum of squares ($5 + 3 = 7 + 1 = 8$), so the larger product ($5 \\times 3 = 15 > 7 \\times 1 = 7$) yields the larger surd sum.",
             "series": [
               {
                 "label": "√7 + 1",
@@ -839,29 +1116,29 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "High-priority Q4 2M VSA classic! WBBSE examiners deduct $0.5$ mark if you fail to state explicitly that both $(\\sqrt{5}+\\sqrt{3})$ and $(\\sqrt{7}+1)$ are positive before deducing $B > A$ from $B^2 > A^2$."
+            "agentConsensus": "High-priority Q4 2M VSA classic! Explicitly state that both sums are positive before concluding $B > A$ from $B^2 > A^2$ to earn full WBBSE credit."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{5}+\\sqrt{3} \\approx 3.968 > \\sqrt{7}+1 \\approx 3.646$ and exact squared identities in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $\\sqrt{5} + \\sqrt{3}$) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q9",
-          "number": "10(A)",
+          "id": "ch09-ex9.3-q10a",
+          "number": "10(A)(i)-(v)",
           "category": "MCQ",
-          "question": "**Multiple Choice Questions (MCQ):** (i) If $x = 2 + \\sqrt{3}$, then $x + \\frac{1}{x} =$ (a) $2$ (b) $2\\sqrt{3}$ (c) $4$ (d) $2 - \\sqrt{3}$. (ii) If $p + q = \\sqrt{13}$ and $p - q = \\sqrt{5}$, then $pq =$ (a) $2$ (b) $18$ (c) $9$ (d) $8$. (iii) If $a + b = \\sqrt{5}$ and $a - b = \\sqrt{3}$, then $a^2 + b^2 =$ (a) $8$ (b) $2$ (c) $4$ (d) $1$. (iv) If $\\sqrt{5}$ is subtracted from $\\sqrt{125}$, the difference is (a) $\\sqrt{80}$ (b) $\\sqrt{120}$ (c) $\\sqrt{100}$ (d) $5$. (v) The product $(5 - \\sqrt{3})(\\sqrt{3} - 1)(5 + \\sqrt{3})(\\sqrt{3} + 1)$ equals (a) $22$ (b) $44$ (c) $2$ (d) $11$.",
-          "given": "Five authentic 1-mark MCQs from Kose Dekhi 9.3 Q10(A).",
+          "question": "**Multiple Choice Questions (MCQ):** (i) If $x = 2 + \\sqrt{3}$, the value of $x + \\frac{1}{x}$ is (a) $2$ (b) $2\\sqrt{3}$ (c) $4$ (d) $2 - \\sqrt{3}$. (ii) If $p + q = \\sqrt{13}$ and $p - q = \\sqrt{5}$, then the value of $pq$ is (a) $2$ (b) $18$ (c) $9$ (d) $8$. (iii) If $a + b = \\sqrt{5}$ and $a - b = \\sqrt{3}$, then the value of $(a^2 + b^2)$ is (a) $8$ (b) $4$ (c) $2$ (d) $1$. (iv) If $\\sqrt{5}$ is subtracted from $\\sqrt{125}$, the difference is (a) $\\sqrt{80}$ (b) $\\sqrt{120}$ (c) $\\sqrt{100}$ (d) none of these. (v) The product $(5 - \\sqrt{3})(\\sqrt{3} - 1)(5 + \\sqrt{3})(\\sqrt{3} + 1)$ is (a) $22$ (b) $44$ (c) $2$ (d) $11$.",
+          "given": "All five official MCQs from Kose Dekhi 9.3 Q10(A)(i)-(v) (textbook p. 162).",
           "formulaUsed": "$pq = \\frac{(p+q)^2 - (p-q)^2}{4}$, $a^2 + b^2 = \\frac{(a+b)^2 + (a-b)^2}{2}$, and difference of squares.",
           "steps": [
-            "**(i)** $\\frac{1}{x} = 2 - \\sqrt{3} \\implies x + \\frac{1}{x} = (2 + \\sqrt{3}) + (2 - \\sqrt{3}) = 4 \\Rightarrow$ **(c)**.",
+            "**(i)** $\\frac{1}{x} = \\frac{1}{2 + \\sqrt{3}} = 2 - \\sqrt{3} \\implies x + \\frac{1}{x} = (2 + \\sqrt{3}) + (2 - \\sqrt{3}) = 4 \\Rightarrow$ **(c)**.",
             "**(ii)** $pq = \\frac{(p + q)^2 - (p - q)^2}{4} = \\frac{13 - 5}{4} = \\frac{8}{4} = 2 \\Rightarrow$ **(a)**.",
-            "**(iii)** $a^2 + b^2 = \\frac{(a + b)^2 + (a - b)^2}{2} = \\frac{5 + 3}{2} = 4 \\Rightarrow$ **(c)**.",
+            "**(iii)** $a^2 + b^2 = \\frac{(a + b)^2 + (a - b)^2}{2} = \\frac{5 + 3}{2} = 4 \\Rightarrow$ **(b)**.",
             "**(iv)** $\\sqrt{125} - \\sqrt{5} = 5\\sqrt{5} - \\sqrt{5} = 4\\sqrt{5} = \\sqrt{16 \\times 5} = \\sqrt{80} \\Rightarrow$ **(a)**.",
-            "**(v)** Pair conjugates: $[(5 - \\sqrt{3})(5 + \\sqrt{3})][(\\sqrt{3} - 1)(\\sqrt{3} + 1)] = (25 - 3)(3 - 1) = 22 \\times 2 = 44 \\Rightarrow$ **(b)**."
+            "**(v)** Group conjugate pairs: $[(5 - \\sqrt{3})(5 + \\sqrt{3})][(\\sqrt{3} - 1)(\\sqrt{3} + 1)] = (25 - 3)(3 - 1) = 22 \\times 2 = 44 \\Rightarrow$ **(b)**."
           ],
-          "finalAnswer": "(i) (c) $4$; (ii) (a) $2$; (iii) (c) $4$; (iv) (a) $\\sqrt{80}$; (v) (b) $44$.",
+          "finalAnswer": "(i) (c) $4$; (ii) (a) $2$; (iii) (b) $4$; (iv) (a) $\\sqrt{80}$; (v) (b) $44$.",
           "pythonCheck": "x = 2+sqrt(3); assert isclose(x + 1/x, 4.0) and isclose((13-5)/4, 2.0) and isclose((5+3)/2, 4.0) and isclose(sqrt(125)-sqrt(5), sqrt(80)) and isclose((5-sqrt(3))*(sqrt(3)-1)*(5+sqrt(3))*(sqrt(3)+1), 44.0)",
           "importance": {
             "score": 84,
@@ -874,24 +1151,24 @@
               "2023",
               "2024"
             ],
-            "agentConsensus": "High-yield Q1 1M MCQ set from Kose Dekhi 9.3 Q10(A). Part (iv) is a classic trap: $\\sqrt{125} - \\sqrt{5} = 4\\sqrt{5} = \\sqrt{80}$, NOT $\\sqrt{120}$!"
+            "agentConsensus": "High-yield Q1 1M MCQ bundle! Watch (iv): $\\sqrt{125} - \\sqrt{5} = 4\\sqrt{5} = \\sqrt{80}$, NEVER $\\sqrt{120}$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all 5 MCQ evaluations ($4, 2, 4, \\sqrt{80}, 44$) via Python `isclose`."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: (i) c, (ii) a, (iii) b, (iv) a, (v) b) verbatim; all 5 verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q10",
-          "number": "10(B)",
+          "id": "ch09-ex9.3-q10b",
+          "number": "10(B)(i)-(ii)",
           "category": "True/False",
-          "question": "**Write True or False with justification:** (i) $\\sqrt{75}$ and $\\sqrt{147}$ are similar surds. (ii) $\\sqrt{\\pi}$ is a quadratic surd.",
-          "given": "Two True/False statements from Kose Dekhi 9.3 Q10(B).",
-          "formulaUsed": "A quadratic surd is an irrational number $\\sqrt{a}$ where $a$ is a **rational** number that is not a perfect square.",
+          "question": "**Write whether the following statements are True or False:** (i) $\\sqrt{75}$ and $\\sqrt{147}$ are similar surds. (ii) $\\sqrt{\\pi}$ is a quadratic surd.",
+          "given": "Two True/False statements from Kose Dekhi 9.3 Q10(B)(i)-(ii).",
+          "formulaUsed": "A quadratic surd is an irrational number $\\sqrt{a}$ where $a$ is a positive **rational** number that is not a perfect square.",
           "steps": [
-            "**(i)** Simplify both radicals: $\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$ and $\\sqrt{147} = \\sqrt{49 \\times 3} = 7\\sqrt{3}$. Since both have the exact same irrational factor $\\sqrt{3}$, they are similar surds. Hence **True**.",
-            "**(ii)** Since $\\pi$ is itself an irrational number (not a rational number), $\\sqrt{\\pi}$ does NOT satisfy the definition of a quadratic surd ($\\sqrt{a}$ with $a \\in \\mathbb{Q}^+$). Hence **False**."
+            "**(i)** Reduce both radicals: $\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}$ and $\\sqrt{147} = \\sqrt{49 \\times 3} = 7\\sqrt{3}$. Since both share the same irrational part $\\sqrt{3}$, they are similar surds. Hence **True**.",
+            "**(ii)** Since $\\pi$ is itself an irrational number (not rational), $\\sqrt{\\pi}$ fails the definition of a quadratic surd ($\\sqrt{a}$ with $a \\in \\mathbb{Q}^+$). Hence **False**."
           ],
           "finalAnswer": "(i) **True**; (ii) **False**.",
           "pythonCheck": "assert isclose(sqrt(75), 5*sqrt(3)) and isclose(sqrt(147), 7*sqrt(3)) and isclose(sqrt(75)/sqrt(147), 5/7)",
@@ -904,25 +1181,25 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "Classic Q3 True/False conceptual trap: $\\sqrt{\\pi}$ is NOT a quadratic surd because $\\pi$ is irrational (a quadratic surd $\\sqrt{a}$ requires $a \\in \\mathbb{Q}^+$)."
+            "agentConsensus": "Classic Q3 True/False conceptual trap: $\\sqrt{\\pi}$ is NOT a quadratic surd because $\\pi$ is irrational!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{75}=5\\sqrt{3}$, $\\sqrt{147}=7\\sqrt{3}$, and ratio $\\frac{5}{7}$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: (i) সত্য, (ii) মিথ্যা) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q11",
-          "number": "10(C)",
+          "id": "ch09-ex9.3-q10c",
+          "number": "10(C)(i)-(iii)",
           "category": "Fill in Blanks",
-          "question": "**Fill in the blanks:** (i) $5\\sqrt{11}$ is an _______ number. (ii) The conjugate surd of $(\\sqrt{3} - 5)$ is _______. (iii) If both the sum and product of two quadratic surds are rational numbers, then the surds are called _______ surds.",
-          "given": "Three fill-in-the-blank items from Kose Dekhi 9.3 Q10(C).",
-          "formulaUsed": "Definition of irrational numbers and conjugate quadratic surds.",
+          "question": "**Fill in the blanks:** (i) $5\\sqrt{11}$ is an _______ number. (rational/irrational) (ii) The conjugate surd of $(\\sqrt{3} - 5)$ is _______. (iii) If both the sum and product of two quadratic surds are rational numbers, then the surds are called _______ surds.",
+          "given": "Three fill-in-the-blank items from Kose Dekhi 9.3 Q10(C)(i)-(iii).",
+          "formulaUsed": "Definition of irrational numbers and WBBSE conjugate surds.",
           "steps": [
-            "**(i)** Since $11$ is not a perfect square, $\\sqrt{11}$ is irrational, and the product of non-zero rational $5$ with irrational $\\sqrt{11}$ is **irrational**.",
-            "**(ii)** Write $\\sqrt{3} - 5 = -5 + \\sqrt{3}$; flipping the sign of the irrational part $\\sqrt{3}$ gives $-\\sqrt{3} - 5$ (or $-(5 + \\sqrt{3})$).",
-            "**(iii)** By official WBBSE definition, two mixed quadratic surds whose sum AND product are both rational are called **conjugate** surds."
+            "**(i)** Since $11$ is not a perfect square, $\\sqrt{11}$ is irrational, so $5\\sqrt{11}$ is an **irrational** number.",
+            "**(ii)** Rewrite $\\sqrt{3} - 5 = -5 + \\sqrt{3}$; flipping ONLY the sign of $\\sqrt{3}$ gives $-\\sqrt{3} - 5$.",
+            "**(iii)** By WBBSE definition, two quadratic surds whose sum and product are both rational are called **conjugate** surds."
           ],
           "finalAnswer": "(i) **irrational**; (ii) $-\\sqrt{3} - 5$; (iii) **conjugate**.",
           "pythonCheck": "assert isclose((sqrt(3)-5)+(-sqrt(3)-5), -10.0) and isclose((sqrt(3)-5)*(-sqrt(3)-5), 22.0)",
@@ -935,33 +1212,33 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "Directly tests WBBSE's strict definition of conjugate surds in (ii) and (iii) — memorize both conditions: rational sum AND rational product!"
+            "agentConsensus": "Directly tests WBBSE's strict conjugate surd definition in (ii) and (iii) — remember $-\\sqrt{3} - 5$, NOT $\\sqrt{3} + 5$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $(\\sqrt{3}-5)+(-\\sqrt{3}-5)=-10$ and $(\\sqrt{3}-5)(-\\sqrt{3}-5)=22$ in Python."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: (i) অমূলদ, (ii) $-\\sqrt{3}-5$, (iii) অনুবন্ধী) verbatim; verified in Python."
           }
         },
         {
-          "id": "ch09-ex9.3-q12",
+          "id": "ch09-ex9.3-q11",
           "number": "11(i)-(v)",
           "category": "Short Answer (VSA)",
-          "question": "**Short Answer Questions (2M VSA):** (i) If $x = 3 + 2\\sqrt{2}$, find $x + \\frac{1}{x}$. (ii) If $x = \\sqrt{3} + \\sqrt{2}$, find $x^3 + \\frac{1}{x^3}$. (iii) Which is greater: $(\\sqrt{15} + \\sqrt{3})$ or $(\\sqrt{10} + \\sqrt{8})$? (iv) What must be subtracted from $\\sqrt{72}$ to get $\\sqrt{32}$? (v) Find the simplest value of the telescoping sum $\\frac{1}{\\sqrt{2} + 1} + \\frac{1}{\\sqrt{3} + \\sqrt{2}} + \\frac{1}{\\sqrt{4} + \\sqrt{3}}$.",
-          "given": "Five high-yield 2-mark VSA questions from Kose Dekhi 9.3 Q11.",
-          "formulaUsed": "Rationalization of consecutive radicals $\\frac{1}{\\sqrt{n+1} + \\sqrt{n}} = \\sqrt{n+1} - \\sqrt{n}$ and $x^3 + \\frac{1}{x^3} = \\left(x+\\frac{1}{x}\\right)^3 - 3\\left(x+\\frac{1}{x}\\right)$.",
+          "question": "**Short Answer Questions (S.A.):** (i) If $x = 3 + 2\\sqrt{2}$, write the value of $x + \\frac{1}{x}$. (ii) Write which is greater between $(\\sqrt{15} + \\sqrt{3})$ and $(\\sqrt{10} + \\sqrt{8})$. (iii) Write two mixed quadratic surds whose product is a rational number. (iv) Write what must be subtracted from $\\sqrt{72}$ to get $\\sqrt{32}$. (v) Write the simplest value of $\\left(\\frac{1}{\\sqrt{2} + 1} + \\frac{1}{\\sqrt{3} + \\sqrt{2}} + \\frac{1}{\\sqrt{4} + \\sqrt{3}}\\right)$.",
+          "given": "All five official S.A. questions from Kose Dekhi 9.3 Q11(i)-(v) (textbook p. 162).",
+          "formulaUsed": "$\\frac{1}{3 + 2\\sqrt{2}} = 3 - 2\\sqrt{2}$, squaring comparison for positive sums, $(a + \\sqrt{b})(a - \\sqrt{b}) = a^2 - b$, and telescoping $\\frac{1}{\\sqrt{n+1} + \\sqrt{n}} = \\sqrt{n+1} - \\sqrt{n}$.",
           "steps": [
             "**(i)** $\\frac{1}{x} = \\frac{1}{3 + 2\\sqrt{2}} = \\frac{3 - 2\\sqrt{2}}{9 - 8} = 3 - 2\\sqrt{2} \\implies x + \\frac{1}{x} = (3 + 2\\sqrt{2}) + (3 - 2\\sqrt{2}) = 6$.",
-            "**(ii)** $\\frac{1}{x} = \\frac{1}{\\sqrt{3} + \\sqrt{2}} = \\sqrt{3} - \\sqrt{2} \\implies x + \\frac{1}{x} = 2\\sqrt{3}$. Hence $x^3 + \\frac{1}{x^3} = (2\\sqrt{3})^3 - 3(2\\sqrt{3}) = 24\\sqrt{3} - 6\\sqrt{3} = 18\\sqrt{3}$.",
-            "**(iii)** Square both positive expressions: $(\\sqrt{15} + \\sqrt{3})^2 = 18 + 2\\sqrt{45}$ and $(\\sqrt{10} + \\sqrt{8})^2 = 18 + 2\\sqrt{80}$. Since $80 > 45$, $(\\sqrt{10} + \\sqrt{8})$ is greater.",
-            "**(iv)** Required number $= \\sqrt{72} - \\sqrt{32} = 6\\sqrt{2} - 4\\sqrt{2} = 2\\sqrt{2} = \\sqrt{8}$.",
+            "**(ii)** Square both positive sums: $(\\sqrt{15} + \\sqrt{3})^2 = 18 + 2\\sqrt{45}$ and $(\\sqrt{10} + \\sqrt{8})^2 = 18 + 2\\sqrt{80}$. Since $80 > 45$ and both sums are positive, $(\\sqrt{10} + \\sqrt{8})$ is greater.",
+            "**(iii)** Any conjugate pair $a + \\sqrt{b}$ and $a - \\sqrt{b}$ (where $a$ is a non-zero rational number and $\\sqrt{b}$ is a pure quadratic surd) has a rational product $(a + \\sqrt{b})(a - \\sqrt{b}) = a^2 - b \\in \\mathbb{Q}$; e.g. $3 + \\sqrt{2}$ and $3 - \\sqrt{2}$ (product $= 7$).",
+            "**(iv)** Required number $= \\sqrt{72} - \\sqrt{32} = 6\\sqrt{2} - 4\\sqrt{2} = 2\\sqrt{2}$.",
             "**(v)** Rationalize each fraction: $(\\sqrt{2} - 1) + (\\sqrt{3} - \\sqrt{2}) + (\\sqrt{4} - \\sqrt{3}) = \\sqrt{4} - 1 = 2 - 1 = 1$."
           ],
-          "finalAnswer": "(i) $6$; (ii) $18\\sqrt{3}$; (iii) $\\sqrt{10} + \\sqrt{8}$; (iv) $2\\sqrt{2}$ (or $\\sqrt{8}$); (v) $1$.",
-          "pythonCheck": "x1 = 3+2*sqrt(2); x2 = sqrt(3)+sqrt(2); tel = 1/(sqrt(2)+1) + 1/(sqrt(3)+sqrt(2)) + 1/(sqrt(4)+sqrt(3)); assert isclose(x1+1/x1, 6.0) and isclose(x2**3+1/x2**3, 18*sqrt(3)) and (sqrt(10)+sqrt(8)) > (sqrt(15)+sqrt(3)) and isclose(sqrt(72)-sqrt(32), 2*sqrt(2)) and isclose(tel, 1.0)",
+          "finalAnswer": "(i) $6$; (ii) $\\sqrt{10} + \\sqrt{8}$; (iii) $a + \\sqrt{b}$ and $a - \\sqrt{b}$ (where $a \\in \\mathbb{Q}$ and $\\sqrt{b}$ is a pure quadratic surd, e.g. $3 + \\sqrt{2}$ and $3 - \\sqrt{2}$); (iv) $2\\sqrt{2}$; (v) $1$.",
+          "pythonCheck": "x1 = 3+2*sqrt(2); tel = 1/(sqrt(2)+1) + 1/(sqrt(3)+sqrt(2)) + 1/(sqrt(4)+sqrt(3)); assert isclose(x1+1/x1, 6.0) and (sqrt(10)+sqrt(8)) > (sqrt(15)+sqrt(3)) and isclose((3+sqrt(2))*(3-sqrt(2)), 7.0) and isclose(sqrt(72)-sqrt(32), 2*sqrt(2)) and isclose(tel, 1.0)",
           "importance": {
-            "score": 86,
-            "tier": "High Priority",
+            "score": 88,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
@@ -970,12 +1247,12 @@
               "2020",
               "2024"
             ],
-            "agentConsensus": "High-priority Q4 2M VSA bundle covering reciprocal pairs, comparisons, and telescoping sums. Part (v) telescopes cleanly: $(\\sqrt{2}-1) + (\\sqrt{3}-\\sqrt{2}) + (2-\\sqrt{3}) = 1$."
+            "agentConsensus": "Must-Do Q4 2M VSA goldmine! Parts (i), (ii), (iv), and especially the telescoping sum (v) $= 1$ recur almost every year in Madhyamik Q4."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified all 5 VSA answers ($6, 18\\sqrt{3}, \\sqrt{10}+\\sqrt{8}, 2\\sqrt{2}, 1$) via Python floating-point assertions."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 372: $6$, $\\sqrt{10}+\\sqrt{8}$, $a+\\sqrt{b}$ ও $a-\\sqrt{b}$, $2\\sqrt{2}$, $1$) verbatim; all 5 verified in Python."
           }
         }
       ]

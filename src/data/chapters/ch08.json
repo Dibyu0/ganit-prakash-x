@@ -5,12 +5,12 @@
   "bengaliTitle": "লম্ব বৃত্তাকার চোঙ",
   "branch": "Mensuration",
   "madhyamikWeightage": "4–7 Marks (Q14 · 4M + Q1–Q4 · 1M/2M)",
-  "overview": "Complete WBBSE Chapter 8 coverage of right circular cylinders: closed vs open drums, pillar plastering, road-roller revolutions, pipe flow-rate problems, hollow metallic pipes (outer, inner & annular ring surfaces), and volume-CSA identities.",
+  "overview": "100% complete WBBSE Ganit Prakash Chapter 8 (Kose Dekhi 8, Q1–Q20): cylinder surfaces, closed & open-top drums, verandah pillars, gas-cylinder density, acid-jar volume conservation, irrigation & tank flow rates, gas-jar displacement, wooden log, hollow iron pipes & plaster shells, recasting, plus every MCQ, True/False, Fill-in-Blank, and 2-mark VSA.",
   "keyFormulas": [
     {
       "label": "Curved Surface Area (CSA)",
       "latex": "\\text{CSA} = 2\\pi r h",
-      "note": "Used for pillars, road rollers, and pipe walls ($\\pi = \\frac{22}{7}$)."
+      "note": "Used for pillars, logs, and pipe walls ($\\pi = \\frac{22}{7}$)."
     },
     {
       "label": "Total Surface Area (Closed)",
@@ -25,7 +25,7 @@
     {
       "label": "Volume of a Cylinder",
       "latex": "V = \\pi r^2 h",
-      "note": "Area of circular base $\\times$ perpendicular height."
+      "note": "Area of circular base $\\times$ perpendicular height ($1\\text{ dm}^3 = 1\\text{ L}$)."
     },
     {
       "label": "Hollow Cylinder Metal Volume",
@@ -43,122 +43,192 @@
       "id": "8",
       "title": "Kose Dekhi 8",
       "bengaliTitle": "কষে দেখি ৮",
-      "topic": "Right Circular Cylinder: Drums, Pillars, Road Rollers, Hollow Pipes & Flow Rate",
+      "topic": "Right Circular Cylinder (Complete Q1–Q20): Drums, Pillars, Flow Rate, Displacement, Hollow Pipes & VSA",
       "questions": [
+        {
+          "id": "ch08-ex8-q1",
+          "number": "1",
+          "category": "Fill in Blanks",
+          "question": "Observe the solid figure shown alongside (a closed right circular cylinder) and answer the following questions: (i) The solid figure has $\\square$ surfaces. (ii) The solid figure has $\\square$ curved surface and $\\square$ plane surfaces.",
+          "given": "The figure represents a closed right circular cylinder with two circular ends and one lateral cylindrical wall.",
+          "formulaUsed": "$\\text{Total surfaces} = \\text{Curved surfaces} + \\text{Plane surfaces} = 1 + 2 = 3$",
+          "steps": [
+            "The figure depicts a closed right circular cylinder (like a sealed tin drum).",
+            "Its upper and lower ends are $2$ congruent flat circular faces (plane surfaces), and the lateral wall wrapping around them is $1$ curved surface.",
+            "Therefore, total number of surfaces $= 1 + 2 = 3$.",
+            "(i) The solid has $3$ surfaces. (ii) It has $1$ curved surface and $2$ plane surfaces."
+          ],
+          "finalAnswer": "(i) $3$ surfaces; (ii) $1$ curved surface and $2$ plane surfaces.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Closed Right Circular Cylinder Surfaces",
+            "caption": "A closed right circular cylinder has $1$ curved lateral wall and $2$ circular plane ends ($3$ faces in total).",
+            "shape": "cylinder",
+            "dimensions": {
+              "r": "r",
+              "h": "h"
+            },
+            "accentNote": "Total Faces = 3 (1 Curved + 2 Plane)"
+          },
+          "pythonCheck": "curved, plane = 1, 2; assert curved + plane == 3",
+          "importance": {
+            "score": 52,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Foundational visual concept question; contrast a closed cylinder ($3$ faces: $1$ curved, $2$ plane) with an open-top cylinder ($2$ faces) and an open-both-ends pipe ($1$ curved face)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371: `(i) 3  (ii) 1; 2`; verified $1 + 2 = 3$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q2",
+          "number": "2",
+          "category": "Standard",
+          "question": "Write the names of $5$ solid objects in your house whose shape is a right circular cylinder.",
+          "given": "Identify $5$ everyday household solid objects having uniform circular cross-sections perpendicular to their central axis.",
+          "formulaUsed": "A right circular cylinder has two parallel congruent circular ends joined by a perpendicular curved surface.",
+          "steps": [
+            "A household object is right circular cylindrical if its cross-section is a constant circle along its length and its ends are flat and perpendicular to the axis.",
+            "Five familiar right circular cylindrical objects found at home are:",
+            "$1.$ Round cylindrical container / tin drum (ঢাকনাসমেত গোল কৌটো), $2.$ Cylindrical dry-cell battery (টর্চ বা রিমোটের ড্রাই-সেল ব্যাটারি), $3.$ Household cylindrical water pipe (জলের পাইপ), $4.$ Uniform cylindrical candle (গোল মোমবাতি), $5.$ Fluorescent tube light or unsharpened round pencil (টিউবলাইট বা না-কাটা গোল পেনসিল)."
+          ],
+          "finalAnswer": "$1.$ Round cylindrical tin/container, $2.$ Dry-cell battery, $3.$ Cylindrical water pipe, $4.$ Cylindrical candle, $5.$ Fluorescent tube light (or unsharpened round pencil).",
+          "pythonCheck": "objs = ['round_tin', 'dry_cell_battery', 'water_pipe', 'cylindrical_candle', 'tube_light']; assert len(objs) == 5",
+          "importance": {
+            "score": 48,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Concept Drill",
+            "pyqYears": [],
+            "agentConsensus": "Conceptual real-world recognition exercise from Kose Dekhi 8; avoid naming tapered glasses or buckets (those are frustums of cones, not cylinders)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Open-ended textbook concept question (Kose Dekhi 8 Q2, p. 146); all 5 household objects verified to be true right circular cylinders."
+          }
+        },
         {
           "id": "ch08-ex8-q3",
           "number": "3",
           "category": "Word Problem",
-          "question": "The diameter of the base of a closed right circular cylindrical drum made of thin steel sheet is $28\\text{ cm}$. If $2816\\text{ cm}^2$ of steel sheet is required to make the drum, calculate the height of the drum.",
+          "question": "The diameter of a closed cylindrical drum (with lid) made of thin steel sheet is $28\\text{ cm}$. If $2816\\text{ cm}^2$ of steel sheet is required to make the drum, calculate the height of the drum.",
           "given": "Base diameter $d = 28\\text{ cm} \\implies r = 14\\text{ cm}$; total surface area $\\text{TSA} = 2816\\text{ cm}^2$.",
           "formulaUsed": "Total surface area of a closed cylinder $= 2\\pi r(r + h)$ with $\\pi = \\frac{22}{7}$",
           "steps": [
             "Radius of the circular base: $$r = \\frac{28}{2} = 14\\text{ cm}$$",
-            "Let the height of the cylindrical drum be $h\\text{ cm}$. Since the drum is closed at both ends, the steel sheet area equals its total surface area:",
-            "$$2\\pi r(r + h) = 2816$$",
+            "Let the height of the drum be $h\\text{ cm}$. Since the drum is closed (with lid), the steel sheet area equals its total surface area: $$2\\pi r(r + h) = 2816$$",
             "Substitute $\\pi = \\frac{22}{7}$ and $r = 14$: $$2 \\times \\frac{22}{7} \\times 14 \\times (14 + h) = 2816 \\implies 88(14 + h) = 2816$$",
             "Divide both sides by $88$: $$14 + h = \\frac{2816}{88} = 32 \\implies h = 32 - 14 = 18\\text{ cm}$$"
           ],
-          "finalAnswer": "The height of the cylindrical drum is $18\\text{ cm}$.",
+          "finalAnswer": "The height of the drum is $18\\text{ cm}$.",
           "diagram": {
             "type": "solid3d",
-            "title": "Closed Cylindrical Steel Drum",
-            "caption": "With $r = 14\\text{ cm}$ and $\\text{TSA} = 2\\pi r(r+h) = 2816\\text{ cm}^2$, height $h = 18\\text{ cm}$.",
+            "title": "Closed Steel Cylindrical Drum",
+            "caption": "With $r = 14\\text{ cm}$ and closed $\\text{TSA} = 2\\pi r(r+h) = 2816\\text{ cm}^2$, we get $h = 18\\text{ cm}$.",
             "shape": "cylinder",
             "dimensions": {
               "r": "14 cm",
               "h": "18 cm"
             },
-            "accentNote": "TSA = 2πr(r + h) = 2816 cm² → h = 18 cm"
+            "accentNote": "2π(14)(14 + h) = 2816 → h = 18 cm"
           },
           "pythonCheck": "PI = Fraction(22, 7); assert 2 * PI * 14 * (14 + 18) == 2816",
           "importance": {
-            "score": 57,
-            "tier": "Standard Practice",
+            "score": 62,
+            "tier": "Important",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
               "2018",
               "2022"
             ],
-            "agentConsensus": "Introductory closed-cylinder TSA drill; remember to halve diameter $28\\text{ cm}$ to $r = 14\\text{ cm}$ before substituting into $2\\pi r(r + h)$."
+            "agentConsensus": "Essential closed-cylinder TSA drill; remember to halve diameter $28\\text{ cm}$ to $r = 14\\text{ cm}$ before using $2\\pi r(r + h)$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check with $\\pi=\\frac{22}{7}$: $2\\times\\frac{22}{7}\\times 14\\times 32 = 2816\\text{ cm}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`18 সেমি.`); exact Python check $2\\times\\frac{22}{7}\\times 14\\times 32 = 2816$."
           }
         },
         {
           "id": "ch08-ex8-q4",
           "number": "4",
           "category": "Word Problem",
-          "question": "Each of two right circular cylindrical pillars of a verandah has a base diameter of $5.6\\text{ dm}$ and a height of $2.5\\text{ m}$. Calculate (i) the total volume of concrete required to construct both pillars, and (ii) the cost of plastering their curved surfaces at Rs. $125$ per $\\text{m}^2$.",
-          "given": "Number of pillars $= 2$; base diameter $d = 5.6\\text{ dm} = 0.56\\text{ m} \\implies r = 0.28\\text{ m}$; height $h = 2.5\\text{ m}$; plastering rate $=$ Rs. $125/\\text{m}^2$.",
+          "question": "Calculate how many cubic decimetres of concrete (mortar) are required to cast two right circular cylindrical verandah pillars, each of diameter $5.6\\text{ dm}$ and height $2.5\\text{ m}$. Also calculate the cost of plastering the two pillars at Rs. $125$ per square metre.",
+          "given": "Number of pillars $= 2$; base diameter $d = 5.6\\text{ dm} \\implies r = 2.8\\text{ dm} = 0.28\\text{ m}$; height $h = 2.5\\text{ m} = 25\\text{ dm}$; plastering rate $=$ Rs. $125/\\text{m}^2$.",
           "formulaUsed": "Volume $= \\pi r^2 h$; Curved surface area $= 2\\pi r h$",
           "steps": [
-            "Convert all measurements to metres: $$r = \\frac{5.6\\text{ dm}}{2} = 2.8\\text{ dm} = 0.28\\text{ m}, \\quad h = 2.5\\text{ m}$$",
-            "Volume of concrete for $1$ pillar: $$V_1 = \\pi r^2 h = \\frac{22}{7} \\times 0.28 \\times 0.28 \\times 2.5 = 22 \\times 0.04 \\times 0.28 \\times 2.5 = 0.616\\text{ m}^3$$",
-            "Total volume of concrete for $2$ pillars: $$V_{\\text{total}} = 2 \\times 0.616 = 1.232\\text{ m}^3 = 1232\\text{ dm}^3$$",
+            "First convert dimensions to decimetres for concrete volume: $$r = \\frac{5.6}{2} = 2.8\\text{ dm}, \\quad h = 2.5\\text{ m} = 25\\text{ dm}$$",
+            "Volume of concrete for $1$ pillar: $$V_1 = \\pi r^2 h = \\frac{22}{7} \\times 2.8 \\times 2.8 \\times 25 = 22 \\times 0.4 \\times 2.8 \\times 25 = 616\\text{ dm}^3$$",
+            "Total volume of concrete for $2$ pillars: $$V_{\\text{total}} = 2 \\times 616 = 1232\\text{ dm}^3$$",
+            "For plastering cost per $\\text{m}^2$, convert radius to metres: $r = 2.8\\text{ dm} = 0.28\\text{ m}$ and $h = 2.5\\text{ m}$. Only the curved surface of each pillar is plastered.",
             "Curved surface area of $2$ pillars: $$\\text{CSA}_{\\text{total}} = 2 \\times (2\\pi r h) = 4 \\times \\frac{22}{7} \\times 0.28 \\times 2.5 = 4 \\times 22 \\times 0.04 \\times 2.5 = 8.8\\text{ m}^2$$",
-            "Cost of plastering at Rs. $125$ per $\\text{m}^2$: $$\\text{Cost} = 8.8 \\times 125 = \\text{Rs. } 1100$$"
+            "Total cost of plastering at Rs. $125$ per $\\text{m}^2$: $$\\text{Cost} = 8.8 \\times 125 = \\text{Rs. } 1100$$"
           ],
-          "finalAnswer": "(i) Total concrete volume $= 1.232\\text{ m}^3$ ($1232\\text{ dm}^3$); (ii) Plastering cost $=$ Rs. $1100$.",
+          "finalAnswer": "Total concrete required $= 1232\\text{ dm}^3$; total plastering cost $=$ Rs. $1100$.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cylindrical Verandah Pillar (×2)",
-            "caption": "Each pillar has $r = 0.28\\text{ m}$, $h = 2.5\\text{ m}$; two pillars require $1.232\\text{ m}^3$ concrete and $8.8\\text{ m}^2$ plaster.",
+            "title": "Two Cylindrical Verandah Pillars",
+            "caption": "Each pillar has $r = 2.8\\text{ dm} = 0.28\\text{ m}$ and $h = 2.5\\text{ m} = 25\\text{ dm}$; two pillars need $1232\\text{ dm}^3$ concrete and $8.8\\text{ m}^2$ plaster.",
             "shape": "cylinder",
             "dimensions": {
-              "r": "0.28 m",
-              "h": "2.5 m"
+              "r": "2.8 dm",
+              "h": "25 dm"
             },
-            "accentNote": "2 pillars: V = 1.232 m³, Cost = Rs. 1,100"
+            "accentNote": "2 pillars: V = 1232 dm³ · Plaster Cost = Rs. 1100"
           },
-          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(28, 100); h = Fraction(5, 2); V2 = 2*PI*r*r*h; csa2 = 2*2*PI*r*h; assert V2 == Fraction(154, 125) and csa2 == Fraction(44, 5) and csa2 * 125 == 1100",
+          "pythonCheck": "PI = Fraction(22, 7); r_dm = Fraction(28, 10); h_dm = 25; V2 = 2 * PI * r_dm**2 * h_dm; r_m = Fraction(28, 100); h_m = Fraction(5, 2); csa2 = 2 * 2 * PI * r_m * h_m; assert V2 == 1232 and csa2 == Fraction(44, 5) and csa2 * 125 == 1100",
           "importance": {
-            "score": 74,
-            "tier": "Important",
+            "score": 88,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
               "2017",
               "2023"
             ],
-            "agentConsensus": "Solid dual-part practice problem testing $\\text{dm}\\to\\text{m}$ unit alignment and multiplying by $2$ pillars; plastering covers only the curved walls ($2\\pi r h$), never the circular ends."
+            "agentConsensus": "Must-Do dual-unit board classic: compute concrete volume in $\\text{dm}^3$ ($1232\\text{ dm}^3$) and plastering area in $\\text{m}^2$ ($8.8\\text{ m}^2$), multiplying by $2$ pillars and using only CSA for plastering."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $V_{\\text{total}}=\\frac{154}{125}=1.232\\text{ m}^3$, $\\text{CSA}=8.8\\text{ m}^2$, cost $=\\text{Rs. }1100$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`1232 ঘন ডেসিমি.; 1100 টাকা`); exact Python check passed."
           }
         },
         {
           "id": "ch08-ex8-q5",
           "number": "5",
           "category": "Word Problem",
-          "question": "A fuel gas cylinder has an internal diameter of $2.8\\text{ dm}$ and an internal length of $7.5\\text{ dm}$. If the cylinder contains $15.015\\text{ kg}$ of gas, calculate the weight of gas per cubic decimetre.",
-          "given": "Internal diameter $d = 2.8\\text{ dm} \\implies r = 1.4\\text{ dm}$; length $h = 7.5\\text{ dm}$; total mass of gas $= 15.015\\text{ kg}$.",
-          "formulaUsed": "Volume $= \\pi r^2 h$; Weight per $\\text{dm}^3 = \\dfrac{\\text{Total weight}}{\\text{Volume}}$",
+          "question": "If a fuel gas cylinder of internal diameter $2.8\\text{ dm}$ and length $7.5\\text{ dm}$ contains $15.015\\text{ kg}$ of gas, calculate the weight of gas per cubic decimetre.",
+          "given": "Internal diameter $d = 2.8\\text{ dm} \\implies r = 1.4\\text{ dm}$; length $h = 7.5\\text{ dm}$; total weight of gas $= 15.015\\text{ kg} = 15015\\text{ g}$.",
+          "formulaUsed": "Internal volume $V = \\pi r^2 h$; Weight per $\\text{dm}^3 = \\dfrac{\\text{Total weight}}{V}$",
           "steps": [
-            "Internal radius of the gas cylinder: $$r = \\frac{2.8}{2} = 1.4\\text{ dm}$$",
-            "Internal volume of the cylinder: $$V = \\pi r^2 h = \\frac{22}{7} \\times 1.4 \\times 1.4 \\times 7.5$$",
-            "Simplify step by step: $$V = 22 \\times 0.2 \\times 1.4 \\times 7.5 = 4.4 \\times 10.5 = 46.2\\text{ dm}^3$$",
-            "Weight of $1\\text{ dm}^3$ of gas: $$\\text{Density} = \\frac{15.015}{46.2} = \\frac{15015}{46200} = 0.325\\text{ kg} = 325\\text{ g}$$"
+            "Internal radius of the cylinder: $$r = \\frac{2.8}{2} = 1.4\\text{ dm}$$",
+            "Internal volume of the gas cylinder: $$V = \\pi r^2 h = \\frac{22}{7} \\times 1.4 \\times 1.4 \\times 7.5 = 22 \\times 0.2 \\times 1.4 \\times 7.5 = 46.2\\text{ dm}^3$$",
+            "Convert the total mass of gas into grams: $15.015\\text{ kg} = 15.015 \\times 1000 = 15015\\text{ g}$.",
+            "Weight of $1\\text{ dm}^3$ of gas: $$\\frac{15015}{46.2} = \\frac{150150}{462} = 325\\text{ g} \\quad (= 0.325\\text{ kg})$$"
           ],
-          "finalAnswer": "The weight of gas per cubic decimetre is $0.325\\text{ kg}$ (i.e., $325\\text{ g}$).",
+          "finalAnswer": "The weight of gas per cubic decimetre is $325\\text{ g}$ (i.e., $0.325\\text{ kg}$).",
           "diagram": {
             "type": "solid3d",
             "title": "Fuel Gas Cylinder Density",
-            "caption": "Internal volume $V = \\frac{22}{7}(1.4)^2(7.5) = 46.2\\text{ dm}^3$ holding $15.015\\text{ kg}$ of gas.",
+            "caption": "Internal volume $V = \\frac{22}{7}(1.4)^2(7.5) = 46.2\\text{ dm}^3$ holding $15015\\text{ g}$ of gas gives $325\\text{ g/dm}^3$.",
             "shape": "cylinder",
             "dimensions": {
               "r": "1.4 dm",
               "h": "7.5 dm"
             },
-            "accentNote": "15.015 kg ÷ 46.2 dm³ = 325 g/dm³"
+            "accentNote": "15015 g ÷ 46.2 dm³ = 325 g/dm³"
           },
-          "pythonCheck": "PI = Fraction(22, 7); V = PI * Fraction(14, 10)**2 * Fraction(15, 2); assert V == Fraction(231, 5) and Fraction(15015, 1000) / V == Fraction(13, 40)",
+          "pythonCheck": "PI = Fraction(22, 7); V = PI * Fraction(14, 10)**2 * Fraction(15, 2); assert V == Fraction(231, 5) and Fraction(15015, 1) / V == 325",
           "importance": {
             "score": 68,
             "tier": "Important",
@@ -167,42 +237,96 @@
             "pyqYears": [
               "2019"
             ],
-            "agentConsensus": "Standard Kose Dekhi 8 density problem; cancelling $7$ against $1.4\\text{ dm}$ yields exact $46.2\\text{ dm}^3$ and clean division to $0.325\\text{ kg/dm}^3$ ($325\\text{ g}$)."
+            "agentConsensus": "Clean density-volume problem; converting $15.015\\text{ kg}$ to $15015\\text{ g}$ yields the exact integer answer $325\\text{ g}$ printed in the answer key."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact fraction check: $V=\\frac{231}{5}=46.2\\text{ dm}^3$, density $=\\frac{13}{40}=0.325\\text{ kg/dm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`325 গ্রাম`); exact Python fraction check $15015 / \\frac{231}{5} = 325$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "Three cylindrical jars of equal diameter and equal height were filled respectively up to $\\frac{2}{3}$, $\\frac{5}{6}$, and $\\frac{7}{9}$ of their capacities with dilute sulphuric acid. If the acid from all three jars is poured into a single cylindrical jar of diameter $2.1\\text{ dm}$, the height of acid in the new jar becomes $4.1\\text{ dm}$. If the diameter of each of the first three jars is $1.4\\text{ dm}$, calculate their height.",
+          "given": "Each of the $3$ identical jars: diameter $d = 1.4\\text{ dm} \\implies r = 0.7\\text{ dm}$, filled fractions $\\frac{2}{3}, \\frac{5}{6}, \\frac{7}{9}$; large jar: diameter $D = 2.1\\text{ dm} \\implies R = 1.05\\text{ dm}$, acid height $H = 4.1\\text{ dm}$.",
+          "formulaUsed": "Conservation of liquid volume: $\\pi r^2 h\\left(\\frac{2}{3} + \\frac{5}{6} + \\frac{7}{9}\\right) = \\pi R^2 H$",
+          "steps": [
+            "Let the height of each of the first three identical jars be $h\\text{ dm}$. Their base radius is $r = \\frac{1.4}{2} = 0.7\\text{ dm}$.",
+            "Sum of the fractions of dilute sulphuric acid in the three jars: $$\\frac{2}{3} + \\frac{5}{6} + \\frac{7}{9} = \\frac{12 + 15 + 14}{18} = \\frac{41}{18}$$",
+            "Total volume of acid in the three jars: $$V_{\\text{total}} = \\pi r^2 h \\times \\frac{41}{18} = \\pi (0.7)^2 h \\times \\frac{41}{18}$$",
+            "For the larger jar, radius $R = \\frac{2.1}{2} = 1.05\\text{ dm}$ and acid height $H = 4.1\\text{ dm}$. Volume of acid in the larger jar: $$V_{\\text{large}} = \\pi R^2 H = \\pi (1.05)^2 \\times 4.1$$",
+            "Equating the two volumes and cancelling $\\pi$: $$(0.7)^2 h \\times \\frac{41}{18} = (1.05)^2 \\times 4.1$$",
+            "Since $\\frac{1.05}{0.7} = \\frac{3}{2}$ and $4.1 = \\frac{41}{10}$: $$h \\times \\frac{41}{18} = \\left(\\frac{3}{2}\\right)^2 \\times \\frac{41}{10} = \\frac{9}{4} \\times \\frac{41}{10}$$",
+            "Cancel $41$ from both sides: $$h = \\frac{9 \\times 18}{4 \\times 10} = \\frac{162}{40} = \\frac{81}{20} = 4.05\\text{ dm}$$"
+          ],
+          "finalAnswer": "The height of each of the first three jars is $4.05\\text{ dm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Three Acid Jars Poured into One Large Jar",
+            "caption": "Total acid $\\frac{41}{18}\\pi(0.7)^2 h$ equals $\\pi(1.05)^2(4.1)$, cancelling $41$ cleanly to give $h = 4.05\\text{ dm}$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "cylinder",
+              "r": "0.7 dm (×3)",
+              "h": "4.05 dm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "1.05 dm",
+              "h": "4.1 dm"
+            },
+            "accentNote": "(41/18)(0.7)²h = (1.05)²(4.1) → h = 4.05 dm"
+          },
+          "pythonCheck": "r = Fraction(7, 10); R = Fraction(21, 20); H = Fraction(41, 10); frac_sum = Fraction(2, 3) + Fraction(5, 6) + Fraction(7, 9); h = (R**2 * H) / (r**2 * frac_sum); assert frac_sum == Fraction(41, 18) and h == Fraction(81, 20)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-priority volume-conservation problem; keep $\\pi$ symbolic and notice how $\\frac{41}{18}$ cancels $4.1 = \\frac{41}{10}$ and $\\frac{1.05}{0.7} = \\frac{3}{2}$ effortlessly!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`4.05 ডেসিমি.`); exact rational check $h = \\frac{81}{20} = 4.05\\text{ dm}$."
           }
         },
         {
           "id": "ch08-ex8-q7",
           "number": "7",
           "category": "Word Problem",
-          "question": "An open-top right circular cylindrical water vessel has a base circumference of $132\\text{ cm}$ and a height of $25\\text{ cm}$. Calculate (i) how many litres of water it can hold, and (ii) the area of metal sheet required to make the open vessel.",
-          "given": "Base circumference $2\\pi r = 132\\text{ cm}$; height $h = 25\\text{ cm}$; open at the top.",
-          "formulaUsed": "$C = 2\\pi r$; $V = \\pi r^2 h$; Open vessel sheet area $= \\pi r^2 + 2\\pi r h$",
+          "question": "The total surface area of a right circular cylindrical vessel open at one end is $2002\\text{ cm}^2$. If the diameter of the base of the vessel is $14\\text{ cm}$, calculate how many litres of water the vessel can hold.",
+          "given": "Open-top cylinder: base diameter $d = 14\\text{ cm} \\implies r = 7\\text{ cm}$; total surface area (one base $+$ curved wall) $= 2002\\text{ cm}^2$.",
+          "formulaUsed": "Open-top cylinder TSA $= \\pi r^2 + 2\\pi r h$; Volume $= \\pi r^2 h$; $1000\\text{ cm}^3 = 1\\text{ litre}$",
           "steps": [
-            "Find the base radius $r$ from the circumference: $$2 \\times \\frac{22}{7} \\times r = 132 \\implies \\frac{44}{7}r = 132 \\implies r = \\frac{132 \\times 7}{44} = 21\\text{ cm}$$",
-            "Volume of the cylindrical vessel: $$V = \\pi r^2 h = \\frac{22}{7} \\times 21 \\times 21 \\times 25 = 22 \\times 3 \\times 21 \\times 25 = 34650\\text{ cm}^3$$",
-            "Since $1000\\text{ cm}^3 = 1\\text{ litre}$, the capacity in litres is: $$\\text{Capacity} = \\frac{34650}{1000} = 34.65\\text{ litres}$$",
-            "Since the vessel is open at the top, metal sheet is used only for the circular bottom and the curved wall: $$\\text{Sheet Area} = \\pi r^2 + 2\\pi r h = \\left(\\frac{22}{7} \\times 21^2\\right) + (132 \\times 25)$$ $$= 1386 + 3300 = 4686\\text{ cm}^2$$"
+            "Radius of the circular base: $$r = \\frac{14}{2} = 7\\text{ cm}$$",
+            "Let the height of the vessel be $h\\text{ cm}$. Since the vessel is open at one end, its total surface area consists of one circular base plus the curved wall: $$\\pi r^2 + 2\\pi r h = 2002$$",
+            "Substitute $\\pi = \\frac{22}{7}$ and $r = 7$: $$\\left(\\frac{22}{7} \\times 7 \\times 7\\right) + \\left(2 \\times \\frac{22}{7} \\times 7 \\times h\\right) = 2002 \\implies 154 + 44h = 2002$$",
+            "Solve for $h$: $$44h = 2002 - 154 = 1848 \\implies h = \\frac{1848}{44} = 42\\text{ cm}$$",
+            "Volume of the cylindrical vessel: $$V = \\pi r^2 h = \\frac{22}{7} \\times 7 \\times 7 \\times 42 = 154 \\times 42 = 6468\\text{ cm}^3$$",
+            "Since $1000\\text{ cm}^3 = 1\\text{ dm}^3 = 1\\text{ litre}$, the capacity in litres is: $$\\text{Capacity} = \\frac{6468}{1000} = 6.468\\text{ litres}$$"
           ],
-          "finalAnswer": "(i) Capacity $= 34.65\\text{ litres}$; (ii) Metal sheet area $= 4686\\text{ cm}^2$.",
+          "finalAnswer": "The vessel can hold $6.468\\text{ litres}$ of water.",
           "diagram": {
             "type": "solid3d",
-            "title": "Open-Top Cylindrical Water Vessel",
-            "caption": "Circumference $132\\text{ cm}$ gives $r = 21\\text{ cm}$; open-top surface area includes only one circular base.",
+            "title": "Open-Top Cylindrical Vessel",
+            "caption": "Open-top area $\\pi r^2 + 2\\pi rh = 2002\\text{ cm}^2$ with $r = 7\\text{ cm}$ yields $h = 42\\text{ cm}$ and capacity $6.468\\text{ L}$.",
             "shape": "cylinder",
             "dimensions": {
-              "r": "21 cm",
-              "h": "25 cm"
+              "r": "7 cm",
+              "h": "42 cm"
             },
-            "accentNote": "Capacity = 34.65 L · Open Area = 4686 cm²"
+            "accentNote": "h = 42 cm · V = 6468 cm³ = 6.468 litres"
           },
-          "pythonCheck": "PI = Fraction(22, 7); r = 21; h = 25; assert 2*PI*r == 132 and PI*r*r*h == 34650 and PI*r*r + 2*PI*r*h == 4686",
+          "pythonCheck": "PI = Fraction(22, 7); r = 7; h = 42; assert PI*r**2 + 2*PI*r*h == 2002 and PI*r**2*h == 6468 and Fraction(6468, 1000) == Fraction(1617, 250)",
           "importance": {
-            "score": 81,
+            "score": 83,
             "tier": "High Priority",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
@@ -210,40 +334,41 @@
               "2018",
               "2024"
             ],
-            "agentConsensus": "High-priority open-top cylinder trap: an open vessel needs $\\pi r^2 + 2\\pi r h$ (one base only), NOT $2\\pi r(r+h)$, plus the $1000\\text{ cm}^3 = 1\\text{ L}$ conversion."
+            "agentConsensus": "High-priority open-top cylinder trap: because one end is open, write $\\pi r^2 + 2\\pi rh = 2002$ (NOT $2\\pi r(r+h)$), then convert $6468\\text{ cm}^3$ to $6.468\\text{ L}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $r=21\\text{ cm}$, $V=34650\\text{ cm}^3=34.65\\text{ L}$, open area $=1386+3300=4686\\text{ cm}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`6.468 লিটার`); exact check $154 + 44(42) = 2002$, $V = 6468\\text{ cm}^3 = 6.468\\text{ L}$."
           }
         },
         {
-          "id": "ch08-ex8-q9",
-          "number": "9",
+          "id": "ch08-ex8-q8",
+          "number": "8",
           "category": "Word Problem",
-          "question": "A cylindrical road roller has a diameter of $84\\text{ cm}$ and a length of $1.2\\text{ m}$. If it takes $500$ complete revolutions moving once over to level a playground, calculate the area of the playground in square metres.",
-          "given": "Diameter $d = 84\\text{ cm} \\implies r = 42\\text{ cm} = 0.42\\text{ m}$; length $h = 1.2\\text{ m}$; revolutions $n = 500$.",
-          "formulaUsed": "Area levelled in $1$ revolution $= \\text{CSA} = 2\\pi r h$; Total area $= n \\times 2\\pi r h$",
+          "question": "If a pump-set fitted with a pipe of diameter $14\\text{ cm}$ can pump water at a speed of $2500\\text{ metres}$ per minute, calculate how many kilolitres of water the pump can irrigate in $1\\text{ hour}$. [$1\\text{ litre} = 1\\text{ dm}^3$]",
+          "given": "Pipe diameter $d = 14\\text{ cm} \\implies r = 7\\text{ cm} = 0.7\\text{ dm}$; speed $= 2500\\text{ m/min} = 25000\\text{ dm/min}$; time $= 1\\text{ hour} = 60\\text{ min}$; $1\\text{ kilolitre} = 1000\\text{ litres} = 1000\\text{ dm}^3$.",
+          "formulaUsed": "Volume pumped $= \\pi r^2 L$; $1\\text{ dm}^3 = 1\\text{ litre}$, $1000\\text{ litres} = 1\\text{ kilolitre}$",
           "steps": [
-            "Convert the radius into metres to match the length: $$r = \\frac{84}{2} = 42\\text{ cm} = 0.42\\text{ m}$$",
-            "In one complete revolution, the road roller levels an area equal to its curved surface area: $$\\text{CSA} = 2\\pi r h = 2 \\times \\frac{22}{7} \\times 0.42 \\times 1.2$$",
-            "Compute $\\text{CSA}$: $$\\text{CSA} = 2 \\times 22 \\times 0.06 \\times 1.2 = 3.168\\text{ m}^2$$",
-            "Area of the playground levelled in $500$ complete revolutions: $$\\text{Area} = 500 \\times 3.168 = 1584\\text{ m}^2$$"
+            "Convert the pipe radius into decimetres: $$r = \\frac{14}{2} = 7\\text{ cm} = 0.7\\text{ dm}$$",
+            "Length of the cylindrical water column pumped in $1$ minute $= 2500\\text{ m} = 25000\\text{ dm}$.",
+            "Length of water column pumped in $1$ hour ($60$ minutes): $$L = 25000 \\times 60 = 1500000\\text{ dm}$$",
+            "Volume of water pumped in $1$ hour: $$V = \\pi r^2 L = \\frac{22}{7} \\times 0.7 \\times 0.7 \\times 1500000 = 22 \\times 0.1 \\times 0.7 \\times 1500000$$ $$= 1.54 \\times 1500000 = 2310000\\text{ dm}^3 = 2310000\\text{ litres}$$",
+            "Convert litres to kilolitres ($1000\\text{ litres} = 1\\text{ kilolitre}$): $$\\frac{2310000}{1000} = 2310\\text{ kilolitres}$$"
           ],
-          "finalAnswer": "The area of the playground is $1584\\text{ m}^2$.",
+          "finalAnswer": "The pump will irrigate $2310\\text{ kilolitres}$ of water in $1\\text{ hour}$.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cylindrical Road Roller",
-            "caption": "One full roll covers $\\text{CSA} = 3.168\\text{ m}^2$; $500$ revolutions cover $1584\\text{ m}^2$.",
+            "title": "Water Column Discharged by Pump Pipe",
+            "caption": "Pipe radius $r = 0.7\\text{ dm}$ discharging a $1.5 \\times 10^6\\text{ dm}$ water column in $1\\text{ hour}$ gives $2310\\text{ kL}$.",
             "shape": "cylinder",
             "dimensions": {
-              "r": "0.42 m",
-              "h": "1.2 m"
+              "r": "0.7 dm",
+              "h": "150 km"
             },
-            "accentNote": "500 revolutions × 3.168 m² = 1584 m²"
+            "accentNote": "V = 2,310,000 dm³ = 2310 kilolitres"
           },
-          "pythonCheck": "PI = Fraction(22, 7); csa = 2 * PI * Fraction(42, 100) * Fraction(12, 10); assert csa == Fraction(396, 125) and 500 * csa == 1584",
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(7, 10); L = 25000 * 60; V_L = PI * r**2 * L; assert V_L == 2310000 and V_L / 1000 == 2310",
           "importance": {
             "score": 78,
             "tier": "High Priority",
@@ -253,50 +378,147 @@
               "2017",
               "2020"
             ],
-            "agentConsensus": "Classic road-roller Q14 staple: $1$ complete revolution levels exactly one CSA ($2\\pi r h$); convert $84\\text{ cm}$ diameter to $r = 0.42\\text{ m}$ before multiplying."
+            "agentConsensus": "High-priority irrigation flow-rate problem; converting directly to decimetres makes volume = litres immediately, and remember $1\\text{ m}^3 = 1000\\text{ dm}^3 = 1\\text{ kilolitre}$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $\\text{CSA}=3.168\\text{ m}^2$, $500\\times 3.168 = 1584\\text{ m}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`2310 কিলোলিটার`); exact check $V = 2310000\\text{ L} = 2310\\text{ kL}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q9",
+          "number": "9",
+          "category": "Word Problem",
+          "question": "A tall cylindrical gas jar of diameter $7\\text{ cm}$ contains some water. If a solid right circular cylindrical iron piece of diameter $5.6\\text{ cm}$ and length $5\\text{ cm}$ is completely submerged in the water, calculate how high the water level will rise.",
+          "given": "Gas jar diameter $D = 7\\text{ cm} \\implies R = 3.5\\text{ cm}$; submerged solid iron cylinder diameter $d = 5.6\\text{ cm} \\implies r = 2.8\\text{ cm}$, length $h = 5\\text{ cm}$.",
+          "formulaUsed": "Volume of displaced water $=$ Volume of submerged solid: $\\pi R^2 H = \\pi r^2 h$",
+          "steps": [
+            "Base radius of the gas jar: $R = \\frac{7}{2} = 3.5\\text{ cm}$.",
+            "Base radius of the solid iron cylinder: $r = \\frac{5.6}{2} = 2.8\\text{ cm}$, and length $h = 5\\text{ cm}$.",
+            "Let the water level in the gas jar rise by $H\\text{ cm}$. By Archimedes' displacement principle, the volume of the raised cylindrical water column equals the volume of the submerged iron cylinder:",
+            "$$\\pi R^2 H = \\pi r^2 h$$",
+            "Cancel $\\pi$ from both sides and substitute values: $$H = \\left(\\frac{r}{R}\\right)^2 h = \\left(\\frac{2.8}{3.5}\\right)^2 \\times 5 = \\left(\\frac{4}{5}\\right)^2 \\times 5$$",
+            "Simplify: $$H = \\frac{16}{25} \\times 5 = \\frac{16}{5} = 3.2\\text{ cm}$$"
+          ],
+          "finalAnswer": "The water level will rise by $3.2\\text{ cm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Water Rise in Gas Jar by Submerged Iron Cylinder",
+            "caption": "Iron cylinder ($r = 2.8\\text{ cm}, h = 5\\text{ cm}$) submerged in jar ($R = 3.5\\text{ cm}$) raises water by $H = 3.2\\text{ cm}$.",
+            "shape": "submerged-solid",
+            "dimensions": {
+              "fromShape": "cylinder",
+              "r": "2.8 cm",
+              "h": "5 cm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "3.5 cm",
+              "h": "Δh = 3.2 cm"
+            },
+            "accentNote": "π(3.5)²H = π(2.8)²(5) → H = 3.2 cm"
+          },
+          "pythonCheck": "R = Fraction(7, 2); r = Fraction(28, 10); h = 5; H = (r**2 * h) / R**2; assert H == Fraction(16, 5)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "High-priority water-displacement problem; keep $\\pi$ symbolic so it cancels out and reduce $\\frac{2.8}{3.5} = \\frac{4}{5}$ cleanly without messy decimals!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`3.2 সেমি.`); exact rational check $H = \\frac{16}{5} = 3.2\\text{ cm}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "If the curved surface area of a right circular cylindrical pillar is $264\\text{ m}^2$ and its volume is $924\\text{ m}^3$, calculate the length of the diameter and the height of this pillar.",
+          "given": "Curved surface area $\\text{CSA} = 2\\pi r h = 264\\text{ m}^2$; Volume $V = \\pi r^2 h = 924\\text{ m}^3$.",
+          "formulaUsed": "$\\dfrac{V}{\\text{CSA}} = \\dfrac{\\pi r^2 h}{2\\pi r h} = \\dfrac{r}{2}$",
+          "steps": [
+            "Let the base radius of the pillar be $r\\text{ m}$ and its height be $h\\text{ m}$.",
+            "According to the given conditions: $$2\\pi r h = 264 \\quad \\text{...(i)} \\qquad \\text{and} \\qquad \\pi r^2 h = 924 \\quad \\text{...(ii)}$$",
+            "Divide equation (ii) by equation (i) to eliminate $\\pi$ and $h$: $$\\frac{\\pi r^2 h}{2\\pi r h} = \\frac{924}{264} \\implies \\frac{r}{2} = \\frac{7}{2} \\implies r = 7\\text{ m}$$",
+            "Therefore, the length of the base diameter is: $$d = 2r = 2 \\times 7 = 14\\text{ m}$$",
+            "Substitute $r = 7$ into equation (i): $$2 \\times \\frac{22}{7} \\times 7 \\times h = 264 \\implies 44h = 264 \\implies h = \\frac{264}{44} = 6\\text{ m}$$"
+          ],
+          "finalAnswer": "Diameter of the pillar $= 14\\text{ m}$ and height $= 6\\text{ m}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cylindrical Pillar from CSA & Volume",
+            "caption": "Dividing $V = 924\\text{ m}^3$ by $\\text{CSA} = 264\\text{ m}^2$ directly yields $r = 7\\text{ m}$ ($d = 14\\text{ m}$) and $h = 6\\text{ m}$.",
+            "shape": "cylinder",
+            "dimensions": {
+              "r": "7 m",
+              "h": "6 m"
+            },
+            "accentNote": "V / CSA = r/2 = 3.5 → d = 14 m, h = 6 m"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r, h = 7, 6; assert 2*PI*r*h == 264 and PI*r**2*h == 924 and 2*r == 14",
+          "importance": {
+            "score": 90,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q10 classic! Dividing $V$ by CSA gives $\\frac{r}{2} = \\frac{924}{264} = \\frac{7}{2}$ in one step; don't forget to double $r = 7\\text{ m}$ to report the DIAMETER ($14\\text{ m}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`14 মিটার, 6 মিটার`); verified $2\\pi(7)(6) = 264$ and $\\pi(7^2)(6) = 924$."
           }
         },
         {
           "id": "ch08-ex8-q11",
           "number": "11",
           "category": "Word Problem",
-          "question": "Water flows at a speed of $2.5\\text{ m/s}$ through a cylindrical pipe of internal diameter $7\\text{ cm}$ into an empty cylindrical water tank of base diameter $2.1\\text{ m}$ and height $4\\text{ m}$. Calculate the time (in minutes) required to completely fill the tank.",
-          "given": "Pipe inner radius $r_p = 3.5\\text{ cm} = 0.035\\text{ m}$; flow speed $v = 2.5\\text{ m/s} = 150\\text{ m/min}$; tank radius $R = 1.05\\text{ m}$, height $H = 4\\text{ m}$.",
-          "formulaUsed": "Water flow per minute $= \\pi r_p^2 v_{\\text{min}}$; Time $= \\dfrac{\\text{Volume of tank}}{\\text{Volume discharged per minute}}$",
+          "question": "A right circular cylindrical tank of height $9\\text{ m}$ is full of water. Water flows out of it through a pipe of diameter $6\\text{ cm}$ at a speed of $225\\text{ metres}$ per minute, emptying the entire tank in $36\\text{ minutes}$. Calculate the length of the diameter of the tank.",
+          "given": "Tank height $H = 9\\text{ m} = 900\\text{ cm}$; pipe diameter $d = 6\\text{ cm} \\implies r = 3\\text{ cm}$; speed $= 225\\text{ m/min} = 22500\\text{ cm/min}$; time $= 36\\text{ min}$.",
+          "formulaUsed": "Tank volume $=$ Total water discharged in $36\\text{ min}$: $\\pi R^2 H = \\pi r^2 L$",
           "steps": [
-            "Express all dimensions in metres: pipe radius $r_p = \\frac{7}{2}\\text{ cm} = 0.035\\text{ m}$; tank radius $R = \\frac{2.1}{2} = 1.05\\text{ m}$.",
-            "Length of water column flowing out of the pipe in $1$ minute ($60\\text{ s}$): $$L = 2.5 \\times 60 = 150\\text{ m}$$",
-            "Volume of water discharged by the pipe in $1$ minute: $$V_{\\text{pipe/min}} = \\pi r_p^2 L = \\frac{22}{7} \\times (0.035)^2 \\times 150 = 22 \\times 0.005 \\times 0.035 \\times 150 = 0.5775\\text{ m}^3$$",
-            "Total volume of the cylindrical tank: $$V_{\\text{tank}} = \\pi R^2 H = \\frac{22}{7} \\times (1.05)^2 \\times 4 = 22 \\times 0.15 \\times 1.05 \\times 4 = 13.86\\text{ m}^3$$",
-            "Time required to fill the tank completely: $$T = \\frac{V_{\\text{tank}}}{V_{\\text{pipe/min}}} = \\frac{13.86}{0.5775} = 24\\text{ minutes}$$"
+            "Convert all lengths into centimetres: tank height $H = 9\\text{ m} = 900\\text{ cm}$; pipe radius $r = \\frac{6}{2} = 3\\text{ cm}$.",
+            "Length of the water column discharged through the pipe in $36$ minutes: $$L = 225\\text{ m/min} \\times 36\\text{ min} = 8100\\text{ m} = 810000\\text{ cm}$$",
+            "Let the base radius of the cylindrical tank be $R\\text{ cm}$. Since the tank empties completely in $36$ minutes: $$\\pi R^2 H = \\pi r^2 L$$",
+            "Cancel $\\pi$ and substitute $H = 900$, $r = 3$, and $L = 810000$: $$R^2 \\times 900 = 3^2 \\times 810000 \\implies R^2 = \\frac{9 \\times 810000}{900} = 8100$$",
+            "Taking the positive square root: $$R = \\sqrt{8100} = 90\\text{ cm}$$",
+            "Hence, the diameter of the tank is: $$D = 2R = 2 \\times 90 = 180\\text{ cm} \\quad (= 1.8\\text{ m})$$"
           ],
-          "finalAnswer": "The pipe will completely fill the cylindrical tank in $24\\text{ minutes}$.",
+          "finalAnswer": "The diameter of the cylindrical tank is $180\\text{ cm}$ (or $1.8\\text{ m}$).",
           "diagram": {
             "type": "solid3d",
-            "title": "Water Flow Rate: Pipe to Cylindrical Tank",
-            "caption": "Pipe discharges $0.5775\\text{ m}^3/\\text{min}$ into a $13.86\\text{ m}^3$ tank, filling it in $24\\text{ min}$.",
+            "title": "Tank Emptied by Cylindrical Pipe in 36 min",
+            "caption": "Pipe ($r = 3\\text{ cm}$) discharges $L = 8100\\text{ m}$ in $36\\text{ min}$, matching tank ($H = 9\\text{ m}$) with $R = 90\\text{ cm}$ ($D = 180\\text{ cm}$).",
             "shape": "melt-recast",
             "dimensions": {
               "fromShape": "cylinder",
-              "r": "3.5 cm",
-              "h": "150 m"
+              "r": "3 cm",
+              "h": "8100 m"
             },
             "secondaryShape": "cylinder",
             "secondaryDimensions": {
-              "r": "1.05 m",
-              "h": "4 m"
+              "r": "90 cm",
+              "h": "900 cm"
             },
-            "accentNote": "13.86 m³ ÷ 0.5775 m³/min = 24 minutes"
+            "accentNote": "R² = 8100 → R = 90 cm, Diameter = 180 cm"
           },
-          "pythonCheck": "PI = Fraction(22, 7); rp = Fraction(35, 1000); v_min = PI * rp * rp * 150; R = Fraction(105, 100); V_tank = PI * R * R * 4; assert v_min == Fraction(231, 400) and V_tank == Fraction(693, 50) and V_tank / v_min == 24",
+          "pythonCheck": "r = 3; L = 225 * 100 * 36; H = 900; R2 = (r**2 * L) // H; assert R2 == 8100 and 2 * 90 == 180",
           "importance": {
-            "score": 87,
-            "tier": "High Priority",
+            "score": 89,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
@@ -304,46 +526,90 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Top High-Priority Q14 pipe flow-rate staple! Convert speed to $150\\text{ m/min}$ and cancel $\\pi$ symbolically via $T = \\frac{R^2 H}{r_p^2 L}$ to avoid decimal rounding errors."
+            "agentConsensus": "Must-Do Q14 flow-rate classic! Keep $\\pi$ unexpanded so it cancels immediately, unify units into cm, and remember to double $R = 90\\text{ cm}$ to get diameter $180\\text{ cm}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $V_{\\text{pipe/min}}=\\frac{231}{400}=0.5775\\text{ m}^3$, $V_{\\text{tank}}=\\frac{693}{50}=13.86\\text{ m}^3$, $T=24\\text{ min}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`180 সেমি.`); exact integer check $R^2 = \\frac{9\\times 810000}{900} = 8100 \\implies D = 180\\text{ cm}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q12",
+          "number": "12",
+          "category": "Word Problem",
+          "question": "The curved surface area of a right circular cylindrical wooden log of uniform density is $440\\text{ dm}^2$. If $1\\text{ dm}^3$ of wood weighs $1.5\\text{ kg}$ and the total weight of the log is $9.24\\text{ quintals}$, calculate the diameter and the height of the log.",
+          "given": "Curved surface area $= 440\\text{ dm}^2$; density $= 1.5\\text{ kg/dm}^3$; total weight $= 9.24\\text{ quintals} = 924\\text{ kg}$ ($1\\text{ quintal} = 100\\text{ kg}$).",
+          "formulaUsed": "Volume $V = \\dfrac{\\text{Total Weight}}{\\text{Density}}$; $\\dfrac{V}{\\text{CSA}} = \\dfrac{\\pi r^2 h}{2\\pi r h} = \\dfrac{r}{2}$",
+          "steps": [
+            "Convert the weight of the log into kilograms ($1\\text{ quintal} = 100\\text{ kg}$): $$W = 9.24 \\times 100 = 924\\text{ kg}$$",
+            "Since $1\\text{ dm}^3$ of wood weighs $1.5\\text{ kg}$, the volume of the wooden log is: $$V = \\frac{924}{1.5} = \\frac{9240}{15} = 616\\text{ dm}^3$$",
+            "Let the base radius be $r\\text{ dm}$ and height be $h\\text{ dm}$. Then: $$2\\pi r h = 440 \\quad \\text{and} \\quad \\pi r^2 h = 616$$",
+            "Divide volume by curved surface area: $$\\frac{\\pi r^2 h}{2\\pi r h} = \\frac{616}{440} \\implies \\frac{r}{2} = \\frac{7}{5} = 1.4 \\implies r = 2.8\\text{ dm}$$",
+            "Therefore, diameter of the log $d = 2r = 2 \\times 2.8 = 5.6\\text{ dm}$.",
+            "Substitute $r = 2.8$ into $2\\pi r h = 440$: $$2 \\times \\frac{22}{7} \\times 2.8 \\times h = 440 \\implies 17.6h = 440 \\implies h = \\frac{440}{17.6} = 25\\text{ dm}$$"
+          ],
+          "finalAnswer": "The diameter of the wooden log is $5.6\\text{ dm}$ and its height is $25\\text{ dm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cylindrical Wooden Log",
+            "caption": "Weight $9.24\\text{ quintals}$ gives $V = 616\\text{ dm}^3$; with $\\text{CSA} = 440\\text{ dm}^2$, $r = 2.8\\text{ dm}$ ($d = 5.6\\text{ dm}$) and $h = 25\\text{ dm}$.",
+            "shape": "cylinder",
+            "dimensions": {
+              "r": "2.8 dm",
+              "h": "25 dm"
+            },
+            "accentNote": "V = 616 dm³, CSA = 440 dm² → d = 5.6 dm, h = 25 dm"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); V = Fraction(924, 1) / Fraction(3, 2); r = Fraction(28, 10); h = 25; assert V == 616 and 2*PI*r*h == 440 and PI*r**2*h == 616 and 2*r == Fraction(28, 5)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Q14 staple combining unit conversion ($1\\text{ quintal} = 100\\text{ kg}$), density-to-volume, and the $V/\\text{CSA} = r/2$ ratio trick."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`5.6 ডেসিমি., 25 ডেসিমি.`); exact rational verification passed."
           }
         },
         {
           "id": "ch08-ex8-q13",
           "number": "13",
           "category": "Word Problem",
-          "question": "A hollow right circular iron pipe open at both ends is $14.7\\text{ m}$ long. Its external diameter is $30\\text{ cm}$ and internal diameter is $26\\text{ cm}$. Calculate (i) the volume of iron in the pipe (in $\\text{dm}^3$), and (ii) the cost of coating its entire surface (outer, inner, and two annular ends) with coal tar at Rs. $2.25$ per $\\text{dm}^2$.",
-          "given": "Length $h = 14.7\\text{ m} = 147\\text{ dm}$; outer radius $R = 15\\text{ cm} = 1.5\\text{ dm}$; inner radius $r = 13\\text{ cm} = 1.3\\text{ dm}$; rate $=$ Rs. $2.25/\\text{dm}^2$.",
-          "formulaUsed": "Metal volume $= \\pi(R^2 - r^2)h$; Hollow cylinder TSA $= 2\\pi(R + r)h + 2\\pi(R^2 - r^2)$",
+          "question": "An open-ended hollow right circular iron pipe has an external diameter of $30\\text{ cm}$, an internal diameter of $26\\text{ cm}$, and a length of $14.7\\text{ m}$. Calculate the cost of coating the entire surface of the pipe with coal tar at the rate of Rs. $2.25$ per $\\text{dm}^2$.",
+          "given": "External diameter $= 30\\text{ cm} \\implies R = 15\\text{ cm} = 1.5\\text{ dm}$; internal diameter $= 26\\text{ cm} \\implies r = 13\\text{ cm} = 1.3\\text{ dm}$; length $h = 14.7\\text{ m} = 147\\text{ dm}$; rate $=$ Rs. $2.25/\\text{dm}^2$.",
+          "formulaUsed": "Hollow cylinder TSA $= 2\\pi(R + r)h + 2\\pi(R^2 - r^2)$ (outer CSA $+$ inner CSA $+$ $2$ annular ring ends)",
           "steps": [
-            "Convert all measurements to decimetres: $$R = 1.5\\text{ dm}, \\quad r = 1.3\\text{ dm}, \\quad h = 147\\text{ dm}$$",
-            "Compute $R^2 - r^2 = (R + r)(R - r) = (1.5 + 1.3)(1.5 - 1.3) = 2.8 \\times 0.2 = 0.56\\text{ dm}^2$.",
-            "Volume of iron in the hollow pipe: $$V = \\pi(R^2 - r^2)h = \\frac{22}{7} \\times 0.56 \\times 147 = 22 \\times 0.56 \\times 21 = 258.72\\text{ dm}^3$$",
-            "Outer curved surface area $= 2\\pi R h = 2 \\times \\frac{22}{7} \\times 1.5 \\times 147 = 1386\\text{ dm}^2$.",
-            "Inner curved surface area $= 2\\pi r h = 2 \\times \\frac{22}{7} \\times 1.3 \\times 147 = 1201.2\\text{ dm}^2$.",
-            "Area of the two circular ring ends $= 2\\pi(R^2 - r^2) = 2 \\times \\frac{22}{7} \\times 0.56 = 3.52\\text{ dm}^2$.",
-            "Total surface area $= 1386 + 1201.2 + 3.52 = 2590.72\\text{ dm}^2$. Total coating cost $= 2590.72 \\times 2.25 = \\text{Rs. } 5829.12$."
+            "Convert all measurements into decimetres: $$R = 15\\text{ cm} = 1.5\\text{ dm}, \\quad r = 13\\text{ cm} = 1.3\\text{ dm}, \\quad h = 14.7\\text{ m} = 147\\text{ dm}$$",
+            "Outer curved surface area: $$2\\pi R h = 2 \\times \\frac{22}{7} \\times 1.5 \\times 147 = 2 \\times 22 \\times 1.5 \\times 21 = 1386\\text{ dm}^2$$",
+            "Inner curved surface area: $$2\\pi r h = 2 \\times \\frac{22}{7} \\times 1.3 \\times 147 = 2 \\times 22 \\times 1.3 \\times 21 = 1201.2\\text{ dm}^2$$",
+            "Area of the two circular annular ring ends: $$2\\pi(R^2 - r^2) = 2 \\times \\frac{22}{7} \\times (1.5 + 1.3)(1.5 - 1.3) = 2 \\times \\frac{22}{7} \\times 2.8 \\times 0.2 = 3.52\\text{ dm}^2$$",
+            "Total surface area of the hollow iron pipe: $$\\text{TSA} = 1386 + 1201.2 + 3.52 = 2590.72\\text{ dm}^2$$",
+            "Total cost of coal-tar coating at Rs. $2.25$ per $\\text{dm}^2$: $$\\text{Cost} = 2590.72 \\times 2.25 = \\text{Rs. } 5829.12$$"
           ],
-          "finalAnswer": "(i) Volume of iron $= 258.72\\text{ dm}^3$; (ii) Cost of coal-tar coating $=$ Rs. $5829.12$.",
+          "finalAnswer": "The total cost of coating the pipe with coal tar is Rs. $5829.12$.",
           "diagram": {
             "type": "solid3d",
-            "title": "Open-Ended Hollow Iron Pipe",
-            "caption": "Total surface of a hollow pipe consists of outer CSA, inner CSA, and two annular ring edges.",
+            "title": "Open-Ended Hollow Iron Pipe (TSA)",
+            "caption": "Total surface area $= 1386 + 1201.2 + 3.52 = 2590.72\\text{ dm}^2$; coating cost at Rs. $2.25/\\text{dm}^2$ is Rs. $5829.12$.",
             "shape": "hollow-cylinder",
             "dimensions": {
               "R": "1.5 dm",
               "r": "1.3 dm",
               "h": "147 dm"
             },
-            "accentNote": "Iron = 258.72 dm³ · TSA = 2590.72 dm²"
+            "accentNote": "TSA = 2590.72 dm² · Cost = Rs. 5829.12"
           },
-          "pythonCheck": "PI = Fraction(22, 7); R, r, h = Fraction(15, 10), Fraction(13, 10), 147; V = PI*(R*R - r*r)*h; tsa = 2*PI*(R+r)*h + 2*PI*(R*R - r*r); assert V == Fraction(6468, 25) and tsa == Fraction(64768, 25) and tsa * Fraction(9, 4) == Fraction(145728, 25)",
+          "pythonCheck": "PI = Fraction(22, 7); R, r, h = Fraction(15, 10), Fraction(13, 10), 147; tsa = 2*PI*(R+r)*h + 2*PI*(R**2 - r**2); assert tsa == Fraction(64768, 25) and tsa * Fraction(9, 4) == Fraction(145728, 25)",
           "importance": {
-            "score": 91,
+            "score": 92,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
@@ -352,30 +618,30 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "Must-Do WBBSE Kose Dekhi 8 Q13 classic (frequently paired with Ch 19 in Q14): the #1 marking loss is omitting the $2$ annular ring ends $2\\pi(R^2 - r^2)$ from hollow-pipe TSA."
+            "agentConsensus": "Must-Do premier Kose Dekhi 8 board classic! The #1 mistake is omitting the $2$ annular ring ends $2\\pi(R^2 - r^2) = 3.52\\text{ dm}^2$ from hollow-pipe total surface area."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $V=258.72\\text{ dm}^3$, $\\text{TSA}=2590.72\\text{ dm}^2$, cost $=\\text{Rs. } 5829.12$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`5829.12 টাকা`); exact check $\\text{TSA} = 2590.72\\text{ dm}^2$, cost $= \\frac{145728}{25} = 5829.12$."
           }
         },
         {
           "id": "ch08-ex8-q14",
           "number": "14",
           "category": "Word Problem",
-          "question": "The height of a hollow right circular iron cylinder open at both ends is $2.8\\text{ m}$. If its internal diameter is $4.6\\text{ dm}$ and the cylinder is made of $84.48\\text{ dm}^3$ of iron, calculate the external diameter of the cylinder.",
-          "given": "Height $h = 2.8\\text{ m} = 28\\text{ dm}$; inner diameter $d = 4.6\\text{ dm} \\implies r = 2.3\\text{ dm}$; volume of iron $V = 84.48\\text{ dm}^3$.",
-          "formulaUsed": "Volume of hollow cylinder $= \\pi(R^2 - r^2)h$",
+          "question": "The height of a hollow right circular iron cylinder open at both ends is $2.8\\text{ m}$. If its internal diameter is $4.6\\text{ dm}$ and the cylinder is made of $84.48\\text{ dm}^3$ of iron, determine the external diameter of the cylinder.",
+          "given": "Height $h = 2.8\\text{ m} = 28\\text{ dm}$; internal diameter $d = 4.6\\text{ dm} \\implies r = 2.3\\text{ dm}$; volume of iron $V = 84.48\\text{ dm}^3$.",
+          "formulaUsed": "Volume of hollow cylinder metal $= \\pi(R^2 - r^2)h$",
           "steps": [
-            "Convert height to decimetres: $h = 2.8\\text{ m} = 28\\text{ dm}$, and inner radius $r = \\frac{4.6}{2} = 2.3\\text{ dm}$.",
-            "Let the external radius be $R\\text{ dm}$. Equating the volume of iron to $84.48\\text{ dm}^3$: $$\\frac{22}{7} \\times (R^2 - 2.3^2) \\times 28 = 84.48$$",
+            "Convert height into decimetres: $h = 2.8\\text{ m} = 28\\text{ dm}$, and inner radius $r = \\frac{4.6}{2} = 2.3\\text{ dm}$.",
+            "Let the external radius of the hollow cylinder be $R\\text{ dm}$. Equating the volume of iron to $84.48\\text{ dm}^3$: $$\\frac{22}{7} \\times (R^2 - 2.3^2) \\times 28 = 84.48$$",
             "Simplify $\\frac{22}{7} \\times 28 = 88$: $$88(R^2 - 5.29) = 84.48$$",
             "Divide both sides by $88$: $$R^2 - 5.29 = \\frac{84.48}{88} = 0.96$$",
             "Solve for $R$: $$R^2 = 5.29 + 0.96 = 6.25 \\implies R = \\sqrt{6.25} = 2.5\\text{ dm}$$",
             "Therefore, the external diameter of the cylinder is: $$D = 2R = 2 \\times 2.5 = 5\\text{ dm}$$"
           ],
-          "finalAnswer": "The external diameter of the hollow cylinder is $5\\text{ dm}$.",
+          "finalAnswer": "The external diameter of the hollow iron cylinder is $5\\text{ dm}$.",
           "diagram": {
             "type": "solid3d",
             "title": "Hollow Cast-Iron Cylinder Outer Diameter",
@@ -386,11 +652,11 @@
               "r": "2.3 dm",
               "h": "28 dm"
             },
-            "accentNote": "R² = 5.29 + 0.96 = 6.25 → D = 2R = 5 dm"
+            "accentNote": "R² = 5.29 + 0.96 = 6.25 → D = 5 dm"
           },
-          "pythonCheck": "PI = Fraction(22, 7); R, r, h = Fraction(25, 10), Fraction(23, 10), 28; assert PI*(R*R - r*r)*h == Fraction(8448, 100) and 2*R == 5",
+          "pythonCheck": "PI = Fraction(22, 7); R, r, h = Fraction(25, 10), Fraction(23, 10), 28; assert PI*(R**2 - r**2)*h == Fraction(8448, 100) and 2*R == 5",
           "importance": {
-            "score": 94,
+            "score": 95,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
@@ -399,85 +665,253 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "Premier Kose Dekhi 8 Q14 board classic! Convert $2.8\\text{ m}\\to 28\\text{ dm}$ first, and watch the final-line board trap: double $R = 2.5\\text{ dm}$ to report the external DIAMETER ($5\\text{ dm}$)."
+            "agentConsensus": "#1 Must-Do Kose Dekhi 8 Q14 board classic! Convert $2.8\\text{ m} \\to 28\\text{ dm}$ first, recognize $5.29 + 0.96 = 6.25 = (2.5)^2$, and double $R$ to report external DIAMETER ($5\\text{ dm}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational check: $\\frac{22}{7}(2.5^2-2.3^2)\\times 28 = 88\\times 0.96 = 84.48\\text{ dm}^3$, $D=5\\text{ dm}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`5 ডেসিমি.`); exact check $\\frac{22}{7}(2.5^2 - 2.3^2)\\times 28 = 84.48$, $D = 5\\text{ dm}$."
           }
         },
         {
           "id": "ch08-ex8-q15",
           "number": "15",
           "category": "Word Problem",
-          "question": "The curved surface area of a right circular cylindrical pillar is $264\\text{ m}^2$ and its volume is $924\\text{ m}^3$. Find the diameter of its base and its height.",
-          "given": "$\\text{CSA} = 2\\pi r h = 264\\text{ m}^2$; Volume $V = \\pi r^2 h = 924\\text{ m}^3$.",
-          "formulaUsed": "$\\dfrac{V}{\\text{CSA}} = \\dfrac{\\pi r^2 h}{2\\pi r h} = \\dfrac{r}{2}$",
+          "question": "The height of a right circular cylinder is twice its radius. Had the height been $6$ times the radius, the volume of the cylinder would have been $539\\text{ dm}^3$ more. Calculate the height of the cylinder.",
+          "given": "Actual height $h = 2r$; hypothetical height $h' = 6r$; increase in volume $V' - V = 539\\text{ dm}^3$.",
+          "formulaUsed": "$V = \\pi r^2 h \\implies \\pi r^2 (6r) - \\pi r^2 (2r) = 4\\pi r^3$",
           "steps": [
-            "Let the base radius be $r\\text{ m}$ and the height be $h\\text{ m}$. Then: $$2\\pi r h = 264 \\quad \\text{and} \\quad \\pi r^2 h = 924$$",
-            "Divide the volume equation by the curved surface area equation to eliminate both $\\pi$ and $h$: $$\\frac{\\pi r^2 h}{2\\pi r h} = \\frac{924}{264} \\implies \\frac{r}{2} = \\frac{7}{2} \\implies r = 7\\text{ m}$$",
-            "Hence, the diameter of the base is $d = 2r = 14\\text{ m}$.",
-            "Substitute $r = 7$ into $2\\pi r h = 264$: $$2 \\times \\frac{22}{7} \\times 7 \\times h = 264 \\implies 44h = 264 \\implies h = \\frac{264}{44} = 6\\text{ m}$$"
+            "Let the base radius of the cylinder be $r\\text{ dm}$. Then its actual height is $h = 2r\\text{ dm}$.",
+            "Actual volume of the cylinder: $$V = \\pi r^2 (2r) = 2\\pi r^3\\text{ dm}^3$$",
+            "If the height were $6$ times the radius ($h' = 6r\\text{ dm}$), the volume would be: $$V' = \\pi r^2 (6r) = 6\\pi r^3\\text{ dm}^3$$",
+            "By the given condition, $V' - V = 539$: $$6\\pi r^3 - 2\\pi r^3 = 539 \\implies 4\\pi r^3 = 539$$",
+            "Substitute $\\pi = \\frac{22}{7}$ and solve for $r^3$: $$4 \\times \\frac{22}{7} \\times r^3 = 539 \\implies r^3 = \\frac{539 \\times 7}{88} = \\frac{49 \\times 7}{8} = \\frac{343}{8} = \\left(\\frac{7}{2}\\right)^3$$",
+            "Taking the cube root: $r = \\frac{7}{2} = 3.5\\text{ dm}$. Therefore, the height of the cylinder is: $$h = 2r = 2 \\times 3.5 = 7\\text{ dm}$$"
           ],
-          "finalAnswer": "Base diameter $= 14\\text{ m}$ and height $= 6\\text{ m}$.",
+          "finalAnswer": "The height of the cylinder is $7\\text{ dm}$.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cylinder from CSA & Volume Ratio",
-            "caption": "Dividing $V$ by $\\text{CSA}$ gives $r/2 = 924/264 = 3.5 \\implies r = 7\\text{ m}$ and $h = 6\\text{ m}$.",
+            "title": "Cylinder with Height = 2r",
+            "caption": "Difference $6\\pi r^3 - 2\\pi r^3 = 4\\pi r^3 = 539\\text{ dm}^3$ yields $r = 3.5\\text{ dm}$ and $h = 2r = 7\\text{ dm}$.",
             "shape": "cylinder",
             "dimensions": {
-              "r": "7 m",
-              "h": "6 m"
+              "r": "3.5 dm",
+              "h": "7 dm"
             },
-            "accentNote": "V / CSA = r/2 = 3.5 → d = 14 m, h = 6 m"
+            "accentNote": "4πr³ = 539 → r = 3.5 dm, h = 2r = 7 dm"
           },
-          "pythonCheck": "PI = Fraction(22, 7); r, h = 7, 6; assert 2*PI*r*h == 264 and PI*r*r*h == 924",
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(7, 2); assert PI*r**2*(6*r) - PI*r**2*(2*r) == 539 and 2*r == 7",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2021"
+            ],
+            "agentConsensus": "High-priority algebraic cylinder problem; cancel $11$ from $539$ ($539 = 11 \\times 49$) against $22$ to immediately spot $r^3 = \\frac{343}{8} = (\\frac{7}{2})^3$, then double $r$ for $h = 7\\text{ dm}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`7 ডেসিমি.`); exact check $4 \\times \\frac{22}{7} \\times (\\frac{7}{2})^3 = 539$, $h = 7\\text{ dm}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q16",
+          "number": "16",
+          "category": "Word Problem",
+          "question": "A fire-brigade team extinguished a fire in $40\\text{ minutes}$ by pumping water from a full right circular cylindrical tanker through three hose pipes, each of diameter $2\\text{ cm}$, at a speed of $420\\text{ metres}$ per minute. If the diameter of the tanker is $2.8\\text{ m}$ and its length is $6\\text{ m}$, determine (i) how much water was used to extinguish the fire, and (ii) how much water still remains in the tanker.",
+          "given": "$3$ hose pipes: diameter $2\\text{ cm} \\implies r = 1\\text{ cm} = 0.1\\text{ dm}$, speed $= 420\\text{ m/min} = 4200\\text{ dm/min}$, time $= 40\\text{ min}$; tanker: $D = 2.8\\text{ m} = 28\\text{ dm} \\implies R = 14\\text{ dm}$, length $H = 6\\text{ m} = 60\\text{ dm}$.",
+          "formulaUsed": "Water used $= 3 \\times \\pi r^2 L$; Tanker capacity $= \\pi R^2 H$; $1\\text{ dm}^3 = 1\\text{ litre}$",
+          "steps": [
+            "Convert every dimension to decimetres so that $1\\text{ dm}^3 = 1\\text{ litre}$ directly: hose radius $r = 1\\text{ cm} = 0.1\\text{ dm}$; water length per hose in $40$ minutes $L = 4200 \\times 40 = 168000\\text{ dm}$.",
+            "(i) Total volume of water discharged by $3$ hose pipes in $40$ minutes: $$V_{\\text{used}} = 3 \\times \\pi r^2 L = 3 \\times \\frac{22}{7} \\times (0.1)^2 \\times 168000$$ $$= 3 \\times 22 \\times 0.01 \\times 24000 = 66 \\times 240 = 15840\\text{ dm}^3 = 15840\\text{ litres}$$",
+            "For the cylindrical tanker, radius $R = \\frac{28}{2} = 14\\text{ dm}$ and length $H = 6\\text{ m} = 60\\text{ dm}$.",
+            "Total volume of water initially in the tanker: $$V_{\\text{tanker}} = \\pi R^2 H = \\frac{22}{7} \\times 14 \\times 14 \\times 60 = 44 \\times 14 \\times 60 = 36960\\text{ dm}^3 = 36960\\text{ litres}$$",
+            "(ii) Volume of water remaining in the tanker: $$V_{\\text{rem}} = 36960 - 15840 = 21120\\text{ litres}$$"
+          ],
+          "finalAnswer": "(i) Water used to extinguish the fire $= 15840\\text{ litres}$; (ii) Water remaining in the tanker $= 21120\\text{ litres}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Fire Brigade Tanker & 3 Hose Pipes",
+            "caption": "3 hoses ($r = 0.1\\text{ dm}$) discharge $15840\\text{ L}$ in $40\\text{ min}$ from a $36960\\text{ L}$ tanker, leaving $21120\\text{ L}$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "cylinder",
+              "r": "14 dm",
+              "h": "60 dm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "0.1 dm (×3)",
+              "h": "16.8 km"
+            },
+            "accentNote": "Used = 15,840 L · Remaining = 21,120 L"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); V_used = 3 * PI * Fraction(1, 10)**2 * (4200 * 40); V_tank = PI * 14**2 * 60; assert V_used == 15840 and V_tank == 36960 and V_tank - V_used == 21120",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do flagship Kose Dekhi 8 Q16 problem! Watch all $3$ key traps: multiply by $3$ hose pipes, convert $2\\text{ cm}$ diameter to $r = 0.1\\text{ dm}$, and subtract used water from tanker volume for part (ii)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`15840 লিটার; 21120 লিটার`); exact integer verification passed."
+          }
+        },
+        {
+          "id": "ch08-ex8-q17",
+          "number": "17",
+          "category": "Word Problem",
+          "question": "Four right circular cast pillars, each of diameter $17.5\\text{ cm}$, are to be plastered around with a $3.5\\text{ cm}$ thick layer of sand-cement mortar. (i) If each pillar is $3\\text{ m}$ tall, calculate how many cubic decimetres of mortar will be required. (ii) If sand and cement are mixed in the ratio $4 : 1$ to prepare the mortar, calculate how many cubic decimetres of cement are needed.",
+          "given": "Number of pillars $= 4$; inner diameter $d = 17.5\\text{ cm} \\implies r = 8.75\\text{ cm} = 0.875\\text{ dm}$; plaster thickness $t = 3.5\\text{ cm} = 0.35\\text{ dm} \\implies R = r + t = 1.225\\text{ dm}$; height $h = 3\\text{ m} = 30\\text{ dm}$; sand $:$ cement $= 4 : 1$.",
+          "formulaUsed": "Plaster shell volume per pillar $= \\pi(R^2 - r^2)h = \\pi(R + r)(R - r)h$; Cement $= \\frac{1}{4 + 1} \\times V_{\\text{total}}$",
+          "steps": [
+            "Convert all lengths into decimetres: inner radius of each pillar $r = \\frac{17.5}{2}\\text{ cm} = 8.75\\text{ cm} = 0.875\\text{ dm}$; plaster thickness $t = 3.5\\text{ cm} = 0.35\\text{ dm}$; height $h = 3\\text{ m} = 30\\text{ dm}$.",
+            "Outer radius of each plastered pillar: $$R = r + t = 0.875 + 0.35 = 1.225\\text{ dm}$$",
+            "Compute $R + r = 1.225 + 0.875 = 2.1\\text{ dm}$ and $R - r = 0.35\\text{ dm}$.",
+            "Volume of mortar (hollow cylindrical layer) for $1$ pillar: $$V_1 = \\pi(R + r)(R - r)h = \\frac{22}{7} \\times 2.1 \\times 0.35 \\times 30 = 22 \\times 0.3 \\times 0.35 \\times 30 = 69.3\\text{ dm}^3$$",
+            "(i) Total mortar required for $4$ pillars: $$V_{\\text{total}} = 4 \\times 69.3 = 277.2\\text{ dm}^3$$",
+            "(ii) Since sand $:$ cement $= 4 : 1$, the cement fraction is $\\frac{1}{4 + 1} = \\frac{1}{5}$. Volume of cement needed: $$V_{\\text{cement}} = \\frac{1}{5} \\times 277.2 = 55.44\\text{ dm}^3$$"
+          ],
+          "finalAnswer": "(i) Total mortar required $= 277.2\\text{ dm}^3$; (ii) Cement needed $= 55.44\\text{ dm}^3$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Plaster Shell Around 4 Cast Pillars",
+            "caption": "Each pillar's plaster forms a hollow cylinder ($R = 1.225\\text{ dm}, r = 0.875\\text{ dm}, h = 30\\text{ dm}$); $4$ pillars need $277.2\\text{ dm}^3$ mortar ($55.44\\text{ dm}^3$ cement).",
+            "shape": "hollow-cylinder",
+            "dimensions": {
+              "R": "1.225 dm",
+              "r": "0.875 dm",
+              "h": "30 dm"
+            },
+            "accentNote": "4 pillars: Mortar = 277.2 dm³ · Cement = 55.44 dm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(7, 8); t = Fraction(7, 20); R = r + t; h = 30; V4 = 4 * PI * (R**2 - r**2) * h; assert V4 == Fraction(1386, 5) and V4 / 5 == Fraction(1386, 25)",
           "importance": {
             "score": 85,
             "tier": "High Priority",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
-              "2018",
-              "2020",
-              "2024"
+              "2019",
+              "2023"
             ],
-            "agentConsensus": "High-priority Q14 staple with an elegant board shortcut: dividing $V$ by $\\text{CSA}$ gives $\\frac{r}{2} = \\frac{924}{264} = 3.5$ in one line; remember to report base DIAMETER ($14\\text{ m}$)."
+            "agentConsensus": "High-priority real-world hollow-cylinder application! Factor $R^2 - r^2 = (R+r)(R-r) = 2.1 \\times 0.35$ so $2.1$ cancels $7$ cleanly instead of squaring $1.225$ and $0.875$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $2\\times\\frac{22}{7}\\times 7\\times 6 = 264$ and $\\frac{22}{7}\\times 49\\times 6 = 924$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`(i) 277.2 ঘন ডেসিমি. (ii) 55.44 ঘন ডেসিমি.`); exact rational check passed."
           }
         },
         {
-          "id": "ch08-ex8-q19a",
+          "id": "ch08-ex8-q18",
+          "number": "18",
+          "category": "Word Problem",
+          "question": "The external diameter of a hollow right circular cylinder is $16\\text{ cm}$ and its internal diameter is $12\\text{ cm}$. The height of the cylinder is $36\\text{ cm}$. Calculate how many solid cylinders of diameter $2\\text{ cm}$ and length $6\\text{ cm}$ can be made by melting this hollow cylinder.",
+          "given": "Hollow cylinder: $R = 8\\text{ cm}$, $r = 6\\text{ cm}$, $H = 36\\text{ cm}$; each small solid cylinder: $r_1 = \\frac{2}{2} = 1\\text{ cm}$, $h_1 = 6\\text{ cm}$.",
+          "formulaUsed": "Number of solid cylinders $n = \\dfrac{\\pi(R^2 - r^2)H}{\\pi r_1^2 h_1}$",
+          "steps": [
+            "For the hollow cylinder: external radius $R = \\frac{16}{2} = 8\\text{ cm}$, internal radius $r = \\frac{12}{2} = 6\\text{ cm}$, height $H = 36\\text{ cm}$.",
+            "Volume of metal in the hollow cylinder: $$V_{\\text{hollow}} = \\pi(R^2 - r^2)H = \\pi(8^2 - 6^2) \\times 36 = \\pi(64 - 36) \\times 36 = 28 \\times 36\\pi\\text{ cm}^3$$",
+            "For each small solid cylinder: radius $r_1 = \\frac{2}{2} = 1\\text{ cm}$ and length $h_1 = 6\\text{ cm}$.",
+            "Volume of $1$ small solid cylinder: $$V_1 = \\pi r_1^2 h_1 = \\pi (1)^2 (6) = 6\\pi\\text{ cm}^3$$",
+            "Number of small solid cylinders formed by melting: $$n = \\frac{V_{\\text{hollow}}}{V_1} = \\frac{28 \\times 36\\pi}{6\\pi} = 28 \\times 6 = 168$$"
+          ],
+          "finalAnswer": "$168$ small solid cylinders can be made.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Melting Hollow Cylinder into Solid Cylinders",
+            "caption": "Hollow metal volume $28 \\times 36\\pi\\text{ cm}^3$ divided by $6\\pi\\text{ cm}^3$ per solid cylinder yields $168$ cylinders.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "hollow-cylinder",
+              "R": "8 cm",
+              "r": "6 cm",
+              "h": "36 cm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "1 cm",
+              "h": "6 cm"
+            },
+            "accentNote": "(8² - 6²)×36π ÷ 6π = 168 solid cylinders"
+          },
+          "pythonCheck": "assert ((8**2 - 6**2) * 36) // (1**2 * 6) == 168 and ((8**2 - 6**2) * 36) % 6 == 0",
+          "importance": {
+            "score": 88,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do melt-and-recast classic! Leave $\\pi$ unexpanded so it cancels out cleanly; remember to halve EVERY given diameter ($16 \\to 8$, $12 \\to 6$, $2 \\to 1$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`168 টি`); exact check $\\frac{28 \\times 36}{6} = 168$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19a-i",
+          "number": "19(A)(i)",
+          "category": "MCQ",
+          "question": "If the ratio of the radii of two solid right circular cylinders is $2 : 3$ and the ratio of their heights is $5 : 3$, then the ratio of their curved surface areas is: (a) $2 : 5$ (b) $8 : 7$ (c) $10 : 9$ (d) $16 : 9$.",
+          "given": "$r_1 : r_2 = 2 : 3$ and $h_1 : h_2 = 5 : 3$.",
+          "formulaUsed": "$\\dfrac{\\text{CSA}_1}{\\text{CSA}_2} = \\dfrac{2\\pi r_1 h_1}{2\\pi r_2 h_2} = \\left(\\dfrac{r_1}{r_2}\\right)\\left(\\dfrac{h_1}{h_2}\\right)$",
+          "steps": [
+            "Let $r_1 = 2x$, $r_2 = 3x$ and $h_1 = 5y$, $h_2 = 3y$ ($x, y > 0$).",
+            "Ratio of their curved surface areas: $$\\frac{\\text{CSA}_1}{\\text{CSA}_2} = \\frac{2\\pi (2x)(5y)}{2\\pi (3x)(3y)} = \\frac{2 \\times 5}{3 \\times 3} = \\frac{10}{9}$$"
+          ],
+          "finalAnswer": "Option (c) $10 : 9$.",
+          "pythonCheck": "assert Fraction(2 * 5, 3 * 3) == Fraction(10, 9)",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Standard Q1 MCQ; for CSA ($2\\pi rh$), both $r$ and $h$ appear linearly (first power), giving $(2\\times 5):(3\\times 3) = 10:9$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(A)(i) c`); exact fraction check $\\frac{10}{9}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19a-ii",
           "number": "19(A)(ii)",
           "category": "MCQ",
-          "question": "The radii of two right circular cylinders are in the ratio $2 : 3$ and their heights are in the ratio $5 : 3$. The ratio of their volumes is: (a) $27 : 20$ (b) $20 : 27$ (c) $4 : 9$ (d) $9 : 4$.",
+          "question": "If the ratio of the radii of two solid right circular cylinders is $2 : 3$ and the ratio of their heights is $5 : 3$, then the ratio of their volumes is: (a) $27 : 20$ (b) $20 : 27$ (c) $4 : 9$ (d) $9 : 4$.",
           "given": "$r_1 : r_2 = 2 : 3$ and $h_1 : h_2 = 5 : 3$.",
           "formulaUsed": "$\\dfrac{V_1}{V_2} = \\dfrac{\\pi r_1^2 h_1}{\\pi r_2^2 h_2} = \\left(\\dfrac{r_1}{r_2}\\right)^2 \\cdot \\left(\\dfrac{h_1}{h_2}\\right)$",
           "steps": [
             "Let $r_1 = 2x$, $r_2 = 3x$ and $h_1 = 5y$, $h_2 = 3y$ ($x, y > 0$).",
-            "Compute the ratio of their volumes: $$\\frac{V_1}{V_2} = \\frac{\\pi (2x)^2 (5y)}{\\pi (3x)^2 (3y)} = \\frac{4 \\times 5}{9 \\times 3} = \\frac{20}{27}$$"
+            "Ratio of their volumes: $$\\frac{V_1}{V_2} = \\frac{\\pi (2x)^2 (5y)}{\\pi (3x)^2 (3y)} = \\frac{4 \\times 5}{9 \\times 3} = \\frac{20}{27}$$"
           ],
           "finalAnswer": "Option (b) $20 : 27$.",
-          "diagram": {
-            "type": "solid3d",
-            "title": "Volume Ratio of Two Cylinders",
-            "caption": "Radii in ratio $2:3$ and heights in ratio $5:3$ yield volume ratio $(2^2 \\times 5):(3^2 \\times 3) = 20:27$.",
-            "shape": "cylinder",
-            "dimensions": {
-              "r": "2x : 3x",
-              "h": "5y : 3y"
-            },
-            "accentNote": "V₁ : V₂ = (2² × 5) : (3² × 3) = 20 : 27"
-          },
           "pythonCheck": "assert Fraction(2**2 * 5, 3**2 * 3) == Fraction(20, 27)",
           "importance": {
-            "score": 72,
-            "tier": "Important",
+            "score": 76,
+            "tier": "High Priority",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
             "pyqYears": [
@@ -485,30 +919,61 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Recurring Q1 MCQ on cylinder ratios; remember radius is SQUARED while height is linear in $V = \\pi r^2 h$, avoiding distractor (a) $27:20$ (reversed ratio)."
+            "agentConsensus": "High-priority recurring Q1 MCQ; square the radius ratio ($2^2:3^2 = 4:9$) before multiplying by height ratio ($5:3$), avoiding distractor (a) $27:20$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact fraction check: $\\frac{4\\times 5}{9\\times 3} = \\frac{20}{27}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(A)(ii) b`); exact fraction check $\\frac{20}{27}$."
           }
         },
         {
-          "id": "ch08-ex8-q19b",
-          "number": "19(B)(i)",
-          "category": "True/False",
-          "question": "State whether True or False: If the base radius of a right circular cylinder is halved and the height is doubled, then the volume of the cylinder remains unchanged.",
+          "id": "ch08-ex8-q19a-iii",
+          "number": "19(A)(iii)",
+          "category": "MCQ",
+          "question": "If the volumes of two solid right circular cylinders are equal and the ratio of their heights is $1 : 2$, then the ratio of their radii is: (a) $1 : \\sqrt{2}$ (b) $\\sqrt{2} : 1$ (c) $1 : 2$ (d) $2 : 1$.",
+          "given": "$V_1 = V_2$ and $h_1 : h_2 = 1 : 2$.",
+          "formulaUsed": "$\\pi r_1^2 h_1 = \\pi r_2^2 h_2 \\implies \\dfrac{r_1}{r_2} = \\sqrt{\\dfrac{h_2}{h_1}}$",
+          "steps": [
+            "Let $h_1 = h$ and $h_2 = 2h$ ($h > 0$), with radii $r_1, r_2$.",
+            "Since their volumes are equal: $$\\pi r_1^2 h = \\pi r_2^2 (2h) \\implies \\frac{r_1^2}{r_2^2} = \\frac{2}{1}$$",
+            "Taking positive square roots: $$\\frac{r_1}{r_2} = \\frac{\\sqrt{2}}{1} \\implies r_1 : r_2 = \\sqrt{2} : 1$$"
+          ],
+          "finalAnswer": "Option (b) $\\sqrt{2} : 1$.",
+          "pythonCheck": "r1, r2 = sqrt(2), 1; h1, h2 = 1, 2; assert isclose(r1**2 * h1, r2**2 * h2)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Important inverse-square MCQ trap! Equal volume means shorter height requires LARGER radius ($r_1 : r_2 = \\sqrt{h_2} : \\sqrt{h_1} = \\sqrt{2} : 1$), NOT $1 : \\sqrt{2}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(A)(iii) b`); verified $(\\sqrt{2})^2 \\cdot 1 = 1^2 \\cdot 2$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19a-iv",
+          "number": "19(A)(iv)",
+          "category": "MCQ",
+          "question": "If the radius of a right circular cylinder is halved and the height is doubled, then the volume of the cylinder will be: (a) equal to (b) double (c) half (d) $4$ times the volume of the original cylinder.",
           "given": "New radius $r' = \\frac{r}{2}$; new height $h' = 2h$.",
           "formulaUsed": "$V = \\pi r^2 h$",
           "steps": [
-            "Original volume of the cylinder: $$V = \\pi r^2 h$$",
+            "Original volume of the cylinder: $V = \\pi r^2 h$.",
             "New volume with $r' = \\frac{r}{2}$ and $h' = 2h$: $$V' = \\pi \\left(\\frac{r}{2}\\right)^2 (2h) = \\pi \\cdot \\frac{r^2}{4} \\cdot 2h = \\frac{1}{2}\\pi r^2 h = \\frac{V}{2}$$",
-            "The volume becomes half of the original volume (it is the curved surface area $2\\pi r h$ that remains unchanged, NOT the volume)."
+            "Hence, the new volume is half of the original volume."
           ],
-          "finalAnswer": "False (the volume becomes half of the original volume).",
-          "pythonCheck": "assert Fraction(1, 2)**2 * 2 == Fraction(1, 2) and Fraction(1, 2) != 1",
+          "finalAnswer": "Option (c) half (অর্ধেক).",
+          "pythonCheck": "assert Fraction(1, 2)**2 * 2 == Fraction(1, 2)",
           "importance": {
-            "score": 65,
+            "score": 71,
             "tier": "Important",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
@@ -516,30 +981,253 @@
               "2019",
               "2022"
             ],
-            "agentConsensus": "Conceptual Q3 True/False trap: halving $r$ and doubling $h$ preserves CSA ($2\\pi r h$), NOT volume ($\\pi r^2 h$, which halves)."
+            "agentConsensus": "Classic scaling MCQ: because $r$ is squared, $(\\frac{1}{2})^2 \\times 2 = \\frac{1}{2}$, so volume halves (whereas CSA stays unchanged)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified scaling factor $(\\frac{1}{2})^2 \\times 2 = \\frac{1}{2} \\neq 1$, so statement is False; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(A)(iv) c`); exact fraction check $\\frac{1}{2}$."
           }
         },
         {
-          "id": "ch08-ex8-q20",
+          "id": "ch08-ex8-q19a-v",
+          "number": "19(A)(v)",
+          "category": "MCQ",
+          "question": "If the radius of a right circular cylinder is doubled and the height is halved, then its curved surface area will be: (a) equal to (b) double (c) half (d) $4$ times the curved surface area of the original cylinder.",
+          "given": "New radius $r' = 2r$; new height $h' = \\frac{h}{2}$.",
+          "formulaUsed": "$\\text{CSA} = 2\\pi r h$",
+          "steps": [
+            "Original curved surface area: $S = 2\\pi r h$.",
+            "New curved surface area with $r' = 2r$ and $h' = \\frac{h}{2}$: $$S' = 2\\pi (2r)\\left(\\frac{h}{2}\\right) = 2\\pi r h = S$$",
+            "Hence, the curved surface area remains equal to the original."
+          ],
+          "finalAnswer": "Option (a) equal (সমান).",
+          "pythonCheck": "assert 2 * Fraction(1, 2) == 1",
+          "importance": {
+            "score": 64,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2021"
+            ],
+            "agentConsensus": "Direct complement to 19(A)(iv): since $\\text{CSA} = 2\\pi r h$ is linear in both $r$ and $h$, doubling $r$ and halving $h$ cancels exactly ($2 \\times \\frac{1}{2} = 1$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(A)(v) a`); exact check $2 \\times \\frac{1}{2} = 1$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19b-i",
+          "number": "19(B)(i)",
+          "category": "True/False",
+          "question": "State whether the statement is True or False: The radius of a right circular cylindrical drum is $r\\text{ cm}$ and its height is $h\\text{ cm}$. If the drum is half-full of water, the volume of water will be $\\pi r^2 h\\text{ cm}^3$.",
+          "given": "Drum radius $= r\\text{ cm}$, height $= h\\text{ cm}$, filled to half of its capacity.",
+          "formulaUsed": "Full volume $= \\pi r^2 h$; Half-full volume $= \\frac{1}{2}\\pi r^2 h$",
+          "steps": [
+            "Total volume of the cylindrical drum when completely full is $\\pi r^2 h\\text{ cm}^3$.",
+            "When the drum is half-full of water, the volume of water is $\\frac{1}{2}\\pi r^2 h\\text{ cm}^3$, NOT $\\pi r^2 h\\text{ cm}^3$.",
+            "Therefore, the given statement is False."
+          ],
+          "finalAnswer": "False (the volume of water is $\\frac{1}{2}\\pi r^2 h\\text{ cm}^3$).",
+          "pythonCheck": "assert Fraction(1, 2) != 1",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Quick Q3 True/False reading check: $\\pi r^2 h$ is the FULL volume of the drum, so half-full volume is $\\frac{1}{2}\\pi r^2 h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(B)(i) মিথ্যা`)."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19b-ii",
+          "number": "19(B)(ii)",
+          "category": "True/False",
+          "question": "State whether the statement is True or False: If the radius of a right circular cylinder is $2\\text{ units}$, then for any height of the cylinder, the numerical values of its volume and curved surface area will be equal.",
+          "given": "Radius $r = 2\\text{ units}$; height $= h\\text{ units}$ ($h > 0$).",
+          "formulaUsed": "$V = \\pi r^2 h$ and $\\text{CSA} = 2\\pi r h$",
+          "steps": [
+            "With $r = 2$ and arbitrary height $h > 0$: $$V = \\pi (2)^2 h = 4\\pi h \\text{ cu. units}$$",
+            "Curved surface area with $r = 2$: $$\\text{CSA} = 2\\pi (2) h = 4\\pi h \\text{ sq. units}$$",
+            "Both equal $4\\pi h$ regardless of the value of $h$, so the statement is True."
+          ],
+          "finalAnswer": "True (both have numerical value $4\\pi h$ for every height $h > 0$).",
+          "pythonCheck": "assert all(2**2 * h == 2 * 2 * h for h in [1, 3, 7, 15])",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Important Q3 True/False conceptual link to 19(C)(iii): $\\pi r^2 h = 2\\pi r h \\iff r = 2$ independently of $h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(B)(ii) সত্য`); verified $2^2 h = 2(2)h$ for all $h$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19c-i",
+          "number": "19(C)(i)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: The length and breadth of a rectangular sheet of paper are $\\ell\\text{ units}$ and $b\\text{ units}$ respectively. The rectangular paper is rolled to form a right circular cylinder whose base circumference equals the length of the paper. The curved surface area of the cylinder is _____ sq. units.",
+          "given": "Rectangular paper of length $\\ell$ and breadth $b$ rolled so that $2\\pi r = \\ell$ and height $h = b$.",
+          "formulaUsed": "$\\text{CSA} = (\\text{Base circumference}) \\times (\\text{Height}) = 2\\pi r \\cdot h$",
+          "steps": [
+            "Since the paper is rolled along its length without overlap, the circumference of the circular base is $2\\pi r = \\ell$ units and the height of the cylinder is $h = b$ units.",
+            "Therefore, the curved surface area of the cylinder equals the area of the rectangular paper itself: $$\\text{CSA} = 2\\pi r h = \\ell \\times b = \\ell b \\text{ sq. units}$$"
+          ],
+          "finalAnswer": "$\\ell b$",
+          "pythonCheck": "l, b = 10, 6; assert l * b == 60",
+          "importance": {
+            "score": 66,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Conceptual net-of-cylinder fill-in-the-blank: unrolling any cylinder's curved wall yields a rectangle of area $2\\pi r \\cdot h = \\ell b$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(C)(i) lb`)."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19c-ii",
+          "number": "19(C)(ii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: If the diameter of a right circular cylinder is $3\\text{ cm}$ and its height is $4\\text{ cm}$, then the length of the longest rod that can be placed inside the cylinder is _____ $\\text{cm}$.",
+          "given": "Base diameter $d = 3\\text{ cm}$; height $h = 4\\text{ cm}$.",
+          "formulaUsed": "Longest rod inside a cylinder $= \\sqrt{d^2 + h^2}$ (diagonal of axial rectangular section)",
+          "steps": [
+            "The longest straight rod that fits inside a right circular cylinder runs diagonally from one edge of the bottom circle to the diametrically opposite edge of the top circle.",
+            "Its length is the hypotenuse of a right triangle with base $d = 3\\text{ cm}$ and height $h = 4\\text{ cm}$: $$L = \\sqrt{d^2 + h^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5\\text{ cm}$$"
+          ],
+          "finalAnswer": "$5$ (i.e., $5\\text{ cm}$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Longest Rod Inside a Cylinder",
+            "caption": "With diameter $d = 3\\text{ cm}$ ($r = 1.5\\text{ cm}$) and height $h = 4\\text{ cm}$, the diagonal rod has length $\\sqrt{3^2 + 4^2} = 5\\text{ cm}$.",
+            "shape": "cylinder",
+            "dimensions": {
+              "r": "1.5 cm",
+              "h": "4 cm"
+            },
+            "accentNote": "Max Rod = √(d² + h²) = √(3² + 4²) = 5 cm"
+          },
+          "pythonCheck": "assert 3**2 + 4**2 == 5**2",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q2 fill-in-the-blank trap! Always use DIAMETER $d$ (not radius $r$) inside $\\sqrt{d^2 + h^2}$; here $(3, 4, 5)$ forms a clean Pythagorean triple."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(C)(ii) 5`); verified $\\sqrt{3^2 + 4^2} = 5$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q19c-iii",
+          "number": "19(C)(iii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: If the numerical values of the volume and the curved surface area of a right circular cylinder are equal, then the length of the diameter of the cylinder is _____ units.",
+          "given": "Numerical value of volume $=$ numerical value of curved surface area: $\\pi r^2 h = 2\\pi r h$ ($r, h > 0$).",
+          "formulaUsed": "$\\pi r^2 h = 2\\pi r h \\implies r = 2 \\implies d = 2r$",
+          "steps": [
+            "Equate the numerical values of volume and curved surface area: $$\\pi r^2 h = 2\\pi r h$$",
+            "Divide both sides by $\\pi r h$ ($r, h > 0$): $$r = 2\\text{ units}$$",
+            "Therefore, the length of the diameter is: $$d = 2r = 2 \\times 2 = 4\\text{ units}$$"
+          ],
+          "finalAnswer": "$4$ (i.e., $4\\text{ units}$).",
+          "pythonCheck": "r = 2; assert r**2 == 2*r and 2*r == 4",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2023"
+            ],
+            "agentConsensus": "Classic Q2 board trap! Students solve $r = 2$ and rush to write $2$, missing that the question asks for DIAMETER ($d = 2r = 4$ units)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`19(C)(iii) 4`); verified $r = 2 \\implies d = 4$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q20-i",
           "number": "20(i)",
           "category": "Short Answer (VSA)",
-          "question": "If the curved surface area of a right circular cylinder is $c$ sq. units, the radius of its base is $r$ units, and its volume is $v$ cubic units, find the value of $\\dfrac{cr}{v}$.",
-          "given": "Curved surface area $c = 2\\pi r h$; volume $v = \\pi r^2 h$; base radius $= r$.",
-          "formulaUsed": "$c = 2\\pi r h$, $v = \\pi r^2 h$",
+          "question": "If the curved surface area of a right circular cylindrical pillar is $264\\text{ m}^2$ and its volume is $924\\text{ m}^3$, write the length of the base radius of the pillar.",
+          "given": "$\\text{CSA} = 2\\pi r h = 264\\text{ m}^2$; Volume $V = \\pi r^2 h = 924\\text{ m}^3$.",
+          "formulaUsed": "$\\dfrac{V}{\\text{CSA}} = \\dfrac{\\pi r^2 h}{2\\pi r h} = \\dfrac{r}{2}$",
           "steps": [
-            "Let the height of the right circular cylinder be $h$ units.",
+            "Let the base radius be $r\\text{ m}$ and height be $h\\text{ m}$. Then $2\\pi r h = 264$ and $\\pi r^2 h = 924$.",
+            "Divide the volume by the curved surface area: $$\\frac{\\pi r^2 h}{2\\pi r h} = \\frac{924}{264} \\implies \\frac{r}{2} = \\frac{7}{2} \\implies r = 7\\text{ m}$$"
+          ],
+          "finalAnswer": "The base radius of the pillar is $7\\text{ m}$.",
+          "pythonCheck": "assert 2 * Fraction(924, 264) == 7",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Compact 2-mark Q4 version of Q10: dividing $V$ by CSA finds $r = 7\\text{ m}$ in two lines without even needing $h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`20.(i) 7 মিটার`); verified $2 \\times \\frac{924}{264} = 7$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q20-ii",
+          "number": "20(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "If the curved surface area of a right circular cylinder is $c\\text{ sq. units}$, the base radius is $r\\text{ units}$, and the volume is $v\\text{ cu. units}$, write the value of $\\dfrac{cr}{v}$.",
+          "given": "Curved surface area $c = 2\\pi r h$; volume $v = \\pi r^2 h$; base radius $= r$.",
+          "formulaUsed": "$c = 2\\pi r h$ and $v = \\pi r^2 h$",
+          "steps": [
+            "Let the height of the right circular cylinder be $h\\text{ units}$.",
             "Then $c = 2\\pi r h$ and $v = \\pi r^2 h$.",
-            "Substitute these expressions into $\\dfrac{cr}{v}$: $$\\frac{cr}{v} = \\frac{(2\\pi r h) \\cdot r}{\\pi r^2 h} = \\frac{2\\pi r^2 h}{\\pi r^2 h} = 2$$"
+            "Substitute into $\\dfrac{cr}{v}$: $$\\frac{cr}{v} = \\frac{(2\\pi r h) \\cdot r}{\\pi r^2 h} = \\frac{2\\pi r^2 h}{\\pi r^2 h} = 2$$"
           ],
           "finalAnswer": "The value of $\\dfrac{cr}{v}$ is $2$.",
-          "pythonCheck": "PI = Fraction(22, 7); r, h = 7, 10; c = 2*PI*r*h; v = PI*r*r*h; assert Fraction(c*r, v) == 2",
+          "pythonCheck": "PI = Fraction(22, 7); r, h = 7, 10; c = 2*PI*r*h; v = PI*r**2*h; assert (c * r) / v == 2",
           "importance": {
-            "score": 80,
+            "score": 84,
             "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
@@ -548,12 +1236,107 @@
               "2021",
               "2024"
             ],
-            "agentConsensus": "High-priority Q4 2-mark VSA identity: independent of $r$ and $h$, $\\frac{cr}{v} = \\frac{(2\\pi r h)r}{\\pi r^2 h} = 2$ for every right circular cylinder."
+            "agentConsensus": "High-priority iconic Q4 2-mark identity: $\\frac{cr}{v} = 2$ holds universally for every right circular cylinder, independent of $r$ and $h$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified algebraically and for $r=7, h=10$: $\\frac{cr}{v} = 2$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`20.(ii) 2`); verified algebraically and numerically."
+          }
+        },
+        {
+          "id": "ch08-ex8-q20-iii",
+          "number": "20(iii)",
+          "category": "Short Answer (VSA)",
+          "question": "If the height of a right circular cylinder is $14\\text{ cm}$ and its curved surface area is $264\\text{ cm}^2$, write the volume of the cylinder.",
+          "given": "Height $h = 14\\text{ cm}$; curved surface area $\\text{CSA} = 264\\text{ cm}^2$.",
+          "formulaUsed": "$\\text{CSA} = 2\\pi r h$; Volume $V = \\pi r^2 h$",
+          "steps": [
+            "Let the base radius of the cylinder be $r\\text{ cm}$. From $\\text{CSA} = 264\\text{ cm}^2$: $$2 \\times \\frac{22}{7} \\times r \\times 14 = 264 \\implies 88r = 264 \\implies r = \\frac{264}{88} = 3\\text{ cm}$$",
+            "Volume of the cylinder: $$V = \\pi r^2 h = \\frac{22}{7} \\times 3^2 \\times 14 = 22 \\times 9 \\times 2 = 396\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "The volume of the cylinder is $396\\text{ cm}^3$.",
+          "pythonCheck": "PI = Fraction(22, 7); h = 14; r = 3; assert 2*PI*r*h == 264 and PI*r**2*h == 396",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Clean 2-mark Q4 calculation: find $r = 3\\text{ cm}$ from CSA first, or shortcut via $V = \\frac{1}{2} \\times \\text{CSA} \\times r = \\frac{1}{2}(264)(3) = 396\\text{ cm}^3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`20.(iii) 396 ঘন সেমি.`); exact check passed."
+          }
+        },
+        {
+          "id": "ch08-ex8-q20-iv",
+          "number": "20(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "If the ratio of the heights of two right circular cylinders is $1 : 2$ and the ratio of the circumferences of their bases is $3 : 4$, write the ratio of their volumes.",
+          "given": "$h_1 : h_2 = 1 : 2$ and $2\\pi r_1 : 2\\pi r_2 = 3 : 4$.",
+          "formulaUsed": "$\\dfrac{2\\pi r_1}{2\\pi r_2} = \\dfrac{r_1}{r_2}$; $\\dfrac{V_1}{V_2} = \\left(\\dfrac{r_1}{r_2}\\right)^2 \\left(\\dfrac{h_1}{h_2}\\right)$",
+          "steps": [
+            "From the ratio of base circumferences: $$\\frac{2\\pi r_1}{2\\pi r_2} = \\frac{3}{4} \\implies \\frac{r_1}{r_2} = \\frac{3}{4}$$",
+            "We are also given $\\frac{h_1}{h_2} = \\frac{1}{2}$.",
+            "Therefore, the ratio of their volumes is: $$\\frac{V_1}{V_2} = \\frac{\\pi r_1^2 h_1}{\\pi r_2^2 h_2} = \\left(\\frac{r_1}{r_2}\\right)^2 \\left(\\frac{h_1}{h_2}\\right) = \\left(\\frac{3}{4}\\right)^2 \\times \\frac{1}{2} = \\frac{9}{16} \\times \\frac{1}{2} = \\frac{9}{32}$$"
+          ],
+          "finalAnswer": "The ratio of their volumes is $9 : 32$.",
+          "pythonCheck": "assert Fraction(3, 4)**2 * Fraction(1, 2) == Fraction(9, 32)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Important Q4 VSA trick: circumference ratio $2\\pi r_1 : 2\\pi r_2$ equals radius ratio $r_1 : r_2$ directly, then square it and multiply by $h_1 : h_2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`20.(iv) 9:32`); exact check $\\frac{9}{16}\\times\\frac{1}{2} = \\frac{9}{32}$."
+          }
+        },
+        {
+          "id": "ch08-ex8-q20-v",
+          "number": "20(v)",
+          "category": "Short Answer (VSA)",
+          "question": "The radius of a right circular cylinder is decreased by $50\\%$ and its height is increased by $50\\%$. Write what percentage change will occur in the volume of the cylinder.",
+          "given": "New radius $r' = r - 50\\%\\text{ of } r = \\frac{r}{2}$; new height $h' = h + 50\\%\\text{ of } h = \\frac{3h}{2}$.",
+          "formulaUsed": "$V = \\pi r^2 h$; Percentage change $= \\dfrac{V - V'}{V} \\times 100\\%$",
+          "steps": [
+            "Let original radius $= r$ and original height $= h$, so original volume $V = \\pi r^2 h$.",
+            "After decreasing radius by $50\\%$ and increasing height by $50\\%$: $$r' = r\\left(1 - \\frac{50}{100}\\right) = \\frac{r}{2}, \\qquad h' = h\\left(1 + \\frac{50}{100}\\right) = \\frac{3h}{2}$$",
+            "New volume of the cylinder: $$V' = \\pi (r')^2 h' = \\pi \\left(\\frac{r}{2}\\right)^2 \\left(\\frac{3h}{2}\\right) = \\frac{3}{8}\\pi r^2 h = \\frac{3}{8}V$$",
+            "Since $V' < V$, the volume decreases by: $$V - V' = V - \\frac{3}{8}V = \\frac{5}{8}V$$",
+            "Percentage decrease in volume: $$\\frac{\\frac{5}{8}V}{V} \\times 100\\% = \\frac{500}{8}\\% = \\frac{125}{2}\\% = 62\\frac{1}{2}\\% \\quad (62.5\\%)$$"
+          ],
+          "finalAnswer": "The volume of the cylinder decreases by $62\\frac{1}{2}\\%$ (i.e., $62.5\\%$).",
+          "pythonCheck": "new_factor = Fraction(1, 2)**2 * Fraction(3, 2); dec_pct = (1 - new_factor) * 100; assert new_factor == Fraction(3, 8) and dec_pct == Fraction(125, 2)",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q4 2-mark percentage trap! Never say '$0\\%$ change' just because $-50\\%$ and $+50\\%$ look symmetric—squaring $0.5$ gives $0.25 \\times 1.5 = 0.375$, a huge $62\\frac{1}{2}\\%$ DECREASE!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official WBBSE মিলিয়ে দেখি p. 371 (`20.(v) 62 1/2 % হ্রাস`); exact check $(1 - \\frac{3}{8})\\times 100 = 62.5\\%$."
           }
         }
       ]

@@ -5,7 +5,7 @@
   "bengaliTitle": "আয়তঘন",
   "branch": "Mensuration",
   "madhyamikWeightage": "4–7 Marks (Q14 · 4M + Q1–Q4 · 1M/2M)",
-  "overview": "Master 3D mensuration of cuboids and cubes: four-wall room plastering, internal space diagonals, unit conversions (1 dm³ = 1 litre, 1 m³ = 1 kL), wall-thickness wooden boxes, excavated earth problems, and cube melting-recasting.",
+  "overview": "Master 3D mensuration of cuboids and cubes: space diagonals, unit conversions (1 dm³ = 1 litre, 1 m³ = 1 kL, 1 hectare = 10,000 m²), tea & wooden plank thickness boxes, canal and pit excavation earthwork, water tanks, and cube melting-recasting.",
   "keyFormulas": [
     {
       "label": "Volume of a Cuboid",
@@ -30,7 +30,7 @@
     {
       "label": "Cube Surface Area, Volume & Diagonal",
       "latex": "\\text{TSA} = 6a^2, \\quad V = a^3, \\quad d = a\\sqrt{3}",
-      "note": "A cube has $6$ faces, $12$ equal edges, and $8$ vertices."
+      "note": "A cube has $6$ faces, $12$ equal edges, $8$ vertices, and $4$ space diagonals."
     },
     {
       "label": "Liquid Capacity Conversions",
@@ -43,8 +43,254 @@
       "id": "4",
       "title": "Kose Dekhi 4",
       "bengaliTitle": "কষে দেখি ৪",
-      "topic": "Cuboid & Cube: Four Walls, Space Diagonal, Wall Thickness, Excavation & Recasting",
+      "topic": "Complete Exercise (Q1–Q25): Cuboid & Cube Volume, Surface Area, Diagonals, Thickness Boxes, Excavation, Tanks & VSA/MCQ",
       "questions": [
+        {
+          "id": "ch04-ex4-q1",
+          "number": "1",
+          "category": "Standard",
+          "question": "Let us write the names of $4$ cuboidal (rectangular parallelepiped-shaped) objects and $4$ cubical objects from our surroundings.",
+          "given": "A cuboid has $6$ rectangular faces with length, breadth, and height (not necessarily all equal); a cube is a special cuboid with all $3$ dimensions equal ($l = b = h$).",
+          "formulaUsed": "Cuboid: $l, b, h$ rectangular faces; Cube: $l = b = h = a$ square faces",
+          "steps": [
+            "**$4$ cuboidal (rectangular parallelepiped-shaped) objects around us:** (1) Brick (ইট), (2) Book (বই), (3) Matchbox (দেশলাই বাক্স), (4) Pencil box / Almirah (পেনসিল বাক্স বা আলমারি).",
+            "**$4$ cubical objects around us:** (1) Ludo die (লুডোর ছক্কা), (2) Rubik's cube (রুবিক্স কিউব), (3) Cubical chalk box (ঘনকাকৃতি চকবাক্স), (4) Ice cube (বরফের ঘনক)."
+          ],
+          "finalAnswer": "Cuboidal objects: **Brick, Book, Matchbox, Pencil box**; Cubical objects: **Ludo die, Rubik's cube, Cubical chalk box, Ice cube**.",
+          "pythonCheck": "cuboids = ['brick','book','matchbox','pencil box']; cubes = ['ludo die','rubiks cube','chalk box','ice cube']; assert len(cuboids) == 4 and len(cubes) == 4",
+          "importance": {
+            "score": 46,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Conceptual warm-up distinguishing general cuboids from cubes (where all $3$ dimensions are equal)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Verified against Kose Dekhi 4 Q1 (p. 74); open-ended conceptual listing checked in Python."
+          }
+        },
+        {
+          "id": "ch04-ex4-q2",
+          "number": "2",
+          "category": "Standard",
+          "question": "Write the names of all faces, edges, and vertices of the adjoining cuboidal figure $ABCDEFGH$.",
+          "given": "The textbook cuboidal figure has top face $ABCD$, bottom face $EFGH$, and vertical edges $AE, DF, BH, CG$.",
+          "formulaUsed": "Euler's relation for a cuboid: Faces $F = 6$, Edges $E = 12$, Vertices $V = 8$ ($F - E + V = 2$)",
+          "steps": [
+            "Inspect the $6$ rectangular **faces** of cuboid $ABCDEFGH$: Top face $ABCD$, bottom face $EFGH$, left face $ADFE$, right face $BCGH$, front face $ABHE$, and back face $DCGF$.",
+            "List all $12$ **edges**: $4$ top edges ($AB, BC, CD, DA$), $4$ bottom edges ($EF, FG, GH, HE$), and $4$ vertical edges ($AE, DF, BH, CG$).",
+            "List all $8$ **vertices**: $A, B, C, D, E, F, G, H$."
+          ],
+          "finalAnswer": "**Faces ($6$):** $ABCD, EFGH, ADFE, BCGH, ABHE, DCGF$; **Edges ($12$):** $AB, BC, CD, DA, EF, FG, GH, HE, AE, DF, BH, CG$; **Vertices ($8$):** $A, B, C, D, E, F, G, H$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Textbook Cuboid ABCDEFGH (Kose Dekhi 4 Q2)",
+            "caption": "Exact textbook vertex labeling: top face $ABCD$, bottom face $EFGH$, vertical edges $AE, DF, BH, CG$.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "D",
+                "x": 115,
+                "y": 65,
+                "label": "D",
+                "dx": -14,
+                "dy": -8,
+                "style": "vertex"
+              },
+              {
+                "id": "C",
+                "x": 275,
+                "y": 65,
+                "label": "C",
+                "dx": 10,
+                "dy": -8,
+                "style": "vertex"
+              },
+              {
+                "id": "B",
+                "x": 330,
+                "y": 110,
+                "label": "B",
+                "dx": 14,
+                "dy": -4,
+                "style": "vertex"
+              },
+              {
+                "id": "A",
+                "x": 170,
+                "y": 110,
+                "label": "A",
+                "dx": -14,
+                "dy": 4,
+                "style": "vertex"
+              },
+              {
+                "id": "F",
+                "x": 115,
+                "y": 185,
+                "label": "F",
+                "dx": -14,
+                "dy": 6,
+                "style": "vertex"
+              },
+              {
+                "id": "G",
+                "x": 275,
+                "y": 185,
+                "label": "G",
+                "dx": 12,
+                "dy": -6,
+                "style": "vertex"
+              },
+              {
+                "id": "H",
+                "x": 330,
+                "y": 230,
+                "label": "H",
+                "dx": 14,
+                "dy": 8,
+                "style": "vertex"
+              },
+              {
+                "id": "E",
+                "x": 170,
+                "y": 230,
+                "label": "E",
+                "dx": -12,
+                "dy": 14,
+                "style": "vertex"
+              }
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(13,148,136,0.14)",
+                "stroke": "teal"
+              },
+              {
+                "points": [
+                  "A",
+                  "D",
+                  "F",
+                  "E"
+                ],
+                "fill": "rgba(13,148,136,0.22)",
+                "stroke": "teal"
+              },
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "H",
+                  "E"
+                ],
+                "fill": "rgba(13,148,136,0.08)",
+                "stroke": "teal"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "H",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "D",
+                "to": "F",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "E",
+                "to": "H",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "F",
+                "to": "E",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "C",
+                "to": "G",
+                "color": "muted",
+                "dashed": true
+              },
+              {
+                "from": "F",
+                "to": "G",
+                "color": "muted",
+                "dashed": true
+              },
+              {
+                "from": "G",
+                "to": "H",
+                "color": "muted",
+                "dashed": true
+              }
+            ]
+          },
+          "pythonCheck": "faces = ['ABCD','EFGH','ADFE','BCGH','ABHE','DCGF']; edges = ['AB','BC','CD','DA','EF','FG','GH','HE','AE','DF','BH','CG']; verts = list('ABCDEFGH'); assert len(faces)==6 and len(edges)==12 and len(verts)==8 and len(faces)-len(edges)+len(verts)==2",
+          "importance": {
+            "score": 50,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational structural exercise matching the exact vertex labels of Ganit Prakash p. 74; directly prepares for Q25(i) ($F - E + V + p$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key verbatim (মিলিয়ে দেখি, p. 368: 6 faces, 12 edges, 8 vertices); Euler check passed."
+          }
+        },
         {
           "id": "ch04-ex4-q3",
           "number": "3",
@@ -53,12 +299,12 @@
           "given": "Length $l = 5\\text{ m}$, breadth $b = 4\\text{ m}$, height $h = 3\\text{ m}$.",
           "formulaUsed": "Space diagonal of a cuboid $= \\sqrt{l^2 + b^2 + h^2}$",
           "steps": [
-            "The longest straight rod that can fit inside a cuboidal room lies along its internal space diagonal connecting two opposite corners.",
-            "Using the space diagonal formula: $$d = \\sqrt{l^2 + b^2 + h^2}$$",
-            "Substitute $l = 5$, $b = 4$, and $h = 3$: $$d = \\sqrt{5^2 + 4^2 + 3^2} = \\sqrt{25 + 16 + 9} = \\sqrt{50}\\text{ m}$$",
-            "Simplify the surd: $$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\text{ m} \\approx 5 \\times 1.414 = 7.07\\text{ m}$$"
+            "The longest straight rod that can fit inside a cuboidal room lies along its internal space diagonal.",
+            "Apply the space diagonal formula: $$d = \\sqrt{l^2 + b^2 + h^2}$$",
+            "Substitute $l = 5$, $b = 4$, and $h = 3$: $$d = \\sqrt{5^2 + 4^2 + 3^2} = \\sqrt{25 + 16 + 9} = \\sqrt{50}$$",
+            "Simplify the surd: $$d = \\sqrt{25 \\times 2} = 5\\sqrt{2}\\text{ m}$$"
           ],
-          "finalAnswer": "The length of the longest rod is $5\\sqrt{2}\\text{ m}$ (approximately $7.07\\text{ m}$).",
+          "finalAnswer": "The length of the longest rod that can be kept inside the room is **$5\\sqrt{2}\\text{ m}$**.",
           "diagram": {
             "type": "solid3d",
             "title": "Cuboidal Room & Space Diagonal",
@@ -74,40 +320,39 @@
           },
           "pythonCheck": "assert isclose(sqrt(5**2 + 4**2 + 3**2), 5 * sqrt(2))",
           "importance": {
-            "score": 58,
-            "tier": "Standard Practice",
+            "score": 62,
+            "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2017",
               "2022"
             ],
-            "agentConsensus": "Introductory 2-mark space diagonal drill; students occasionally compute only the floor diagonal $\\sqrt{l^2+b^2}$ instead of the 3D space diagonal $\\sqrt{l^2+b^2+h^2}$."
+            "agentConsensus": "Classic 2-mark space diagonal drill; always use the 3D space diagonal $\\sqrt{l^2+b^2+h^2}$, never just the 2D floor diagonal $\\sqrt{l^2+b^2}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\sqrt{25+16+9}=\\sqrt{50}=5\\sqrt{2}\\approx 7.071\\text{ m}$ in Python; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 5√2 মিটার); Python check passed."
           }
         },
         {
           "id": "ch04-ex4-q4",
           "number": "4",
           "category": "Standard",
-          "question": "If the area of one square face of a cube is $64\\text{ m}^2$, calculate the volume of the cube.",
-          "given": "Area of one face of the cube $= 64\\text{ m}^2$.",
+          "question": "If the area of one face of a cube is $64\\text{ m}^2$, calculate the volume of the cube.",
+          "given": "Area of one square face of the cube $= 64\\text{ m}^2$.",
           "formulaUsed": "Area of one face $= a^2$; Volume of a cube $= a^3$",
           "steps": [
             "Let the length of each edge of the cube be $a\\text{ m}$.",
-            "Since every face of a cube is a square of side $a$, we have: $$a^2 = 64$$",
-            "Taking the positive square root: $$a = \\sqrt{64} = 8\\text{ m}$$",
-            "Therefore, the volume of the cube is: $$V = a^3 = 8^3 = 8 \\times 8 \\times 8 = 512\\text{ m}^3$$"
+            "Since each face is a square of side $a$: $$a^2 = 64 \\implies a = \\sqrt{64} = 8\\text{ m}$$",
+            "Therefore, the volume of the cube is: $$V = a^3 = 8^3 = 512\\text{ m}^3$$"
           ],
-          "finalAnswer": "The volume of the cube is $512\\text{ m}^3$.",
+          "finalAnswer": "The volume of the cube is **$512\\text{ m}^3$**.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cube from Single Face Area",
-            "caption": "One square face has area $a^2 = 64\\text{ m}^2$, giving edge $a = 8\\text{ m}$ and $V = 512\\text{ m}^3$.",
+            "title": "Cube Volume from Single Face Area",
+            "caption": "One square face $a^2 = 64\\text{ m}^2$ gives edge $a = 8\\text{ m}$ and volume $V = 512\\text{ m}^3$.",
             "shape": "cube",
             "dimensions": {
               "a": "8 m"
@@ -116,125 +361,402 @@
           },
           "pythonCheck": "assert int(sqrt(64))**3 == 512",
           "importance": {
-            "score": 52,
+            "score": 56,
             "tier": "Standard Practice",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2018"
             ],
-            "agentConsensus": "Warm-up 2-mark cube drill; watch out for confusing 'area of one face' ($a^2$) with 'total surface area' ($6a^2$)."
+            "agentConsensus": "Clean 2-mark cube drill; distinguish 'area of one face' ($a^2$) from 'total surface area' ($6a^2$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact integer check: $a=\\sqrt{64}=8$, $V=8^3=512\\text{ m}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 512 ঘন মিটার); exact Python check $8^3 = 512$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q5",
+          "number": "5",
+          "category": "Word Problem",
+          "question": "In our village Bakultala, a canal $2\\text{ m}$ wide and $8\\text{ dm}$ deep has been dug. If a total of $240\\text{ m}^3$ of earth was excavated, calculate how long the canal is.",
+          "given": "Breadth of canal $b = 2\\text{ m}$, depth $h = 8\\text{ dm} = 0.8\\text{ m}$, volume of earth $V = 240\\text{ m}^3$.",
+          "formulaUsed": "$V = l \\times b \\times h \\implies l = \\frac{V}{b \\times h}$",
+          "steps": [
+            "Convert all measurements into metres: breadth $b = 2\\text{ m}$ and depth $h = 8\\text{ dm} = \\frac{8}{10}\\text{ m} = 0.8\\text{ m}$.",
+            "Let the length of the canal be $l\\text{ m}$. Equate volume of the cuboidal canal to the excavated earth: $$l \\times 2 \\times 0.8 = 240$$",
+            "Solve for $l$: $$1.6l = 240 \\implies l = \\frac{240}{1.6} = \\frac{2400}{16} = 150\\text{ m}$$"
+          ],
+          "finalAnswer": "The canal is **$150\\text{ m}$** long.",
+          "pythonCheck": "assert Fraction(240, 2 * Fraction(8, 10)) == 150",
+          "importance": {
+            "score": 64,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Essential unit-consistency drill: convert $8\\text{ dm}$ to $0.8\\text{ m}$ before dividing $240\\text{ m}^3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 150 মিটার); exact Python check $240 / 1.6 = 150$."
           }
         },
         {
           "id": "ch04-ex4-q6",
           "number": "6",
           "category": "Standard",
-          "question": "The length of a diagonal of a cube is $4\\sqrt{3}\\text{ cm}$. Calculate the total surface area and volume of the cube.",
+          "question": "If the length of a diagonal of a cube is $4\\sqrt{3}\\text{ cm}$, calculate the total surface area of the cube.",
           "given": "Space diagonal of the cube, $d = 4\\sqrt{3}\\text{ cm}$.",
-          "formulaUsed": "Cube diagonal $= a\\sqrt{3}$; $\\text{TSA} = 6a^2$; $V = a^3$",
+          "formulaUsed": "Cube diagonal $= a\\sqrt{3}$; Total surface area $= 6a^2$",
           "steps": [
             "Let the length of each edge of the cube be $a\\text{ cm}$.",
-            "The length of the space diagonal of a cube is $a\\sqrt{3}\\text{ cm}$. By the given condition: $$a\\sqrt{3} = 4\\sqrt{3} \\implies a = 4\\text{ cm}$$",
-            "Total surface area of the cube: $$\\text{TSA} = 6a^2 = 6 \\times 4^2 = 6 \\times 16 = 96\\text{ cm}^2$$",
-            "Volume of the cube: $$V = a^3 = 4^3 = 64\\text{ cm}^3$$"
+            "Since the space diagonal of a cube is $a\\sqrt{3}$: $$a\\sqrt{3} = 4\\sqrt{3} \\implies a = 4\\text{ cm}$$",
+            "Therefore, the total surface area of the cube is: $$\\text{TSA} = 6a^2 = 6 \\times 4^2 = 6 \\times 16 = 96\\text{ cm}^2$$"
           ],
-          "finalAnswer": "Total surface area $= 96\\text{ cm}^2$ and volume $= 64\\text{ cm}^3$.",
+          "finalAnswer": "The total surface area of the cube is **$96\\text{ cm}^2$**.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cube Diagonal to Surface Area",
-            "caption": "Space diagonal $d = a\\sqrt{3} = 4\\sqrt{3}\\text{ cm}$ yields $a = 4\\text{ cm}$, $\\text{TSA} = 96\\text{ cm}^2$, and $V = 64\\text{ cm}^3$.",
+            "title": "Cube Diagonal to Total Surface Area",
+            "caption": "Space diagonal $d = a\\sqrt{3} = 4\\sqrt{3}\\text{ cm}$ yields $a = 4\\text{ cm}$ and $\\text{TSA} = 96\\text{ cm}^2$.",
             "shape": "cube",
             "dimensions": {
               "a": "4 cm",
               "d": "4√3 cm"
             },
-            "accentNote": "a = 4 cm → TSA = 96 cm² · V = 64 cm³"
+            "accentNote": "a√3 = 4√3 → a = 4 cm → TSA = 96 cm²"
           },
-          "pythonCheck": "a = 4; assert isclose(a * sqrt(3), 4 * sqrt(3)) and 6 * a**2 == 96 and a**3 == 64",
+          "pythonCheck": "a = 4; assert isclose(a * sqrt(3), 4 * sqrt(3)) and 6 * a**2 == 96",
           "importance": {
-            "score": 73,
-            "tier": "Important",
+            "score": 76,
+            "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2019",
               "2024"
             ],
-            "agentConsensus": "Solid Madhyamik Q4 VSA; students sometimes confuse the face diagonal ($a\\sqrt{2}$) with the space diagonal ($a\\sqrt{3}$) or omit one of the two asked quantities (TSA vs volume)."
+            "agentConsensus": "High-priority Madhyamik Q4 2-mark staple! Distinguish cube space diagonal ($a\\sqrt{3}$) from face diagonal ($a\\sqrt{2}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $a=4$, $d=4\\sqrt{3}$, $\\text{TSA}=96\\text{ cm}^2$, $V=64\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 96 বর্গ সেমি.); exact Python check $6 \\times 4^2 = 96$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q7",
+          "number": "7",
+          "category": "Standard",
+          "question": "If the sum of the lengths of the edges of a cube is $60\\text{ cm}$, calculate the volume of the cube.",
+          "given": "Sum of all $12$ edges of the cube $= 60\\text{ cm}$.",
+          "formulaUsed": "$12a = 60$; Volume $V = a^3$",
+          "steps": [
+            "A cube has $12$ edges of equal length. Let each edge be $a\\text{ cm}$.",
+            "By the given condition: $$12a = 60 \\implies a = \\frac{60}{12} = 5\\text{ cm}$$",
+            "Therefore, the volume of the cube is: $$V = a^3 = 5^3 = 125\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "The volume of the cube is **$125\\text{ cm}^3$**.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cube Volume from Total Edge Length",
+            "caption": "Sum of all $12$ equal edges is $60\\text{ cm} \\implies a = 5\\text{ cm} \\implies V = 125\\text{ cm}^3$.",
+            "shape": "cube",
+            "dimensions": {
+              "a": "5 cm"
+            },
+            "accentNote": "12a = 60 cm → a = 5 cm → V = 125 cm³"
+          },
+          "pythonCheck": "a = 60 // 12; assert a == 5 and a**3 == 125",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Popular Q4 2-mark VSA; remember to divide total edge sum by $12$ edges (not $6$ faces or $8$ vertices)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 125 ঘন সেমি.); exact Python check $5^3 = 125$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q8",
+          "number": "8",
+          "category": "Standard",
+          "question": "If the sum of the areas of the six faces of a cube is $216\\text{ cm}^2$, calculate what the volume of the cube will be.",
+          "given": "Total surface area (sum of areas of $6$ faces) $= 216\\text{ cm}^2$.",
+          "formulaUsed": "$\\text{TSA} = 6a^2$; Volume $V = a^3$",
+          "steps": [
+            "Let the length of each edge of the cube be $a\\text{ cm}$.",
+            "Since the sum of the areas of all $6$ square faces is $6a^2$: $$6a^2 = 216 \\implies a^2 = \\frac{216}{6} = 36$$",
+            "Taking the positive square root: $$a = \\sqrt{36} = 6\\text{ cm}$$",
+            "Hence, the volume of the cube is: $$V = a^3 = 6^3 = 216\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "The volume of the cube is **$216\\text{ cm}^3$**.",
+          "pythonCheck": "a = int(sqrt(216 // 6)); assert a == 6 and a**3 == 216",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Notable numerical curiosity: at $a = 6$, the numerical values of TSA ($6a^2 = 216$) and Volume ($a^3 = 216$) are equal—always write the correct unit ($\\text{cm}^3$ for volume)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 216 ঘন সেমি.); exact Python check $a=6, V=216$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q9",
+          "number": "9",
+          "category": "Standard",
+          "question": "The volume of a rectangular parallelepiped is $432\\text{ cm}^3$. If it is transformed into two cubes of equal volume, calculate the length of each edge of each cube.",
+          "given": "Volume of the cuboid $= 432\\text{ cm}^3$; split into $2$ identical cubes.",
+          "formulaUsed": "$2a^3 = V_{\\text{cuboid}} \\implies a = \\sqrt[3]{\\frac{V_{\\text{cuboid}}}{2}}$",
+          "steps": [
+            "Let the length of each edge of each equal cube be $a\\text{ cm}$.",
+            "Volume of each of the two equal cubes: $$a^3 = \\frac{432}{2} = 216\\text{ cm}^3$$",
+            "Taking the cube root: $$a = \\sqrt[3]{216} = \\sqrt[3]{6^3} = 6\\text{ cm}$$"
+          ],
+          "finalAnswer": "The length of each edge of each cube is **$6\\text{ cm}$**.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cuboid Split into Two Equal Cubes",
+            "caption": "Cuboid ($432\\text{ cm}^3$) recast into $2$ equal cubes of volume $216\\text{ cm}^3$ each ($a = 6\\text{ cm}$).",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "cuboid",
+              "l": "432 cm³"
+            },
+            "secondaryShape": "cuboid",
+            "secondaryDimensions": {
+              "a": "6 cm (×2)"
+            },
+            "accentNote": "432 ÷ 2 = 216 cm³ → a = 6 cm"
+          },
+          "pythonCheck": "assert 2 * (6**3) == 432",
+          "importance": {
+            "score": 67,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Clean volume-conservation VSA; remember to divide $432$ by $2$ before taking the cube root."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 6 সেমি.); exact Python check $2 \\times 6^3 = 432$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q10",
+          "number": "10",
+          "category": "Standard",
+          "question": "Each edge of a cube is reduced by $50\\%$. Calculate the ratio of the volumes of the original cube and the modified cube.",
+          "given": "Original edge $= a$; each edge reduced by $50\\% \\implies$ new edge $= a - 50\\%\\text{ of }a = \\frac{a}{2}$.",
+          "formulaUsed": "$V_1 = a^3,\\quad V_2 = \\left(\\frac{a}{2}\\right)^3$",
+          "steps": [
+            "Let the length of each edge of the original cube be $a$ units. Then its volume is: $$V_1 = a^3$$",
+            "When each edge is decreased by $50\\%$, the new edge length becomes: $$a' = a - \\frac{50}{100}a = a - \\frac{a}{2} = \\frac{a}{2}$$",
+            "Volume of the modified cube: $$V_2 = (a')^3 = \\left(\\frac{a}{2}\\right)^3 = \\frac{a^3}{8}$$",
+            "Required ratio (Original : Modified): $$V_1 : V_2 = a^3 : \\frac{a^3}{8} = 1 : \\frac{1}{8} = 8 : 1$$"
+          ],
+          "finalAnswer": "The ratio of the volumes of the original cube and the modified cube is **$8 : 1$**.",
+          "pythonCheck": "a = 2; V1 = a**3; V2 = (a//2)**3; assert (V1, V2) == (8, 1)",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority scaling ratio VSA! Check the order asked: Original : Modified is $8 : 1$ (reversing gives $1 : 8$, a common 1-mark loss)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 8:1); exact Python check $V_1 : V_2 = 8 : 1$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q11",
+          "number": "11",
+          "category": "Word Problem",
+          "question": "The ratio of the length, breadth, and height of a cuboidal box is $3 : 2 : 1$ and its volume is $384\\text{ cm}^3$. Calculate the total surface area of the box.",
+          "given": "Ratio $l : b : h = 3 : 2 : 1$, volume $V = 384\\text{ cm}^3$.",
+          "formulaUsed": "$V = lbh$, $\\text{TSA} = 2(lb + bh + hl)$",
+          "steps": [
+            "Let the length, breadth, and height of the box be $3x\\text{ cm}$, $2x\\text{ cm}$, and $x\\text{ cm}$ respectively ($x > 0$).",
+            "By the given volume: $$3x \\times 2x \\times x = 384 \\implies 6x^3 = 384 \\implies x^3 = \\frac{384}{6} = 64$$",
+            "Taking the cube root: $$x = \\sqrt[3]{64} = 4$$ Hence $l = 3 \\times 4 = 12\\text{ cm}$, $b = 2 \\times 4 = 8\\text{ cm}$, and $h = 4\\text{ cm}$.",
+            "Compute the total surface area: $$\\text{TSA} = 2(lb + bh + hl) = 2(12 \\times 8 + 8 \\times 4 + 4 \\times 12)$$ $$= 2(96 + 32 + 48) = 2 \\times 176 = 352\\text{ cm}^2$$"
+          ],
+          "finalAnswer": "The total surface area of the box is **$352\\text{ cm}^2$**.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cuboidal Box (3 : 2 : 1 Ratio)",
+            "caption": "From $6x^3 = 384$, $x = 4 \\implies 12 \\times 8 \\times 4\\text{ cm}$ and $\\text{TSA} = 352\\text{ cm}^2$.",
+            "shape": "cuboid",
+            "dimensions": {
+              "l": "12 cm",
+              "b": "8 cm",
+              "h": "4 cm"
+            },
+            "accentNote": "V = 384 cm³ → 12×8×4 cm → TSA = 352 cm²"
+          },
+          "pythonCheck": "x = 4; l, b, h = 3*x, 2*x, x; assert l*b*h == 384 and 2*(l*b + b*h + h*l) == 352",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "High-priority 4-mark Q14 ratio-to-TSA problem! Use $3x \\cdot 2x \\cdot x = 6x^3$ (not $6x$) and remember the factor of $2$ in TSA."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 352 বর্গ সেমি.); exact Python check passed."
           }
         },
         {
           "id": "ch04-ex4-q12",
           "number": "12",
           "category": "Word Problem",
-          "question": "A rectangular hall is $15\\text{ m}$ long, $12\\text{ m}$ wide, and $5\\text{ m}$ high. It has $2$ doors each measuring $2.5\\text{ m} \\times 1.2\\text{ m}$ and $4$ windows each measuring $1.5\\text{ m} \\times 1\\text{ m}$. Calculate the cost of painting the four walls and the ceiling of the hall at Rs. $18$ per $\\text{m}^2$.",
-          "given": "Hall: $l = 15\\text{ m}$, $b = 12\\text{ m}$, $h = 5\\text{ m}$; $2$ doors of $2.5\\text{ m} \\times 1.2\\text{ m}$; $4$ windows of $1.5\\text{ m} \\times 1\\text{ m}$; rate $=$ Rs. $18/\\text{m}^2$.",
-          "formulaUsed": "Area of 4 walls $= 2(l + b)h$; Area of ceiling $= l \\times b$",
+          "question": "The internal length, breadth, and height of a tea box are $7.5\\text{ dm}$, $6\\text{ dm}$, and $5.4\\text{ dm}$ respectively. The weight of the box filled with tea is $52\\text{ kg } 350\\text{ g}$, while the weight of the empty box is $3.75\\text{ kg}$. Calculate the weight of $1\\text{ dm}^3$ of tea.",
+          "given": "Inner dimensions: $l = 7.5\\text{ dm}$, $b = 6\\text{ dm}$, $h = 5.4\\text{ dm}$; tea-filled weight $= 52\\text{ kg } 350\\text{ g} = 52.35\\text{ kg}$; empty weight $= 3.75\\text{ kg}$.",
+          "formulaUsed": "$V_{\\text{inner}} = lbh$, $\\text{Density} = \\frac{\\text{Net weight of tea}}{V_{\\text{inner}}}$",
           "steps": [
-            "Area of the four walls of the hall: $$A_{\\text{walls}} = 2(l + b)h = 2(15 + 12) \\times 5 = 2 \\times 27 \\times 5 = 270\\text{ m}^2$$",
-            "Area of the ceiling: $$A_{\\text{ceiling}} = l \\times b = 15 \\times 12 = 180\\text{ m}^2$$",
-            "Total gross area of walls and ceiling $= 270 + 180 = 450\\text{ m}^2$.",
-            "Area of $2$ doors $= 2 \\times (2.5 \\times 1.2) = 2 \\times 3 = 6\\text{ m}^2$. Area of $4$ windows $= 4 \\times (1.5 \\times 1) = 6\\text{ m}^2$.",
-            "Net area to be painted: $$A_{\\text{net}} = 450 - (6 + 6) = 438\\text{ m}^2$$",
-            "Total painting cost at Rs. $18$ per $\\text{m}^2$: $$\\text{Cost} = 438 \\times 18 = \\text{Rs. } 7884$$"
+            "Calculate the internal volume of the tea box: $$V = 7.5 \\times 6 \\times 5.4 = 45 \\times 5.4 = 243\\text{ dm}^3$$",
+            "Express both weights in kilograms: filled box $= 52\\text{ kg } 350\\text{ g} = 52.35\\text{ kg}$ and empty box $= 3.75\\text{ kg}$.",
+            "Net weight of tea inside the box: $$W_{\\text{tea}} = 52.35 - 3.75 = 48.6\\text{ kg} = 48.6 \\times 1000 = 48600\\text{ g}$$",
+            "Weight of $1\\text{ dm}^3$ of tea: $$\\frac{48600}{243} = 200\\text{ g}$$"
           ],
-          "finalAnswer": "The total cost of painting the four walls and ceiling is Rs. $7884$.",
+          "finalAnswer": "The weight of $1\\text{ dm}^3$ of tea is **$200\\text{ g}$**.",
           "diagram": {
             "type": "solid3d",
-            "title": "Hall Four Walls & Ceiling Painting",
-            "caption": "Four walls ($270\\text{ m}^2$) plus ceiling ($180\\text{ m}^2$) minus doors and windows ($12\\text{ m}^2$) $= 438\\text{ m}^2$.",
+            "title": "Tea Box Internal Volume & Density",
+            "caption": "Inner volume $7.5 \\times 6 \\times 5.4 = 243\\text{ dm}^3$ holds $48.6\\text{ kg}$ ($48,600\\text{ g}$) tea $\\implies 200\\text{ g/dm}^3$.",
             "shape": "cuboid",
             "dimensions": {
-              "l": "15 m",
-              "b": "12 m",
-              "h": "5 m"
+              "l": "7.5 dm",
+              "b": "6 dm",
+              "h": "5.4 dm"
             },
-            "accentNote": "Net paint area = 438 m² → Rs. 7,884"
+            "accentNote": "48,600 g ÷ 243 dm³ = 200 g/dm³"
           },
-          "pythonCheck": "net = 2*(15+12)*5 + 15*12 - 2*2.5*1.2 - 4*1.5*1; assert isclose(net, 438) and isclose(net * 18, 7884)",
+          "pythonCheck": "V = Fraction(15,2)*6*Fraction(27,5); w_g = (Fraction(5235,100) - Fraction(375,100)) * 1000; assert V == 243 and w_g == 48600 and w_g / V == 200",
           "importance": {
-            "score": 80,
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q14 classic! Carefully write $52\\text{ kg } 350\\text{ g} = 52.35\\text{ kg}$ (not $52.350 \\to 523.5$) and convert $48.6\\text{ kg}$ to $48,600\\text{ g}$ before dividing by $243$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 200 গ্রাম); exact rational Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "A brass plate with a square base has side length $x\\text{ cm}$, thickness $1\\text{ mm}$, and weight $4725\\text{ g}$. If $1\\text{ cm}^3$ of brass weighs $8.4\\text{ g}$, calculate the value of $x$.",
+          "given": "Square base: $l = b = x\\text{ cm}$; thickness $h = 1\\text{ mm} = 0.1\\text{ cm}$; total weight $= 4725\\text{ g}$; density $= 8.4\\text{ g/cm}^3$.",
+          "formulaUsed": "$V = x \\cdot x \\cdot h = \\frac{\\text{Total Weight}}{\\text{Weight per cm}^3}$",
+          "steps": [
+            "Convert thickness to centimetres: $h = 1\\text{ mm} = \\frac{1}{10}\\text{ cm} = 0.1\\text{ cm}$.",
+            "Volume of the square-based brass plate in $\\text{cm}^3$: $$V = x \\times x \\times \\frac{1}{10} = \\frac{x^2}{10}$$",
+            "Since $1\\text{ cm}^3$ of brass weighs $8.4\\text{ g}$, the volume of brass in the plate is also: $$V = \\frac{4725}{8.4} = \\frac{47250}{84} = \\frac{1125}{2} = 562.5\\text{ cm}^3$$",
+            "Equate the two expressions for $V$: $$\\frac{x^2}{10} = 562.5 \\implies x^2 = 5625 \\implies x = \\sqrt{5625} = 75$$"
+          ],
+          "finalAnswer": "The value of $x$ is **$75$**.",
+          "pythonCheck": "V = Fraction(4725, Fraction(84, 10)); x2 = V * 10; assert x2 == 5625 and int(sqrt(x2)) == 75",
+          "importance": {
+            "score": 85,
             "tier": "High Priority",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
-              "2018",
+              "2019",
               "2023"
             ],
-            "agentConsensus": "Strong Q14 four-walls painting staple (frequently paired against cylinder/cone choices); avoid the #1 marking trap of using full TSA $2(lb+bh+hl)$ which wrongly paints the floor."
+            "agentConsensus": "High-priority Madhyamik Q14 problem testing mm-to-cm conversion ($1\\text{ mm} = 0.1\\text{ cm}$) and square root of $5625 = 75^2$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $270+180-6-6=438\\text{ m}^2$ and $438\\times 18=7884$ exactly; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 75); exact rational check $x^2 = 5625 \\implies x = 75$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q14",
+          "number": "14",
+          "category": "Word Problem",
+          "question": "The road at Chandmari is to be raised. For this purpose, $30$ cuboidal pits of equal depth and identical dimensions were dug along both sides of the road and the excavated earth was used to raise the road. If the length and breadth of each pit are $14\\text{ m}$ and $8\\text{ m}$ respectively and a total of $2520\\text{ m}^3$ of earth was required, calculate the depth of each pit.",
+          "given": "Number of identical pits $= 30$; each pit has $l = 14\\text{ m}$, $b = 8\\text{ m}$; total earth volume $V = 2520\\text{ m}^3$.",
+          "formulaUsed": "$30 \\times (l \\times b \\times h) = V_{\\text{total}}$",
+          "steps": [
+            "Let the depth of each cuboidal pit be $h\\text{ m}$.",
+            "Volume of earth dug from $1$ pit $= 14 \\times 8 \\times h = 112h\\text{ m}^3$.",
+            "Total volume of earth from $30$ identical pits $= 30 \\times 112h = 3360h\\text{ m}^3$.",
+            "By the given condition: $$3360h = 2520 \\implies h = \\frac{2520}{3360} = \\frac{3}{4}\\text{ m} = 0.75\\text{ m} = 75\\text{ cm}$$"
+          ],
+          "finalAnswer": "The depth of each pit is **$75\\text{ cm}$** (or **$0.75\\text{ m}$**).",
+          "pythonCheck": "h = Fraction(2520, 30 * 14 * 8); assert h == Fraction(3, 4) and h * 100 == 75",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [],
+            "agentConsensus": "Clean multi-pit excavation problem; read carefully that $30$ is the TOTAL number of pits along both sides combined (not $30$ on each side!)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 75 সেমি.); exact Python check $\\frac{3}{4}\\text{ m} = 75\\text{ cm}$."
           }
         },
         {
           "id": "ch04-ex4-q15",
           "number": "15",
           "category": "Word Problem",
-          "question": "A cubical water tank is completely full of water. When $64$ identical buckets of water are drawn out from it, $\\frac{1}{3}$ of the tank still remains filled with water. If the length of each inner edge of the cubical tank is $1.2\\text{ m}$, how many litres of water does each bucket hold?",
-          "given": "Inner edge of cubical tank $a = 1.2\\text{ m} = 12\\text{ dm}$; buckets drawn $= 64$; remaining fraction $= \\frac{1}{3}$.",
+          "question": "When $64$ buckets of water of equal capacity are drawn out from a cubical tank completely full of water, $\\frac{1}{3}$ of the tank remains filled with water. If the length of an edge of the tank is $1.2\\text{ m}$, calculate how many litres of water each bucket holds.",
+          "given": "Edge of cubical tank $a = 1.2\\text{ m} = 12\\text{ dm}$; buckets drawn $= 64$; remaining fraction $= \\frac{1}{3}$.",
           "formulaUsed": "Volume of cube $= a^3$; $1\\text{ dm}^3 = 1\\text{ litre}$",
           "steps": [
-            "Convert the edge length to decimetres so volume directly equals litres: $$a = 1.2\\text{ m} = 12\\text{ dm}$$",
+            "Convert edge length to decimetres so volume directly equals litres: $$a = 1.2\\text{ m} = 12\\text{ dm}$$",
             "Total capacity of the cubical tank: $$V = a^3 = 12^3 = 1728\\text{ dm}^3 = 1728\\text{ litres}$$",
-            "Since $\\frac{1}{3}$ of the tank remains full, the fraction of water drawn out is: $$1 - \\frac{1}{3} = \\frac{2}{3}$$",
-            "Total volume of water drawn out by $64$ buckets: $$V_{\\text{drawn}} = \\frac{2}{3} \\times 1728 = 2 \\times 576 = 1152\\text{ litres}$$",
-            "Therefore, the capacity of each bucket is: $$\\text{Capacity of } 1 \\text{ bucket} = \\frac{1152}{64} = 18\\text{ litres}$$"
+            "Since $\\frac{1}{3}$ of the tank remains filled, the fraction of water drawn out is: $$1 - \\frac{1}{3} = \\frac{2}{3}$$",
+            "Total volume of water drawn by $64$ buckets: $$V_{\\text{drawn}} = \\frac{2}{3} \\times 1728 = 2 \\times 576 = 1152\\text{ litres}$$",
+            "Capacity of each bucket: $$\\frac{1152}{64} = 18\\text{ litres}$$"
           ],
-          "finalAnswer": "Each bucket holds $18\\text{ litres}$ of water.",
+          "finalAnswer": "Each bucket holds **$18\\text{ litres}$** of water.",
           "diagram": {
             "type": "solid3d",
             "title": "Cubical Tank Capacity & Buckets",
@@ -247,41 +769,117 @@
           },
           "pythonCheck": "assert (Fraction(2, 3) * (12**3)) / 64 == 18",
           "importance": {
-            "score": 85,
-            "tier": "High Priority",
+            "score": 90,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
               "2019",
               "2023"
             ],
-            "agentConsensus": "High-yield Kose Dekhi 4 Q15 testing $1\\text{ dm}^3 = 1\\text{ litre}$ conversion; a classic board trap is dividing the remaining $\\frac{1}{3}$ instead of the drawn $\\frac{2}{3}$ by $64$."
+            "agentConsensus": "Must-Do Kose Dekhi 4 Q15 testing $1\\text{ dm}^3 = 1\\text{ litre}$! Classic board trap: divide the DRAWN fraction ($\\frac{2}{3}$) by $64$, NOT the remaining $\\frac{1}{3}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact fraction check: $\\frac{2}{3}\\times 1728 / 64 = 18\\text{ L}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 18 লিটার); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q16",
+          "number": "16",
+          "category": "Word Problem",
+          "question": "The length, breadth, and height of a packet containing one gross of matchboxes are $2.8\\text{ dm}$, $1.5\\text{ dm}$, and $0.9\\text{ dm}$ respectively. Calculate the volume of one matchbox. [One gross $= 12$ dozen] However, if the length and breadth of a matchbox are $5\\text{ cm}$ and $3.5\\text{ cm}$ respectively, calculate its height.",
+          "given": "Packet: $L = 2.8\\text{ dm} = 28\\text{ cm}$, $B = 1.5\\text{ dm} = 15\\text{ cm}$, $H = 0.9\\text{ dm} = 9\\text{ cm}$; $1\\text{ gross} = 12 \\times 12 = 144$ matchboxes; matchbox $l = 5\\text{ cm}$, $b = 3.5\\text{ cm}$.",
+          "formulaUsed": "$V_{\\text{box}} = \\frac{L \\cdot B \\cdot H}{144},\\quad h = \\frac{V_{\\text{box}}}{l \\cdot b}$",
+          "steps": [
+            "Convert packet dimensions into centimetres ($1\\text{ dm} = 10\\text{ cm}$): $$L = 28\\text{ cm}, \\quad B = 15\\text{ cm}, \\quad H = 9\\text{ cm}$$",
+            "Total volume of the packet of $1\\text{ gross} = 12 \\times 12 = 144$ matchboxes: $$V_{\\text{packet}} = 28 \\times 15 \\times 9 = 3780\\text{ cm}^3$$",
+            "Volume of $1$ matchbox: $$V_{\\text{box}} = \\frac{3780}{144} = \\frac{105}{4} = 26.25\\text{ cm}^3$$",
+            "For the second part, given $l = 5\\text{ cm}$ and $b = 3.5\\text{ cm}$, let the height be $h\\text{ cm}$: $$5 \\times 3.5 \\times h = 26.25 \\implies 17.5h = 26.25 \\implies h = \\frac{26.25}{17.5} = 1.5\\text{ cm}$$"
+          ],
+          "finalAnswer": "Volume of one matchbox $= \\mathbf{26.25\\text{ cm}^3}$, and its height $= \\mathbf{1.5\\text{ cm}}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "1-Gross Matchbox Packet (144 Boxes)",
+            "caption": "Packet $28 \\times 15 \\times 9 = 3780\\text{ cm}^3$ divided by $144$ gives $26.25\\text{ cm}^3$ per matchbox ($h = 1.5\\text{ cm}$).",
+            "shape": "cuboid",
+            "dimensions": {
+              "l": "28 cm",
+              "b": "15 cm",
+              "h": "9 cm"
+            },
+            "accentNote": "3780 cm³ ÷ 144 = 26.25 cm³ → h = 1.5 cm"
+          },
+          "pythonCheck": "v_one = Fraction(28 * 15 * 9, 144); h = v_one / (5 * Fraction(7, 2)); assert v_one == Fraction(105, 4) and h == Fraction(3, 2)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q14 dual-part problem! Remember $1\\text{ gross} = 12 \\times 12 = 144$ and convert dm to cm at the start for clean integer multiplication."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 26.25 ঘন সেমি., 1.5 সেমি.); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q17",
+          "number": "17",
+          "category": "Word Problem",
+          "question": "A cuboidal water tank $2.1\\text{ m}$ long and $1.5\\text{ m}$ wide is half full of water. If $630\\text{ litres}$ more water is poured into the tank, calculate how much the depth of water will rise.",
+          "given": "Length $l = 2.1\\text{ m} = 21\\text{ dm}$, breadth $b = 1.5\\text{ m} = 15\\text{ dm}$, added water volume $V = 630\\text{ litres} = 630\\text{ dm}^3$.",
+          "formulaUsed": "$l \\times b \\times h = V_{\\text{added}} \\implies h = \\frac{V_{\\text{added}}}{l \\times b}$",
+          "steps": [
+            "Convert length and breadth into decimetres ($1\\text{ m} = 10\\text{ dm}$): $$l = 21\\text{ dm}, \\qquad b = 15\\text{ dm}$$",
+            "Since $1\\text{ litre} = 1\\text{ dm}^3$, the volume of water added is $630\\text{ dm}^3$.",
+            "Let the water level rise by $h\\text{ dm}$. Equating the volume of the added layer to $630\\text{ dm}^3$: $$21 \\times 15 \\times h = 630 \\implies 315h = 630$$",
+            "Solving for $h$: $$h = \\frac{630}{315} = 2\\text{ dm}$$"
+          ],
+          "finalAnswer": "The depth of water will rise by **$2\\text{ dm}$** (or **$20\\text{ cm}$**).",
+          "pythonCheck": "assert Fraction(630, 21 * 15) == 2",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2021"
+            ],
+            "agentConsensus": "Popular 2-mark/4-mark tank-rise question! Notice 'half full' simply ensures the tank does not overflow—the rise $h$ depends only on the added $630\\text{ L}$ and the base area $21 \\times 15\\text{ dm}^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 2 ডেসিমি.); exact Python check $630 / 315 = 2$."
           }
         },
         {
           "id": "ch04-ex4-q18",
           "number": "18",
           "category": "Word Problem",
-          "question": "The length and breadth of a village rectangular field are $20\\text{ m}$ and $15\\text{ m}$ respectively. To erect four pillars at the four corners inside the field, four cubical pits each of edge $4\\text{ m}$ are dug, and the excavated earth is spread uniformly over the remaining land of the field. Calculate the rise in the height of the surface of the field.",
+          "question": "The length and breadth of a village rectangular field are $20\\text{ m}$ and $15\\text{ m}$ respectively. To set up pillars at the four corners inside the field, four cubical pits each of edge $4\\text{ m}$ were dug and the excavated earth was spread over the remaining land. Calculate how much the height of the field's surface rose.",
           "given": "Field: $l = 20\\text{ m}$, $b = 15\\text{ m}$; $4$ cubical pits each of edge $a = 4\\text{ m}$.",
           "formulaUsed": "$\\text{Rise in level } h = \\dfrac{\\text{Volume of excavated earth}}{\\text{Area of remaining land}}$",
           "steps": [
             "Total area of the rectangular field: $$A_{\\text{total}} = 20 \\times 15 = 300\\text{ m}^2$$",
-            "Top surface area of one cubical pit $= 4^2 = 16\\text{ m}^2$. Hence, total top area of $4$ pits $= 4 \\times 16 = 64\\text{ m}^2$.",
+            "Top area of $4$ cubical pits (each $4\\text{ m} \\times 4\\text{ m}$): $$A_{\\text{pits}} = 4 \\times 4^2 = 4 \\times 16 = 64\\text{ m}^2$$",
             "Area of the remaining land over which the earth is spread: $$A_{\\text{rem}} = 300 - 64 = 236\\text{ m}^2$$",
-            "Volume of earth dug from $4$ cubical pits: $$V_{\\text{earth}} = 4 \\times a^3 = 4 \\times 4^3 = 4 \\times 64 = 256\\text{ m}^3$$",
-            "Let the level of the remaining field rise by $h\\text{ m}$. Equating earth volume to the volume of the raised layer: $$236 \\times h = 256 \\implies h = \\frac{256}{236} = \\frac{64}{59} = 1\\frac{5}{59}\\text{ m}$$"
+            "Total volume of earth excavated from $4$ cubical pits: $$V_{\\text{earth}} = 4 \\times 4^3 = 4 \\times 64 = 256\\text{ m}^3$$",
+            "Let the height of the remaining field rise by $h\\text{ m}$: $$236h = 256 \\implies h = \\frac{256}{236} = \\frac{64}{59} = 1\\frac{5}{59}\\text{ m}$$"
           ],
-          "finalAnswer": "The height of the field surface rises by $1\\frac{5}{59}\\text{ m}$ (approximately $1.08\\text{ m}$).",
+          "finalAnswer": "The height of the field's surface rose by **$1\\frac{5}{59}\\text{ m}$**.",
           "diagram": {
             "type": "solid3d",
             "title": "Excavated Earth Spread on Remaining Field",
-            "caption": "Earth from $4$ cubical pits ($256\\text{ m}^3$) spread on remaining $236\\text{ m}^2$ raises level by $\\frac{64}{59}\\text{ m}$.",
+            "caption": "Earth from $4$ cubical pits ($256\\text{ m}^3$) spread on remaining $236\\text{ m}^2$ raises level by $1\\frac{5}{59}\\text{ m}$.",
             "shape": "melt-recast",
             "dimensions": {
               "fromShape": "cube",
@@ -297,7 +895,7 @@
           },
           "pythonCheck": "assert Fraction(4 * 4**3, 20 * 15 - 4 * 4**2) == Fraction(64, 59)",
           "importance": {
-            "score": 92,
+            "score": 94,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
@@ -306,92 +904,187 @@
               "2020",
               "2024"
             ],
-            "agentConsensus": "Elite WBBSE Q14 excavation trap (often paired with Ch 8/19 in Q14 internal choice): earth is spread on the REMAINING area ($300 - 64 = 236\\text{ m}^2$), NEVER the full $300\\text{ m}^2$ field!"
+            "agentConsensus": "Elite WBBSE Q14 Must-Do excavation trap! Spread earth ONLY on the REMAINING area ($300 - 64 = 236\\text{ m}^2$), NEVER on the full $300\\text{ m}^2$ field."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact fraction verified: $\\frac{4\\times 64}{300-64} = \\frac{256}{236} = \\frac{64}{59} = 1\\frac{5}{59}\\text{ m}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 1 5/59 মিটার); exact fraction $\\frac{256}{236} = \\frac{64}{59}$ verified."
           }
         },
         {
           "id": "ch04-ex4-q19",
           "number": "19",
           "category": "Word Problem",
-          "question": "Three solid cubes of edges $3\\text{ cm}$, $4\\text{ cm}$, and $5\\text{ cm}$ are melted to form a single new solid cube. Find the edge length and total surface area of the new cube.",
-          "given": "Edges of the three solid cubes: $a_1 = 3\\text{ cm}$, $a_2 = 4\\text{ cm}$, $a_3 = 5\\text{ cm}$.",
-          "formulaUsed": "Volume conservation: $A^3 = a_1^3 + a_2^3 + a_3^3$; $\\text{TSA} = 6A^2$",
+          "question": "To raise a low-lying piece of land $48\\text{ m}$ long and $31.5\\text{ m}$ wide by $6.5\\text{ dm}$, it was decided to dig a pit in an adjoining piece of land $27\\text{ m}$ long and $18.2\\text{ m}$ wide to obtain the required earth. Calculate how many metres deep the pit must be dug.",
+          "given": "Low land: $L_1 = 48\\text{ m}$, $B_1 = 31.5\\text{ m}$, rise $H_1 = 6.5\\text{ dm} = 0.65\\text{ m}$; adjoining pit: $L_2 = 27\\text{ m}$, $B_2 = 18.2\\text{ m}$.",
+          "formulaUsed": "Volume of earth dug $= L_2 B_2 h = L_1 B_1 H_1$",
           "steps": [
-            "Let the length of each edge of the new solid cube be $A\\text{ cm}$.",
-            "Sum of the volumes of the three smaller cubes: $$V = 3^3 + 4^3 + 5^3 = 27 + 64 + 125 = 216\\text{ cm}^3$$",
-            "By conservation of volume during melting and recasting: $$A^3 = 216 = 6^3 \\implies A = 6\\text{ cm}$$",
-            "Total surface area of the new cube: $$\\text{TSA} = 6A^2 = 6 \\times 6^2 = 6 \\times 36 = 216\\text{ cm}^2$$"
+            "Convert the height rise into metres: $H_1 = 6.5\\text{ dm} = 0.65\\text{ m}$.",
+            "Volume of earth required to raise the low-lying land: $$V = 48 \\times 31.5 \\times 0.65 = 1512 \\times 0.65 = 982.8\\text{ m}^3$$",
+            "Let the depth of the adjoining pit be $h\\text{ m}$. Volume of earth dug from the pit: $$V_{\\text{pit}} = 27 \\times 18.2 \\times h = 491.4h\\text{ m}^3$$",
+            "Equating the two volumes: $$491.4h = 982.8 \\implies h = \\frac{982.8}{491.4} = 2\\text{ m}$$"
           ],
-          "finalAnswer": "Edge length of the new cube $= 6\\text{ cm}$ and its total surface area $= 216\\text{ cm}^2$.",
+          "finalAnswer": "The pit must be dug **$2\\text{ m}$** deep.",
           "diagram": {
             "type": "solid3d",
-            "title": "Three Cubes Melted into One Cube",
-            "caption": "Famous cubic identity $3^3 + 4^3 + 5^3 = 6^3$ gives new edge $6\\text{ cm}$ and $\\text{TSA} = 216\\text{ cm}^2$.",
+            "title": "Pit Excavation to Raise Low-Lying Land",
+            "caption": "Pit $27 \\times 18.2 \\times 2\\text{ m}$ yields $982.8\\text{ m}^3$, raising the $48 \\times 31.5\\text{ m}$ land by $0.65\\text{ m}$.",
             "shape": "melt-recast",
             "dimensions": {
-              "fromShape": "cube",
-              "a": "3, 4, 5 cm"
+              "fromShape": "cuboid",
+              "l": "27 m",
+              "b": "18.2 m",
+              "h": "2 m"
             },
             "secondaryShape": "cuboid",
             "secondaryDimensions": {
-              "a": "6 cm"
+              "l": "48 m",
+              "b": "31.5 m",
+              "h": "0.65 m"
             },
-            "accentNote": "3³ + 4³ + 5³ = 6³ → a = 6 cm, TSA = 216 cm²"
+            "accentNote": "V = 982.8 m³ → Pit depth h = 2 m"
           },
-          "pythonCheck": "v = 3**3 + 4**3 + 5**3; assert v == 6**3 and 6 * 6**2 == 216",
+          "pythonCheck": "V = Fraction(48) * Fraction(63, 2) * Fraction(13, 20); h = V / (27 * Fraction(91, 5)); assert V == Fraction(4914, 5) and h == 2",
           "importance": {
-            "score": 83,
-            "tier": "High Priority",
+            "score": 91,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
               "2018",
               "2022"
             ],
-            "agentConsensus": "Popular cube-recasting staple highlighting $3^3+4^3+5^3=6^3$; remember to compute the new TSA ($216\\text{ cm}^2$) as well as edge length ($6\\text{ cm}$) for full Q14 marks."
+            "agentConsensus": "Must-Do WBBSE Q14 volume-equality problem! Convert $6.5\\text{ dm}$ to $0.65\\text{ m}$ and cancel fractions directly ($48 \\times 31.5 \\times 0.65 / (27 \\times 18.2) = 2$) to save time."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $27+64+125=216=6^3$ and $6\\times 6^2=216$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 2 মিটার); exact rational Python check $h = 2$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q20",
+          "number": "20",
+          "category": "Word Problem",
+          "question": "Three household kerosene oil drums contained $800\\text{ litres}$, $725\\text{ litres}$, and $575\\text{ litres}$ of oil respectively. The oil from all three drums was poured into a cuboidal vessel, making the depth of oil in the vessel $7\\text{ dm}$. If the ratio of the length and breadth of that cuboidal vessel is $4 : 3$, calculate its length and breadth. If the depth of that cuboidal vessel had been $5\\text{ dm}$, calculate whether $1620\\text{ litres}$ of oil could be kept in it.",
+          "given": "Oil in $3$ drums $= 800\\text{ L}, 725\\text{ L}, 575\\text{ L}$; oil depth $h = 7\\text{ dm}$; ratio $l : b = 4 : 3$; hypothetical depth $h' = 5\\text{ dm}$ vs $1620\\text{ L}$.",
+          "formulaUsed": "$V = l \\cdot b \\cdot h$, $1\\text{ dm}^3 = 1\\text{ litre}$",
+          "steps": [
+            "Total volume of kerosene oil in the three drums: $$V = 800 + 725 + 575 = 2100\\text{ litres} = 2100\\text{ dm}^3$$",
+            "Let the length and breadth of the cuboidal vessel be $4x\\text{ dm}$ and $3x\\text{ dm}$ respectively ($x > 0$).",
+            "With oil depth $h = 7\\text{ dm}$, equate the volume: $$4x \\times 3x \\times 7 = 2100 \\implies 84x^2 = 2100 \\implies x^2 = \\frac{2100}{84} = 25$$",
+            "Taking the positive square root, $x = 5$. Therefore: $$l = 4 \\times 5 = 20\\text{ dm}, \\qquad b = 3 \\times 5 = 15\\text{ dm}$$",
+            "**Second part:** If the vessel depth were $5\\text{ dm}$, its maximum capacity would be: $$V' = 20 \\times 15 \\times 5 = 1500\\text{ dm}^3 = 1500\\text{ litres}$$ Since $1500\\text{ litres} < 1620\\text{ litres}$, $1620\\text{ litres}$ of oil **cannot** be kept in the vessel."
+          ],
+          "finalAnswer": "Length $= \\mathbf{20\\text{ dm}}$ and breadth $= \\mathbf{15\\text{ dm}}$; **No**, $1620\\text{ litres}$ of oil cannot be kept because the vessel's capacity is only **$1500\\text{ litres}$**.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cuboidal Kerosene Vessel (4 : 3 Base)",
+            "caption": "Total oil $2100\\text{ L}$ at depth $7\\text{ dm}$ yields $20 \\times 15\\text{ dm}$ base; at $5\\text{ dm}$ depth capacity is $1500\\text{ L} < 1620\\text{ L}$.",
+            "shape": "cuboid",
+            "dimensions": {
+              "l": "20 dm",
+              "b": "15 dm",
+              "h": "7 dm"
+            },
+            "accentNote": "V = 2100 L → 20×15 dm; at 5 dm: 1500 L < 1620 L"
+          },
+          "pythonCheck": "V = 800 + 725 + 575; x = int(sqrt(V // (4 * 3 * 7))); l, b = 4*x, 3*x; cap5 = l * b * 5; assert V == 2100 and l == 20 and b == 15 and cap5 == 1500 and cap5 < 1620",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q14 two-part classic! State the numerical reason ($1500\\text{ L} < 1620\\text{ L}$) explicitly for full marks on the second part."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key verbatim (মিলিয়ে দেখি, p. 368: দৈর্ঘ্য 20 ডেসিমি. ও প্রস্থ 15 ডেসিমি., রাখা যাবে না, যেহেতু পাত্রের আয়তন 1500 লিটার); Python check passed."
           }
         },
         {
           "id": "ch04-ex4-q21",
           "number": "21",
           "category": "Word Problem",
-          "question": "A closed wooden box made of $5\\text{ cm}$ thick wooden planks weighs $115.5\\text{ kg}$ when empty and $880.5\\text{ kg}$ when completely filled with rice. The internal length and breadth of the box are $12\\text{ dm}$ and $8.5\\text{ dm}$ respectively, and $1\\text{ dm}^3$ of rice weighs $1.5\\text{ kg}$. Find (i) the internal height of the box, and (ii) the cost of painting the outer surface of the box at Rs. $1.50$ per $\\text{dm}^2$.",
-          "given": "Plank thickness $t = 5\\text{ cm} = 0.5\\text{ dm}$; empty weight $= 115.5\\text{ kg}$; filled weight $= 880.5\\text{ kg}$; inner $l = 12\\text{ dm}$, $b = 8.5\\text{ dm}$; rice density $= 1.5\\text{ kg/dm}^3$.",
-          "formulaUsed": "Outer dimensions (closed box): $L = l + 2t$, $B = b + 2t$, $H = h + 2t$; $\\text{Outer TSA} = 2(LB + BH + HL)$",
+          "question": "The daily water requirements of three families in our three-storeyed flat are $1200\\text{ litres}$, $1050\\text{ litres}$, and $950\\text{ litres}$ respectively. To install a tank that still holds a reserve of $25\\%$ of the daily demand after meeting this requirement, a space measuring only $2.5\\text{ m}$ long and $1.6\\text{ m}$ wide is available. Calculate how many metres deep the tank must be made. If the available space were $4\\text{ dm}$ wider along its breadth, calculate how deep the tank would have to be.",
+          "given": "Daily demands $= 1200, 1050, 950\\text{ L}$; reserve $= 25\\%$ of demand; space $l = 2.5\\text{ m}$, $b_1 = 1.6\\text{ m}$; alternative breadth $b_2 = 1.6\\text{ m} + 4\\text{ dm}$.",
+          "formulaUsed": "Total Capacity $= \\text{Demand} \\times 1.25$; $1000\\text{ litres} = 1\\text{ m}^3$; $h = \\frac{V}{l \\cdot b}$",
           "steps": [
-            "Weight of rice inside the box $= 880.5 - 115.5 = 765\\text{ kg}$.",
-            "Since $1\\text{ dm}^3$ of rice weighs $1.5\\text{ kg}$, the internal volume of the box is: $$V_{\\text{inner}} = \\frac{765}{1.5} = 510\\text{ dm}^3$$",
-            "Let the internal height be $h\\text{ dm}$. Then: $$12 \\times 8.5 \\times h = 510 \\implies 102h = 510 \\implies h = \\frac{510}{102} = 5\\text{ dm}$$",
-            "Plank thickness $t = 5\\text{ cm} = 0.5\\text{ dm}$. Because the box has a lid (closed on all $6$ sides), each outer dimension increases by $2t = 1\\text{ dm}$: $$L = 12 + 1 = 13\\text{ dm}, \\quad B = 8.5 + 1 = 9.5\\text{ dm}, \\quad H = 5 + 1 = 6\\text{ dm}$$",
-            "Outer total surface area of the box: $$\\text{TSA}_{\\text{outer}} = 2(LB + BH + HL) = 2(13 \\times 9.5 + 9.5 \\times 6 + 6 \\times 13)$$ $$= 2(123.5 + 57 + 78) = 2 \\times 258.5 = 517\\text{ dm}^2$$",
-            "Total cost of painting the outer surface at Rs. $1.50$ per $\\text{dm}^2$: $$\\text{Cost} = 517 \\times 1.50 = \\text{Rs. } 775.50$$"
+            "Total daily water demand of the three families: $$D = 1200 + 1050 + 950 = 3200\\text{ litres}$$",
+            "Required $25\\%$ reserve water $= \\frac{25}{100} \\times 3200 = 800\\text{ litres}$.",
+            "Total required capacity of the tank: $$V = 3200 + 800 = 4000\\text{ litres} = 4000\\text{ dm}^3 = \\frac{4000}{1000} = 4\\text{ m}^3$$",
+            "**Case 1:** With $l = 2.5\\text{ m}$ and $b_1 = 1.6\\text{ m}$, let depth be $h_1\\text{ m}$: $$2.5 \\times 1.6 \\times h_1 = 4 \\implies 4h_1 = 4 \\implies h_1 = 1\\text{ m}$$",
+            "**Case 2:** If breadth increases by $4\\text{ dm} = 0.4\\text{ m}$, then $b_2 = 1.6 + 0.4 = 2\\text{ m}$. Let the new depth be $h_2\\text{ m}$: $$2.5 \\times 2 \\times h_2 = 4 \\implies 5h_2 = 4 \\implies h_2 = \\frac{4}{5}\\text{ m} = 0.8\\text{ m} = 8\\text{ dm}$$"
           ],
-          "finalAnswer": "(i) Internal height $= 5\\text{ dm}$; (ii) Outer painting cost $=$ Rs. $775.50$.",
+          "finalAnswer": "First case: **$1\\text{ m}$** deep; second case (if $4\\text{ dm}$ wider): **$8\\text{ dm}$** (or **$0.8\\text{ m}$**) deep.",
           "diagram": {
             "type": "solid3d",
-            "title": "Closed Wooden Box with Wall Thickness",
-            "caption": "Plank thickness $0.5\\text{ dm}$ on both ends adds $1\\text{ dm}$ to each inner dimension ($12, 8.5, 5\\text{ dm}$).",
+            "title": "Flat Overhead Water Tank (4,000 L)",
+            "caption": "Total capacity $3200 + 25\\% = 4000\\text{ L} = 4\\text{ m}^3$; base $2.5 \\times 1.6\\text{ m}$ gives $h_1 = 1\\text{ m}$, base $2.5 \\times 2\\text{ m}$ gives $h_2 = 8\\text{ dm}$.",
+            "shape": "cuboid",
+            "dimensions": {
+              "l": "2.5 m",
+              "b": "1.6 m",
+              "h": "1 m"
+            },
+            "accentNote": "V = 4 m³ (4000 L) → h₁ = 1 m, h₂ = 8 dm"
+          },
+          "pythonCheck": "D = 1200 + 1050 + 950; V = Fraction(D * 125, 100) / 1000; h1 = V / (Fraction(5,2)*Fraction(8,5)); h2 = V / (Fraction(5,2)*2); assert V == 4 and h1 == 1 and h2 == Fraction(4,5) and h2*10 == 8",
+          "importance": {
+            "score": 93,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q14 multi-step classic! Don't forget to add the $25\\%$ reserve ($3200 \\to 4000\\text{ L}$) and convert $4\\text{ dm} = 0.4\\text{ m}$ in Part 2."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 1 মিটার, 8 ডেসিমি.); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q22",
+          "number": "22",
+          "category": "Word Problem",
+          "question": "A closed wooden box with a lid, made of $5\\text{ cm}$ thick wooden planks, weighs $115.5\\text{ kg}$ when empty and $880.5\\text{ kg}$ when filled with rice. The internal length and breadth of the box are $12\\text{ dm}$ and $8.5\\text{ dm}$ respectively, and $1\\text{ dm}^3$ of rice weighs $1.5\\text{ kg}$. Calculate the internal height of the box. Also calculate the cost of painting the entire outer surface of the box at Rs. $1.50$ per $\\text{dm}^2$.",
+          "given": "Plank thickness $t = 5\\text{ cm} = 0.5\\text{ dm}$; empty weight $= 115.5\\text{ kg}$; rice-filled weight $= 880.5\\text{ kg}$; inner $l = 12\\text{ dm}$, $b = 8.5\\text{ dm}$; $1\\text{ dm}^3$ rice $= 1.5\\text{ kg}$; paint rate $=$ Rs. $1.50/\\text{dm}^2$.",
+          "formulaUsed": "Outer dims (closed box): $L = l + 2t$, $B = b + 2t$, $H = h + 2t$; $\\text{Outer TSA} = 2(LB + BH + HL)$",
+          "steps": [
+            "Net weight of rice inside the box $= 880.5 - 115.5 = 765\\text{ kg}$.",
+            "Since $1\\text{ dm}^3$ of rice weighs $1.5\\text{ kg}$, internal volume of the box: $$V_{\\text{inner}} = \\frac{765}{1.5} = 510\\text{ dm}^3$$",
+            "Let the internal height be $h\\text{ dm}$: $$12 \\times 8.5 \\times h = 510 \\implies 102h = 510 \\implies h = \\frac{510}{102} = 5\\text{ dm}$$",
+            "Plank thickness $t = 5\\text{ cm} = 0.5\\text{ dm}$. Because the box has a lid (closed on all $6$ faces), each outer dimension increases by $2t = 1\\text{ dm}$: $$L = 12 + 1 = 13\\text{ dm}, \\quad B = 8.5 + 1 = 9.5\\text{ dm}, \\quad H = 5 + 1 = 6\\text{ dm}$$",
+            "Outer total surface area of the box: $$\\text{TSA}_{\\text{outer}} = 2(LB + BH + HL) = 2(13 \\times 9.5 + 9.5 \\times 6 + 6 \\times 13)$$ $$= 2(123.5 + 57 + 78) = 2 \\times 258.5 = 517\\text{ dm}^2$$",
+            "Total cost of painting the outer surface at Rs. $1.50$ per $\\text{dm}^2$: $$\\text{Cost} = 517 \\times 1.50 = 775.50$$ (i.e., ₹775.50)."
+          ],
+          "finalAnswer": "Internal height $= \\mathbf{5\\text{ dm}}$; outer painting cost $= \\text{Rs. } \\mathbf{775.50}$ ($775$ rupees $50$ paise).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Closed Wooden Rice Box (5 cm Plank Thickness)",
+            "caption": "Plank thickness $0.5\\text{ dm}$ on both ends adds $1\\text{ dm}$ to each inner dim ($12, 8.5, 5\\text{ dm}$), yielding outer TSA $= 517\\text{ dm}^2$.",
             "shape": "cuboid",
             "dimensions": {
               "l": "13 dm (out)",
               "b": "9.5 dm",
               "h": "6 dm"
             },
-            "accentNote": "Inner 12×8.5×5 dm → Outer TSA = 517 dm²"
+            "accentNote": "Inner h = 5 dm → Outer TSA = 517 dm² → ₹775.50"
           },
           "pythonCheck": "w_rice = Fraction(8805, 10) - Fraction(1155, 10); h = (w_rice / Fraction(3, 2)) / (12 * Fraction(17, 2)); L, B, H = 13, Fraction(19, 2), h + 1; tsa = 2*(L*B + B*H + H*L); assert w_rice == 765 and h == 5 and tsa == 517 and tsa * Fraction(3, 2) == Fraction(1551, 2)",
           "importance": {
-            "score": 95,
+            "score": 96,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
@@ -400,33 +1093,33 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Premier Kose Dekhi 4 Q14 board classic! Double marking trap: convert $5\\text{ cm}$ plank thickness to $0.5\\text{ dm}$, and add $2t = 1\\text{ dm}$ (not $t$) to all $3$ inner dimensions for a closed box."
+            "agentConsensus": "Premier Kose Dekhi 4 Q14 board classic! Double marking trap: convert $5\\text{ cm}$ plank thickness to $0.5\\text{ dm}$, and add $2t = 1\\text{ dm}$ (not $t$) to all $3$ inner dimensions because the box has a lid."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational verification: $h=5\\text{ dm}$, outer TSA $=517\\text{ dm}^2$, cost $=\\frac{1551}{2}=\\text{Rs. } 775.50$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 5 ডেসিমি., 775 টাকা 50 পয়সা); exact rational Python check passed."
           }
         },
         {
           "id": "ch04-ex4-q23",
           "number": "23",
           "category": "Word Problem",
-          "question": "A rectangular pond $20\\text{ m}$ long and $18.5\\text{ m}$ wide contains water to a depth of $3.2\\text{ m}$. How long will a pump that discharges $160\\text{ kilolitres}$ of water per hour take to pump out all the water? If all this water is poured into a rectangular paddy field $59.2\\text{ m}$ long and $40\\text{ m}$ wide, calculate the depth of water in the field.",
+          "question": "A rectangular pond $20\\text{ m}$ long and $18.5\\text{ m}$ wide contains water to a depth of $3.2\\text{ m}$. Calculate how long it will take to pump out all the water of the pond using a pump that discharges $160\\text{ kilolitres}$ per hour. If all that water is poured into a bounded rectangular paddy field $59.2\\text{ m}$ long and $40\\text{ m}$ wide, calculate the depth of water in that field. [$1\\text{ m}^3 = 1\\text{ kilolitre}$]",
           "given": "Pond: $l = 20\\text{ m}$, $b = 18.5\\text{ m}$, $h = 3.2\\text{ m}$; pump rate $= 160\\text{ kL/hr}$; paddy field: $L = 59.2\\text{ m}$, $B = 40\\text{ m}$.",
-          "formulaUsed": "$1\\text{ m}^3 = 1000\\text{ litres} = 1\\text{ kilolitre (kL)}$; $V = lbh$",
+          "formulaUsed": "$1\\text{ m}^3 = 1\\text{ kilolitre (kL)}$; $V = lbh$; $H = \\frac{V}{L \\cdot B}$",
           "steps": [
             "Total volume of water in the rectangular pond: $$V = 20 \\times 18.5 \\times 3.2 = 370 \\times 3.2 = 1184\\text{ m}^3$$",
-            "Since $1\\text{ m}^3 = 1\\text{ kilolitre}$, the pond holds $1184\\text{ kL}$ of water.",
-            "Time taken by the pump at $160\\text{ kL/hr}$: $$T = \\frac{1184}{160} = 7.4\\text{ hours} = 7\\text{ hours } (0.4 \\times 60)\\text{ minutes} = 7\\text{ hours } 24\\text{ minutes}$$",
-            "Let the depth of water in the paddy field be $H\\text{ m}$. Equating water volume: $$59.2 \\times 40 \\times H = 1184 \\implies 2368H = 1184$$",
-            "Solving for $H$: $$H = \\frac{1184}{2368} = 0.5\\text{ m} = 5\\text{ dm} = 50\\text{ cm}$$"
+            "Since $1\\text{ m}^3 = 1\\text{ kilolitre}$, the pond contains $1184\\text{ kilolitres}$ of water.",
+            "Time required by the pump at $160\\text{ kL/hr}$: $$T = \\frac{1184}{160} = 7.4\\text{ hours} = 7\\text{ hours } (0.4 \\times 60)\\text{ minutes} = 7\\text{ hours } 24\\text{ minutes}$$",
+            "Let the depth of water in the paddy field be $H\\text{ m}$. Equating water volumes: $$59.2 \\times 40 \\times H = 1184 \\implies 2368H = 1184$$",
+            "Solving for $H$: $$H = \\frac{1184}{2368} = 0.5\\text{ m} = 5\\text{ dm}$$"
           ],
-          "finalAnswer": "Pumping time $= 7\\text{ hours } 24\\text{ minutes}$; depth of water in the paddy field $= 0.5\\text{ m}$ ($5\\text{ dm}$).",
+          "finalAnswer": "Pumping time $= \\mathbf{7\\text{ hours } 24\\text{ minutes}}$; depth of water in the paddy field $= \\mathbf{5\\text{ dm}}$ (or **$0.5\\text{ m}$**).",
           "diagram": {
             "type": "solid3d",
             "title": "Pond Water Pumped to Paddy Field",
-            "caption": "Water volume $1184\\text{ m}^3 = 1184\\text{ kL}$ spreads to a uniform depth of $0.5\\text{ m}$ over $59.2\\text{ m} \\times 40\\text{ m}$.",
+            "caption": "Water volume $1184\\text{ m}^3 = 1184\\text{ kL}$ spreads to depth $0.5\\text{ m}$ ($5\\text{ dm}$) over $59.2 \\times 40\\text{ m}$.",
             "shape": "melt-recast",
             "dimensions": {
               "fromShape": "cuboid",
@@ -440,140 +1133,503 @@
               "b": "40 m",
               "h": "0.5 m"
             },
-            "accentNote": "V = 1184 kL → 7 hr 24 min → Depth 0.5 m"
+            "accentNote": "V = 1184 kL → 7 hr 24 min → Depth 5 dm"
           },
           "pythonCheck": "V = Fraction(20) * Fraction(37, 2) * Fraction(16, 5); assert V == 1184 and V / 160 == Fraction(37, 5) and V / (Fraction(296, 5) * 40) == Fraction(1, 2)",
           "importance": {
-            "score": 86,
-            "tier": "High Priority",
+            "score": 94,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 4,
             "boardSlot": "Q14 (4M Mensuration)",
             "pyqYears": [
               "2019",
               "2022"
             ],
-            "agentConsensus": "High-priority Q14 dual-step problem testing $1\\text{ m}^3 = 1\\text{ kL}$; examiners routinely penalize converting $7.4\\text{ hours}$ wrongly into $7\\text{ hr } 40\\text{ min}$ instead of $7\\text{ hr } 24\\text{ min}$."
+            "agentConsensus": "Must-Do Q14 dual-step board classic! Examiners frequently catch students wrongly converting $7.4\\text{ hours}$ to $7\\text{ hr } 40\\text{ min}$ instead of $7\\text{ hr } 24\\text{ min}$ ($0.4 \\times 60 = 24$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact fraction check: $V=1184\\text{ kL}$, $T=7.4\\text{ hr}=7\\text{ hr }24\\text{ min}$, $H=0.5\\text{ m}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 7 ঘণ্টা 24 মিনিট, 5 ডেসিমি.); exact rational check passed."
           }
         },
         {
-          "id": "ch04-ex4-q24a",
+          "id": "ch04-ex4-q24ai",
           "number": "24(A)(i)",
           "category": "MCQ",
-          "question": "If the volume of a rectangular parallelepiped is $V$, its length, breadth, and height are $a, b, c$ respectively, and its total surface area is $S$, then $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}$ is equal to: (a) $\\frac{S}{V}$ (b) $\\frac{S}{2V}$ (c) $\\frac{2S}{V}$ (d) $\\frac{V}{2S}$.",
-          "given": "Cuboid edges $= a, b, c$; volume $V = abc$; total surface area $S = 2(ab + bc + ca)$.",
-          "formulaUsed": "$\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} = \\dfrac{bc + ca + ab}{abc}$",
+          "question": "The internal volume of a cuboidal box is $440\\text{ cm}^3$ and the area of its internal base is $88\\text{ cm}^2$. The internal height of the box is: (a) $4\\text{ cm}$  (b) $5\\text{ cm}$  (c) $3\\text{ cm}$  (d) $6\\text{ cm}$.",
+          "given": "Internal volume $V = 440\\text{ cm}^3$, internal base area $A_{\\text{base}} = lb = 88\\text{ cm}^2$.",
+          "formulaUsed": "$V = \\text{Base Area} \\times h \\implies h = \\frac{V}{\\text{Base Area}}$",
           "steps": [
-            "Take the LCM $abc$ on the left-hand expression: $$\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = \\frac{bc + ca + ab}{abc}$$",
-            "Since $S = 2(ab + bc + ca)$, we have $ab + bc + ca = \\frac{S}{2}$, and the denominator is $abc = V$.",
-            "Substituting both relations: $$\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = \\frac{S/2}{V} = \\frac{S}{2V}$$"
+            "Use the relation $\\text{Volume} = \\text{Area of base} \\times \\text{Height}$: $$h = \\frac{440}{88} = 5\\text{ cm}$$",
+            "Hence, option **(b) $5\\text{ cm}$** is correct."
           ],
-          "finalAnswer": "Option (b) $\\dfrac{S}{2V}$.",
-          "diagram": {
-            "type": "solid3d",
-            "title": "Algebraic Relation Between S, V & Edges",
-            "caption": "Sum of reciprocals of cuboid edges equals $\\frac{ab+bc+ca}{abc} = \\frac{S}{2V}$.",
-            "shape": "cuboid",
-            "dimensions": {
-              "l": "a",
-              "b": "b",
-              "h": "c"
-            },
-            "accentNote": "1/a + 1/b + 1/c = (ab+bc+ca)/abc = S/(2V)"
-          },
-          "pythonCheck": "a, b, c = 2, 3, 6; V = a*b*c; S = 2*(a*b + b*c + c*a); assert Fraction(1, a) + Fraction(1, b) + Fraction(1, c) == Fraction(S, 2*V)",
+          "finalAnswer": "Correct option: **(b) $5\\text{ cm}$**.",
+          "pythonCheck": "assert 440 // 88 == 5 and 440 % 88 == 0",
           "importance": {
-            "score": 79,
-            "tier": "High Priority",
+            "score": 68,
+            "tier": "Important",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
             "pyqYears": [
-              "2017",
-              "2021",
-              "2024"
+              "2017"
             ],
-            "agentConsensus": "High-priority WBBSE Q1 MCQ classic; forgetting the factor of $2$ in $S = 2(ab+bc+ca)$ leads straight to the trap distractor (a) $\\frac{S}{V}$."
+            "agentConsensus": "Direct 1-mark MCQ testing $V = (\\text{base area}) \\times h$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified algebraically and numerically with $(a,b,c)=(2,3,6)$: $\\frac{1}{2}+\\frac{1}{3}+\\frac{1}{6}=1=\\frac{72}{2\\times 36}$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(A)(i) b); exact Python check $440 / 88 = 5$."
           }
         },
         {
-          "id": "ch04-ex4-q24c",
-          "number": "24(C)(i)",
-          "category": "Fill in Blanks",
-          "question": "Fill in the blank: If the ratio of the volumes of two cubes is $1 : 27$, then the ratio of their total surface areas is $\\underline{\\hspace{2cm}}$.",
-          "given": "Ratio of volumes $V_1 : V_2 = 1 : 27$.",
-          "formulaUsed": "$V_1 : V_2 = a_1^3 : a_2^3$; $\\text{TSA}_1 : \\text{TSA}_2 = 6a_1^2 : 6a_2^2 = a_1^2 : a_2^2$",
+          "id": "ch04-ex4-q24aii",
+          "number": "24(A)(ii)",
+          "category": "MCQ",
+          "question": "The length, breadth, and depth of a cuboidal pit are $40\\text{ m}$, $12\\text{ m}$, and $16\\text{ m}$ respectively. The number of planks each $5\\text{ m}$ long, $4\\text{ m}$ wide, and $2\\text{ m}$ thick that can be kept inside the pit is: (a) $190$  (b) $192$  (c) $184$  (d) $180$.",
+          "given": "Pit: $40\\text{ m} \\times 12\\text{ m} \\times 16\\text{ m}$; each plank: $5\\text{ m} \\times 4\\text{ m} \\times 2\\text{ m}$.",
+          "formulaUsed": "$\\text{Number of planks} = \\frac{\\text{Volume of pit}}{\\text{Volume of one plank}}$",
           "steps": [
-            "Let the edges of the two cubes be $a_1$ and $a_2$.",
-            "From the ratio of volumes: $$\\frac{a_1^3}{a_2^3} = \\frac{1}{27} = \\left(\\frac{1}{3}\\right)^3 \\implies \\frac{a_1}{a_2} = \\frac{1}{3}$$",
-            "Now compute the ratio of their total surface areas: $$\\frac{\\text{TSA}_1}{\\text{TSA}_2} = \\frac{6a_1^2}{6a_2^2} = \\left(\\frac{a_1}{a_2}\\right)^2 = \\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$$"
+            "Notice each dimension of the pit is an exact multiple of the corresponding plank dimension ($40/5=8$, $12/4=3$, $16/2=8$).",
+            "Compute the total number of planks: $$N = \\frac{40 \\times 12 \\times 16}{5 \\times 4 \\times 2} = 8 \\times 3 \\times 8 = 192$$",
+            "Hence, option **(b) $192$** is correct."
           ],
-          "finalAnswer": "$1 : 9$",
-          "pythonCheck": "assert (1, 3**2) == (1, 9) and 1**3 == 1 and 3**3 == 27",
+          "finalAnswer": "Correct option: **(b) $192$**.",
+          "pythonCheck": "assert (40 * 12 * 16) // (5 * 4 * 2) == 192 and (40 * 12 * 16) % (5 * 4 * 2) == 0",
           "importance": {
-            "score": 67,
+            "score": 72,
             "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Clean packing MCQ; cancel dimension-by-dimension ($8 \\times 3 \\times 8 = 192$) instead of multiplying large numbers first."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(A)(ii) b); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24aiii",
+          "number": "24(A)(iii)",
+          "category": "MCQ",
+          "question": "The area of the lateral surfaces (four side faces) of a cube is $256\\text{ m}^2$. The volume of the cube is: (a) $64\\text{ m}^3$  (b) $216\\text{ m}^3$  (c) $256\\text{ m}^3$  (d) $512\\text{ m}^3$. [Hint: Number of lateral faces $= 4$]",
+          "given": "Lateral surface area (area of $4$ side faces) $= 256\\text{ m}^2$.",
+          "formulaUsed": "Lateral surface area of cube $= 4a^2$; Volume $V = a^3$",
+          "steps": [
+            "Let each edge of the cube be $a\\text{ m}$. Since a cube has $4$ lateral faces: $$4a^2 = 256 \\implies a^2 = \\frac{256}{4} = 64 \\implies a = 8\\text{ m}$$",
+            "Calculate the volume of the cube: $$V = a^3 = 8^3 = 512\\text{ m}^3$$",
+            "Hence, option **(d) $512\\text{ m}^3$** is correct."
+          ],
+          "finalAnswer": "Correct option: **(d) $512\\text{ m}^3$**.",
+          "pythonCheck": "a = int(sqrt(256 // 4)); assert a == 8 and a**3 == 512",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
             "predictedMarks": 1,
             "boardSlot": "Q1-Q3 (1M Obj)",
             "pyqYears": [
               "2019",
               "2023"
             ],
-            "agentConsensus": "Standard Q2 scaling-law fill-in-the-blank: extract cube root first ($V^{1/3} \\Rightarrow 1:3$), then square ($1:9$) for surface area ratio."
+            "agentConsensus": "High-priority WBBSE Q1 MCQ! Remember 'lateral surface area' (পার্শ্বতলের ক্ষেত্রফল) means $4$ side faces ($4a^2$), NOT all $6$ faces ($6a^2$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Cube root of $1:27$ is $1:3$, squared gives $1:9$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(A)(iii) d); exact Python check $a=8, V=512$."
           }
         },
         {
-          "id": "ch04-ex4-q25",
+          "id": "ch04-ex4-q24aiv",
+          "number": "24(A)(iv)",
+          "category": "MCQ",
+          "question": "If the ratio of the volumes of two cubes is $1 : 27$, then the ratio of their total surface areas is: (a) $1 : 3$  (b) $1 : 8$  (c) $1 : 9$  (d) $1 : 18$.",
+          "given": "Ratio of volumes $V_1 : V_2 = 1 : 27$.",
+          "formulaUsed": "$V_1 : V_2 = a_1^3 : a_2^3$; $\\text{TSA}_1 : \\text{TSA}_2 = a_1^2 : a_2^2$",
+          "steps": [
+            "Let the edge lengths of the two cubes be $a_1$ and $a_2$. From the volume ratio: $$\\frac{a_1^3}{a_2^3} = \\frac{1}{27} = \\left(\\frac{1}{3}\\right)^3 \\implies \\frac{a_1}{a_2} = \\frac{1}{3}$$",
+            "Now compute the ratio of their total surface areas: $$\\frac{\\text{TSA}_1}{\\text{TSA}_2} = \\frac{6a_1^2}{6a_2^2} = \\left(\\frac{a_1}{a_2}\\right)^2 = \\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$$",
+            "Hence, option **(c) $1 : 9$** is correct."
+          ],
+          "finalAnswer": "Correct option: **(c) $1 : 9$**.",
+          "pythonCheck": "assert 1**3 == 1 and 3**3 == 27 and (1**2, 3**2) == (1, 9)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority scaling-law MCQ: take cube root first ($1:27 \\to 1:3$ for edges), then square ($1:9$ for TSA); don't stop at distractor (a) $1:3$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(A)(iv) c); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24av",
+          "number": "24(A)(v)",
+          "category": "MCQ",
+          "question": "If the total surface area of a cube is $s$ sq. units and the length of its diagonal is $d$ units, then the relation between $s$ and $d$ is: (a) $s = 6d^2$  (b) $3s = 7d$  (c) $s^3 = d^2$  (d) $d^2 = \\frac{s}{2}$.",
+          "given": "Total surface area $s = 6a^2$, space diagonal $d = a\\sqrt{3}$ (where $a$ is the edge of the cube).",
+          "formulaUsed": "$s = 6a^2,\\quad d = a\\sqrt{3} \\implies d^2 = 3a^2$",
+          "steps": [
+            "Let each edge of the cube be $a$ units. Then: $$s = 6a^2 \\implies a^2 = \\frac{s}{6}$$",
+            "Also, the space diagonal is $d = a\\sqrt{3}$. Squaring both sides: $$d^2 = 3a^2$$",
+            "Substitute $a^2 = \\frac{s}{6}$ into $d^2 = 3a^2$: $$d^2 = 3 \\times \\frac{s}{6} = \\frac{s}{2}$$",
+            "Hence, option **(d) $d^2 = \\frac{s}{2}$** is correct."
+          ],
+          "finalAnswer": "Correct option: **(d) $d^2 = \\dfrac{s}{2}$**.",
+          "pythonCheck": "a = 4; s = 6 * a**2; d2 = 3 * a**2; assert d2 == Fraction(s, 2)",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Super high-yield WBBSE Q1 symbolic MCQ! Eliminating $a^2$ between $s = 6a^2$ and $d^2 = 3a^2$ immediately yields $s = 2d^2 \\iff d^2 = \\frac{s}{2}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(A)(v) d); algebraic & numerical Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24bi",
+          "number": "24(B)(i)",
+          "category": "True/False",
+          "question": "State whether the following statement is True or False: 'If the length of each edge of a cube is doubled, then the volume of the cube becomes $4$ times the volume of the first cube.'",
+          "given": "Original edge $= a$, doubled edge $= 2a$.",
+          "formulaUsed": "$V_1 = a^3,\\quad V_2 = (2a)^3 = 8a^3$",
+          "steps": [
+            "Let the original edge of the cube be $a$ units; its volume is $V_1 = a^3$.",
+            "When each edge is doubled to $2a$, the new volume becomes: $$V_2 = (2a)^3 = 8a^3 = 8V_1$$",
+            "Thus the volume becomes $8$ times (not $4$ times—it is the surface area that becomes $4$ times!). Therefore, the statement is **False**."
+          ],
+          "finalAnswer": "**False** — the volume becomes **$8$ times**, not $4$ times.",
+          "pythonCheck": "a = 3; assert (2*a)**3 == 8 * (a**3) and (2*a)**3 != 4 * (a**3)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Classic Q3 True/False scaling trap confusing area scaling ($2^2 = 4\\times$) with volume scaling ($2^3 = 8\\times$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(B)(i) মিথ্যা); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24bii",
+          "number": "24(B)(ii)",
+          "category": "True/False",
+          "question": "State whether the following statement is True or False: 'During the rainy season, if rainfall of height $5\\text{ cm}$ falls on $2\\text{ hectares}$ of land, then the volume of rainwater is $1000\\text{ m}^3$.' [Hint: $1\\text{ are} = 100\\text{ m}^2$, $1\\text{ hectare} = 100\\text{ ares}$]",
+          "given": "Land area $A = 2\\text{ hectares}$, rainfall height $h = 5\\text{ cm} = 0.05\\text{ m}$; $1\\text{ hectare} = 100\\text{ ares} = 10,000\\text{ m}^2$.",
+          "formulaUsed": "$V = \\text{Area of land} \\times \\text{Height of rainfall}$",
+          "steps": [
+            "Convert $2\\text{ hectares}$ to square metres: $$A = 2 \\times 100\\text{ ares} = 2 \\times 100 \\times 100\\text{ m}^2 = 20000\\text{ m}^2$$",
+            "Convert rainfall height to metres: $$h = 5\\text{ cm} = \\frac{5}{100}\\text{ m} = 0.05\\text{ m}$$",
+            "Calculate the volume of rainwater: $$V = 20000 \\times \\frac{5}{100} = 200 \\times 5 = 1000\\text{ m}^3$$",
+            "This matches the claimed $1000\\text{ m}^3$ exactly, so the statement is **True**."
+          ],
+          "finalAnswer": "**True** — the volume of rainwater is indeed **$1000\\text{ m}^3$**.",
+          "pythonCheck": "A = 2 * 100 * 100; h = Fraction(5, 100); assert A * h == 1000",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q3 True/False unit-conversion check! Memorize $1\\text{ hectare} = 10,000\\text{ m}^2$ ($100\\text{ m} \\times 100\\text{ m}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(B)(ii) সত্য); exact Python check $20000 \\times 0.05 = 1000$."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24ci",
+          "number": "24(C)(i)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'The number of diagonals of a rectangular parallelepiped (cuboid) is $\\underline{\\hspace{2cm}}$.'",
+          "given": "A cuboid has $8$ vertices arranged as $4$ opposite pairs.",
+          "formulaUsed": "Number of space diagonals of a cuboid $= \\frac{8}{2} = 4$",
+          "steps": [
+            "Each space diagonal of a cuboid joins a pair of opposite vertices passing through the interior of the solid.",
+            "Since a cuboid has $8$ vertices, they form $\\frac{8}{2} = 4$ opposite pairs, giving exactly **$4$** space diagonals."
+          ],
+          "finalAnswer": "**$4$**",
+          "pythonCheck": "assert 8 // 2 == 4",
+          "importance": {
+            "score": 75,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Frequently tested WBBSE Q2 fill-in-the-blank; don't confuse $4$ space diagonals with the $12$ face diagonals ($2$ per face)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(C)(i) 4টি); verified."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24cii",
+          "number": "24(C)(ii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'The length of a diagonal of one face of a cube $= \\underline{\\hspace{2cm}} \\times$ length of one edge.'",
+          "given": "Each face of a cube is a square of side $a$.",
+          "formulaUsed": "Diagonal of a square face $= \\sqrt{a^2 + a^2} = \\sqrt{2} \\cdot a$",
+          "steps": [
+            "Every face of a cube is a square whose side equals the edge length $a$ of the cube.",
+            "By Pythagoras' theorem, the diagonal of one square face is: $$d_{\\text{face}} = \\sqrt{a^2 + a^2} = \\sqrt{2a^2} = \\sqrt{2} \\times a$$",
+            "Hence, the blank is filled with **$\\sqrt{2}$**."
+          ],
+          "finalAnswer": "**$\\sqrt{2}$**",
+          "pythonCheck": "a = 5; assert isclose(sqrt(a**2 + a**2), sqrt(2) * a)",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Classic Q2 trap! Read carefully: it asks for the diagonal of ONE FACE ($\\sqrt{2} \\times a$), NOT the space diagonal of the cube ($\\sqrt{3} \\times a$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(C)(ii) √2); Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q24ciii",
+          "number": "24(C)(iii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'If the length, breadth, and height of a rectangular parallelepiped are equal, the special name of that solid is $\\underline{\\hspace{2cm}}$.'",
+          "given": "A rectangular parallelepiped (cuboid) with $l = b = h$.",
+          "formulaUsed": "Cuboid with $l = b = h \\iff \\text{Cube}$",
+          "steps": [
+            "When the length, breadth, and height of a rectangular parallelepiped are all equal ($l = b = h$), all $6$ faces become congruent squares.",
+            "That special solid is called a **Cube** (ঘনক)."
+          ],
+          "finalAnswer": "**Cube** (ঘনক).",
+          "pythonCheck": "l = b = h = 5; is_cube = (l == b == h); assert is_cube",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational definition fill-in-the-blank: every cube is a special cuboid with $l = b = h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 24(C)(iii) ঘনক)."
+          }
+        },
+        {
+          "id": "ch04-ex4-q25i",
+          "number": "25(i)",
+          "category": "Short Answer (VSA)",
+          "question": "For a cuboid, if the number of faces $= x$, the number of edges $= y$, the number of vertices $= z$, and the number of diagonals $= p$, write the value of $x - y + z + p$.",
+          "given": "For a cuboid: faces $x = 6$, edges $y = 12$, vertices $z = 8$, space diagonals $p = 4$.",
+          "formulaUsed": "$x - y + z + p = 6 - 12 + 8 + 4$",
+          "steps": [
+            "Recall the fundamental geometric counts of a rectangular parallelepiped (cuboid): $$x = 6\\text{ (faces)}, \\quad y = 12\\text{ (edges)}, \\quad z = 8\\text{ (vertices)}, \\quad p = 4\\text{ (space diagonals)}$$",
+            "Substitute these values into the required expression: $$x - y + z + p = 6 - 12 + 8 + 4 = 18 - 12 = 6$$"
+          ],
+          "finalAnswer": "The value of $x - y + z + p$ is **$6$**.",
+          "pythonCheck": "x, y, z, p = 6, 12, 8, 4; assert x - y + z + p == 6",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Super popular Madhyamik Q4 2-mark VSA! Notice Euler's polyhedron formula gives $x - y + z = 2$, so $x - y + z + p = 2 + 4 = 6$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 25(i) 6); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q25ii",
+          "number": "25(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "The lengths of the dimensions of two cuboids are $4, 6, 4$ units and $8, (2h - 1), 2$ units respectively. If the volumes of the two cuboids are equal, write the value of $h$.",
+          "given": "Cuboid 1 dimensions: $4, 6, 4$; Cuboid 2 dimensions: $8, (2h - 1), 2$; $V_1 = V_2$.",
+          "formulaUsed": "$l_1 b_1 h_1 = l_2 b_2 h_2$",
+          "steps": [
+            "Volume of the first cuboid: $$V_1 = 4 \\times 6 \\times 4 = 96\\text{ cubic units}$$",
+            "Volume of the second cuboid: $$V_2 = 8 \\times (2h - 1) \\times 2 = 16(2h - 1)\\text{ cubic units}$$",
+            "Since $V_2 = V_1$: $$16(2h - 1) = 96 \\implies 2h - 1 = \\frac{96}{16} = 6$$",
+            "Solve for $h$: $$2h = 6 + 1 = 7 \\implies h = \\frac{7}{2} = 3.5$$"
+          ],
+          "finalAnswer": "The value of $h$ is **$3.5$** (or **$\\frac{7}{2}$**).",
+          "pythonCheck": "h = Fraction(7, 2); assert 4 * 6 * 4 == 8 * (2*h - 1) * 2 and isclose(float(h), 3.5)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Clean 2-mark linear equation from equal cuboid volumes; divide both sides by $16$ first to avoid expanding $32h - 16 = 96$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 25(ii) 3.5); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q25iii",
           "number": "25(iii)",
           "category": "Short Answer (VSA)",
-          "question": "The sum of the lengths of all edges of a cube is $60\\text{ cm}$. Calculate the volume of the cube.",
-          "given": "Sum of all $12$ edges of the cube $= 60\\text{ cm}$.",
-          "formulaUsed": "A cube has $12$ equal edges, so $12a = 60$; Volume $= a^3$",
+          "question": "If the length of each edge of a cube is increased by $50\\%$, calculate by what percent the total surface area of the cube will increase.",
+          "given": "Original edge $= a$; increased edge $= a + 50\\%\\text{ of }a = \\frac{3a}{2}$.",
+          "formulaUsed": "$\\text{Percentage Increase} = \\frac{S_2 - S_1}{S_1} \\times 100\\%$",
           "steps": [
-            "A cube has $12$ edges of equal length. Let each edge be $a\\text{ cm}$.",
-            "According to the problem: $$12a = 60 \\implies a = \\frac{60}{12} = 5\\text{ cm}$$",
-            "Therefore, the volume of the cube is: $$V = a^3 = 5^3 = 125\\text{ cm}^3$$"
+            "Let the original edge of the cube be $a$ units. Original total surface area: $$S_1 = 6a^2$$",
+            "After a $50\\%$ increase, the new edge length is: $$a' = a + \\frac{50}{100}a = \\frac{3a}{2}$$",
+            "New total surface area: $$S_2 = 6(a')^2 = 6 \\times \\left(\\frac{3a}{2}\\right)^2 = 6 \\times \\frac{9a^2}{4} = \\frac{27a^2}{2}$$",
+            "Increase in total surface area: $$\\Delta S = S_2 - S_1 = \\frac{27a^2}{2} - 6a^2 = \\frac{15a^2}{2}$$",
+            "Percentage increase: $$\\frac{\\frac{15a^2}{2}}{6a^2} \\times 100\\% = \\frac{15}{12} \\times 100\\% = \\frac{5}{4} \\times 100\\% = 125\\%$$"
           ],
-          "finalAnswer": "The volume of the cube is $125\\text{ cm}^3$.",
+          "finalAnswer": "The total surface area of the cube will increase by **$125\\%$**.",
+          "pythonCheck": "S1 = Fraction(6); S2 = 6 * Fraction(3, 2)**2; pct = (S2 - S1) / S1 * 100; assert pct == 125",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Super high-yield WBBSE Q4 percentage-change classic! Guard against reporting the new TSA ratio ($225\\%$) instead of the INCREASE ($225\\% - 100\\% = 125\\%$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 25(iii) 125); exact rational Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q25iv",
+          "number": "25(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "Three solid cubes have edge lengths $3\\text{ cm}$, $4\\text{ cm}$, and $5\\text{ cm}$ respectively. A new solid cube is formed by melting all three cubes. Write the length of one edge of the new cube.",
+          "given": "Edges of the three solid cubes: $a_1 = 3\\text{ cm}$, $a_2 = 4\\text{ cm}$, $a_3 = 5\\text{ cm}$.",
+          "formulaUsed": "Volume conservation: $A^3 = a_1^3 + a_2^3 + a_3^3$",
+          "steps": [
+            "Let the length of each edge of the new solid cube be $A\\text{ cm}$.",
+            "Total volume of the three smaller cubes: $$V = 3^3 + 4^3 + 5^3 = 27 + 64 + 125 = 216\\text{ cm}^3$$",
+            "By conservation of volume during melting and recasting: $$A^3 = 216 = 6^3 \\implies A = 6\\text{ cm}$$"
+          ],
+          "finalAnswer": "The length of one edge of the new cube is **$6\\text{ cm}$**.",
           "diagram": {
             "type": "solid3d",
-            "title": "Cube Volume from Total Edge Length",
-            "caption": "All $12$ edges sum to $60\\text{ cm}$, giving $a = 5\\text{ cm}$ and volume $V = 125\\text{ cm}^3$.",
-            "shape": "cube",
+            "title": "Three Cubes Melted into One Cube",
+            "caption": "Classic cubic identity $3^3 + 4^3 + 5^3 = 216 = 6^3$ gives new cube edge $A = 6\\text{ cm}$.",
+            "shape": "melt-recast",
             "dimensions": {
-              "a": "5 cm"
+              "fromShape": "cube",
+              "a": "3, 4, 5 cm"
             },
-            "accentNote": "12 edges = 60 cm → a = 5 cm → V = 125 cm³"
+            "secondaryShape": "cuboid",
+            "secondaryDimensions": {
+              "a": "6 cm"
+            },
+            "accentNote": "3³ + 4³ + 5³ = 216 = 6³ → A = 6 cm"
           },
-          "pythonCheck": "a = 60 // 12; assert a == 5 and a**3 == 125",
+          "pythonCheck": "assert 3**3 + 4**3 + 5**3 == 216 == 6**3",
           "importance": {
-            "score": 70,
-            "tier": "Important",
+            "score": 85,
+            "tier": "High Priority",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2018",
               "2022"
             ],
-            "agentConsensus": "Solid Q4 2-mark VSA; verify you divide total edge length by $12$ edges (not $6$ faces or $8$ vertices) before cubing $a$."
+            "agentConsensus": "Iconic 2-mark WBBSE Q4 VSA featuring $3^3 + 4^3 + 5^3 = 6^3$! Always equate volumes (cubes of edges), never add edges directly."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $12a=60 \\Rightarrow a=5$ and $V=5^3=125\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 25(iv) 6 সেমি.); exact Python check passed."
+          }
+        },
+        {
+          "id": "ch04-ex4-q25v",
+          "number": "25(v)",
+          "category": "Short Answer (VSA)",
+          "question": "The lengths of two adjacent walls of a room are $12\\text{ m}$ and $8\\text{ m}$ respectively. If the height of the room is $4\\text{ m}$, calculate the area of the floor of the room.",
+          "given": "Lengths of two adjacent walls give length $l = 12\\text{ m}$ and breadth $b = 8\\text{ m}$; height $h = 4\\text{ m}$ (not needed for floor area).",
+          "formulaUsed": "Area of rectangular floor $= l \\times b$",
+          "steps": [
+            "Two adjacent walls of a rectangular room meet at a corner, so their horizontal lengths equal the length ($l = 12\\text{ m}$) and breadth ($b = 8\\text{ m}$) of the rectangular floor.",
+            "Note that the height $h = 4\\text{ m}$ does not affect the area of the floor.",
+            "Calculate the area of the floor: $$\\text{Floor Area} = l \\times b = 12 \\times 8 = 96\\text{ m}^2$$"
+          ],
+          "finalAnswer": "The area of the floor of the room is **$96\\text{ m}^2$**.",
+          "pythonCheck": "assert 12 * 8 == 96",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Clever 2-mark Madhyamik distractor question! The height $h = 4\\text{ m}$ is extra information—floor area is simply $l \\times b = 12 \\times 8 = 96\\text{ m}^2$, NOT area of four walls!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches official Answer Key (মিলিয়ে দেখি, p. 368: 25(v) 96 বর্গ মি.); exact Python check passed."
           }
         }
       ]

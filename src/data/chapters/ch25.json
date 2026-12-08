@@ -5,12 +5,12 @@
   "bengaliTitle": "ত্রিকোণমিতিক অনুপাতের প্রয়োগ: উচ্চতা ও দূরত্ব",
   "branch": "Trigonometry",
   "madhyamikWeightage": "5–7 Marks (Q13 Compulsory)",
-  "overview": "Direct real-world application of right-triangle trigonometry to measure inaccessible heights, river widths, and aircraft speeds using **Angles of Elevation** and **Angles of Depression**. Accounts for the compulsory 5-mark long-answer slot **Q13** plus 1–2 marks in objectives/VSA in every WBBSE Madhyamik paper.",
+  "overview": "Direct real-world application of right-triangle trigonometry to measure inaccessible heights, river widths, bridge lengths, and flying speeds using **Angles of Elevation** and **Angles of Depression**. Accounts for the compulsory 5-mark long-answer slot **Q13** plus 1–2 marks in objectives/VSA in every WBBSE Madhyamik paper. This edition solves **100% of Kose Dekhi 25 (Q1–Q25)** verbatim against the official *মিলিয়ে দেখি* Answer Key.",
   "keyFormulas": [
     {
       "label": "Height–Distance Tangent Law",
       "latex": "\\tan\\theta = \\frac{\\text{Vertical Height}}{\\text{Horizontal Distance}}",
-      "note": "Primary ratio when vertical height and ground distance are involved."
+      "note": "Primary ratio when vertical height and horizontal ground distance are involved."
     },
     {
       "label": "Slant Length (String, Ladder, Broken Tree)",
@@ -38,72 +38,111 @@
       "id": "25",
       "title": "Kose Dekhi 25",
       "bengaliTitle": "কষে দেখি ২৫",
-      "topic": "Angles of Elevation & Depression, Two-Triangle Systems & Real-World Trigonometry",
+      "topic": "Complete Exercise Q1–Q25: Elevation, Depression, Broken Posts, Two-Triangle Systems, Speeds & Objectives",
       "questions": [
         {
           "id": "ch25-ex25-q1",
           "number": "1",
           "category": "Word Problem",
-          "question": "If the angle of elevation of the top of a coconut tree from a point on the horizontal ground $20\\text{ m}$ away from the foot of the tree is $60^\\circ$, find the height of the coconut tree (exact value and up to $2$ decimal places taking $\\sqrt{3} \\approx 1.732$).",
+          "question": "If the angle of elevation of the top of a coconut tree from a point on the horizontal plane $20\\text{ m}$ away from the foot of the tree is $60^\\circ$, find the height of the coconut tree.",
           "given": "Horizontal distance $BC = 20\\text{ m}$, angle of elevation $\\angle ACB = 60^\\circ$.",
           "formulaUsed": "In right $\\triangle ABC$: $\\tan 60^\\circ = \\frac{AB}{BC} = \\sqrt{3}$.",
           "steps": [
             "Let $AB = h\\text{ m}$ be the vertical coconut tree and $C$ be the observation point on the horizontal plane such that $BC = 20\\text{ m}$ and $\\angle ACB = 60^\\circ$.",
-            "In right-angled $\\triangle ABC$ ($\\angle B = 90^\\circ$):",
-            "$$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{h}{20}$$",
-            "Solve for $h$: $h = 20\\sqrt{3}\\text{ m}$.",
-            "Using $\\sqrt{3} \\approx 1.732$: $h \\approx 20 \\times 1.732 = 34.64\\text{ m}$."
+            "In right-angled $\\triangle ABC$ ($\\angle B = 90^\\circ$): $$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{h}{20}$$",
+            "Solving for $h$: $$h = 20\\sqrt{3}\\text{ m}$$",
+            "(Decimal approximation using $\\sqrt{3} \\approx 1.732$: $h \\approx 20 \\times 1.732 = 34.64\\text{ m}$.)"
           ],
-          "finalAnswer": "Height of the coconut tree $= 20\\sqrt{3}\\text{ m} \\approx 34.64\\text{ m}$.",
+          "finalAnswer": "Height of the coconut tree $= 20\\sqrt{3}\\text{ m}$ ($\\approx 34.64\\text{ m}$).",
           "diagram": {
             "type": "heights",
-            "title": "Coconut Tree Height from Ground Point (60° Elevation)",
-            "caption": "Right $\\triangle ABC$ with base $BC = 20\\text{ m}$ and elevation $\\angle ACB = 60^\\circ \\implies AB = 20\\sqrt{3}\\text{ m}$.",
+            "title": "Coconut Tree Height from 20 m Distance (60° Elevation)",
+            "caption": "Right $\\triangle ABC$ with base $BC = 20\\text{ m}$ and $\\angle ACB = 60^\\circ \\implies AB = 20\\sqrt{3}\\text{ m}$.",
             "scene": "single-tower",
             "labels": {
               "topLabel": "A (Tree Top)",
               "footLabel": "B",
               "p1Label": "C",
               "angle1": "60°",
-              "height": "h = 20√3 m",
+              "height": "20√3 m",
               "base": "20 m"
             }
           },
-          "pythonCheck": "assert isclose(20 * tan(radians(60)), 20*sqrt(3)) and isclose(20 * 1.732, 34.64)",
+          "pythonCheck": "assert isclose(20 * tan(radians(60)), 20 * sqrt(3))",
           "importance": {
-            "score": 54,
+            "score": 56,
             "tier": "Standard Practice",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2017"
             ],
-            "agentConsensus": "Opening single-triangle warm-up of Kose Dekhi 25 (Q1), suited for Q4 (2M VSA) and diagram practice. Always draw a neat labelled right triangle — WBBSE awards 1 dedicated mark for the diagram in Q13."
+            "agentConsensus": "Opening single-triangle exercise of Kose Dekhi 25 (Q1), suited for Q4 (2M VSA) and diagram warm-up. Always draw a neatly labelled right triangle."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $20\\tan 60^\\circ = 20\\sqrt{3} \\approx 34.64\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $20\\sqrt{3}$ m; Python verified $20\\tan 60^\\circ = 20\\sqrt{3}$."
           }
         },
         {
           "id": "ch25-ex25-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "When the angle of elevation of the Sun is $30^\\circ$, the length of the shadow of a pillar is $9\\text{ m}$. Calculate the height of the pillar.",
+          "given": "Shadow length $BC = 9\\text{ m}$, angle of elevation of the Sun $\\angle ACB = 30^\\circ$.",
+          "formulaUsed": "In right $\\triangle ABC$: $\\tan 30^\\circ = \\frac{AB}{BC} = \\frac{1}{\\sqrt{3}}$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical pillar and $BC = 9\\text{ m}$ be its horizontal shadow when the Sun's angle of elevation is $\\angle ACB = 30^\\circ$.",
+            "In right-angled $\\triangle ABC$ ($\\angle B = 90^\\circ$): $$\\tan 30^\\circ = \\frac{AB}{BC} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{9}$$",
+            "Solve for $h$ and rationalize the denominator: $$h = \\frac{9}{\\sqrt{3}} = \\frac{9\\sqrt{3}}{3} = 3\\sqrt{3}\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the pillar $= 3\\sqrt{3}\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Pillar Height from 9 m Shadow (Sun Elevation 30°)",
+            "caption": "With shadow $BC = 9\\text{ m}$ and Sun elevation $30^\\circ$, pillar height $AB = 9\\tan 30^\\circ = 3\\sqrt{3}\\text{ m}$.",
+            "scene": "single-tower",
+            "labels": {
+              "topLabel": "A (Pillar)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "angle1": "30°",
+              "height": "3√3 m",
+              "base": "9 m"
+            }
+          },
+          "pythonCheck": "assert isclose(9 * tan(radians(30)), 3 * sqrt(3))",
+          "importance": {
+            "score": 54,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Direct single-triangle shadow calculation testing rationalization of $\\frac{9}{\\sqrt{3}} = 3\\sqrt{3}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $3\\sqrt{3}$ m; Python verified $9\\tan 30^\\circ = 3\\sqrt{3}$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q3",
           "number": "3",
           "category": "Word Problem",
-          "question": "A kite is flying at the end of a straight taut string of length $150\\text{ m}$ inclined at an angle of $60^\\circ$ to the horizontal ground. Calculate the vertical height of the kite above the ground (taking $\\sqrt{3} \\approx 1.732$).",
+          "question": "A kite is flown from a field using a $150\\text{ m}$ long taut string. If the kite flies such that the string makes an angle of $60^\\circ$ with the horizontal line, calculate how high the kite is above the field.",
           "given": "String length (hypotenuse) $AC = 150\\text{ m}$, angle of elevation $\\angle ACB = 60^\\circ$.",
           "formulaUsed": "In right $\\triangle ABC$: $\\sin 60^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$.",
           "steps": [
-            "Let $A$ be the position of the kite, $AB = h\\text{ m}$ its vertical height above the ground, and $AC = 150\\text{ m}$ the taut string anchored at $C$ with $\\angle ACB = 60^\\circ$.",
-            "Since the string is the **hypotenuse** and we need the **perpendicular** $AB$, use $\\sin 60^\\circ$:",
-            "$$\\sin 60^\\circ = \\frac{AB}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{h}{150}$$",
-            "Solve for $h$: $h = 150 \\times \\frac{\\sqrt{3}}{2} = 75\\sqrt{3}\\text{ m}$.",
-            "Substitute $\\sqrt{3} \\approx 1.732$: $h \\approx 75 \\times 1.732 = 129.9\\text{ m}$."
+            "Let $A$ be the position of the kite, $AB = h\\text{ m}$ its vertical height above the field, and $AC = 150\\text{ m}$ the taut string anchored at $C$ with $\\angle ACB = 60^\\circ$.",
+            "Since the string is the **hypotenuse** and we need the perpendicular $AB$, apply $\\sin 60^\\circ$: $$\\sin 60^\\circ = \\frac{AB}{AC} \\implies \\frac{\\sqrt{3}}{2} = \\frac{h}{150}$$",
+            "Solve for $h$: $$h = 150 \\times \\frac{\\sqrt{3}}{2} = 75\\sqrt{3}\\text{ m}$$"
           ],
-          "finalAnswer": "Height of the kite $= 75\\sqrt{3}\\text{ m} \\approx 129.9\\text{ m}$.",
+          "finalAnswer": "Height of the kite above the field $= 75\\sqrt{3}\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "Flying Kite on 150 m Taut String (60° Elevation)",
+            "title": "Kite on 150 m Taut String (60° Elevation)",
             "caption": "String $AC = 150\\text{ m}$ is the hypotenuse; $\\sin 60^\\circ = \\frac{h}{150} \\implies h = 75\\sqrt{3}\\text{ m}$.",
             "scene": "single-tower",
             "labels": {
@@ -111,59 +150,100 @@
               "footLabel": "B",
               "p1Label": "C",
               "angle1": "60°",
-              "height": "h = 75√3 m",
+              "height": "75√3 m",
               "base": "BC",
               "hypotenuse": "150 m"
             }
           },
-          "pythonCheck": "assert isclose(150 * sin(radians(60)), 75*sqrt(3)) and isclose(75 * 1.732, 129.9)",
+          "pythonCheck": "assert isclose(150 * sin(radians(60)), 75 * sqrt(3))",
           "importance": {
-            "score": 59,
-            "tier": "Standard Practice",
+            "score": 60,
+            "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
               "2018",
               "2022"
             ],
-            "agentConsensus": "Introductory Kose Dekhi 25 Q3 drill testing $\\sin\\theta$ instead of $\\tan\\theta$ (typical Q4 2M VSA). Trap: students reflexively use $\\tan 60^\\circ$ even though $150\\text{ m}$ is the hypotenuse, not the base!"
+            "agentConsensus": "Classic Q4 (2M VSA) drill testing $\\sin\\theta$ instead of $\\tan\\theta$. Common trap: students mistakenly treat the $150\\text{ m}$ string as the horizontal base."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $150\\sin 60^\\circ = 75\\sqrt{3} \\approx 129.9\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $75\\sqrt{3}$ m; Python verified $150\\sin 60^\\circ = 75\\sqrt{3}$."
           }
         },
         {
-          "id": "ch25-ex25-q3",
+          "id": "ch25-ex25-q4",
+          "number": "4",
+          "category": "Word Problem",
+          "question": "A post is fixed on one bank of a river directly opposite a palm tree standing on the other bank. Walking $7\\sqrt{3}\\text{ m}$ along the river bank from that post, the foot of the palm tree is observed at an angle of $60^\\circ$ with the bank. Find the width of the river in metres.",
+          "given": "Distance along bank $BC = 7\\sqrt{3}\\text{ m}$, $\\angle ABC = 90^\\circ$, $\\angle ACB = 60^\\circ$.",
+          "formulaUsed": "In right $\\triangle ABC$: $\\tan 60^\\circ = \\frac{AB}{BC} = \\sqrt{3}$.",
+          "steps": [
+            "Let $A$ be the foot of the palm tree on one bank, $B$ be the post directly opposite it on the other bank (so river width $= AB$), and $C$ be the point along the bank at distance $BC = 7\\sqrt{3}\\text{ m}$ with $\\angle ACB = 60^\\circ$.",
+            "Since $AB$ is perpendicular to the straight river bank $BC$, $\\triangle ABC$ is right-angled at $B$.",
+            "Apply $\\tan 60^\\circ$: $$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{AB}{7\\sqrt{3}}$$",
+            "Solve for $AB$: $$AB = 7\\sqrt{3} \\times \\sqrt{3} = 7 \\times 3 = 21\\text{ m}$$"
+          ],
+          "finalAnswer": "Width of the river $= 21\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "River Width from Opposite Bank Post (60° Sight Line)",
+            "caption": "Horizontal plan $\\triangle ABC$: river width $AB = BC\\tan 60^\\circ = 7\\sqrt{3}\\times\\sqrt{3} = 21\\text{ m}$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "A (Palm Tree)",
+              "footLabel": "B (Post)",
+              "p1Label": "C",
+              "angle1": "60°",
+              "height": "21 m (Width)",
+              "base": "7√3 m (Bank)"
+            }
+          },
+          "pythonCheck": "assert isclose(7 * sqrt(3) * tan(radians(60)), 21.0)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Horizontal plan right-triangle problem measuring river width; note how $\\sqrt{3} \\times \\sqrt{3} = 3$ produces an exact integer."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $21$ m; Python verified $7\\sqrt{3}\\tan 60^\\circ = 21$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q5",
           "number": "5",
           "category": "Word Problem",
-          "question": "Due to a storm, a vertical telegraph post (or tree) breaks at a point above the ground without detaching completely, so that its top touches the horizontal ground $8\\sqrt{3}\\text{ m}$ away from its foot and makes an angle of $30^\\circ$ with the ground. Find (i) the height at which the post broke and (ii) its original total height.",
+          "question": "Due to a storm, a telegraph post breaks at some height above the ground so that its top touches the ground at a distance of $8\\sqrt{3}\\text{ m}$ from its foot and makes an angle of $30^\\circ$ with the horizontal line. Calculate how high above the ground it broke and what the total height of the post was.",
           "given": "Ground distance $CD = 8\\sqrt{3}\\text{ m}$, angle with ground $\\angle BDC = 30^\\circ$.",
-          "formulaUsed": "Standing part $BC = CD\\tan 30^\\circ$; broken part $BD = \\frac{CD}{\\cos 30^\\circ}$; total height $= BC + BD$.",
+          "formulaUsed": "Standing part $BC = CD\\tan 30^\\circ$; broken slant part $BD = \\frac{CD}{\\cos 30^\\circ}$; total height $= BC + BD$.",
           "steps": [
-            "Let the original vertical post be $AC$, which broke at $B$ so the upper portion $AB$ fell to position $BD$ touching the ground at $D$ ($AB = BD$).",
+            "Let the original vertical telegraph post be $AC$, which broke at $B$ so the upper portion $AB$ bent over and touched the ground at $D$ ($AB = BD$).",
             "In right-angled $\\triangle BCD$ ($\\angle C = 90^\\circ$), $CD = 8\\sqrt{3}\\text{ m}$ and $\\angle BDC = 30^\\circ$.",
-            "Find the standing part $BC = h_1$ using $\\tan 30^\\circ$:",
-            "$$\\tan 30^\\circ = \\frac{BC}{CD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h_1}{8\\sqrt{3}} \\implies h_1 = 8\\text{ m}$$",
-            "Find the broken slant part $BD = h_2$ using $\\cos 30^\\circ$:",
-            "$$\\cos 30^\\circ = \\frac{CD}{BD} \\implies \\frac{\\sqrt{3}}{2} = \\frac{8\\sqrt{3}}{h_2} \\implies h_2 = 16\\text{ m}$$",
-            "Total original height of the post $= BC + BD = h_1 + h_2 = 8 + 16 = 24\\text{ m}$."
+            "Find the standing height $BC = h_1$ using $\\tan 30^\\circ$: $$\\tan 30^\\circ = \\frac{BC}{CD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h_1}{8\\sqrt{3}} \\implies h_1 = 8\\text{ m}$$",
+            "Find the broken slant length $BD = h_2$ using $\\cos 30^\\circ$: $$\\cos 30^\\circ = \\frac{CD}{BD} \\implies \\frac{\\sqrt{3}}{2} = \\frac{8\\sqrt{3}}{h_2} \\implies h_2 = 16\\text{ m}$$",
+            "Original total height of the post $= BC + AB = BC + BD = 8 + 16 = 24\\text{ m}$."
           ],
-          "finalAnswer": "(i) Height at which it broke $= 8\\text{ m}$; (ii) Original total height $= 24\\text{ m}$.",
+          "finalAnswer": "Height at which the post broke $= 8\\text{ m}$; original total height of the post $= 24\\text{ m}$.",
           "diagram": {
             "type": "heights",
             "title": "Storm-Broken Telegraph Post Touching Ground at 30°",
-            "caption": "Original height $= BC + AB = BC + BD = 8 + 16 = 24\\text{ m}$.",
+            "caption": "Standing part $BC = 8\\text{ m}$, broken slant $BD = 16\\text{ m}$, total height $= 8 + 16 = 24\\text{ m}$.",
             "scene": "broken-tree",
             "labels": {
               "angle1": "30°",
-              "standing": "h₁ = 8 m",
-              "broken": "h₂ = 16 m",
+              "standing": "8 m",
+              "broken": "16 m",
               "base": "8√3 m"
             }
           },
-          "pythonCheck": "assert isclose(8*sqrt(3)*tan(radians(30)), 8.0) and isclose(8*sqrt(3)/cos(radians(30)), 16.0) and isclose(8 + 16, 24.0)",
+          "pythonCheck": "assert isclose(8*sqrt(3)*tan(radians(30)), 8.0) and isclose(8*sqrt(3)/cos(radians(30)), 16.0) and isclose(8+16, 24.0)",
           "importance": {
             "score": 94,
             "tier": "Must-Do Board Classic",
@@ -174,35 +254,79 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Must-Do WBBSE Q13 Board Classic (attempt 1 of 2 in Q13)! The #1 marking trap is stopping at standing height $h_1 = 8\\text{ m}$ and forgetting to add the fallen slant part $h_2 = 16\\text{ m}$."
+            "agentConsensus": "Must-Do WBBSE Q13 Board Classic! The #1 marking trap is stopping at $BC = 8\\text{ m}$ and forgetting to add the fallen hypotenuse $BD = 16\\text{ m}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $h_1 = 8\\text{ m}$, $h_2 = 16\\text{ m}$, $8^2 + (8\\sqrt{3})^2 = 64 + 192 = 256 = 16^2$, total $= 24\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $8$ m, $24$ m; Pythagoras check $8^2 + (8\\sqrt{3})^2 = 256 = 16^2$."
           }
         },
         {
-          "id": "ch25-ex25-q4",
-          "number": "8",
+          "id": "ch25-ex25-q6",
+          "number": "6",
           "category": "Word Problem",
-          "question": "When the angle of elevation of the Sun decreases from $60^\\circ$ to $30^\\circ$, the length of the shadow of a vertical pillar on horizontal ground increases by $60\\text{ m}$. Calculate the height of the pillar (exact and decimal value using $\\sqrt{3} \\approx 1.732$).",
-          "given": "Initial elevation $\\angle ACB = 60^\\circ$, final elevation $\\angle ADB = 30^\\circ$, shadow increase $CD = 60\\text{ m}$.",
-          "formulaUsed": "$BC = h\\cot 60^\\circ$, $BD = h\\cot 30^\\circ$, $CD = BD - BC$.",
+          "question": "Two houses stand opposite each other on the two sides of a street in our locality. Keeping the foot of a ladder $6\\text{ m}$ away from the foot of the wall of the first house and leaning it against that wall makes an angle of $30^\\circ$ with the horizontal. Keeping the foot of the ladder at the same point and leaning it against the wall of the second house makes an angle of $60^\\circ$ with the horizontal. Find: (i) the length of the ladder, (ii) the distance of the foot of the ladder from the foot of the second house's wall, (iii) the width of the street, and (iv) the height on the second house where the top of the ladder touches.",
+          "given": "Distance from 1st wall $BP = 6\\text{ m}$, angle with 1st wall side $= 30^\\circ$, angle with 2nd wall side $= 60^\\circ$; same ladder length $L$.",
+          "formulaUsed": "$\\cos 30^\\circ = \\frac{6}{L}$; $PD = L\\cos 60^\\circ$; Street width $= BP + PD$; Height on 2nd wall $= L\\sin 60^\\circ$.",
           "steps": [
-            "Let $AB = h\\text{ m}$ be the vertical pillar, $BC = x\\text{ m}$ be the shorter shadow when the Sun's altitude is $60^\\circ$, and $BD = (x + 60)\\text{ m}$ be the longer shadow when the altitude drops to $30^\\circ$.",
-            "In right $\\triangle ABC$: $\\tan 60^\\circ = \\frac{h}{x} \\implies \\sqrt{3} = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}} \\quad \\text{--- (i)}$.",
-            "In right $\\triangle ABD$: $\\tan 30^\\circ = \\frac{h}{x + 60} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{x + 60} \\implies x + 60 = h\\sqrt{3} \\quad \\text{--- (ii)}$.",
-            "Substitute $x = \\frac{h}{\\sqrt{3}}$ from (i) into (ii):",
-            "$$\\frac{h}{\\sqrt{3}} + 60 = h\\sqrt{3} \\implies h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = 60 \\implies h \\cdot \\frac{3 - 1}{\\sqrt{3}} = 60$$",
-            "$$\\frac{2h}{\\sqrt{3}} = 60 \\implies h = 30\\sqrt{3}\\text{ m}$$",
-            "Using $\\sqrt{3} \\approx 1.732$: $h \\approx 30 \\times 1.732 = 51.96\\text{ m}$."
+            "Let $AB$ and $CD$ be the walls of the first and second houses across the horizontal street $BD$, and let $P$ be the fixed foot of the ladder on $BD$ such that $BP = 6\\text{ m}$, $\\angle APB = 30^\\circ$, and $\\angle CPD = 60^\\circ$. Let the ladder length be $AP = CP = L\\text{ m}$.",
+            "**(i) Length of the ladder:** In right $\\triangle ABP$, $$\\cos 30^\\circ = \\frac{BP}{AP} \\implies \\frac{\\sqrt{3}}{2} = \\frac{6}{L} \\implies L = \\frac{12}{\\sqrt{3}} = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ m}$$",
+            "**(ii) Distance of ladder's foot from second wall ($PD$):** In right $\\triangle CDP$, $$\\cos 60^\\circ = \\frac{PD}{CP} \\implies \\frac{1}{2} = \\frac{PD}{4\\sqrt{3}} \\implies PD = 2\\sqrt{3}\\text{ m}$$",
+            "**(iii) Width of the street ($BD$):** $$BD = BP + PD = 6 + 2\\sqrt{3} = 2(3 + \\sqrt{3})\\text{ m}$$",
+            "**(iv) Height touched on second house ($CD$):** In right $\\triangle CDP$, $$\\sin 60^\\circ = \\frac{CD}{CP} \\implies \\frac{\\sqrt{3}}{2} = \\frac{CD}{4\\sqrt{3}} \\implies CD = \\frac{4 \\times 3}{2} = 6\\text{ m}$$"
           ],
-          "finalAnswer": "Height of the pillar $= 30\\sqrt{3}\\text{ m} \\approx 51.96\\text{ m}$.",
+          "finalAnswer": "(i) $4\\sqrt{3}\\text{ m}$; (ii) $2\\sqrt{3}\\text{ m}$; (iii) $2(3 + \\sqrt{3})\\text{ m}$; (iv) $6\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "Pillar Shadow Lengthening as Sun Drops from 60° to 30°",
-            "caption": "As Sun's altitude drops from $60^\\circ$ to $30^\\circ$, shadow increases by $CD = 60\\text{ m} \\implies h = 30\\sqrt{3}\\text{ m}$.",
+            "title": "Ladder Leaning Between Two Opposite Houses Across a Street",
+            "caption": "Ladder length $L = 4\\sqrt{3}\\text{ m}$ spans street width $6 + 2\\sqrt{3} = 2(3+\\sqrt{3})\\text{ m}$ and reaches $6\\text{ m}$ on the second wall.",
+            "scene": "two-towers",
+            "labels": {
+              "height1": "Wall 1",
+              "height2": "6 m (Wall 2)",
+              "base": "2(3+√3) m",
+              "angle1": "60°",
+              "angle2": "30°"
+            }
+          },
+          "pythonCheck": "L = 6/cos(radians(30)); d2 = L*cos(radians(60)); h2 = L*sin(radians(60)); assert isclose(L, 4*sqrt(3)) and isclose(d2, 2*sqrt(3)) and isclose(6+d2, 2*(3+sqrt(3))) and isclose(h2, 6.0)",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Multi-part 5-mark favourite in Kose Dekhi 25 testing $\\cos 30^\\circ$, $\\cos 60^\\circ$, and $\\sin 60^\\circ$ with a shared hypotenuse $L = 4\\sqrt{3}\\text{ m}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): (i) $4\\sqrt{3}$ m, (ii) $2\\sqrt{3}$ m, (iii) $2(3+\\sqrt{3})$ m, (iv) $6$ m."
+          }
+        },
+        {
+          "id": "ch25-ex25-q7",
+          "number": "7",
+          "category": "Word Problem",
+          "question": "If the angle of elevation of the top of a chimney from a point on the same horizontal plane as its foot is $60^\\circ$, and from another point $24\\text{ m}$ further away on the same straight line with that point and the foot of the chimney the angle of elevation is $30^\\circ$, calculate the height of the chimney (correct to three decimal places taking $\\sqrt{3} \\approx 1.732$).",
+          "given": "Same-side observations: $\\angle ACB = 60^\\circ$, $\\angle ADB = 30^\\circ$, $CD = 24\\text{ m}$, $\\sqrt{3} \\approx 1.732$.",
+          "formulaUsed": "$BC = h\\cot 60^\\circ$, $BD = h\\cot 30^\\circ$, $BD - BC = 24$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical chimney, $C$ be the nearer point with $\\angle ACB = 60^\\circ$ at distance $BC = x\\text{ m}$, and $D$ be the farther point with $CD = 24\\text{ m}$ and $\\angle ADB = 30^\\circ$.",
+            "In right $\\triangle ABC$: $$\\tan 60^\\circ = \\frac{h}{x} \\implies \\sqrt{3} = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$$",
+            "In right $\\triangle ABD$: $$\\tan 30^\\circ = \\frac{h}{x + 24} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{x + 24} \\implies x + 24 = h\\sqrt{3}$$",
+            "Substitute $x = \\frac{h}{\\sqrt{3}}$: $$\\frac{h}{\\sqrt{3}} + 24 = h\\sqrt{3} \\implies h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = 24 \\implies \\frac{2h}{\\sqrt{3}} = 24$$",
+            "Solve for $h$: $$h = 12\\sqrt{3} \\approx 12 \\times 1.732 = 20.784\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the chimney $= 12\\sqrt{3}\\text{ m} \\approx 20.784\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Chimney Observed from Two Points 24 m Apart (60° and 30°)",
+            "caption": "$BD - BC = 24\\text{ m} \\implies h(\\cot 30^\\circ - \\cot 60^\\circ) = 24 \\implies h = 12\\sqrt{3} \\approx 20.784\\text{ m}$.",
             "scene": "two-points-same-side",
             "labels": {
               "topLabel": "A",
@@ -211,12 +335,63 @@
               "p2Label": "D",
               "angle2": "60°",
               "angle1": "30°",
-              "height": "30√3 m",
+              "height": "12√3 m",
               "base1": "x",
-              "distBetween": "60 m"
+              "distBetween": "24 m"
             }
           },
-          "pythonCheck": "assert isclose(60 / (1/tan(radians(30)) - 1/tan(radians(60))), 30*sqrt(3)) and isclose(30 * 1.732, 51.96)",
+          "pythonCheck": "h = 24 / (1/tan(radians(30)) - 1/tan(radians(60))); assert isclose(h, 12*sqrt(3)) and isclose(12*1.732, 20.784)",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do two-triangle same-side classic for Q13 (5M). Remember: larger angle ($60^\\circ$) is always closer to the chimney foot than $30^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $20.784$ m; Python verified $12 \\times 1.732 = 20.784$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "When the angle of elevation of the Sun increases from $45^\\circ$ to $60^\\circ$, the length of the shadow of a vertical post decreases by $3\\text{ m}$. Find the height of the post (correct to three decimal places taking $\\sqrt{3} = 1.732$).",
+          "given": "Elevations $\\angle ADB = 45^\\circ$ and $\\angle ACB = 60^\\circ$, shadow reduction $CD = 3\\text{ m}$, $\\sqrt{3} = 1.732$.",
+          "formulaUsed": "$BD = h\\cot 45^\\circ = h$; $BC = h\\cot 60^\\circ = \\frac{h}{\\sqrt{3}}$; $BD - BC = 3$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical post, $BD$ its shadow when the Sun's altitude is $45^\\circ$, and $BC$ its shorter shadow when the altitude increases to $60^\\circ$, so $CD = BD - BC = 3\\text{ m}$.",
+            "In right $\\triangle ABD$: $$\\tan 45^\\circ = \\frac{h}{BD} \\implies 1 = \\frac{h}{BD} \\implies BD = h$$",
+            "In right $\\triangle ABC$: $$\\tan 60^\\circ = \\frac{h}{BC} \\implies \\sqrt{3} = \\frac{h}{BC} \\implies BC = \\frac{h}{\\sqrt{3}}$$",
+            "Use $BD - BC = 3$: $$h - \\frac{h}{\\sqrt{3}} = 3 \\implies h\\left(\\frac{\\sqrt{3} - 1}{\\sqrt{3}}\\right) = 3 \\implies h = \\frac{3\\sqrt{3}}{\\sqrt{3} - 1}$$",
+            "Rationalize the denominator by multiplying top and bottom by $(\\sqrt{3} + 1)$: $$h = \\frac{3\\sqrt{3}(\\sqrt{3} + 1)}{3 - 1} = \\frac{9 + 3\\sqrt{3}}{2}$$",
+            "Substitute $\\sqrt{3} = 1.732$: $$h = \\frac{9 + 3 \\times 1.732}{2} = \\frac{9 + 5.196}{2} = \\frac{14.196}{2} = 7.098\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the post $= 7.098\\text{ m}$ (approx.).",
+          "diagram": {
+            "type": "heights",
+            "title": "Post Shadow Shortening by 3 m as Sun Rises from 45° to 60°",
+            "caption": "As elevation rises $45^\\circ \\to 60^\\circ$, shadow drops by $CD = 3\\text{ m} \\implies h = \\frac{9+3\\sqrt{3}}{2} = 7.098\\text{ m}$.",
+            "scene": "two-points-same-side",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C",
+              "p2Label": "D",
+              "angle2": "60°",
+              "angle1": "45°",
+              "height": "7.098 m",
+              "base1": "h/√3",
+              "distBetween": "3 m"
+            }
+          },
+          "pythonCheck": "h = 3 / (1/tan(radians(45)) - 1/tan(radians(60))); assert isclose(h, (9+3*sqrt(3))/2) and isclose((9+3*1.732)/2, 7.098)",
           "importance": {
             "score": 95,
             "tier": "Must-Do Board Classic",
@@ -227,49 +402,89 @@
               "2020",
               "2024"
             ],
-            "agentConsensus": "Top-frequency Madhyamik Q13 classic (attempt 1 of 2 in Q13)! Remember: larger angle ($60^\\circ$) is ALWAYS closer to the foot than smaller angle ($30^\\circ$); include a neat labelled diagram for the 1M figure credit."
+            "agentConsensus": "Top-frequency Madhyamik Q13 classic! Rationalizing $\\frac{3\\sqrt{3}}{\\sqrt{3}-1} = \\frac{9+3\\sqrt{3}}{2}$ BEFORE substituting $\\sqrt{3} = 1.732$ avoids ugly decimal long division."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $h = \\frac{60}{\\cot 30^\\circ - \\cot 60^\\circ} = 30\\sqrt{3} \\approx 51.96\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $7.098$ m; Python verified $(9 + 3\\times 1.732)/2 = 7.098$."
           }
         },
         {
-          "id": "ch25-ex25-q5",
-          "number": "10",
+          "id": "ch25-ex25-q9",
+          "number": "9",
           "category": "Word Problem",
-          "question": "From the top of a lighthouse, the angles of depression of two ships lying on **opposite sides** of the lighthouse along the same straight line with its foot are $60^\\circ$ and $30^\\circ$. If the distance of the nearer ship from the foot of the lighthouse is $150\\text{ m}$, find (i) the height of the lighthouse and (ii) the distance between the two ships.",
-          "given": "Opposite-side angles of depression $60^\\circ$ and $30^\\circ$; nearer ship distance $BC = 150\\text{ m}$.",
-          "formulaUsed": "Alternate interior angles convert depression to elevation; $h = BC\\tan 60^\\circ$; $BD = h\\cot 30^\\circ$; total distance $= BC + BD$.",
+          "question": "From the roof of a $9\\sqrt{3}\\text{ m}$ high three-storey house, the angle of elevation of the top of a factory chimney situated $30\\text{ m}$ away is $30^\\circ$. Calculate the height of the chimney.",
+          "given": "House height $AB = 9\\sqrt{3}\\text{ m}$, horizontal distance $BD = 30\\text{ m}$, elevation from roof $\\angle CAE = 30^\\circ$.",
+          "formulaUsed": "Extra height $CE = AE\\tan 30^\\circ$; total chimney height $CD = CE + AB$.",
           "steps": [
-            "Let $AB = h\\text{ m}$ be the lighthouse, and let ships $C$ and $D$ lie on opposite sides of $B$. By alternate interior angles with the horizontal eye-level line, $\\angle ACB = 60^\\circ$ (nearer ship) and $\\angle ADB = 30^\\circ$ (farther ship).",
-            "In right $\\triangle ABC$, $BC = 150\\text{ m}$:",
-            "$$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{h}{150} \\implies h = 150\\sqrt{3}\\text{ m} \\approx 259.8\\text{ m}\\quad (\\text{taking } \\sqrt{3} \\approx 1.732)$$",
-            "In right $\\triangle ABD$ on the opposite side:",
-            "$$\\tan 30^\\circ = \\frac{AB}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{150\\sqrt{3}}{BD} \\implies BD = 150\\sqrt{3} \\times \\sqrt{3} = 450\\text{ m}$$",
-            "Since the ships are on **opposite sides**, add the two distances:",
-            "$$CD = BC + BD = 150 + 450 = 600\\text{ m}$$"
+            "Let $AB = 9\\sqrt{3}\\text{ m}$ be the three-storey house and $CD$ be the factory chimney at horizontal distance $BD = 30\\text{ m}$. Draw horizontal line $AE \\perp CD$, so $AE = BD = 30\\text{ m}$ and $ED = AB = 9\\sqrt{3}\\text{ m}$.",
+            "In right $\\triangle AEC$ ($\\angle CAE = 30^\\circ$): $$\\tan 30^\\circ = \\frac{CE}{AE} \\implies \\frac{1}{\\sqrt{3}} = \\frac{CE}{30}$$",
+            "Solve for $CE$ and rationalize: $$CE = \\frac{30}{\\sqrt{3}} = \\frac{30\\sqrt{3}}{3} = 10\\sqrt{3}\\text{ m}$$",
+            "Add the lower part $ED = 9\\sqrt{3}\\text{ m}$ to obtain the full height of the chimney: $$CD = CE + ED = 10\\sqrt{3} + 9\\sqrt{3} = 19\\sqrt{3}\\text{ m}$$"
           ],
-          "finalAnswer": "(i) Height of the lighthouse $= 150\\sqrt{3}\\text{ m} \\approx 259.8\\text{ m}$; (ii) Distance between the two ships $= 600\\text{ m}$.",
+          "finalAnswer": "Height of the chimney $= 19\\sqrt{3}\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "Lighthouse & Two Ships on Opposite Sides (60° and 30°)",
-            "caption": "Nearer ship $C$ ($60^\\circ$) is $150\\text{ m}$ from foot $B$, giving $h = 150\\sqrt{3}\\text{ m}$ and $BD = 450\\text{ m}$, so $CD = 600\\text{ m}$.",
-            "scene": "two-points-opposite",
+            "title": "Three-Storey House (9√3 m) Viewing Chimney 30 m Away at 30°",
+            "caption": "Extra height above roof $CE = 30\\tan 30^\\circ = 10\\sqrt{3}\\text{ m}$; total chimney height $= 9\\sqrt{3} + 10\\sqrt{3} = 19\\sqrt{3}\\text{ m}$.",
+            "scene": "two-towers",
+            "labels": {
+              "height1": "9√3 m",
+              "height2": "19√3 m",
+              "base": "30 m",
+              "angle1": "30°"
+            }
+          },
+          "pythonCheck": "assert isclose(9*sqrt(3) + 30*tan(radians(30)), 19*sqrt(3))",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Clean two-structure elevation problem emphasizing the horizontal auxiliary line from the roof; remember to add the house height $9\\sqrt{3}\\text{ m}$ at the end."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $19\\sqrt{3}$ m; Python verified $9\\sqrt{3} + 30\\tan 30^\\circ = 19\\sqrt{3}$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "From a lighthouse, the angles of depression of the bases of the masts of two ships lying in the same straight line with the lighthouse are $60^\\circ$ and $30^\\circ$ respectively. If the mast of the nearer ship is $150\\text{ m}$ away from the lighthouse, calculate how far the mast of the farther ship is from the lighthouse and find the height of the lighthouse.",
+          "given": "Angles of depression $60^\\circ$ (nearer ship $C$) and $30^\\circ$ (farther ship $D$); $BC = 150\\text{ m}$.",
+          "formulaUsed": "Alternate interior angles give $\\angle ACB = 60^\\circ, \\angle ADB = 30^\\circ$; $AB = BC\\tan 60^\\circ$; $BD = AB\\cot 30^\\circ$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical lighthouse and $C, D$ be the bases of the masts of the nearer and farther ships respectively along a straight line with foot $B$. By alternate interior angles with the top horizontal eye-level line, $\\angle ACB = 60^\\circ$ and $\\angle ADB = 30^\\circ$.",
+            "In right $\\triangle ABC$ with $BC = 150\\text{ m}$: $$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{h}{150} \\implies h = 150\\sqrt{3}\\text{ m}$$",
+            "In right $\\triangle ABD$ (note that the distance $BD$ from the lighthouse depends only on $h$ and $30^\\circ$, whether $C$ and $D$ are on the same side or opposite sides): $$\\tan 30^\\circ = \\frac{AB}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{150\\sqrt{3}}{BD}$$",
+            "Solve for $BD$: $$BD = 150\\sqrt{3} \\times \\sqrt{3} = 150 \\times 3 = 450\\text{ m}$$"
+          ],
+          "finalAnswer": "Distance of the farther ship's mast from the lighthouse $= 450\\text{ m}$; height of the lighthouse $= 150\\sqrt{3}\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Lighthouse Observing Two Ships at 60° and 30° Depression",
+            "caption": "Nearer ship $BC = 150\\text{ m} \\implies h = 150\\sqrt{3}\\text{ m}$; farther ship distance from lighthouse $BD = 450\\text{ m}$.",
+            "scene": "depression-two-objects",
             "labels": {
               "topLabel": "A",
               "footLabel": "B",
-              "p1Label": "C (Ship 1)",
-              "p2Label": "D (Ship 2)",
-              "angle1": "60°",
-              "angle2": "30°",
+              "p1Label": "C",
+              "p2Label": "D",
+              "angle2": "60°",
+              "angle1": "30°",
               "height": "150√3 m",
               "base1": "150 m",
-              "base2": "450 m"
+              "distBetween": "CD = 300 m (BD=450 m)"
             }
           },
-          "pythonCheck": "assert isclose(150*tan(radians(60)), 150*sqrt(3)) and isclose(150*sqrt(3)/tan(radians(30)), 450.0) and isclose(150 + 450, 600.0)",
+          "pythonCheck": "h = 150 * tan(radians(60)); d2 = h / tan(radians(30)); assert isclose(h, 150*sqrt(3)) and isclose(d2, 450.0)",
           "importance": {
             "score": 93,
             "tier": "Must-Do Board Classic",
@@ -280,99 +495,42 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "Must-Do WBBSE Kose Dekhi 25 Q10 (opposite sides = ADD bases, frequent Q13 internal-choice option). Draw the top horizontal eye-level dashed ray to show alternate interior angles cleanly."
+            "agentConsensus": "Must-Do WBBSE Kose Dekhi 25 Q10 classic! Read carefully: it asks the distance of the FARTHER ship from the LIGHTHOUSE ($BD = 450\\text{ m}$), not the distance between the two ships."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $h = 150\\sqrt{3}\\text{ m}$, $BD = 450\\text{ m}$, and $CD = 150 + 450 = 600\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $450$ m, $150\\sqrt{3}$ m; Python verified $150\\tan 60^\\circ = 150\\sqrt{3}$ and $150\\sqrt{3}\\cot 30^\\circ = 450$."
           }
         },
         {
-          "id": "ch25-ex25-q6",
+          "id": "ch25-ex25-q11",
           "number": "11",
           "category": "Word Problem",
-          "question": "From the top of a lighthouse $75\\text{ m}$ high above sea level, the angles of depression of two ships directly behind one another on the **same side** of the lighthouse are $45^\\circ$ and $30^\\circ$. Find the distance between the two ships (taking $\\sqrt{3} \\approx 1.732$).",
-          "given": "Lighthouse height $AB = 75\\text{ m}$; same-side angles of depression $45^\\circ$ and $30^\\circ$.",
-          "formulaUsed": "Alternate interior angles give $\\angle ACB = 45^\\circ, \\angle ADB = 30^\\circ$; $CD = BD - BC$.",
+          "question": "From a point on the roof of a five-storey house, the angle of elevation of the top of a monument and the angle of depression of its foot are $60^\\circ$ and $30^\\circ$ respectively. If the height of the house is $16\\text{ m}$, calculate the height of the monument and the distance of the house from the monument.",
+          "given": "House height $AB = 16\\text{ m}$, elevation to monument top $\\angle CAE = 60^\\circ$, depression to monument foot $\\angle EAD = 30^\\circ$.",
+          "formulaUsed": "Horizontal distance $d = AB\\cot 30^\\circ$; upper part $CE = d\\tan 60^\\circ$; total height $CD = CE + AB$.",
           "steps": [
-            "Let $AB = 75\\text{ m}$ be the lighthouse and $C, D$ be the two ships on the same side of $B$ with $C$ closer to $B$. By alternate interior angles with the horizontal eye-level line, $\\angle ACB = 45^\\circ$ and $\\angle ADB = 30^\\circ$.",
-            "In right $\\triangle ABC$:",
-            "$$\\tan 45^\\circ = \\frac{AB}{BC} \\implies 1 = \\frac{75}{BC} \\implies BC = 75\\text{ m}$$",
-            "In right $\\triangle ABD$:",
-            "$$\\tan 30^\\circ = \\frac{AB}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{75}{BD} \\implies BD = 75\\sqrt{3}\\text{ m}$$",
-            "Since both ships are on the **same side**, subtract to find the distance $CD$:",
-            "$$CD = BD - BC = 75\\sqrt{3} - 75 = 75(\\sqrt{3} - 1)\\text{ m}$$",
-            "Using $\\sqrt{3} \\approx 1.732$: $CD \\approx 75(1.732 - 1) = 75 \\times 0.732 = 54.9\\text{ m}$."
+            "Let $AB = 16\\text{ m}$ be the five-storey house and $CD = H\\text{ m}$ be the monument at horizontal distance $BD = d\\text{ m}$. Draw horizontal line $AE \\perp CD$, so $AE = BD = d$ and $ED = AB = 16\\text{ m}$.",
+            "In right $\\triangle AED$ (using angle of depression $\\angle EAD = 30^\\circ$): $$\\tan 30^\\circ = \\frac{ED}{AE} \\implies \\frac{1}{\\sqrt{3}} = \\frac{16}{d} \\implies d = 16\\sqrt{3}\\text{ m}$$",
+            "In right $\\triangle AEC$ (using angle of elevation $\\angle CAE = 60^\\circ$): $$\\tan 60^\\circ = \\frac{CE}{AE} \\implies \\sqrt{3} = \\frac{CE}{16\\sqrt{3}} \\implies CE = 16\\sqrt{3} \\times \\sqrt{3} = 48\\text{ m}$$",
+            "Total height of the monument: $$H = CE + ED = 48 + 16 = 64\\text{ m}$$"
           ],
-          "finalAnswer": "Distance between the two ships $= 75(\\sqrt{3} - 1)\\text{ m} \\approx 54.9\\text{ m}$.",
+          "finalAnswer": "Height of the monument $= 64\\text{ m}$; distance of the house from the monument $= 16\\sqrt{3}\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "Lighthouse Observing Two Ships on Same Side (Depression 45°, 30°)",
-            "caption": "Angles of depression from horizontal eye-level equal alternate elevation angles $45^\\circ$ and $30^\\circ$; $CD = 75(\\sqrt{3}-1)\\text{ m}$.",
-            "scene": "depression-two-objects",
-            "labels": {
-              "topLabel": "A",
-              "footLabel": "B",
-              "p1Label": "C",
-              "p2Label": "D",
-              "angle2": "45°",
-              "angle1": "30°",
-              "height": "75 m",
-              "base1": "75 m",
-              "distBetween": "75(√3−1) m"
-            }
-          },
-          "pythonCheck": "assert isclose(75/tan(radians(30)) - 75/tan(radians(45)), 75*(sqrt(3)-1)) and isclose(75*0.732, 54.9)",
-          "importance": {
-            "score": 86,
-            "tier": "High Priority",
-            "predictedMarks": 5,
-            "boardSlot": "Q13 (5M Heights)",
-            "pyqYears": [
-              "2018",
-              "2022",
-              "2025"
-            ],
-            "agentConsensus": "Essential counterpart to opposite-side ships (same side = SUBTRACT bases). Remember to draw the top horizontal eye-level dashed line to mark angles of depression accurately!"
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $75\\sqrt{3} - 75 = 75(\\sqrt{3}-1) \\approx 54.9\\text{ m}$."
-          }
-        },
-        {
-          "id": "ch25-ex25-q7",
-          "number": "13",
-          "category": "Word Problem",
-          "question": "From the roof of a $16\\text{ m}$ high two-storey house, the angle of elevation of the top of a monument (or factory chimney) across the street is $60^\\circ$ and the angle of depression of its foot is $30^\\circ$. Determine (i) the height of the monument and (ii) the horizontal distance between the house and the monument.",
-          "given": "House height $h_1 = 16\\text{ m}$, elevation to monument top $= 60^\\circ$, depression to monument foot $= 30^\\circ$.",
-          "formulaUsed": "Horizontal distance $d = h_1\\cot 30^\\circ$; extra height above roof $h' = d\\tan 60^\\circ$; total height $H = h_1 + h'$.",
-          "steps": [
-            "Let the house be $AB = 16\\text{ m}$ and the opposite monument be $CD = H\\text{ m}$, separated by horizontal road width $BD = d\\text{ m}$. Draw horizontal line $AE \\perp CD$ from roof $A$, so $ED = AB = 16\\text{ m}$ and $AE = BD = d$.",
-            "In right $\\triangle AED$ (using angle of depression $\\angle EAD = 30^\\circ$):",
-            "$$\\tan 30^\\circ = \\frac{ED}{AE} \\implies \\frac{1}{\\sqrt{3}} = \\frac{16}{d} \\implies d = 16\\sqrt{3}\\text{ m} \\approx 27.71\\text{ m}\\quad (\\text{taking } \\sqrt{3} \\approx 1.732)$$",
-            "In right $\\triangle AEC$ (using angle of elevation $\\angle CAE = 60^\\circ$):",
-            "$$\\tan 60^\\circ = \\frac{CE}{AE} \\implies \\sqrt{3} = \\frac{CE}{16\\sqrt{3}} \\implies CE = 16\\sqrt{3} \\times \\sqrt{3} = 48\\text{ m}$$",
-            "Total height of the monument:",
-            "$$H = CE + ED = 48 + 16 = 64\\text{ m}$$"
-          ],
-          "finalAnswer": "(i) Height of the monument $= 64\\text{ m}$; (ii) Horizontal distance $= 16\\sqrt{3}\\text{ m} \\approx 27.71\\text{ m}$.",
-          "diagram": {
-            "type": "heights",
-            "title": "Two-Storey House (16 m) Observing Monument (60° Elev, 30° Depr)",
-            "caption": "Depression $30^\\circ$ gives horizontal distance $d = 16\\sqrt{3}\\text{ m}$; elevation $60^\\circ$ adds $48\\text{ m}$ above roof for $H = 64\\text{ m}$.",
+            "title": "Five-Storey House (16 m) Observing Monument (60° Elev, 30° Depr)",
+            "caption": "Depression $30^\\circ$ gives $d = 16\\sqrt{3}\\text{ m}$; elevation $60^\\circ$ gives $CE = 48\\text{ m}$, so total height $H = 64\\text{ m}$.",
             "scene": "two-towers",
             "labels": {
               "height1": "16 m",
-              "height2": "H = 64 m",
+              "height2": "64 m",
               "base": "16√3 m",
               "angle1": "60°",
               "angle2": "30°"
             }
           },
-          "pythonCheck": "assert isclose(16/tan(radians(30)), 16*sqrt(3)) and isclose(16 + 16*sqrt(3)*tan(radians(60)), 64.0)",
+          "pythonCheck": "d = 16 / tan(radians(30)); H = 16 + d * tan(radians(60)); assert isclose(d, 16*sqrt(3)) and isclose(H, 64.0)",
           "importance": {
             "score": 97,
             "tier": "Must-Do Board Classic",
@@ -384,47 +542,138 @@
               "2022",
               "2024"
             ],
-            "agentConsensus": "Absolute #1 Madhyamik Q13 Board Classic (House + Monument / Chimney, attempt 1 of 2 in Q13)! Trap: students stop at $CE = 48\\text{ m}$ and forget to add the house height $16\\text{ m}$ for $H = 64\\text{ m}$."
+            "agentConsensus": "Absolute #1 Madhyamik Q13 Board Classic! Trap: students stop at $CE = 48\\text{ m}$ and forget to add the house height $16\\text{ m}$ to get $64\\text{ m}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $d = 16\\sqrt{3}\\text{ m}$, $CE = 48\\text{ m}$, and total monument height $H = 16 + 48 = 64\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $64$ m, $16\\sqrt{3}$ m; Python verified $d = 16\\sqrt{3}$ and $H = 64$."
           }
         },
         {
-          "id": "ch25-ex25-q8",
-          "number": "14",
+          "id": "ch25-ex25-q12",
+          "number": "12",
           "category": "Word Problem",
-          "question": "A vertical flagstaff stands on the roof of a $10\\text{ m}$ high building. From a point on the horizontal ground, the angles of elevation of the foot and the top of the flagstaff are $45^\\circ$ and $60^\\circ$ respectively. Calculate the length of the flagstaff and the distance of the point from the building (using $\\sqrt{3} \\approx 1.732$).",
-          "given": "Building height $h = 10\\text{ m}$, elevation to roof $= 45^\\circ$, elevation to flagstaff top $= 60^\\circ$.",
-          "formulaUsed": "$d = h\\cot 45^\\circ$; $h + x = d\\tan 60^\\circ$.",
+          "question": "I am flying a kite with a $250\\text{ m}$ long string. Calculate how high the kite is above me in each case when the string makes an angle of $60^\\circ$ with the horizontal and when it makes an angle of $45^\\circ$ with the horizontal. Determine in which of these two cases the kite is at a greater height.",
+          "given": "String length (hypotenuse) $L = 250\\text{ m}$; Case 1: $\\theta_1 = 60^\\circ$; Case 2: $\\theta_2 = 45^\\circ$.",
+          "formulaUsed": "Height $= L\\sin\\theta$; compare $\\sqrt{3} > \\sqrt{2}$.",
           "steps": [
-            "Let $BC = 10\\text{ m}$ be the building, $AB = x\\text{ m}$ be the flagstaff mounted on its roof, and $D$ be the point on the ground at horizontal distance $CD = d\\text{ m}$.",
-            "In the lower right triangle $\\triangle BCD$ ($\\angle BDC = 45^\\circ$):",
-            "$$\\tan 45^\\circ = \\frac{BC}{CD} \\implies 1 = \\frac{10}{d} \\implies d = 10\\text{ m}$$",
-            "In the full right triangle $\\triangle ACD$ ($\\angle ADC = 60^\\circ$):",
-            "$$\\tan 60^\\circ = \\frac{AC}{CD} \\implies \\sqrt{3} = \\frac{10 + x}{10} \\implies 10 + x = 10\\sqrt{3}$$",
-            "Solve for flagstaff length $x$:",
-            "$$x = 10\\sqrt{3} - 10 = 10(\\sqrt{3} - 1)\\text{ m} \\approx 10 \\times 0.732 = 7.32\\text{ m}$$"
+            "**Case 1 (Angle of elevation $= 60^\\circ$):** Let vertical height be $h_1$. Using $\\sin 60^\\circ = \\frac{h_1}{250}$: $$h_1 = 250 \\times \\frac{\\sqrt{3}}{2} = 125\\sqrt{3}\\text{ m}$$",
+            "**Case 2 (Angle of elevation $= 45^\\circ$):** Let vertical height be $h_2$. Using $\\sin 45^\\circ = \\frac{h_2}{250}$: $$h_2 = 250 \\times \\frac{1}{\\sqrt{2}} = \\frac{250\\sqrt{2}}{2} = 125\\sqrt{2}\\text{ m}$$",
+            "**Comparison:** Since $3 > 2$, we have $\\sqrt{3} > \\sqrt{2}$, and therefore $125\\sqrt{3} > 125\\sqrt{2}$.",
+            "Hence, the kite is at a greater height in the **first case** (when the angle is $60^\\circ$)."
           ],
-          "finalAnswer": "Length of the flagstaff $= 10(\\sqrt{3} - 1)\\text{ m} \\approx 7.32\\text{ m}$; distance from building $= 10\\text{ m}$.",
+          "finalAnswer": "$125\\sqrt{3}\\text{ m}$ (at $60^\\circ$), $125\\sqrt{2}\\text{ m}$ (at $45^\\circ$); higher in the **first case**.",
           "diagram": {
             "type": "heights",
-            "title": "Flagstaff on 10 m Building Roof (45° and 60° Elevations)",
-            "caption": "Lower $45^\\circ$ ray yields $d = 10\\text{ m}$; upper $60^\\circ$ ray yields $10 + x = 10\\sqrt{3} \\implies x = 10(\\sqrt{3}-1)\\text{ m}$.",
-            "scene": "tower-with-flagstaff",
+            "title": "250 m Kite String at 60° vs. 45° Elevation",
+            "caption": "With hypotenuse $250\\text{ m}$: $h_1 = 250\\sin 60^\\circ = 125\\sqrt{3}\\text{ m} > h_2 = 250\\sin 45^\\circ = 125\\sqrt{2}\\text{ m}$.",
+            "scene": "single-tower",
             "labels": {
-              "flagHeight": "x ≈ 7.32 m",
-              "height": "10 m",
-              "base": "10 m",
-              "angle1": "45°",
-              "angle2": "60°"
+              "topLabel": "A (Kite)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "angle1": "60° / 45°",
+              "height": "125√3 vs 125√2 m",
+              "base": "Ground",
+              "hypotenuse": "250 m"
             }
           },
-          "pythonCheck": "assert isclose(10*tan(radians(60)) - 10*tan(radians(45)), 10*(sqrt(3)-1)) and isclose(10*0.732, 7.32)",
+          "pythonCheck": "h1 = 250*sin(radians(60)); h2 = 250*sin(radians(45)); assert isclose(h1, 125*sqrt(3)) and isclose(h2, 125*sqrt(2)) and h1 > h2",
           "importance": {
-            "score": 84,
+            "score": 64,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [],
+            "agentConsensus": "Clean comparison problem reinforcing $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ vs. $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$ and rationalizing $\\frac{250}{\\sqrt{2}} = 125\\sqrt{2}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $125\\sqrt{3}$ m, $125\\sqrt{2}$ m, first case (প্রথম ক্ষেত্রে)."
+          }
+        },
+        {
+          "id": "ch25-ex25-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "A passenger in an aeroplane sees Howrah Station on one side and Shaheed Minar directly on the opposite side at angles of depression $60^\\circ$ and $30^\\circ$ respectively at a certain instant. If the aeroplane is at a height of $545\\sqrt{3}\\text{ m}$ at that moment, find the distance between Howrah Station and Shaheed Minar.",
+          "given": "Aeroplane height $AB = 545\\sqrt{3}\\text{ m}$; opposite-side angles of depression $60^\\circ$ and $30^\\circ$.",
+          "formulaUsed": "Opposite sides: $CD = BC + BD = h(\\cot 60^\\circ + \\cot 30^\\circ)$.",
+          "steps": [
+            "Let the aeroplane be at $A$ vertically above point $B$ on the ground at height $AB = 545\\sqrt{3}\\text{ m}$. Let Howrah Station be at $C$ and Shaheed Minar at $D$ on **opposite sides** of $B$. By alternate interior angles, $\\angle ACB = 60^\\circ$ and $\\angle ADB = 30^\\circ$.",
+            "In right $\\triangle ABC$: $$\\tan 60^\\circ = \\frac{AB}{BC} \\implies \\sqrt{3} = \\frac{545\\sqrt{3}}{BC} \\implies BC = 545\\text{ m}$$",
+            "In right $\\triangle ABD$: $$\\tan 30^\\circ = \\frac{AB}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{545\\sqrt{3}}{BD} \\implies BD = 545\\sqrt{3} \\times \\sqrt{3} = 545 \\times 3 = 1635\\text{ m}$$",
+            "Since the two landmarks lie on **opposite sides** of the aeroplane, add the two distances: $$CD = BC + BD = 545 + 1635 = 2180\\text{ m}$$"
+          ],
+          "finalAnswer": "Distance between Howrah Station and Shaheed Minar $= 2180\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Aeroplane at 545√3 m Observing Howrah Station & Shaheed Minar",
+            "caption": "Opposite-side depressions $60^\\circ$ and $30^\\circ$ yield $BC = 545\\text{ m}$ and $BD = 1635\\text{ m}$, total $CD = 2180\\text{ m}$.",
+            "scene": "two-points-opposite",
+            "labels": {
+              "topLabel": "A (Plane)",
+              "footLabel": "B",
+              "p1Label": "C (Howrah)",
+              "p2Label": "D (Minar)",
+              "angle1": "60°",
+              "angle2": "30°",
+              "height": "545√3 m",
+              "base1": "545 m",
+              "base2": "1635 m"
+            }
+          },
+          "pythonCheck": "h = 545*sqrt(3); assert isclose(h/tan(radians(60)) + h/tan(radians(30)), 2180.0)",
+          "importance": {
+            "score": 87,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Iconic Kolkata-themed Must-Do WBBSE Q13 classic (opposite sides = ADD bases)! Note how $\\sqrt{3}$ cancels cleanly in both triangles."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $2180$ m; Python verified $545 + 1635 = 2180$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q14",
+          "number": "14",
+          "category": "Word Problem",
+          "question": "A flagstaff of length $3.3\\text{ m}$ stands on the roof of a three-storey house. From a point on the street, the angles of elevation of the top and the foot of the flagstaff are $50^\\circ$ and $45^\\circ$ respectively. Calculate the height of the three-storey house. [Given $\\tan 50^\\circ = 1.192$]",
+          "given": "Flagstaff length $AB = 3.3\\text{ m}$, elevation to roof $\\angle BDC = 45^\\circ$, elevation to flag top $\\angle ADC = 50^\\circ$, $\\tan 50^\\circ = 1.192$.",
+          "formulaUsed": "$\\tan 45^\\circ = \\frac{h}{d} \\implies d = h$; $\\tan 50^\\circ = \\frac{h + 3.3}{d}$.",
+          "steps": [
+            "Let $BC = h\\text{ m}$ be the height of the three-storey house, $AB = 3.3\\text{ m}$ be the flagstaff on its roof, and $D$ be the observation point on the street at distance $CD = d\\text{ m}$.",
+            "In right $\\triangle BCD$ ($\\angle BDC = 45^\\circ$): $$\\tan 45^\\circ = \\frac{BC}{CD} \\implies 1 = \\frac{h}{d} \\implies d = h$$",
+            "In full right $\\triangle ACD$ ($\\angle ADC = 50^\\circ$): $$\\tan 50^\\circ = \\frac{AC}{CD} \\implies 1.192 = \\frac{h + 3.3}{h}$$",
+            "Solve the linear equation for $h$: $$1.192h = h + 3.3 \\implies 0.192h = 3.3$$",
+            "Divide carefully: $$h = \\frac{3.3}{0.192} = \\frac{3300}{192} = \\frac{275}{16} = 17.1875 \\approx 17.19\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the three-storey house $= 17.19\\text{ m}$ (approx.).",
+          "diagram": {
+            "type": "heights",
+            "title": "3.3 m Flagstaff on Three-Storey House (45° and 50° Elevations)",
+            "caption": "$d = h$ from $45^\\circ$ elevation; $\\frac{h + 3.3}{h} = 1.192 \\implies h = \\frac{3.3}{0.192} \\approx 17.19\\text{ m}$.",
+            "scene": "tower-with-flagstaff",
+            "labels": {
+              "flagHeight": "3.3 m",
+              "height": "h ≈ 17.19 m",
+              "base": "d = h",
+              "angle1": "45°",
+              "angle2": "50°"
+            }
+          },
+          "pythonCheck": "h = 3.3 / (1.192 - 1.0); assert isclose(h, 275/16) and round(h, 2) == 17.19",
+          "importance": {
+            "score": 82,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q13 (5M Heights)",
@@ -432,46 +681,230 @@
               "2018",
               "2023"
             ],
-            "agentConsensus": "Classic Kose Dekhi 25 flagstaff-on-roof archetype. Remember that $\\tan 60^\\circ$ applies to the TOTAL vertical height $(h + x)$, not just $x$!"
+            "agentConsensus": "Unique Kose Dekhi 25 flagstaff problem using a non-standard angle ($50^\\circ$, given $\\tan 50^\\circ = 1.192$). Remember $\\tan 50^\\circ$ uses the TOTAL height $(h + 3.3)$, not just $3.3$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $d = 10\\text{ m}$ and $x = 10(\\sqrt{3} - 1) \\approx 7.32\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $17.19$ m (প্রায়); exact fraction $275/16 = 17.1875 \\approx 17.19$."
           }
         },
         {
-          "id": "ch25-ex25-q9",
+          "id": "ch25-ex25-q15",
           "number": "15",
           "category": "Word Problem",
-          "question": "An aeroplane flying horizontally at a constant altitude of $1500\\sqrt{3}\\text{ m}$ is observed at an angle of elevation of $60^\\circ$ from a point on the ground. After $15\\text{ seconds}$ of straight level flight, its angle of elevation changes to $30^\\circ$. Calculate the speed of the aeroplane in $\\text{km/h}$.",
-          "given": "Constant altitude $h = 1500\\sqrt{3}\\text{ m}$, initial elevation $60^\\circ$, final elevation $30^\\circ$, time $t = 15\\text{ s}$.",
-          "formulaUsed": "Horizontal distance covered $d = h(\\cot 30^\\circ - \\cot 60^\\circ)$; $\\text{Speed} = \\frac{d}{t}$; $1\\text{ m/s} = \\frac{18}{5}\\text{ km/h}$.",
+          "question": "The heights of two pillars are $180\\text{ m}$ and $60\\text{ m}$ respectively. If the angle of elevation of the top of the first pillar from the foot of the second pillar is $60^\\circ$, calculate the angle of elevation of the top of the second pillar from the foot of the first pillar.",
+          "given": "First pillar $AB = 180\\text{ m}$, second pillar $CD = 60\\text{ m}$, $\\angle ADB = 60^\\circ$.",
+          "formulaUsed": "Common base $BD = AB\\cot 60^\\circ$; required elevation $\\tan\\theta = \\frac{CD}{BD}$.",
           "steps": [
-            "Let the observer be at $O$ on the ground, and let $P_1, P_2$ be the two positions of the aeroplane at constant height $h = 1500\\sqrt{3}\\text{ m}$ above ground feet $M_1, M_2$ respectively.",
-            "At $60^\\circ$ elevation (right $\\triangle OM_1P_1$):",
-            "$$\\tan 60^\\circ = \\frac{1500\\sqrt{3}}{OM_1} \\implies \\sqrt{3} = \\frac{1500\\sqrt{3}}{OM_1} \\implies OM_1 = 1500\\text{ m}$$",
-            "At $30^\\circ$ elevation (right $\\triangle OM_2P_2$):",
-            "$$\\tan 30^\\circ = \\frac{1500\\sqrt{3}}{OM_2} \\implies \\frac{1}{\\sqrt{3}} = \\frac{1500\\sqrt{3}}{OM_2} \\implies OM_2 = 1500 \\times 3 = 4500\\text{ m}$$",
-            "Horizontal distance flown in $15\\text{ seconds}$:",
-            "$$d = P_1P_2 = M_1M_2 = OM_2 - OM_1 = 4500 - 1500 = 3000\\text{ m}$$",
-            "Compute speed in $\\text{m/s}$ and convert to $\\text{km/h}$:",
-            "$$v = \\frac{3000}{15} = 200\\text{ m/s} = 200 \\times \\frac{18}{5}\\text{ km/h} = 720\\text{ km/h}$$"
+            "Let $AB = 180\\text{ m}$ and $CD = 60\\text{ m}$ be the two vertical pillars standing on horizontal ground at distance $BD = d\\text{ m}$ apart. Given $\\angle ADB = 60^\\circ$; let $\\angle CBD = \\theta$.",
+            "In right $\\triangle ABD$: $$\\tan 60^\\circ = \\frac{AB}{BD} \\implies \\sqrt{3} = \\frac{180}{d} \\implies d = \\frac{180}{\\sqrt{3}} = 60\\sqrt{3}\\text{ m}$$",
+            "In right $\\triangle CBD$: $$\\tan\\theta = \\frac{CD}{BD} = \\frac{60}{60\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$$",
+            "Since $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, we obtain $\\theta = 30^\\circ$."
           ],
-          "finalAnswer": "Speed of the aeroplane $= 200\\text{ m/s} = 720\\text{ km/h}$.",
+          "finalAnswer": "Angle of elevation of the top of the second pillar from the foot of the first pillar $= 30^\\circ$.",
           "diagram": {
             "type": "heights",
-            "title": "Level Aeroplane Flight Between 60° and 30° Elevation",
-            "caption": "Plane covers $d = 4500 - 1500 = 3000\\text{ m}$ in $15\\text{ s}$ at constant altitude $1500\\sqrt{3}\\text{ m}$, giving $720\\text{ km/h}$.",
-            "scene": "flying-object",
+            "title": "Two Pillars of Heights 180 m and 60 m Across Horizontal Ground",
+            "caption": "Base $BD = 180\\cot 60^\\circ = 60\\sqrt{3}\\text{ m}$; hence $\\tan\\theta = \\frac{60}{60\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.",
+            "scene": "two-towers",
             "labels": {
-              "height": "1500√3 m",
-              "distBetween": "3000 m (15 s)",
-              "angle2": "60°",
-              "angle1": "30°"
+              "height1": "60 m",
+              "height2": "180 m",
+              "base": "60√3 m",
+              "angle1": "60°",
+              "angle2": "θ = 30°"
             }
           },
-          "pythonCheck": "assert isclose((1500*sqrt(3)/tan(radians(30)) - 1500*sqrt(3)/tan(radians(60)))/15 * 3.6, 720.0)",
+          "pythonCheck": "d = 180 / tan(radians(60)); assert isclose(degrees(math.atan(60 / d)), 30.0)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "High-priority WBBSE Q13/Q4 favourite! Shortcut check: $\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{h_1}{h_2} = \\frac{180}{60} = 3 \\implies \\tan\\theta_2 = \\frac{\\sqrt{3}}{3} = \\frac{1}{\\sqrt{3}} \\implies 30^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $30^\\circ$; Python verified $\\arctan(60/(180/\\sqrt{3})) = 30^\\circ$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q16",
+          "number": "16",
+          "category": "Word Problem",
+          "question": "The length of the shadow of a pillar on a horizontal plane when the angle of elevation of the Sun is $30^\\circ$ is $60\\text{ m}$ longer than its shadow when the angle of elevation is $45^\\circ$. Find the height of the pillar.",
+          "given": "Elevations $45^\\circ$ and $30^\\circ$, shadow increase $CD = 60\\text{ m}$.",
+          "formulaUsed": "$BC = h\\cot 45^\\circ = h$; $BD = h\\cot 30^\\circ = h\\sqrt{3}$; $BD - BC = 60$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical pillar, $BC$ be its shadow at $45^\\circ$ Sun elevation, and $BD = BC + 60$ be its shadow at $30^\\circ$ Sun elevation.",
+            "In right $\\triangle ABC$: $$\\tan 45^\\circ = \\frac{h}{BC} \\implies 1 = \\frac{h}{BC} \\implies BC = h$$",
+            "In right $\\triangle ABD$: $$\\tan 30^\\circ = \\frac{h}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{h + 60} \\implies h + 60 = h\\sqrt{3}$$",
+            "Solve for $h$ and rationalize: $$h(\\sqrt{3} - 1) = 60 \\implies h = \\frac{60}{\\sqrt{3} - 1} = \\frac{60(\\sqrt{3} + 1)}{3 - 1} = 30(\\sqrt{3} + 1)\\text{ m}$$",
+            "Using $\\sqrt{3} \\approx 1.732$: $$h \\approx 30(1.732 + 1) = 30 \\times 2.732 = 81.96\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the pillar $= 30(\\sqrt{3} + 1)\\text{ m} \\approx 81.96\\text{ m}$ (approx.).",
+          "diagram": {
+            "type": "heights",
+            "title": "Pillar Shadow Increasing by 60 m as Sun Drops 45° to 30°",
+            "caption": "$h(\\sqrt{3}-1) = 60 \\implies h = 30(\\sqrt{3}+1) \\approx 81.96\\text{ m}$.",
+            "scene": "two-points-same-side",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C",
+              "p2Label": "D",
+              "angle2": "45°",
+              "angle1": "30°",
+              "height": "81.96 m",
+              "base1": "h",
+              "distBetween": "60 m"
+            }
+          },
+          "pythonCheck": "h = 60 / (1/tan(radians(30)) - 1/tan(radians(45))); assert isclose(h, 30*(sqrt(3)+1)) and isclose(30*2.732, 81.96)",
+          "importance": {
+            "score": 87,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q13 classic featuring $\\frac{1}{\\sqrt{3}-1} = \\frac{\\sqrt{3}+1}{2}$ rationalization before plugging in $\\sqrt{3} \\approx 1.732$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $81.96$ m (প্রায়); Python verified $30 \\times 2.732 = 81.96$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q17",
+          "number": "17",
+          "category": "Word Problem",
+          "question": "On walking $50\\text{ m}$ towards a chimney along a horizontal straight line in the same plane as its foot, the angle of elevation of its top changes from $30^\\circ$ to $60^\\circ$. Calculate the height of the chimney.",
+          "given": "Distance walked $CD = 50\\text{ m}$, initial elevation $\\angle ADB = 30^\\circ$, final elevation $\\angle ACB = 60^\\circ$.",
+          "formulaUsed": "$CD = h(\\cot 30^\\circ - \\cot 60^\\circ) = \\frac{2h}{\\sqrt{3}}$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the vertical chimney. From point $D$, walking $CD = 50\\text{ m}$ towards foot $B$ reaches point $C$, with $\\angle ADB = 30^\\circ$ and $\\angle ACB = 60^\\circ$. Let $BC = x\\text{ m}$.",
+            "In right $\\triangle ABC$: $$\\tan 60^\\circ = \\frac{h}{x} \\implies \\sqrt{3} = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$$",
+            "In right $\\triangle ABD$: $$\\tan 30^\\circ = \\frac{h}{x + 50} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{x + 50} \\implies x + 50 = h\\sqrt{3}$$",
+            "Substitute $x = \\frac{h}{\\sqrt{3}}$: $$\\frac{h}{\\sqrt{3}} + 50 = h\\sqrt{3} \\implies h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = 50 \\implies \\frac{2h}{\\sqrt{3}} = 50 \\implies h = 25\\sqrt{3}\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the chimney $= 25\\sqrt{3}\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Walking 50 m Towards Chimney (Elevation 30° to 60°)",
+            "caption": "Walking $CD = 50\\text{ m}$ towards foot $B$ raises elevation $30^\\circ \\to 60^\\circ$, giving $h = 25\\sqrt{3}\\text{ m}$.",
+            "scene": "two-points-same-side",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C",
+              "p2Label": "D",
+              "angle2": "60°",
+              "angle1": "30°",
+              "height": "25√3 m",
+              "base1": "x",
+              "distBetween": "50 m"
+            }
+          },
+          "pythonCheck": "assert isclose(50 / (1/tan(radians(30)) - 1/tan(radians(60))), 25*sqrt(3))",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Clean walking-towards-chimney archetype (same mathematical kernel as Q7 with $d = 50 \\implies h = \\frac{d\\sqrt{3}}{2} = 25\\sqrt{3}\\text{ m}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $25\\sqrt{3}$ m; Python verified $50/(\\sqrt{3}-1/\\sqrt{3}) = 25\\sqrt{3}$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q18",
+          "number": "18",
+          "category": "Word Problem",
+          "question": "A vertical post $126\\text{ dm}$ high bends and breaks at some height above the ground so that its upper part leans over and its top touches the ground making an angle of $30^\\circ$ with the ground. Calculate at what height above the ground the post broke and how far from its foot the top touched the ground.",
+          "given": "Total original height $AC = 126\\text{ dm}$, angle with ground $\\angle BDC = 30^\\circ$.",
+          "formulaUsed": "Standing part $BC = h$, bent part $BD = 126 - h$; $\\sin 30^\\circ = \\frac{h}{126 - h}$; $CD = h\\cot 30^\\circ$.",
+          "steps": [
+            "Let the original vertical post be $AC = 126\\text{ dm}$. Suppose it broke at $B$ at height $BC = h\\text{ dm}$ above the ground, so the fallen slant part has length $BD = AB = (126 - h)\\text{ dm}$, with $\\angle BDC = 30^\\circ$.",
+            "In right $\\triangle BCD$ ($\\angle C = 90^\\circ$): $$\\sin 30^\\circ = \\frac{BC}{BD} \\implies \\frac{1}{2} = \\frac{h}{126 - h}$$",
+            "Cross-multiply and solve for $h$: $$126 - h = 2h \\implies 3h = 126 \\implies h = 42\\text{ dm}$$",
+            "Find the distance $CD$ from the foot of the post using $\\tan 30^\\circ$: $$\\tan 30^\\circ = \\frac{BC}{CD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{42}{CD} \\implies CD = 42\\sqrt{3}\\text{ dm}$$"
+          ],
+          "finalAnswer": "The post broke at a height of $42\\text{ dm}$ above the ground, and its top touched the ground $42\\sqrt{3}\\text{ dm}$ away from its foot.",
+          "diagram": {
+            "type": "heights",
+            "title": "126 dm Post Broken at 42 dm Touching Ground at 30°",
+            "caption": "With $BC + BD = 126\\text{ dm}$ and $\\sin 30^\\circ = \\frac{1}{2}$, standing height $h = 42\\text{ dm}$, slant $= 84\\text{ dm}$, base $= 42\\sqrt{3}\\text{ dm}$.",
+            "scene": "broken-tree",
+            "labels": {
+              "angle1": "30°",
+              "standing": "42 dm",
+              "broken": "84 dm",
+              "base": "42√3 dm"
+            }
+          },
+          "pythonCheck": "h = 126 / (1 + 1/sin(radians(30))); d = h / tan(radians(30)); assert isclose(h, 42.0) and isclose(d, 42*sqrt(3))",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Inverse broken-post classic (companion to Q5)! Here TOTAL height $126\\text{ dm}$ is given, so set standing part $= h$ and hypotenuse $= 126 - h$. Watch the unit: decimetres ($\\text{dm}$), NOT metres!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $42$ dm, $42\\sqrt{3}$ dm; check $42^2 + (42\\sqrt{3})^2 = 42^2 \\times 4 = 84^2 = (126-42)^2$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q19",
+          "number": "19",
+          "category": "Word Problem",
+          "question": "Standing in the middle of a field, Mohit first sees a flying bird to the north at an angle of elevation of $30^\\circ$, and $2\\text{ minutes}$ later sees it to the south at an angle of elevation of $60^\\circ$. If the bird flies along a straight horizontal line at a constant height of $50\\sqrt{3}\\text{ m}$, find its speed in kilometres per hour ($\\text{km/h}$).",
+          "given": "Constant height $h = 50\\sqrt{3}\\text{ m}$, north elevation $30^\\circ$, south elevation $60^\\circ$, time $t = 2\\text{ min}$.",
+          "formulaUsed": "Opposite directions (North to South): total distance $d = h(\\cot 30^\\circ + \\cot 60^\\circ)$; speed $= \\frac{d}{2\\text{ min}} \\times 60\\text{ min}$.",
+          "steps": [
+            "Let Mohit stand at $O$ on the horizontal field, and let $A$ (north) and $B$ (south) be the two positions of the bird along a horizontal line at constant altitude $h = 50\\sqrt{3}\\text{ m}$ above ground points $M$ and $N$ respectively (so $AM = BN = 50\\sqrt{3}\\text{ m}$, $\\angle AOM = 30^\\circ$, $\\angle BON = 60^\\circ$).",
+            "In right $\\triangle AOM$ (north side): $$\\tan 30^\\circ = \\frac{50\\sqrt{3}}{OM} \\implies \\frac{1}{\\sqrt{3}} = \\frac{50\\sqrt{3}}{OM} \\implies OM = 50 \\times 3 = 150\\text{ m}$$",
+            "In right $\\triangle BON$ (south side): $$\\tan 60^\\circ = \\frac{50\\sqrt{3}}{ON} \\implies \\sqrt{3} = \\frac{50\\sqrt{3}}{ON} \\implies ON = 50\\text{ m}$$",
+            "Since north and south are **opposite directions**, the total distance flown in $2\\text{ minutes}$ is: $$AB = MN = OM + ON = 150 + 50 = 200\\text{ m}$$",
+            "Convert speed to $\\text{km/h}$: In $2\\text{ min}$ the bird flies $200\\text{ m}$, so in $1\\text{ min}$ it flies $100\\text{ m}$, and in $60\\text{ min}$ ($1\\text{ hour}$) it flies: $$100 \\times 60 = 6000\\text{ m} = 6\\text{ km/h}$$"
+          ],
+          "finalAnswer": "Speed of the bird $= 6\\text{ km/h}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Bird Flying North to South at 50√3 m Altitude (30° to 60°)",
+            "caption": "Opposite-direction horizontal path: $150 + 50 = 200\\text{ m}$ in $2\\text{ min} \\implies 6000\\text{ m/h} = 6\\text{ km/h}$.",
+            "scene": "flying-object",
+            "labels": {
+              "height": "50√3 m",
+              "distBetween": "200 m (2 min)",
+              "angle1": "30° (N)",
+              "angle2": "60° (S)"
+            }
+          },
+          "pythonCheck": "h = 50*sqrt(3); d = h/tan(radians(30)) + h/tan(radians(60)); assert isclose(d, 200.0) and isclose((d/2)*60/1000, 6.0)",
           "importance": {
             "score": 92,
             "tier": "Must-Do Board Classic",
@@ -482,127 +915,82 @@
               "2023",
               "2025"
             ],
-            "agentConsensus": "Must-Do Madhyamik Q13 speed-trigonometry classic (attempt 1 of 2 in Q13)! Board trap: leaving speed in $\\text{m/s}$ ($200\\text{ m/s}$) instead of converting to $\\text{km/h}$ via $\\times\\frac{18}{5} = 720\\text{ km/h}$."
+            "agentConsensus": "Must-Do WBBSE Q13 speed-trigonometry classic (modeled on Proyog 13)! Watch the direction cue: North to South means OPPOSITE sides, so ADD $150 + 50 = 200\\text{ m}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $OM_1 = 1500\\text{ m}$, $OM_2 = 4500\\text{ m}$, $v = 200\\text{ m/s} = 720\\text{ km/h}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $6$ km/h; Python verified $(150 + 50)/(2/60)/1000 = 6.0$."
           }
         },
         {
-          "id": "ch25-ex25-q10",
-          "number": "17",
+          "id": "ch25-ex25-q20",
+          "number": "20",
           "category": "Word Problem",
-          "question": "Two vertical pillars stand on opposite sides of a horizontal road $30\\sqrt{3}\\text{ m}$ wide. The height of the shorter pillar is $20\\text{ m}$. From the top of the shorter pillar, the angle of elevation of the top of the taller pillar is $30^\\circ$. Find the height of the taller pillar.",
-          "given": "Road width $d = 30\\sqrt{3}\\text{ m}$, shorter pillar $h_1 = 20\\text{ m}$, elevation from top of shorter pillar to top of taller pillar $= 30^\\circ$.",
-          "formulaUsed": "Height difference $\\Delta h = d\\tan 30^\\circ$; taller pillar $H = h_1 + \\Delta h$.",
+          "question": "Standing on a railway overbridge $5\\sqrt{3}\\text{ m}$ high, Amita didi first sees the engine of a train on one side of the bridge at an angle of depression of $30^\\circ$. Just $2\\text{ seconds}$ later, she sees the same engine on the other side of the bridge at an angle of depression of $45^\\circ$. Calculate the speed of the train in metres per second ($\\text{m/s}$).",
+          "given": "Overbridge height $AB = 5\\sqrt{3}\\text{ m}$, opposite-side depressions $30^\\circ$ and $45^\\circ$, time $t = 2\\text{ s}$.",
+          "formulaUsed": "Opposite sides: total distance $CD = h(\\cot 30^\\circ + \\cot 45^\\circ)$; speed $= \\frac{CD}{2}$.",
           "steps": [
-            "Let $AB = 20\\text{ m}$ be the shorter pillar and $CD = H\\text{ m}$ be the taller pillar across road $BD = 30\\sqrt{3}\\text{ m}$.",
-            "Draw horizontal line $AE \\perp CD$ from the top $A$ of the shorter pillar, forming rectangle $ABDE$ with $AE = BD = 30\\sqrt{3}\\text{ m}$ and $ED = AB = 20\\text{ m}$.",
-            "In right-angled $\\triangle AEC$ ($\\angle CAE = 30^\\circ$):",
-            "$$\\tan 30^\\circ = \\frac{CE}{AE} \\implies \\frac{1}{\\sqrt{3}} = \\frac{CE}{30\\sqrt{3}} \\implies CE = 30\\text{ m}$$",
-            "Add the lower segment $ED = 20\\text{ m}$ to get the full height of the taller pillar:",
-            "$$H = CE + ED = 30 + 20 = 50\\text{ m}$$"
+            "Let Amita didi stand at $A$ on the overbridge of height $AB = 5\\sqrt{3}\\text{ m}$ above the track at $B$. Let $C$ and $D$ be the two positions of the train engine on **opposite sides** of the bridge, so by alternate interior angles $\\angle ACB = 30^\\circ$ and $\\angle ADB = 45^\\circ$.",
+            "In right $\\triangle ABC$: $$\\tan 30^\\circ = \\frac{5\\sqrt{3}}{BC} \\implies \\frac{1}{\\sqrt{3}} = \\frac{5\\sqrt{3}}{BC} \\implies BC = 5 \\times 3 = 15\\text{ m}$$",
+            "In right $\\triangle ABD$: $$\\tan 45^\\circ = \\frac{5\\sqrt{3}}{BD} \\implies 1 = \\frac{5\\sqrt{3}}{BD} \\implies BD = 5\\sqrt{3}\\text{ m}$$",
+            "Total distance covered by the engine in $2\\text{ seconds}$: $$CD = BC + BD = 15 + 5\\sqrt{3} \\approx 15 + 5(1.732) = 15 + 8.66 = 23.66\\text{ m}$$",
+            "Speed of the train: $$v = \\frac{23.66}{2} = 11.83\\text{ m/s}$$"
           ],
-          "finalAnswer": "Height of the taller pillar $= 50\\text{ m}$.",
+          "finalAnswer": "Speed of the train $= \\frac{15 + 5\\sqrt{3}}{2}\\text{ m/s} \\approx 11.83\\text{ m/s}$ (approx.).",
           "diagram": {
             "type": "heights",
-            "title": "Two Vertical Pillars Across a 30√3 m Wide Road",
-            "caption": "From the top of the $20\\text{ m}$ pillar, elevation $30^\\circ$ across $30\\sqrt{3}\\text{ m}$ adds $30\\text{ m}$, giving $H = 50\\text{ m}$.",
-            "scene": "two-towers",
+            "title": "5√3 m Railway Overbridge Viewing Train Engine (30° and 45°)",
+            "caption": "Engine travels $15 + 5\\sqrt{3} \\approx 23.66\\text{ m}$ across the bridge in $2\\text{ s}$, giving speed $11.83\\text{ m/s}$.",
+            "scene": "two-points-opposite",
             "labels": {
-              "height1": "20 m",
-              "height2": "H = 50 m",
-              "base": "30√3 m",
-              "angle1": "30°"
+              "topLabel": "A (Bridge)",
+              "footLabel": "B",
+              "p1Label": "C (t=0s)",
+              "p2Label": "D (t=2s)",
+              "angle1": "30°",
+              "angle2": "45°",
+              "height": "5√3 m",
+              "base1": "15 m",
+              "base2": "5√3 m"
             }
           },
-          "pythonCheck": "assert isclose(20 + 30*sqrt(3)*tan(radians(30)), 50.0)",
+          "pythonCheck": "h = 5*sqrt(3); v = (h/tan(radians(30)) + h/tan(radians(45))) / 2; assert isclose((15 + 5*1.732)/2, 11.83) and round(v, 2) == 11.83",
           "importance": {
-            "score": 77,
+            "score": 83,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q13 (5M Heights)",
             "pyqYears": [
-              "2018",
-              "2021"
+              "2020",
+              "2024"
             ],
-            "agentConsensus": "Clean two-pillar road problem emphasizing the horizontal auxiliary line from the top of the shorter structure."
+            "agentConsensus": "High-priority opposite-side speed problem! Notice the answer is requested directly in $\\text{m/s}$, so do NOT convert to $\\text{km/h}$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $20 + 30\\sqrt{3}\\tan 30^\\circ = 20 + 30 = 50\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $11.83$ m/s (প্রায়); Python verified $(15 + 5\\times 1.732)/2 = 11.83$."
           }
         },
         {
-          "id": "ch25-ex25-q11",
-          "number": "18",
-          "category": "Word Problem",
-          "question": "An observer $1.5\\text{ m}$ tall stands on level ground at a horizontal distance of $28.5\\text{ m}$ from a vertical factory chimney. The angle of elevation of the top of the chimney from her eyes is $45^\\circ$. Calculate the height of the chimney.",
-          "given": "Observer eye-height $h_1 = 1.5\\text{ m}$, horizontal distance $d = 28.5\\text{ m}$, angle of elevation $= 45^\\circ$.",
-          "formulaUsed": "Height above eye level $= d\\tan 45^\\circ$; total height $= h_1 + d\\tan 45^\\circ$.",
-          "steps": [
-            "Let $AB = 1.5\\text{ m}$ be the observer and $CD = H\\text{ m}$ be the chimney at distance $BD = 28.5\\text{ m}$. Draw horizontal eye-level ray $AE \\perp CD$, so $AE = 28.5\\text{ m}$ and $ED = 1.5\\text{ m}$.",
-            "In right $\\triangle AEC$ with $\\angle CAE = 45^\\circ$:",
-            "$$\\tan 45^\\circ = \\frac{CE}{AE} \\implies 1 = \\frac{CE}{28.5} \\implies CE = 28.5\\text{ m}$$",
-            "Add the observer's eye height $ED = 1.5\\text{ m}$ to obtain the full height of the chimney:",
-            "$$H = CE + ED = 28.5 + 1.5 = 30\\text{ m}$$"
-          ],
-          "finalAnswer": "Height of the chimney $= 30\\text{ m}$.",
-          "diagram": {
-            "type": "heights",
-            "title": "1.5 m Observer Viewing Factory Chimney at 45° Elevation",
-            "caption": "Height above eye-level is $28.5\\tan 45^\\circ = 28.5\\text{ m}$; adding observer height $1.5\\text{ m}$ gives $H = 30\\text{ m}$.",
-            "scene": "observer-eye-height",
-            "labels": {
-              "eyeHeight": "1.5 m",
-              "height": "H = 30 m",
-              "base": "28.5 m",
-              "angle1": "45°"
-            }
-          },
-          "pythonCheck": "assert isclose(1.5 + 28.5*tan(radians(45)), 30.0)",
-          "importance": {
-            "score": 73,
-            "tier": "Important",
-            "predictedMarks": 2,
-            "boardSlot": "Q4 (2M VSA)",
-            "pyqYears": [
-              "2017",
-              "2022"
-            ],
-            "agentConsensus": "Classic Kose Dekhi 25 eye-height trap (single right triangle, ideal for Q4 2M VSA or 5M sub-step)! Always add the observer's height ($1.5\\text{ m}$) to the vertical leg at the end."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $1.5 + 28.5\\tan 45^\\circ = 30.0\\text{ m}$."
-          }
-        },
-        {
-          "id": "ch25-ex25-q12",
+          "id": "ch25-ex25-q21",
           "number": "21",
           "category": "Word Problem",
-          "question": "A bridge stands perpendicular to the straight bank of a river. Walking a certain distance along the bank from one end of the bridge, the opposite end of the bridge is seen at an angle of $45^\\circ$; walking $400\\text{ m}$ further along the same bank, that opposite end is seen at an angle of $30^\\circ$. Determine the length of the bridge (taking $\\sqrt{3} \\approx 1.732$).",
+          "question": "A bridge stands perpendicular to the bank of a river. Walking a certain distance along the bank from one end of the bridge, the opposite end of the bridge is seen at an angle of $45^\\circ$; walking $400\\text{ m}$ further along the bank, that opposite end is seen at an angle of $30^\\circ$. Find the length of the bridge.",
           "given": "Bridge $AB \\perp$ bank $BD$; $\\angle ACB = 45^\\circ$, $\\angle ADB = 30^\\circ$, $CD = 400\\text{ m}$.",
-          "formulaUsed": "$BC = h\\cot 45^\\circ$, $BD = h\\cot 30^\\circ$, $BD - BC = 400$; rationalize $\\frac{1}{\\sqrt{3}-1} = \\frac{\\sqrt{3}+1}{2}$.",
+          "formulaUsed": "$BC = h\\cot 45^\\circ = h$; $BD = h\\cot 30^\\circ = h\\sqrt{3}$; $BD - BC = 400$.",
           "steps": [
-            "Let $AB = h\\text{ m}$ be the length of the bridge perpendicular to the bank $BD$. Let $C$ and $D$ be the two points along the bank such that $CD = 400\\text{ m}$, $\\angle ACB = 45^\\circ$, and $\\angle ADB = 30^\\circ$.",
-            "In right $\\triangle ABC$: $\\tan 45^\\circ = \\frac{h}{BC} \\implies 1 = \\frac{h}{BC} \\implies BC = h$.",
-            "In right $\\triangle ABD$: $\\tan 30^\\circ = \\frac{h}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{BC + 400} \\implies h + 400 = h\\sqrt{3}$.",
-            "Rearrange and solve for $h$:",
-            "$$h(\\sqrt{3} - 1) = 400 \\implies h = \\frac{400}{\\sqrt{3} - 1}$$",
-            "Rationalize the denominator by multiplying top and bottom by $(\\sqrt{3} + 1)$:",
-            "$$h = \\frac{400(\\sqrt{3} + 1)}{(\\sqrt{3})^2 - 1^2} = \\frac{400(\\sqrt{3} + 1)}{2} = 200(\\sqrt{3} + 1)\\text{ m}$$",
-            "Substitute $\\sqrt{3} \\approx 1.732$: $h \\approx 200(1.732 + 1) = 200 \\times 2.732 = 546.4\\text{ m}$."
+            "Let $AB = h\\text{ m}$ be the length of the bridge perpendicular to the straight river bank $BD$. Let $C$ and $D$ be the two points along the bank such that $CD = 400\\text{ m}$, $\\angle ACB = 45^\\circ$, and $\\angle ADB = 30^\\circ$.",
+            "In right $\\triangle ABC$: $$\\tan 45^\\circ = \\frac{h}{BC} \\implies 1 = \\frac{h}{BC} \\implies BC = h$$",
+            "In right $\\triangle ABD$: $$\\tan 30^\\circ = \\frac{h}{BD} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{h + 400} \\implies h + 400 = h\\sqrt{3}$$",
+            "Solve for $h$ and rationalize the denominator: $$h(\\sqrt{3} - 1) = 400 \\implies h = \\frac{400}{\\sqrt{3} - 1} = \\frac{400(\\sqrt{3} + 1)}{3 - 1} = 200(\\sqrt{3} + 1)\\text{ m}$$"
           ],
-          "finalAnswer": "Length of the bridge $= 200(\\sqrt{3} + 1)\\text{ m} \\approx 546.4\\text{ m}$.",
+          "finalAnswer": "Length of the bridge $= 200(\\sqrt{3} + 1)\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "River Bridge Length from Two Bank Observations (45°, 30°)",
-            "caption": "Top-down horizontal plan: $AB$ is perpendicular to bank $BD$, giving $h(\\sqrt{3}-1) = 400 \\implies h = 200(\\sqrt{3}+1)\\text{ m}$.",
+            "title": "River Bridge Length from Two Bank Points 400 m Apart (45°, 30°)",
+            "caption": "Horizontal plan: $h(\\sqrt{3}-1) = 400 \\implies h = 200(\\sqrt{3}+1)\\text{ m}$.",
             "scene": "two-points-same-side",
             "labels": {
               "topLabel": "A (Far End)",
@@ -611,12 +999,12 @@
               "p2Label": "D",
               "angle2": "45°",
               "angle1": "30°",
-              "height": "200(√3+1)",
+              "height": "200(√3+1) m",
               "base1": "h",
               "distBetween": "400 m"
             }
           },
-          "pythonCheck": "assert isclose(400 / (1/tan(radians(30)) - 1/tan(radians(45))), 200*(sqrt(3)+1)) and isclose(200*(1.732 + 1), 546.4)",
+          "pythonCheck": "assert isclose(400 / (1/tan(radians(30)) - 1/tan(radians(45))), 200*(sqrt(3)+1))",
           "importance": {
             "score": 85,
             "tier": "High Priority",
@@ -626,157 +1014,476 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "Authentic WBBSE Kose Dekhi 25 Q21! Always rationalize $\\frac{400}{\\sqrt{3}-1}$ before plugging in $\\sqrt{3} \\approx 1.732$ to avoid messy decimal division."
+            "agentConsensus": "Authentic WBBSE Kose Dekhi 25 Q21! Keep the exact surd form $200(\\sqrt{3} + 1)\\text{ m}$ as printed in মিলিয়ে দেখি (and optionally note $\\approx 546.4\\text{ m}$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $400 / (\\sqrt{3} - 1) = 200(\\sqrt{3} + 1) \\approx 546.4\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $200(\\sqrt{3}+1)$ m; Python verified $400/(\\sqrt{3}-1) = 200(\\sqrt{3}+1)$."
           }
         },
         {
-          "id": "ch25-ex25-q13",
-          "number": "24(A)(i)",
-          "category": "MCQ",
-          "question": "**MCQ:** If the ratio of the height of a vertical post to the length of its shadow on horizontal ground is $\\sqrt{3} : 1$, then the angle of elevation of the Sun is:\n(a) $30^\\circ$   (b) $45^\\circ$   (c) $60^\\circ$   (d) $90^\\circ$",
-          "given": "$\\text{Height} : \\text{Shadow} = \\sqrt{3} : 1$.",
-          "formulaUsed": "$\\tan\\theta = \\frac{\\text{Height}}{\\text{Shadow}}$.",
+          "id": "ch25-ex25-q22",
+          "number": "22",
+          "category": "Word Problem",
+          "question": "From the roof of a $15\\text{ m}$ high house at one end of a park, the foot and the top of a brick-kiln chimney on the other side of the park are seen at an angle of depression of $30^\\circ$ and an angle of elevation of $60^\\circ$ respectively. Find the height of the brick-kiln chimney and the distance between the brick-kiln and the house.",
+          "given": "House height $AB = 15\\text{ m}$, depression to foot $\\angle EAD = 30^\\circ$, elevation to top $\\angle CAE = 60^\\circ$.",
+          "formulaUsed": "Distance $d = AB\\cot 30^\\circ$; upper height $CE = d\\tan 60^\\circ$; total chimney height $= 15 + CE$.",
           "steps": [
-            "Let the height of the post be $AB = \\sqrt{3}k$ and the length of its shadow be $BC = k$ ($k > 0$).",
-            "In right $\\triangle ABC$, the Sun's angle of elevation $\\theta = \\angle ACB$ satisfies:",
-            "$$\\tan\\theta = \\frac{AB}{BC} = \\frac{\\sqrt{3}k}{k} = \\sqrt{3} = \\tan 60^\\circ \\implies \\theta = 60^\\circ$$",
-            "Hence option **(c)** is correct."
+            "Let $AB = 15\\text{ m}$ be the house and $CD = H\\text{ m}$ be the brick-kiln chimney across the park of width $BD = d\\text{ m}$. Draw horizontal line $AE \\perp CD$, so $AE = BD = d$ and $ED = AB = 15\\text{ m}$.",
+            "In right $\\triangle AED$ (angle of depression $\\angle EAD = 30^\\circ$): $$\\tan 30^\\circ = \\frac{ED}{AE} \\implies \\frac{1}{\\sqrt{3}} = \\frac{15}{d} \\implies d = 15\\sqrt{3}\\text{ m}$$",
+            "In right $\\triangle AEC$ (angle of elevation $\\angle CAE = 60^\\circ$): $$\\tan 60^\\circ = \\frac{CE}{AE} \\implies \\sqrt{3} = \\frac{CE}{15\\sqrt{3}} \\implies CE = 15\\sqrt{3} \\times \\sqrt{3} = 45\\text{ m}$$",
+            "Total height of the brick-kiln chimney: $$H = CE + ED = 45 + 15 = 60\\text{ m}$$"
           ],
-          "finalAnswer": "**(c)** $60^\\circ$.",
+          "finalAnswer": "Height of the brick-kiln chimney $= 60\\text{ m}$; distance between the brick-kiln and the house $= 15\\sqrt{3}\\text{ m}$.",
           "diagram": {
             "type": "heights",
-            "title": "Post Height to Shadow Ratio √3 : 1 (Sun Altitude 60°)",
-            "caption": "With $\\frac{AB}{BC} = \\frac{\\sqrt{3}k}{k} = \\sqrt{3}$, the Sun's angle of elevation is $\\theta = 60^\\circ$.",
+            "title": "15 m House Viewing Brick-Kiln Chimney Across Park (60° Elev, 30° Depr)",
+            "caption": "$d = 15\\cot 30^\\circ = 15\\sqrt{3}\\text{ m}$; upper segment $CE = 45\\text{ m} \\implies H = 60\\text{ m}$.",
+            "scene": "two-towers",
+            "labels": {
+              "height1": "15 m",
+              "height2": "60 m",
+              "base": "15√3 m",
+              "angle1": "60°",
+              "angle2": "30°"
+            }
+          },
+          "pythonCheck": "d = 15 / tan(radians(30)); H = 15 + d * tan(radians(60)); assert isclose(d, 15*sqrt(3)) and isclose(H, 60.0)",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Twin of Q11 ($15\\text{ m}$ house instead of $16\\text{ m}$, yielding $4 \\times 15 = 60\\text{ m}$ chimney height). Always remember to add $15\\text{ m}$ to $45\\text{ m}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $60$ m, $15\\sqrt{3}$ m; Python verified $d = 15\\sqrt{3}$ and $H = 60$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q23",
+          "number": "23",
+          "category": "Word Problem",
+          "question": "From an aeroplane, the angles of depression of two consecutive kilometre stones on a straight road are $60^\\circ$ and $30^\\circ$ respectively. Find the height of the aeroplane: (i) when the two stones are on opposite sides of the aeroplane, and (ii) when the two stones are on the same side of the aeroplane.",
+          "given": "Distance between consecutive kilometre stones $CD = 1\\text{ km} = 1000\\text{ m}$; angles of depression $60^\\circ$ and $30^\\circ$.",
+          "formulaUsed": "(i) Opposite sides: $1000 = h(\\cot 60^\\circ + \\cot 30^\\circ)$; (ii) Same side: $1000 = h(\\cot 30^\\circ - \\cot 60^\\circ)$.",
+          "steps": [
+            "Two consecutive kilometre stones $C$ and $D$ on a straight road are $1\\text{ km} = 1000\\text{ m}$ apart. Let $AB = h\\text{ m}$ be the height of the aeroplane vertically above $B$ on the road. By alternate interior angles, $\\angle ACB = 60^\\circ$ and $\\angle ADB = 30^\\circ$.",
+            "In right $\\triangle ABC$: $BC = h\\cot 60^\\circ = \\frac{h}{\\sqrt{3}}$. In right $\\triangle ABD$: $BD = h\\cot 30^\\circ = h\\sqrt{3}$.",
+            "**(i) When the two kilometre stones are on OPPOSITE sides of the aeroplane:** $$BC + BD = 1000 \\implies \\frac{h}{\\sqrt{3}} + h\\sqrt{3} = 1000 \\implies \\frac{h + 3h}{\\sqrt{3}} = 1000 \\implies \\frac{4h}{\\sqrt{3}} = 1000$$ $$h = \\frac{1000\\sqrt{3}}{4} = 250\\sqrt{3}\\text{ m}$$",
+            "**(ii) When the two kilometre stones are on the SAME side of the aeroplane:** $$BD - BC = 1000 \\implies h\\sqrt{3} - \\frac{h}{\\sqrt{3}} = 1000 \\implies \\frac{3h - h}{\\sqrt{3}} = 1000 \\implies \\frac{2h}{\\sqrt{3}} = 1000$$ $$h = \\frac{1000\\sqrt{3}}{2} = 500\\sqrt{3}\\text{ m}$$"
+          ],
+          "finalAnswer": "(i) Opposite sides: $250\\sqrt{3}\\text{ m}$; (ii) Same side: $500\\sqrt{3}\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Aeroplane Above Two Consecutive Kilometre Stones (1000 m Apart)",
+            "caption": "Opposite sides give $h = 250\\sqrt{3}\\text{ m}$ ($BC+BD = 1000\\text{ m}$); same side gives $h = 500\\sqrt{3}\\text{ m}$ ($BD-BC = 1000\\text{ m}$).",
+            "scene": "two-points-opposite",
+            "labels": {
+              "topLabel": "A (Plane)",
+              "footLabel": "B",
+              "p1Label": "C (Stone 1)",
+              "p2Label": "D (Stone 2)",
+              "angle1": "60°",
+              "angle2": "30°",
+              "height": "250√3 / 500√3 m",
+              "base1": "h/√3",
+              "base2": "h√3"
+            }
+          },
+          "pythonCheck": "h1 = 1000/(1/tan(radians(60))+1/tan(radians(30))); h2 = 1000/(1/tan(radians(30))-1/tan(radians(60))); assert isclose(h1, 250*sqrt(3)) and isclose(h2, 500*sqrt(3))",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q13 (5M Heights)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2025"
+            ],
+            "agentConsensus": "Must-Do capstone problem of Kose Dekhi 25 comparing opposite-side ($+$) vs. same-side ($-$) in one problem! Hidden given: consecutive kilometre stones are $1000\\text{ m}$ apart."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): (i) $250\\sqrt{3}$ m, (ii) $500\\sqrt{3}$ m."
+          }
+        },
+        {
+          "id": "ch25-ex25-q24a",
+          "number": "24(A)",
+          "category": "MCQ",
+          "question": "**Multiple Choice Questions (MCQ) — Solve all 5 sub-parts:**\n(i) From a point on a field, the angle of elevation of the top of a mobile tower is $60^\\circ$ and the distance of the point from the foot of the tower is $10\\text{ m}$. The height of the tower is: (a) $10\\text{ m}$  (b) $10\\sqrt{3}\\text{ m}$  (c) $\\frac{10}{\\sqrt{3}}\\text{ m}$  (d) $100\\text{ m}$\n(ii) In a right-angled triangle with vertical side $5\\text{ m}$ and horizontal base $5\\sqrt{3}\\text{ m}$, the angle of elevation $\\theta$ opposite the $5\\text{ m}$ side is: (a) $30^\\circ$  (b) $45^\\circ$  (c) $60^\\circ$  (d) $75^\\circ$\n(iii) The angle at which a box lying on the ground is seen from the roof of a three-storey house such that the height of the house equals the distance of the box from the house is: (a) $15^\\circ$  (b) $30^\\circ$  (c) $45^\\circ$  (d) $60^\\circ$\n(iv) The height of a tower is $100\\sqrt{3}\\text{ m}$. The angle of elevation of the top of the tower from a point $100\\text{ m}$ away from its foot is: (a) $30^\\circ$  (b) $45^\\circ$  (c) $60^\\circ$  (d) None of these\n(v) If the length of the shadow of a post on horizontal ground is $\\sqrt{3}$ times the height of the post, the angle of elevation of the Sun is: (a) $30^\\circ$  (b) $45^\\circ$  (c) $60^\\circ$  (d) None of these",
+          "given": "Five standard right-triangle elevation/depression MCQ problems using $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$.",
+          "formulaUsed": "$\\tan\\theta = \\frac{\\text{Perpendicular (Height)}}{\\text{Base (Horizontal Distance)}}$.",
+          "steps": [
+            "**(i)** $\\tan 60^\\circ = \\frac{h}{10} \\implies \\sqrt{3} = \\frac{h}{10} \\implies h = 10\\sqrt{3}\\text{ m}$ $\\implies$ **(b)**.",
+            "**(ii)** $\\tan\\theta = \\frac{5}{5\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\tan 30^\\circ \\implies \\theta = 30^\\circ$ $\\implies$ **(a)**.",
+            "**(iii)** Height $=$ Distance $\\implies \\tan\\theta = \\frac{h}{h} = 1 = \\tan 45^\\circ \\implies \\theta = 45^\\circ$ $\\implies$ **(c)**.",
+            "**(iv)** $\\tan\\theta = \\frac{100\\sqrt{3}}{100} = \\sqrt{3} = \\tan 60^\\circ \\implies \\theta = 60^\\circ$ $\\implies$ **(c)**.",
+            "**(v)** Shadow $= \\sqrt{3} \\times \\text{Height} \\implies \\tan\\theta = \\frac{h}{\\sqrt{3}h} = \\frac{1}{\\sqrt{3}} = \\tan 30^\\circ \\implies \\theta = 30^\\circ$ $\\implies$ **(a)**."
+          ],
+          "finalAnswer": "(i) **(b)** $10\\sqrt{3}\\text{ m}$; (ii) **(a)** $30^\\circ$; (iii) **(c)** $45^\\circ$; (iv) **(c)** $60^\\circ$; (v) **(a)** $30^\\circ$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Q24(A)(ii) Reference Right Triangle (Height 5 m, Base 5√3 m)",
+            "caption": "Visual for Q24(A)(ii): $\\tan\\theta = \\frac{5}{5\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$ (and analogous $\\tan\\theta$ ratios for all 5 MCQs).",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C",
+              "angle1": "θ = 30°",
+              "height": "5 m",
+              "base": "5√3 m"
+            }
+          },
+          "pythonCheck": "assert isclose(10*tan(radians(60)), 10*sqrt(3)) and isclose(degrees(math.atan(5/(5*sqrt(3)))), 30.0) and isclose(degrees(math.atan(1)), 45.0) and isclose(degrees(math.atan(sqrt(3))), 60.0) and isclose(degrees(math.atan(1/sqrt(3))), 30.0)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-frequency Madhyamik Q1 MCQ bank directly from Kose Dekhi 25 Q24(A). Trap in (v): shadow is $\\sqrt{3}$ times height, so $\\tan\\theta = \\frac{1}{\\sqrt{3}}$ ($30^\\circ$), NOT $60^\\circ$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "All 5 options match মিলিয়ে দেখি (p. 377) verbatim: (i) b, (ii) a, (iii) c, (iv) c, (v) a."
+          }
+        },
+        {
+          "id": "ch25-ex25-q24b",
+          "number": "24(B)",
+          "category": "True/False",
+          "question": "**Write whether the following statements are True or False:**\n(i) In $\\triangle ABC$, if $\\angle B = 90^\\circ$ and $AB = BC$, then $\\angle C = 60^\\circ$.\n(ii) $PQ$ is the height of a house and $QR$ is the horizontal ground. The angle of depression of point $R$ from point $P$ is $\\angle SPR$; therefore, $\\angle SPR = \\angle PRQ$.",
+          "given": "(i) Right isosceles triangle $ABC$ ($AB = BC, \\angle B = 90^\\circ$); (ii) Horizontal ray $PS \\parallel QR$ with transversal $PR$.",
+          "formulaUsed": "(i) $\\tan C = \\frac{AB}{BC} = 1 \\implies \\angle C = 45^\\circ$; (ii) Alternate interior angles between parallel lines are equal.",
+          "steps": [
+            "**(i)** In right $\\triangle ABC$ ($\\angle B = 90^\\circ$), since $AB = BC$, we have $\\tan C = \\frac{AB}{BC} = 1 = \\tan 45^\\circ \\implies \\angle C = 45^\\circ \\neq 60^\\circ$. Hence statement (i) is **False**.",
+            "**(ii)** The horizontal line of sight $PS$ from $P$ is parallel to the horizontal ground $QR$ ($PS \\parallel QR$), and the line of sight $PR$ acts as a transversal. Therefore, the alternate interior angles are equal: $\\angle SPR = \\angle PRQ$. Hence statement (ii) is **True**."
+          ],
+          "finalAnswer": "(i) **False**; (ii) **True**.",
+          "diagram": {
+            "type": "heights",
+            "title": "Q24(B)(ii) Angle of Depression Equals Alternate Elevation (∠SPR = ∠PRQ)",
+            "caption": "Horizontal ray $PS \\parallel QR$ makes $\\angle SPR = \\angle PRQ$ (alternate interior angles), proving statement (ii) True.",
+            "scene": "depression-two-objects",
+            "labels": {
+              "topLabel": "P",
+              "footLabel": "Q",
+              "p1Label": "R",
+              "p2Label": "Ground",
+              "angle1": "∠SPR = ∠PRQ",
+              "angle2": "∠PRQ",
+              "height": "PQ",
+              "base1": "QR",
+              "distBetween": " "
+            }
+          },
+          "pythonCheck": "assert degrees(math.atan(1)) == 45.0 and 45.0 != 60.0",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q3 (1M T/F)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Core conceptual True/False pair for Q3 (1M): tests isosceles right triangle angle ($45^\\circ$) and the foundational alternate-interior-angle identity for depression."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): (i) মিথ্যা (False), (ii) সত্য (True)."
+          }
+        },
+        {
+          "id": "ch25-ex25-q24c",
+          "number": "24(C)",
+          "category": "Fill in Blanks",
+          "question": "**Fill in the blanks:**\n(i) When the angle of elevation of the Sun increases from $30^\\circ$ to $60^\\circ$, the length of the shadow of a post _____ (decreases / increases).\n(ii) When the angle of elevation of the Sun is $45^\\circ$, the length of a post and the length of its shadow will be _____.\n(iii) When the angle of elevation of the Sun is _____ $45^\\circ$, the length of the shadow of a pillar is less than the height of the pillar.",
+          "given": "Shadow length $s = h\\cot\\theta$ is a strictly decreasing function of $\\theta \\in (0^\\circ, 90^\\circ)$.",
+          "formulaUsed": "$s = h\\cot\\theta$: at $\\theta = 45^\\circ$, $s = h$; for $\\theta > 45^\\circ$, $\\cot\\theta < 1 \\implies s < h$.",
+          "steps": [
+            "**(i)** Shadow length $s = h\\cot\\theta$. As $\\theta$ increases from $30^\\circ$ to $60^\\circ$, $\\cot\\theta$ decreases from $\\sqrt{3}$ to $\\frac{1}{\\sqrt{3}}$, so the shadow length **decreases** (হ্রাস).",
+            "**(ii)** At $\\theta = 45^\\circ$, $\\tan 45^\\circ = 1 \\implies \\frac{\\text{Height}}{\\text{Shadow}} = 1 \\implies \\text{Height} = \\text{Shadow}$, so they are **equal** (সমান).",
+            "**(iii)** For shadow $s < h$, we need $h\\cot\\theta < h \\implies \\cot\\theta < 1 = \\cot 45^\\circ \\implies \\theta > 45^\\circ$, i.e., **greater than** (বেশি) $45^\\circ$."
+          ],
+          "finalAnswer": "(i) **decreases**; (ii) **equal**; (iii) **greater than**.",
+          "diagram": {
+            "type": "heights",
+            "title": "Shadow Length Decreases as Sun Elevation Increases (30° to 60°)",
+            "caption": "$s = h\\cot\\theta$: as $\\theta$ increases ($30^\\circ \\to 45^\\circ \\to 60^\\circ$), shadow shrinks ($h\\sqrt{3} \\to h \\to h/\\sqrt{3}$).",
+            "scene": "two-points-same-side",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C (60°)",
+              "p2Label": "D (30°)",
+              "angle2": "60°",
+              "angle1": "30°",
+              "height": "h",
+              "base1": "h/√3",
+              "distBetween": "Shadow drops"
+            }
+          },
+          "pythonCheck": "assert 1/tan(radians(60)) < 1/tan(radians(45)) < 1/tan(radians(30)) and isclose(1/tan(radians(45)), 1.0)",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q2 (1M Fill)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Frequently repeated Q2 (1M Fill-in-Blanks) trio testing monotonic behavior of shadow $s = h\\cot\\theta$ around the pivot angle $45^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): (i) হ্রাস (decreases), (ii) সমান (equal), (iii) বেশি (greater than)."
+          }
+        },
+        {
+          "id": "ch25-ex25-q25i",
+          "number": "25(i)",
+          "category": "Short Answer (VSA)",
+          "question": "If the angle of elevation of a kite is $60^\\circ$ and the length of the taut string is $20\\sqrt{3}\\text{ m}$, calculate the height of the kite above the ground.",
+          "given": "String length (hypotenuse) $AC = 20\\sqrt{3}\\text{ m}$, angle of elevation $\\angle ACB = 60^\\circ$.",
+          "formulaUsed": "$\\sin 60^\\circ = \\frac{AB}{AC} = \\frac{\\sqrt{3}}{2}$.",
+          "steps": [
+            "Let $AB = h\\text{ m}$ be the height of the kite above the ground and $AC = 20\\sqrt{3}\\text{ m}$ be the length of the string with $\\angle ACB = 60^\\circ$.",
+            "In right $\\triangle ABC$: $$\\sin 60^\\circ = \\frac{h}{20\\sqrt{3}} \\implies \\frac{\\sqrt{3}}{2} = \\frac{h}{20\\sqrt{3}}$$",
+            "Solve for $h$: $$h = \\frac{20\\sqrt{3} \\times \\sqrt{3}}{2} = 10 \\times 3 = 30\\text{ m}$$"
+          ],
+          "finalAnswer": "Height of the kite above the ground $= 30\\text{ m}$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Kite on 20√3 m String at 60° Elevation (Height 30 m)",
+            "caption": "$h = 20\\sqrt{3}\\sin 60^\\circ = 20\\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 30\\text{ m}$.",
             "scene": "single-tower",
+            "labels": {
+              "topLabel": "A (Kite)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "angle1": "60°",
+              "height": "30 m",
+              "base": "BC",
+              "hypotenuse": "20√3 m"
+            }
+          },
+          "pythonCheck": "assert isclose(20 * sqrt(3) * sin(radians(60)), 30.0)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "High-priority 2-mark Q4 SA! Clean integer output via $\\sqrt{3} \\times \\sqrt{3} = 3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $30$ m; Python verified $20\\sqrt{3}\\sin 60^\\circ = 30$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q25ii",
+          "number": "25(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "In a right-angled triangular field $ABC$, the hypotenuse $AC = 100\\text{ m}$ and side $AB = 50\\sqrt{3}\\text{ m}$. Find the value of $\\angle C$.",
+          "given": "Right $\\triangle ABC$ ($\\angle B = 90^\\circ$), hypotenuse $AC = 100\\text{ m}$, opposite side $AB = 50\\sqrt{3}\\text{ m}$.",
+          "formulaUsed": "$\\sin C = \\frac{AB}{AC}$.",
+          "steps": [
+            "In right-angled $\\triangle ABC$ with hypotenuse $AC = 100\\text{ m}$, the right angle is $\\angle B = 90^\\circ$, and $AB = 50\\sqrt{3}\\text{ m}$ is the side opposite to $\\angle C$.",
+            "Apply the sine ratio for $\\angle C$: $$\\sin C = \\frac{AB}{AC} = \\frac{50\\sqrt{3}}{100} = \\frac{\\sqrt{3}}{2}$$",
+            "Since $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, we obtain $\\angle C = 60^\\circ$."
+          ],
+          "finalAnswer": "$\\angle C = 60^\\circ$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle ABC with Hypotenuse 100 m and AB = 50√3 m",
+            "caption": "$\\sin C = \\frac{AB}{AC} = \\frac{50\\sqrt{3}}{100} = \\frac{\\sqrt{3}}{2} \\implies \\angle C = 60^\\circ$.",
+            "scene": "right-triangle",
             "labels": {
               "topLabel": "A",
               "footLabel": "B",
               "p1Label": "C",
               "angle1": "60°",
-              "height": "√3 k",
-              "base": "k"
+              "height": "50√3 m",
+              "base": "BC",
+              "hypotenuse": "100 m"
             }
           },
-          "pythonCheck": "assert isclose(tan(radians(60)), sqrt(3))",
+          "pythonCheck": "assert isclose(degrees(math.asin(50*sqrt(3)/100)), 60.0)",
           "importance": {
-            "score": 81,
-            "tier": "High Priority",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [
-              "2017",
-              "2020",
-              "2023",
-              "2025"
-            ],
-            "agentConsensus": "Highest-frequency Heights & Distances MCQ in Madhyamik Q1! Read the order carefully: Height:Shadow $= \\sqrt{3}:1 \\implies 60^\\circ$, whereas $1:\\sqrt{3} \\implies 30^\\circ$."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $\\tan 60^\\circ = \\sqrt{3}$."
-          }
-        },
-        {
-          "id": "ch25-ex25-q14",
-          "number": "24(B)-(C)",
-          "category": "True/False",
-          "question": "**True/False & Fill in Blanks:** (i) **True/False:** As an observer moves horizontally closer to the foot of a vertical tower, the angle of elevation of the top of the tower increases. (ii) **Fill in the blank:** If the length of the shadow of a vertical post equals its height, then the Sun's angle of elevation is $\\underline{\\quad}$.",
-          "given": "(i) Horizontal approach toward vertical tower $AB$; (ii) Shadow $= $ height.",
-          "formulaUsed": "$\\tan\\theta = \\frac{h}{x}$ strictly increases as $x$ decreases; $\\tan 45^\\circ = 1$.",
-          "steps": [
-            "**(i) True/False:** For a fixed height $h > 0$, $\\tan\\theta = \\frac{h}{x}$. As horizontal distance $x$ decreases (observer moves from $D$ to $C$), $\\frac{h}{x}$ increases, so the acute angle $\\theta$ strictly increases ($\\beta > \\alpha$). Thus the statement is **True**.",
-            "**(ii) Fill in the blank:** When shadow length equals post height ($BC = AB = h$):",
-            "$$\\tan\\theta = \\frac{h}{h} = 1 = \\tan 45^\\circ \\implies \\theta = 45^\\circ$$"
-          ],
-          "finalAnswer": "(i) **True**; (ii) $45^\\circ$.",
-          "diagram": {
-            "type": "heights",
-            "title": "Approaching a Tower Increases Elevation Angle (β > α)",
-            "caption": "Moving closer from $D$ to $C$ shrinks the base while height $h$ stays fixed, so $\\angle ACB > \\angle ADB$.",
-            "scene": "two-points-same-side",
-            "labels": {
-              "topLabel": "A",
-              "footLabel": "B",
-              "p1Label": "C (Closer)",
-              "p2Label": "D (Farther)",
-              "angle2": "β (Larger)",
-              "angle1": "α (Smaller)",
-              "height": "h",
-              "base1": "x₁",
-              "distBetween": "d"
-            }
-          },
-          "pythonCheck": "assert tan(radians(60)) > tan(radians(30)) and isclose(tan(radians(45)), 1.0)",
-          "importance": {
-            "score": 70,
+            "score": 71,
             "tier": "Important",
-            "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
-              "2018",
-              "2022",
-              "2024"
+              "2019"
             ],
-            "agentConsensus": "Essential conceptual Q2–Q3 check from Kose Dekhi 25 Q24(B)–(C). Remembering that closer points have larger angles also prevents drawing inverted two-triangle diagrams!"
+            "agentConsensus": "Clean 2-mark Q4 inverse-sine problem; verify which side is opposite $\\angle C$ ($AB$, not $BC$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified monotonicity $\\tan 60^\\circ > \\tan 30^\\circ$ and $\\tan 45^\\circ = 1$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $60^\\circ$; Python verified $\\arcsin(50\\sqrt{3}/100) = 60^\\circ$."
           }
         },
         {
-          "id": "ch25-ex25-q15",
-          "number": "25(ii)",
+          "id": "ch25-ex25-q25iii",
+          "number": "25(iii)",
           "category": "Short Answer (VSA)",
-          "question": "**VSA (2M):** A ladder of length $10\\text{ m}$ rests against a vertical wall making an angle of $30^\\circ$ with the horizontal ground. Find (i) the height on the wall reached by the top of the ladder and (ii) the distance of the foot of the ladder from the wall.",
-          "given": "Ladder length $AC = 10\\text{ m}$, angle with ground $\\angle ACB = 30^\\circ$.",
-          "formulaUsed": "$\\sin 30^\\circ = \\frac{AB}{AC} = \\frac{1}{2}$ and $\\cos 30^\\circ = \\frac{BC}{AC} = \\frac{\\sqrt{3}}{2}$.",
+          "question": "A tree breaks in a storm and its top touches the ground in such a way that the distance of the top from the foot of the tree equals its remaining standing height. Calculate the angle that the broken top of the tree makes with the ground.",
+          "given": "In right $\\triangle BCD$, standing height $BC =$ ground distance $CD = x$.",
+          "formulaUsed": "$\\tan\\theta = \\frac{BC}{CD} = 1 \\implies \\theta = 45^\\circ$.",
           "steps": [
-            "Let $AC = 10\\text{ m}$ be the ladder leaning against vertical wall $AB$ with its foot at $C$ on the horizontal ground, where $\\angle ACB = 30^\\circ$.",
-            "Height reached on the wall $AB$ using $\\sin 30^\\circ$:",
-            "$$\\sin 30^\\circ = \\frac{AB}{10} \\implies \\frac{1}{2} = \\frac{AB}{10} \\implies AB = 5\\text{ m}$$",
-            "Distance of the foot of the ladder from the wall $BC$ using $\\cos 30^\\circ$:",
-            "$$\\cos 30^\\circ = \\frac{BC}{10} \\implies \\frac{\\sqrt{3}}{2} = \\frac{BC}{10} \\implies BC = 5\\sqrt{3}\\text{ m} \\approx 8.66\\text{ m}\\quad (\\text{taking } \\sqrt{3} \\approx 1.732)$$"
+            "Let the remaining standing height of the broken tree be $BC = x$ and the horizontal distance from the foot $C$ to the point $D$ where the top touches the ground be $CD = x$.",
+            "Let $\\angle BDC = \\theta$ be the angle made by the bent upper portion $BD$ with the horizontal ground $CD$.",
+            "In right-angled $\\triangle BCD$: $$\\tan\\theta = \\frac{BC}{CD} = \\frac{x}{x} = 1 = \\tan 45^\\circ \\implies \\theta = 45^\\circ$$"
           ],
-          "finalAnswer": "(i) Height on the wall $= 5\\text{ m}$; (ii) Distance from wall $= 5\\sqrt{3}\\text{ m} \\approx 8.66\\text{ m}$.",
+          "finalAnswer": "The broken top of the tree makes an angle of $45^\\circ$ with the ground.",
           "diagram": {
             "type": "heights",
-            "title": "10 m Ladder Leaning Against Vertical Wall at 30°",
-            "caption": "Hypotenuse $AC = 10\\text{ m}$ at $30^\\circ$ gives wall height $AB = 5\\text{ m}$ and ground base $BC = 5\\sqrt{3}\\text{ m}$.",
-            "scene": "single-tower",
+            "title": "Broken Tree with Equal Standing Height and Base Distance (45°)",
+            "caption": "Since $BC = CD = x$, right $\\triangle BCD$ is isosceles, giving $\\angle BDC = 45^\\circ$.",
+            "scene": "broken-tree",
             "labels": {
-              "topLabel": "A (Wall Top)",
-              "footLabel": "B",
-              "p1Label": "C",
-              "angle1": "30°",
-              "height": "5 m",
-              "base": "5√3 m",
-              "hypotenuse": "10 m"
+              "angle1": "45°",
+              "standing": "x",
+              "broken": "x√2",
+              "base": "x"
             }
           },
-          "pythonCheck": "assert isclose(10*sin(radians(30)), 5.0) and isclose(10*cos(radians(30)), 5*sqrt(3)) and isclose(5*1.732, 8.66)",
+          "pythonCheck": "assert isclose(degrees(math.atan(1.0)), 45.0)",
           "importance": {
             "score": 74,
             "tier": "Important",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
             "pyqYears": [
-              "2019",
-              "2023"
+              "2020"
             ],
-            "agentConsensus": "Frequently tested 2-mark VSA from Kose Dekhi 25 Q25. Watch whether the angle ($30^\\circ$) is given with the GROUND or with the WALL!"
+            "agentConsensus": "Compact 2-mark broken-tree variation frequently chosen for Madhyamik Q4."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $5^2 + (5\\sqrt{3})^2 = 25 + 75 = 100 = 10^2$ and $5 \\times 1.732 = 8.66\\text{ m}$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $45^\\circ$; Python verified $\\arctan(1) = 45^\\circ$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q25iv",
+          "number": "25(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "In a right-angled triangle $ABC$ with $\\angle B = 90^\\circ$, $D$ is a point on side $AB$ such that $AB : BC : BD = \\sqrt{3} : 1 : 1$. Find the value of $\\angle ACD$.",
+          "given": "$\\angle B = 90^\\circ$, $D$ lies on $AB$, $AB : BC : BD = \\sqrt{3} : 1 : 1$.",
+          "formulaUsed": "$\\angle ACD = \\angle ACB - \\angle DCB$; compute both via $\\tan$.",
+          "steps": [
+            "Since $AB : BC : BD = \\sqrt{3} : 1 : 1$, let $AB = \\sqrt{3}k$, $BC = k$, and $BD = k$ (where $k > 0$).",
+            "In right-angled $\\triangle ABC$: $$\\tan(\\angle ACB) = \\frac{AB}{BC} = \\frac{\\sqrt{3}k}{k} = \\sqrt{3} = \\tan 60^\\circ \\implies \\angle ACB = 60^\\circ$$",
+            "In right-angled $\\triangle DBC$: $$\\tan(\\angle DCB) = \\frac{BD}{BC} = \\frac{k}{k} = 1 = \\tan 45^\\circ \\implies \\angle DCB = 45^\\circ$$",
+            "Since point $D$ lies between $A$ and $B$, subtract the two angles: $$\\angle ACD = \\angle ACB - \\angle DCB = 60^\\circ - 45^\\circ = 15^\\circ$$"
+          ],
+          "finalAnswer": "$\\angle ACD = 15^\\circ$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle ABC with Point D on AB (∠ACD = 60° − 45° = 15°)",
+            "caption": "With $BD = BC = k$ and $AB = \\sqrt{3}k$: $\\angle DCB = 45^\\circ$, $\\angle ACB = 60^\\circ \\implies \\angle ACD = 15^\\circ$.",
+            "scene": "tower-with-flagstaff",
+            "labels": {
+              "flagHeight": "AD = (√3−1)k",
+              "height": "BD = k",
+              "base": "BC = k",
+              "angle1": "45°",
+              "angle2": "60° (diff 15°)"
+            }
+          },
+          "pythonCheck": "assert isclose(degrees(math.atan(sqrt(3))) - degrees(math.atan(1)), 15.0)",
+          "importance": {
+            "score": 87,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Star 2-mark Q4 Board Favourite in Chapter 25! Express all three sides using a common proportional constant $k > 0$, then subtract $60^\\circ - 45^\\circ = 15^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $15^\\circ$; Python verified $\\arctan(\\sqrt{3}) - \\arctan(1) = 15^\\circ$."
+          }
+        },
+        {
+          "id": "ch25-ex25-q25v",
+          "number": "25(v)",
+          "category": "Short Answer (VSA)",
+          "question": "If the ratio of the length of the shadow of a pillar to the height of the pillar is $\\sqrt{3} : 1$, find the angle of elevation of the Sun.",
+          "given": "$\\text{Shadow} : \\text{Height} = \\sqrt{3} : 1$.",
+          "formulaUsed": "$\\tan\\theta = \\frac{\\text{Height}}{\\text{Shadow}}$.",
+          "steps": [
+            "Let the length of the shadow be $BC = \\sqrt{3}k$ and the height of the pillar be $AB = k$ (where $k > 0$).",
+            "Let $\\theta = \\angle ACB$ be the Sun's angle of elevation. In right $\\triangle ABC$: $$\\tan\\theta = \\frac{AB}{BC} = \\frac{k}{\\sqrt{3}k} = \\frac{1}{\\sqrt{3}}$$",
+            "Since $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, we obtain $\\theta = 30^\\circ$."
+          ],
+          "finalAnswer": "Angle of elevation of the Sun $= 30^\\circ$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Shadow to Pillar Height Ratio √3 : 1 (Sun Elevation 30°)",
+            "caption": "With shadow $BC = \\sqrt{3}k$ and height $AB = k$, $\\tan\\theta = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.",
+            "scene": "single-tower",
+            "labels": {
+              "topLabel": "A",
+              "footLabel": "B",
+              "p1Label": "C",
+              "angle1": "30°",
+              "height": "k",
+              "base": "√3 k"
+            }
+          },
+          "pythonCheck": "assert isclose(degrees(math.atan(1/sqrt(3))), 30.0)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Classic ratio-order trap for Q4 (2M VSA)! Note that **Shadow : Height** $= \\sqrt{3} : 1$ (NOT Height : Shadow), so $\\tan\\theta = \\frac{1}{\\sqrt{3}} \\implies 30^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 377): $30^\\circ$; Python verified $\\arctan(1/\\sqrt{3}) = 30^\\circ$."
           }
         }
       ]

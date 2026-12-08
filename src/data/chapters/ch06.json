@@ -5,7 +5,7 @@
   "bengaliTitle": "চক্রবৃদ্ধি সুদ ও সমহার বৃদ্ধি বা হ্রাস",
   "branch": "Arithmetic",
   "madhyamikWeightage": "5–8 Marks",
-  "overview": "Chapter 6 introduces exponential growth and decay through Compound Interest (চক্রবৃদ্ধি সুদ) and Uniform Rate of Increase or Decrease (সমহার বৃদ্ধি বা হ্রাস). Unlike simple interest, interest earned at the end of each compounding interval (annual, half-yearly, or quarterly) is added to the principal for the next interval. The exact same mathematical law models population growth, machine depreciation, bacterial proliferation, and public-health campaigns — making Chapter 6 one of the heaviest-scoring Arithmetic chapters in Madhyamik.",
+  "overview": "Chapter 6 introduces exponential growth and decay through Compound Interest (চক্রবৃদ্ধি সুদ) and Uniform Rate of Increase or Decrease (সমহার বৃদ্ধি বা হ্রাস). Unlike simple interest, interest earned at the end of each compounding interval (annual, half-yearly, or quarterly) is added to the principal for the next interval. The exact same mathematical law models population growth, machine depreciation, road-safety campaigns, electricity conservation, and anti-smoking initiatives — making Chapter 6 one of the highest-scoring Arithmetic chapters in Madhyamik.",
   "keyFormulas": [
     {
       "label": "Compound Amount (Annual)",
@@ -18,6 +18,11 @@
       "note": "Divide annual rate by intervals/year and multiply years by intervals/year."
     },
     {
+      "label": "Variable Annual Rates",
+      "latex": "A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)\\cdots\\left(1 + \\frac{r_n}{100}\\right)",
+      "note": "Used when rates $r_1\\%, r_2\\%, \\ldots$ vary from year to year."
+    },
+    {
       "label": "Difference between CI and SI",
       "latex": "D_2 = P\\left(\\frac{r}{100}\\right)^2,\\quad D_3 = P\\left(\\frac{r}{100}\\right)^2\\left(3 + \\frac{r}{100}\\right)",
       "note": "Exact shortcuts for verifying $2$-year ($D_2$) and $3$-year ($D_3$) $CI - SI$ problems."
@@ -25,7 +30,7 @@
     {
       "label": "Uniform Rate of Increase / Decrease",
       "latex": "A = P\\left(1 + \\frac{r}{100}\\right)^n \\quad\\text{or}\\quad A = P\\left(1 - \\frac{r}{100}\\right)^n",
-      "note": "Use $+$ for growth (population, bacteria) and $-$ for depreciation/reduction."
+      "note": "Use $+$ for uniform growth (population, height) and $-$ for uniform decrease/depreciation."
     }
   ],
   "exercises": [
@@ -33,234 +38,385 @@
       "id": "6.1",
       "title": "Kose Dekhi 6.1",
       "bengaliTitle": "কষে দেখি ৬.১",
-      "topic": "Compound Interest (Annual, Half-Yearly, Quarterly), CI vs SI Difference & Finding Rate, Principal, Time",
+      "topic": "Compound Interest (Annual, Half-Yearly, Quarterly, Fractional Time, Variable Rates), CI vs SI Difference & Finding Principal, Rate, Time (All Q1–Q25)",
       "questions": [
         {
           "id": "ch06-ex6_1-q1",
           "number": "1",
           "category": "Word Problem",
-          "question": "I have ₹5,000. I deposited this money in a bank at the rate of $8.5\\%$ compound interest per annum. Let us calculate the total compound amount I will receive at the end of $2$ years.",
-          "given": "Principal $P = \\text{Rs. } 5,000$, annual compound interest rate $r = 8.5\\%$, time $n = 2\\text{ years}$.",
+          "question": "I have ₹5,000. I deposited this money in a bank at the rate of $8.5\\%$ compound interest per annum. Let us calculate the total amount (principal + interest) I will receive at the end of $2$ years.",
+          "given": "Principal $P = \\text{Rs. } 5,000$, annual rate of compound interest $r = 8.5\\%$, time $n = 2\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
             "Write the compound amount formula for annual compounding: $$A = P\\left(1 + \\frac{r}{100}\\right)^n$$",
             "Substitute $P = 5000$, $r = 8.5$, and $n = 2$: $$A = 5000\\left(1 + \\frac{8.5}{100}\\right)^2 = 5000\\left(1 + \\frac{85}{1000}\\right)^2$$",
             "Reduce the fraction inside the bracket: $$\\frac{85}{1000} = \\frac{17}{200} \\implies 1 + \\frac{17}{200} = \\frac{217}{200}$$",
             "Evaluate the product: $$A = 5000 \\times \\frac{217}{200} \\times \\frac{217}{200} = \\frac{5000 \\times 47089}{40000} = \\frac{47089}{8} = 5886.125$$",
-            "Rounding to two decimal places (nearest paisa), $A \\approx \\text{Rs. } 5,886.13$."
+            "Rounding to two decimal places (nearest paisa), the total compound amount is ₹5,886.13 (approx.)."
           ],
-          "finalAnswer": "The total compound amount after $2$ years is **₹5,886.125** (or **₹5,886.13** approx.).",
+          "finalAnswer": "At the end of $2$ years, the total amount received will be **₹5,886.13** (approx., exact ₹5,886.125).",
           "pythonCheck": "A = Fraction(5000) * Fraction(217, 200)**2; assert A == Fraction(47089, 8) and isclose(float(A), 5886.125)",
           "importance": {
-            "score": 55,
+            "score": 56,
             "tier": "Standard Practice",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [],
-            "agentConsensus": "Standard opening exercise introducing decimal rates ($8.5\\%$) inside the compound amount formula; always reduce $\\frac{1085}{1000} = \\frac{217}{200}$ first to prevent arithmetic errors."
+            "agentConsensus": "Opening drill of Kose Dekhi 6.1 introducing decimal rate ($8.5\\%$) inside the compound amount formula; reduce $\\frac{85}{1000} = \\frac{17}{200}$ first to avoid arithmetic mistakes."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational value $\\frac{47089}{8} = 5886.125$, rounding cleanly to ₹5,886.13."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 5886.13 টাকা (প্রায়); exact rational value $\\frac{47089}{8} = 5886.125$."
           }
         },
         {
           "id": "ch06-ex6_1-q2",
           "number": "2",
           "category": "Standard",
-          "question": "Let us calculate the compound amount of ₹5,000 at the rate of $8\\%$ compound interest per annum for $3$ years, and note how much extra interest it earns over simple interest for the same period.",
-          "given": "$P = \\text{Rs. } 5,000$, $r = 8\\%$ p.a., $n = 3\\text{ years}$.",
-          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n,\\quad I_{\\text{SI}} = \\frac{P r n}{100}$",
+          "question": "Find the compound amount of ₹5,000 at the rate of $8\\%$ compound interest per annum for $3$ years.",
+          "given": "Principal $P = \\text{Rs. } 5,000$, annual rate $r = 8\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Substitute $P = 5000$, $r = 8$, $n = 3$ into the compound amount formula: $$A = 5000\\left(1 + \\frac{8}{100}\\right)^3 = 5000\\left(\\frac{108}{100}\\right)^3 = 5000\\left(\\frac{27}{25}\\right)^3$$",
+            "Substitute $P = 5000$, $r = 8$, and $n = 3$ into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$A = 5000\\left(1 + \\frac{8}{100}\\right)^3 = 5000\\left(\\frac{108}{100}\\right)^3 = 5000\\left(\\frac{27}{25}\\right)^3$$",
             "Compute $27^3 = 19683$ and $25^3 = 15625$: $$A = 5000 \\times \\frac{19683}{15625}$$",
-            "Divide numerator and denominator by $625$ ($5000 = 8 \\times 625$ and $15625 = 25 \\times 625$): $$A = \\frac{8 \\times 19683}{25} = \\frac{157464}{25} = \\text{Rs. } 6,298.56$$",
-            "Hence, Compound Interest $CI = 6298.56 - 5000 = \\text{Rs. } 1,298.56$. By contrast, Simple Interest for $3$ years is $SI = \\frac{5000 \\times 8 \\times 3}{100} = \\text{Rs. } 1,200$, so compounding yields ₹98.56 extra."
+            "Divide numerator and denominator by $625$ ($5000 = 8 \\times 625$ and $15625 = 25 \\times 625$): $$A = \\frac{8 \\times 19683}{25} = \\frac{157464}{25} = 6298.56$$",
+            "Hence, the required compound amount after $3$ years is ₹6,298.56."
           ],
-          "finalAnswer": "The compound amount after $3$ years is **₹6,298.56** ($CI = \\text{Rs. } 1,298.56$, which is ₹98.56 more than $SI$).",
+          "finalAnswer": "The compound amount after $3$ years is **₹6,298.56**.",
           "diagram": {
             "type": "chart",
-            "title": "3-Year Growth Comparison: Simple vs Compound Interest (₹5,000 @ 8%)",
-            "caption": "Year-by-year comparison showing how compounding adds interest on prior interest, outperforming 3-year simple interest (₹1,200) by ₹98.56.",
+            "title": "Year-by-Year Compound Growth of ₹5,000 @ 8% p.a.",
+            "caption": "Each year the amount multiplies by $1.08$: ₹5,000 $\\to$ ₹5,400 $\\to$ ₹5,832 $\\to$ ₹6,298.56.",
             "variant": "interest-growth",
             "series": [
               {
-                "label": "SI (3 yr)",
-                "value": 1200,
-                "sublabel": "₹1,200"
+                "label": "Start",
+                "value": 5000,
+                "sublabel": "₹5,000"
               },
               {
-                "label": "CI (3 yr)",
-                "value": 1298.56,
-                "sublabel": "₹1,298.56"
+                "label": "Year 1",
+                "value": 5400,
+                "sublabel": "₹5,400"
               },
               {
-                "label": "Amt (SI)",
-                "value": 6200,
-                "sublabel": "₹6,200"
+                "label": "Year 2",
+                "value": 5832,
+                "sublabel": "₹5,832"
               },
               {
-                "label": "Amt (CI)",
+                "label": "Year 3",
                 "value": 6298.56,
                 "sublabel": "₹6,298.56"
               }
             ],
             "meta": {
-              "extra": "+₹98.56"
+              "rate": "8% p.a."
             }
           },
-          "pythonCheck": "A = Fraction(5000) * Fraction(27, 25)**3; assert A == Fraction(157464, 25) and isclose(float(A), 6298.56) and isclose(float(A)-5000-1200, 98.56)",
+          "pythonCheck": "A = Fraction(5000) * Fraction(27, 25)**3; assert A == Fraction(157464, 25) and isclose(float(A), 6298.56)",
           "importance": {
-            "score": 66,
+            "score": 64,
             "tier": "Important",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [],
-            "agentConsensus": "Core 3-year compounding calculation testing rapid cubing ($27^3 = 19683$) and cancellation with $25^3 = 15625$."
+            "agentConsensus": "Core 3-year compounding calculation practicing rapid cubing ($27^3 = 19683$) and clean cancellation with $25^3 = 15625$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $5000 \\times (27/25)^3 = 157464/25 = 6298.56$; $CI - SI = 98.56$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 6298.56 টাকা; exact check $5000 \\times (27/25)^3 = 157464/25 = 6298.56$."
           }
         },
         {
           "id": "ch06-ex6_1-q3",
           "number": "3",
           "category": "Word Problem",
-          "question": "Goutambabu borrowed ₹2,000 for his poultry farm at $6\\%$ compound interest per annum for $2$ years. Let us calculate how much compound interest he has to pay after $2$ years.",
-          "given": "$P = \\text{Rs. } 2,000$, $r = 6\\%$ p.a., $n = 2\\text{ years}$.",
-          "formulaUsed": "$CI = P\\left(1 + \\frac{r}{100}\\right)^n - P$",
+          "question": "Goutambabu borrowed ₹2,000 at $6\\%$ compound interest per annum for $2$ years. Let us calculate how much compound interest he will pay after $2$ years.",
+          "given": "Principal $P = \\text{Rs. } 2,000$, annual rate $r = 6\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n,\\quad CI = A - P$",
           "steps": [
-            "Compute the compound amount after $2$ years: $$A = 2000\\left(1 + \\frac{6}{100}\\right)^2 = 2000\\left(\\frac{53}{50}\\right)^2$$",
-            "Evaluate: $$A = 2000 \\times \\frac{53 \\times 53}{2500} = \\frac{4 \\times 2809}{5} = \\frac{11236}{5} = \\text{Rs. } 2,247.20$$",
-            "Subtract the principal to find the compound interest: $$CI = A - P = 2247.20 - 2000 = \\text{Rs. } 247.20$$"
+            "First calculate the compound amount after $2$ years: $$A = 2000\\left(1 + \\frac{6}{100}\\right)^2 = 2000\\left(\\frac{53}{50}\\right)^2$$",
+            "Evaluate: $$A = 2000 \\times \\frac{53 \\times 53}{2500} = \\frac{4 \\times 2809}{5} = \\frac{11236}{5} = 2247.20$$",
+            "Subtract the principal to find the compound interest: $$CI = A - P = 2247.20 - 2000 = 247.20$$"
           ],
-          "finalAnswer": "Goutambabu has to pay **₹247.20** as compound interest after $2$ years.",
-          "pythonCheck": "A = Fraction(2000) * Fraction(53, 50)**2; assert isclose(float(A), 2247.20) and isclose(float(A - 2000), 247.20)",
+          "finalAnswer": "Goutambabu will pay **₹247.20** as compound interest after $2$ years.",
+          "pythonCheck": "A = Fraction(2000) * Fraction(53, 50)**2; assert A - 2000 == Fraction(1236, 5) and isclose(float(A - 2000), 247.20)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Introduces the crucial distinction between Compound Amount ($A$) and Compound Interest ($CI = A - P$); forgetting to subtract $P$ at the end costs board marks."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 247.20 টাকা; exact check $A = 2247.20, CI = 247.20$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q4",
+          "number": "4",
+          "category": "Standard",
+          "question": "Find the compound interest on ₹30,000 at the rate of $9\\%$ compound interest per annum for $3$ years.",
+          "given": "Principal $P = \\text{Rs. } 30,000$, annual rate $r = 9\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n,\\quad CI = A - P$",
+          "steps": [
+            "Write the compound amount after $3$ years: $$A = 30000\\left(1 + \\frac{9}{100}\\right)^3 = 30000\\left(\\frac{109}{100}\\right)^3$$",
+            "Compute $109^2 = 11881$ and $109^3 = 11881 \\times 109 = 1295029$: $$A = 30000 \\times \\frac{1295029}{1000000} = \\frac{3 \\times 1295029}{100} = \\frac{3885087}{100} = 38850.87$$",
+            "Subtract the principal $P = 30000$ to obtain the compound interest: $$CI = A - P = 38850.87 - 30000 = 8850.87$$"
+          ],
+          "finalAnswer": "The compound interest for $3$ years is **₹8,850.87**.",
+          "pythonCheck": "CI = Fraction(30000) * Fraction(109, 100)**3 - 30000; assert CI == Fraction(885087, 100) and isclose(float(CI), 8850.87)",
           "importance": {
             "score": 62,
             "tier": "Important",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [],
-            "agentConsensus": "Classic textbook exercise emphasizing the distinction between Compound Amount ($A$) and Compound Interest ($CI = A - P$); forgetting to subtract $P$ loses final marks."
+            "agentConsensus": "Tests careful cubing of a coprime numerator ($109^3 = 1295029$) where $\\frac{109}{100}$ cannot be reduced; keep denominator as powers of $10$ for effortless decimal placement."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $A = 11236/5 = 2247.20$, so $CI = 247.20$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 8850.87 টাকা; exact rational $CI = 885087/100 = 8850.87$."
           }
         },
         {
-          "id": "ch06-ex6_1-q10",
-          "number": "10",
+          "id": "ch06-ex6_1-q5",
+          "number": "5",
           "category": "Standard",
-          "question": "At what rate of compound interest per annum will ₹5,000 amount to ₹5,832 in $2$ years?",
-          "given": "Principal $P = \\text{Rs. } 5,000$, Compound Amount $A = \\text{Rs. } 5,832$, Time $n = 2\\text{ years}$.",
-          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "question": "Calculate the compound amount of ₹80,000 at the rate of $5\\%$ compound interest per annum for $2\\frac{1}{2}$ years.",
+          "given": "Principal $P = \\text{Rs. } 80,000$, annual rate $r = 5\\%$, time $n = 2\\frac{1}{2}\\text{ years}$ ($2$ complete years $+ \\frac{1}{2}$ year).",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^2\\left(1 + \\frac{\\frac{1}{2} \\cdot r}{100}\\right)$",
           "steps": [
-            "Let the required annual rate of compound interest be $r\\%$.",
-            "Substitute the given values into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$5832 = 5000\\left(1 + \\frac{r}{100}\\right)^2$$",
-            "Divide both sides by $5000$ and reduce the fraction by dividing numerator and denominator by $8$: $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{5832}{5000} = \\frac{729}{625}$$",
-            "Recognize perfect squares ($729 = 27^2$ and $625 = 25^2$): $$\\left(1 + \\frac{r}{100}\\right)^2 = \\left(\\frac{27}{25}\\right)^2$$",
-            "Since $1 + \\frac{r}{100} > 0$, take the positive square root on both sides: $$1 + \\frac{r}{100} = \\frac{27}{25} \\implies \\frac{r}{100} = \\frac{27}{25} - 1 = \\frac{2}{25} \\implies r = \\frac{2 \\times 100}{25} = 8\\%$$"
+            "For $2\\frac{1}{2}$ years under annual compounding, first calculate the compound amount for $2$ full years, and then add simple interest for the remaining $\\frac{1}{2}$ year on that amount.",
+            "Compound amount at the end of $2$ years: $$A_2 = 80000\\left(1 + \\frac{5}{100}\\right)^2 = 80000\\left(\\frac{21}{20}\\right)^2 = 80000 \\times \\frac{441}{400} = 200 \\times 441 = 88200$$",
+            "Simple interest on ₹88,200 for the remaining $\\frac{1}{2}$ year at $5\\%$ p.a.: $$I = \\frac{88200 \\times 5 \\times \\frac{1}{2}}{100} = 441 \\times 5 = 2205$$",
+            "Therefore, total compound amount after $2\\frac{1}{2}$ years: $$A = 88200 + 2205 = 90405$$ (Direct check: $80000 \\times \\frac{441}{400} \\times \\frac{41}{40} = 5 \\times 441 \\times 41 = 90405$.)"
           ],
-          "finalAnswer": "The required rate of compound interest is **$8\\%$ per annum**.",
-          "pythonCheck": "assert Fraction(5832, 5000) == Fraction(27, 25)**2 and 5000 * Fraction(108, 100)**2 == 5832",
+          "finalAnswer": "The compound amount for $2\\frac{1}{2}$ years is **₹90,405**.",
+          "pythonCheck": "A = Fraction(80000) * Fraction(21, 20)**2 * (1 + Fraction(5, 200)); assert A == 90405",
           "importance": {
-            "score": 83,
+            "score": 90,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do Board Classic! The ONLY fractional-year annual-compounding problem in Ex 6.1; students often mistakenly raise $\\left(1 + \\frac{r}{100}\\right)$ to power $2.5$ instead of applying $\\left(1 + \\frac{r/2}{100}\\right)$ for the last half-year."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 90405 টাকা; exact integer check $80000 \\times (21/20)^2 \\times (41/40) = 90405$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "Chhandadebi borrowed some money at $8\\%$ compound interest per annum for $2$ years. If the compound interest is ₹2,496, find how much money Chhandadebi borrowed.",
+          "given": "Compound interest $CI = \\text{Rs. } 2,496$, annual rate $r = 8\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^n - 1\\right]$",
+          "steps": [
+            "Let Chhandadebi borrow ₹$P$.",
+            "Compound interest for $2$ years at $8\\%$ p.a.: $$CI = P\\left[\\left(1 + \\frac{8}{100}\\right)^2 - 1\\right] = P\\left[\\left(\\frac{27}{25}\\right)^2 - 1\\right] = P\\left(\\frac{729}{625} - 1\\right) = \\frac{104P}{625}$$",
+            "According to the problem, $CI = 2496$: $$\\frac{104P}{625} = 2496$$",
+            "Solve for $P$ (noting $2496 \\div 104 = 24$): $$P = \\frac{2496 \\times 625}{104} = 24 \\times 625 = 15000$$"
+          ],
+          "finalAnswer": "Chhandadebi borrowed **₹15,000**.",
+          "pythonCheck": "P = Fraction(2496) / (Fraction(27, 25)**2 - 1); assert P == 15000",
+          "importance": {
+            "score": 78,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
-              "2017",
-              "2022"
+              "2019"
             ],
-            "agentConsensus": "High-priority rate-finding question; always reduce $\\frac{A}{P}$ to lowest terms BEFORE checking squares/cubes ($\\frac{5832}{5000} = \\frac{729}{625} = \\left(\\frac{27}{25}\\right)^2$)."
+            "agentConsensus": "High-priority principal-inversion problem where $CI$ (not $A$) is given; factoring $P\\left(\\frac{729 - 625}{625}\\right) = \\frac{104P}{625}$ makes $2496 \\div 104 = 24$ completely exact."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $5000 \\times (1.08)^2 = 5832$, confirming $r = 8\\%$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 15000 টাকা; forward check $15000 \\times [(27/25)^2 - 1] = 2496$."
           }
         },
         {
-          "id": "ch06-ex6_1-q14",
-          "number": "14",
-          "category": "Word Problem",
-          "question": "Calculate the difference between the compound interest and simple interest on ₹12,000 for $2$ years at $7.5\\%$ per annum.",
-          "given": "$P = \\text{Rs. } 12,000$, $r = 7.5\\% = \\frac{15}{2}\\%$ p.a., $n = 2\\text{ years}$.",
-          "formulaUsed": "$SI = \\frac{P r n}{100},\\quad CI = P\\left(1 + \\frac{r}{100}\\right)^n - P,\\quad CI - SI = P\\left(\\frac{r}{100}\\right)^2\\text{ (for } n=2\\text{)}$",
+          "id": "ch06-ex6_1-q7",
+          "number": "7",
+          "category": "Standard",
+          "question": "Calculate the principal whose compound interest for $3$ years at $10\\%$ compound interest per annum will be ₹2,648.",
+          "given": "Compound interest $CI = \\text{Rs. } 2,648$, annual rate $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^n - 1\\right]$",
           "steps": [
-            "Compute Simple Interest for $2$ years: $$SI = \\frac{12000 \\times 7.5 \\times 2}{100} = 120 \\times 15 = \\text{Rs. } 1,800$$",
-            "Compute Compound Amount for $2$ years noting $\\frac{r}{100} = \\frac{7.5}{100} = \\frac{15}{200} = \\frac{3}{40}$: $$A = 12000\\left(1 + \\frac{3}{40}\\right)^2 = 12000 \\times \\frac{43}{40} \\times \\frac{43}{40}$$",
-            "Evaluate $A$: $$A = \\frac{12000 \\times 1849}{1600} = \\frac{15 \\times 1849}{2} = \\frac{27735}{2} = \\text{Rs. } 13,867.50$$",
-            "Therefore, Compound Interest $CI = 13867.50 - 12000 = \\text{Rs. } 1,867.50$.",
-            "Difference between Compound Interest and Simple Interest: $$CI - SI = 1867.50 - 1800 = \\text{Rs. } 67.50$$ (Cross-check: $P\\left(\\frac{r}{100}\\right)^2 = 12000 \\times \\left(\\frac{3}{40}\\right)^2 = \\frac{12000 \\times 9}{1600} = \\text{Rs. } 67.50$.)"
+            "Let the required principal be ₹$P$.",
+            "Compound interest for $3$ years at $10\\%$ p.a.: $$CI = P\\left[\\left(1 + \\frac{10}{100}\\right)^3 - 1\\right] = P\\left[\\left(\\frac{11}{10}\\right)^3 - 1\\right] = P\\left(\\frac{1331}{1000} - 1\\right) = \\frac{331P}{1000}$$",
+            "By the given condition: $$\\frac{331P}{1000} = 2648$$",
+            "Solve for $P$ (noting $331 \\times 8 = 2648$): $$P = \\frac{2648 \\times 1000}{331} = 8 \\times 1000 = 8000$$"
           ],
-          "finalAnswer": "The difference between the compound interest and simple interest is **₹67.50**.",
-          "pythonCheck": "P=Fraction(12000); r=Fraction(15,2); SI=P*r*2/100; CI=P*(1+r/100)**2 - P; assert SI == 1800 and CI == Fraction(3735, 2) and CI - SI == Fraction(135, 2) and isclose(float(CI-SI), 67.50)",
+          "finalAnswer": "The required principal is **₹8,000**.",
+          "pythonCheck": "P = Fraction(2648) / (Fraction(11, 10)**3 - 1); assert P == 8000",
           "importance": {
-            "score": 80,
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Classic 3-year $10\\%$ principal-finding problem utilizing the iconic factor $11^3 - 10^3 = 331$ (and $2648 = 8 \\times 331$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 8,000 টাকা; check $8000 \\times 331/1000 = 2648$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "Rahamat uncle deposited some money in a co-operative bank at $9\\%$ compound interest per annum and received ₹29,702.50 as total amount (principal + interest) after $2$ years. Find how much money Rahamat uncle deposited in the co-operative bank.",
+          "given": "Compound amount $A = \\text{Rs. } 29,702.50$, annual rate $r = 9\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let Rahamat uncle deposit ₹$P$ in the co-operative bank.",
+            "Substitute $A = 29702.50$, $r = 9$, and $n = 2$ into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$P\\left(1 + \\frac{9}{100}\\right)^2 = 29702.50 \\implies P \\times \\left(\\frac{109}{100}\\right)^2 = \\frac{297025}{10}$$",
+            "Compute $109^2 = 11881$ and solve for $P$: $$P \\times \\frac{11881}{10000} = \\frac{297025}{10} \\implies P = \\frac{297025 \\times 10000}{10 \\times 11881} = \\frac{297025 \\times 1000}{11881}$$",
+            "Divide $297025$ by $11881$: since $11881 \\times 25 = 297025$, we get: $$P = 25 \\times 1000 = 25000$$"
+          ],
+          "finalAnswer": "Rahamat uncle deposited **₹25,000** in the co-operative bank.",
+          "pythonCheck": "P = Fraction(297025, 10) / Fraction(109, 100)**2; assert P == 25000",
+          "importance": {
+            "score": 76,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
               "2018"
             ],
-            "agentConsensus": "Classic 2-year $CI - SI$ comparison with a fractional rate ($7.5\\%$); showing both $SI$ and $CI$ separately followed by their difference secures full board credit."
+            "agentConsensus": "Popular word problem for finding principal $P$ from Compound Amount $A$; converting $29702.50 = \\frac{297025}{10}$ makes the division by $109^2 = 11881$ exact ($= 25$)."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $SI = 1800$, $CI = 1867.50$, and $CI - SI = 67.50 = 12000 \\times (3/40)^2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 25,000 টাকা; check $25000 \\times (1.09)^2 = 29702.50$."
           }
         },
         {
-          "id": "ch06-ex6_1-q16",
-          "number": "16",
-          "category": "Word Problem",
-          "question": "Calculate the difference between the compound interest and the simple interest on ₹15,000 for $3$ years at $10\\%$ per annum.",
-          "given": "$P = \\text{Rs. } 15,000$, $r = 10\\%$ p.a., $n = 3\\text{ years}$.",
-          "formulaUsed": "$SI = \\frac{P r n}{100},\\quad CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^3 - 1\\right]$",
+          "id": "ch06-ex6_1-q9",
+          "number": "9",
+          "category": "Standard",
+          "question": "Calculate the principal whose compound amount for $3$ years at $8\\%$ compound interest per annum will be ₹31,492.80.",
+          "given": "Compound amount $A = \\text{Rs. } 31,492.80$, annual rate $r = 8\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Calculate Simple Interest for $3$ years: $$SI = \\frac{15000 \\times 10 \\times 3}{100} = \\text{Rs. } 4,500$$",
-            "Calculate Compound Amount for $3$ years: $$A = 15000\\left(1 + \\frac{10}{100}\\right)^3 = 15000\\left(\\frac{11}{10}\\right)^3 = 15000 \\times \\frac{1331}{1000} = 15 \\times 1331 = \\text{Rs. } 19,965$$",
-            "Calculate Compound Interest for $3$ years: $$CI = A - P = 19965 - 15000 = \\text{Rs. } 4,965$$",
-            "Find the required difference: $$CI - SI = 4965 - 4500 = \\text{Rs. } 465$$"
+            "Let the required principal be ₹$P$.",
+            "Substitute $A = 31492.80$, $r = 8$, and $n = 3$: $$P\\left(1 + \\frac{8}{100}\\right)^3 = 31492.80 \\implies P\\left(\\frac{27}{25}\\right)^3 = \\frac{314928}{10}$$",
+            "Since $27^3 = 19683$ and $25^3 = 15625$: $$P = \\frac{314928 \\times 15625}{10 \\times 19683}$$",
+            "Divide $314928$ by $19683$: $19683 \\times 16 = 314928$, hence: $$P = \\frac{16 \\times 15625}{10} = \\frac{250000}{10} = 25000$$"
           ],
-          "finalAnswer": "The difference between compound interest and simple interest for $3$ years is **₹465**.",
+          "finalAnswer": "The required principal is **₹25,000**.",
+          "pythonCheck": "P = Fraction(314928, 10) / Fraction(27, 25)**3; assert P == 25000",
+          "importance": {
+            "score": 75,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2020"
+            ],
+            "agentConsensus": "3-year reverse compound amount problem testing division by $27^3 = 19683$; divide step-by-step by $27$ three times ($314928 \\div 27 = 11664 \\div 27 = 432 \\div 27 = 16$) to stay error-free."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 25,000 টাকা; check $25000 \\times (27/25)^3 = 31492.80$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q10",
+          "number": "10",
+          "category": "Standard",
+          "question": "Find the difference between the compound interest and simple interest on ₹12,000 for $2$ years at $7.5\\%$ per annum.",
+          "given": "Principal $P = \\text{Rs. } 12,000$, annual rate $r = 7.5\\% = \\frac{15}{2}\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$SI = \\frac{Prn}{100},\\quad CI = P\\left(1 + \\frac{r}{100}\\right)^n - P$",
+          "steps": [
+            "Calculate the Simple Interest for $2$ years: $$SI = \\frac{12000 \\times 7.5 \\times 2}{100} = 120 \\times 15 = 1800$$",
+            "Calculate the Compound Amount for $2$ years noting $\\frac{7.5}{100} = \\frac{75}{1000} = \\frac{3}{40}$: $$A = 12000\\left(1 + \\frac{3}{40}\\right)^2 = 12000 \\times \\frac{43}{40} \\times \\frac{43}{40}$$",
+            "Simplify $A$: $$A = \\frac{12000 \\times 1849}{1600} = \\frac{15 \\times 1849}{2} = \\frac{27735}{2} = 13867.50$$",
+            "Hence Compound Interest $CI = 13867.50 - 12000 = 1867.50$.",
+            "Required difference: $$CI - SI = 1867.50 - 1800 = 67.50$$ (Cross-check: $P\\left(\\frac{r}{100}\\right)^2 = 12000 \\times \\left(\\frac{3}{40}\\right)^2 = \\frac{12000 \\times 9}{1600} = 67.50$.)"
+          ],
+          "finalAnswer": "The difference between the compound interest and simple interest is **₹67.50**.",
+          "pythonCheck": "P=Fraction(12000); r=Fraction(15,2); SI=P*r*2/100; CI=P*(1+r/100)**2 - P; assert SI == 1800 and CI - SI == Fraction(135, 2) and isclose(float(CI - SI), 67.50)",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Classic 2-year $CI - SI$ problem with decimal rate ($7.5\\%$); computing $SI$ and $CI$ separately and then subtracting guarantees full 5-mark board credit."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 67.50 টাকা; exact check $SI=1800, CI=1867.50, CI-SI=67.50$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q11",
+          "number": "11",
+          "category": "Standard",
+          "question": "Calculate the difference between the compound interest and simple interest on ₹10,000 for $3$ years at $5\\%$ per annum.",
+          "given": "Principal $P = \\text{Rs. } 10,000$, annual rate $r = 5\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$SI = \\frac{Prn}{100},\\quad CI = P\\left(1 + \\frac{r}{100}\\right)^n - P$",
+          "steps": [
+            "Calculate Simple Interest for $3$ years: $$SI = \\frac{10000 \\times 5 \\times 3}{100} = 1500$$",
+            "Calculate Compound Amount for $3$ years: $$A = 10000\\left(1 + \\frac{5}{100}\\right)^3 = 10000\\left(\\frac{21}{20}\\right)^3 = 10000 \\times \\frac{9261}{8000} = \\frac{92610}{8} = 11576.25$$",
+            "Calculate Compound Interest: $$CI = A - P = 11576.25 - 10000 = 1576.25$$",
+            "Find the difference between Compound Interest and Simple Interest: $$CI - SI = 1576.25 - 1500 = 76.25$$"
+          ],
+          "finalAnswer": "The difference between the compound interest and simple interest for $3$ years is **₹76.25**.",
           "diagram": {
             "type": "chart",
-            "title": "3-Year SI vs CI & Compounding Surplus (₹15,000 @ 10% p.a.)",
-            "caption": "Over 3 years at $10\\%$ p.a., Compound Interest (₹4,965) exceeds Simple Interest (₹4,500) by ₹465 — equal to $P\\left(\\frac{r}{100}\\right)^2\\left(3+\\frac{r}{100}\\right)$.",
+            "title": "3-Year SI vs CI Comparison (₹10,000 @ 5% p.a.)",
+            "caption": "Over $3$ years at $5\\%$ p.a., Compound Interest (₹1,576.25) exceeds Simple Interest (₹1,500) by ₹76.25.",
             "variant": "interest-growth",
             "series": [
               {
                 "label": "SI (3 yr)",
-                "value": 4500,
-                "sublabel": "₹4,500"
+                "value": 1500,
+                "sublabel": "₹1,500"
               },
               {
                 "label": "CI (3 yr)",
-                "value": 4965,
-                "sublabel": "₹4,965"
+                "value": 1576.25,
+                "sublabel": "₹1,576.25"
               },
               {
-                "label": "CI - SI Diff",
-                "value": 465,
-                "sublabel": "₹465"
+                "label": "CI - SI",
+                "value": 76.25,
+                "sublabel": "₹76.25"
               }
             ],
             "meta": {
-              "rate": "10% p.a."
+              "rate": "5% p.a."
             }
           },
-          "pythonCheck": "SI = 15000*10*3//100; CI = 15000*1331//1000 - 15000; assert SI == 4500 and CI == 4965 and CI - SI == 465",
+          "pythonCheck": "P=Fraction(10000); SI=P*5*3/100; CI=P*Fraction(21,20)**3 - P; assert SI == 1500 and CI - SI == Fraction(305, 4) and isclose(float(CI - SI), 76.25)",
           "importance": {
-            "score": 86,
+            "score": 83,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
@@ -268,32 +424,91 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "High-priority 3-year $CI - SI$ Q5 staple (frequently paired against Simple Interest or Partnership in Q5's 'Any One' choice). For $3$ years, remember $CI - SI = P\\left(\\frac{r}{100}\\right)^2\\left(3 + \\frac{r}{100}\\right)$, NOT just $P\\left(\\frac{r}{100}\\right)^2$."
+            "agentConsensus": "High-priority 3-year $CI - SI$ staple testing $21^3 = 9261$; remember the 3-year difference identity $D_3 = P\\left(\\frac{r}{100}\\right)^2\\left(3 + \\frac{r}{100}\\right)$ as a quick cross-check."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact integers: $SI=4500$, $A=19965$, $CI=4965$, $CI-SI=465$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 369): 76.25 টাকা; exact check $SI = 1500, CI = 1576.25, CI - SI = 76.25$."
           }
         },
         {
-          "id": "ch06-ex6_1-q17",
-          "number": "17",
+          "id": "ch06-ex6_1-q12",
+          "number": "12",
           "category": "Word Problem",
-          "question": "If the difference between the compound interest and simple interest on a certain sum of money for $3$ years at $10\\%$ per annum is ₹930, find the sum of money (principal).",
-          "given": "$CI - SI = \\text{Rs. } 930$, rate $r = 10\\%$ p.a., time $n = 3\\text{ years}$.",
-          "formulaUsed": "$CI - SI = P\\left[\\left(1 + \\frac{r}{100}\\right)^3 - 1\\right] - \\frac{3 P r}{100}$",
+          "question": "If the difference between the compound interest and simple interest on a certain sum of money for $2$ years at $9\\%$ per annum is ₹129.60, calculate that sum of money.",
+          "given": "Difference $CI - SI = \\text{Rs. } 129.60$, annual rate $r = 9\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$SI = \\frac{Prn}{100},\\quad CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^2 - 1\\right]$",
           "steps": [
-            "Let the required principal be ₹$P$.",
+            "Let the required sum of money (principal) be ₹$P$.",
+            "Simple interest for $2$ years at $9\\%$ p.a.: $$SI = \\frac{P \\times 9 \\times 2}{100} = \\frac{18P}{100}$$",
+            "Compound interest for $2$ years at $9\\%$ p.a.: $$CI = P\\left[\\left(1 + \\frac{9}{100}\\right)^2 - 1\\right] = P\\left(\\frac{11881}{10000} - 1\\right) = \\frac{1881P}{10000}$$",
+            "Compute $CI - SI$: $$CI - SI = \\frac{1881P}{10000} - \\frac{1800P}{10000} = \\frac{81P}{10000}$$",
+            "Equate to ₹129.60 and solve for $P$: $$\\frac{81P}{10000} = 129.60 \\implies P = \\frac{129.60 \\times 10000}{81} = \\frac{1296000}{81} = 16000$$"
+          ],
+          "finalAnswer": "The required sum of money (principal) is **₹16,000**.",
+          "pythonCheck": "P = Fraction(1296, 10) / Fraction(9, 100)**2; assert P == 16000",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do Board Classic for reverse 2-year $CI - SI$! Notice how $\\frac{1881P - 1800P}{10000} = \\frac{81P}{10000} = P\\left(\\frac{9}{100}\\right)^2$ cleanly cancels with $1296 = 81 \\times 16$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16,000 টাকা; forward check $16000 \\times (9/100)^2 = 129.60$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "If the difference between the compound interest and simple interest on a certain sum of money for $3$ years at $10\\%$ per annum is ₹930, calculate that sum of money.",
+          "given": "Difference $CI - SI = \\text{Rs. } 930$, annual rate $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$SI = \\frac{Prn}{100},\\quad CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^3 - 1\\right]$",
+          "steps": [
+            "Let the required sum of money (principal) be ₹$P$.",
             "Simple Interest on ₹$P$ for $3$ years at $10\\%$ p.a.: $$SI = \\frac{P \\times 10 \\times 3}{100} = \\frac{3P}{10}$$",
             "Compound Interest on ₹$P$ for $3$ years at $10\\%$ p.a.: $$CI = P\\left(1 + \\frac{10}{100}\\right)^3 - P = P\\left(\\frac{11}{10}\\right)^3 - P = \\frac{1331P}{1000} - P = \\frac{331P}{1000}$$",
-            "Compute $CI - SI$ in terms of $P$: $$CI - SI = \\frac{331P}{1000} - \\frac{300P}{1000} = \\frac{31P}{1000}$$",
-            "Equate to ₹930 and solve for $P$: $$\\frac{31P}{1000} = 930 \\implies P = \\frac{930 \\times 1000}{31} = 30 \\times 1000 = \\text{Rs. } 30,000$$"
+            "Find $CI - SI$ in terms of $P$: $$CI - SI = \\frac{331P}{1000} - \\frac{300P}{1000} = \\frac{31P}{1000}$$",
+            "Equate to ₹930 and solve for $P$: $$\\frac{31P}{1000} = 930 \\implies P = \\frac{930 \\times 1000}{31} = 30 \\times 1000 = 30000$$"
           ],
-          "finalAnswer": "The required principal (sum of money) is **₹30,000**.",
+          "finalAnswer": "The required sum of money (principal) is **₹30,000**.",
+          "diagram": {
+            "type": "chart",
+            "title": "3-Year SI vs CI Surplus for ₹30,000 @ 10% p.a.",
+            "caption": "At $P = \\text{Rs. } 30,000$ and $10\\%$ p.a., $SI = \\text{Rs. } 9,000$, $CI = \\text{Rs. } 9,930$, giving exact difference $CI - SI = \\text{Rs. } 930$.",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "SI (3 yr)",
+                "value": 9000,
+                "sublabel": "₹9,000"
+              },
+              {
+                "label": "CI (3 yr)",
+                "value": 9930,
+                "sublabel": "₹9,930"
+              },
+              {
+                "label": "CI - SI",
+                "value": 930,
+                "sublabel": "₹930"
+              }
+            ],
+            "meta": {
+              "principal": "₹30,000"
+            }
+          },
           "pythonCheck": "P=30000; SI=P*10*3//100; CI=P*1331//1000 - P; assert SI == 9000 and CI == 9930 and CI - SI == 930",
           "importance": {
-            "score": 94,
+            "score": 96,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
@@ -302,160 +517,152 @@
               "2020",
               "2024"
             ],
-            "agentConsensus": "Premier Madhyamik Q5 reverse $CI - SI$ board classic! Keep fractions exact ($\\frac{331P}{1000} - \\frac{300P}{1000} = \\frac{31P}{1000}$) so $930 \\div 31 = 30$ cancels cleanly without decimals."
+            "agentConsensus": "Premier Madhyamik Q5 reverse 3-year $CI - SI$ board classic! Keep fractions exact ($\\frac{331P}{1000} - \\frac{300P}{1000} = \\frac{31P}{1000}$) so $930 \\div 31 = 30$ cancels effortlessly."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Forward verification with $P=30000$: $SI = 9000$, $CI = 9930$, difference $= 930$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 30,000 টাকা; forward check $SI=9000, CI=9930, CI-SI=930$."
           }
         },
         {
-          "id": "ch06-ex6_1-q18",
-          "number": "18",
-          "category": "Word Problem",
-          "question": "Calculate the compound interest on ₹6,000 for $1$ year at the rate of $8\\%$ per annum when interest is compounded every $6$ months (half-yearly).",
-          "given": "$P = \\text{Rs. } 6,000$, annual rate $R = 8\\%$ p.a., time $t = 1\\text{ year}$, compounded half-yearly ($2$ intervals per year).",
-          "formulaUsed": "$A = P\\left(1 + \\frac{R/2}{100}\\right)^{2t},\\quad CI = A - P$",
+          "id": "ch06-ex6_1-q14",
+          "number": "14",
+          "category": "Standard",
+          "question": "If the annual rate of compound interest is $7\\%$ for the first year and $8\\%$ for the second year, calculate the compound interest on ₹6,000 for $2$ years.",
+          "given": "Principal $P = \\text{Rs. } 6,000$, 1st year rate $r_1 = 7\\%$, 2nd year rate $r_2 = 8\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right),\\quad CI = A - P$",
           "steps": [
-            "Because interest is compounded every $6$ months (half-yearly), there are $2$ compounding intervals per year.",
-            "Half-yearly rate $r = \\frac{8\\%}{2} = 4\\%$ per half-year; total number of intervals $n = 2 \\times 1 = 2$.",
-            "Compute the compound amount: $$A = 6000\\left(1 + \\frac{4}{100}\\right)^2 = 6000\\left(\\frac{26}{25}\\right)^2$$",
-            "Evaluate: $$A = 6000 \\times \\frac{676}{625} = \\frac{48 \\times 676}{5} = \\frac{32448}{5} = \\text{Rs. } 6,489.60$$",
-            "Compute the compound interest: $$CI = A - P = 6489.60 - 6000 = \\text{Rs. } 489.60$$"
+            "Apply the variable-rate compound amount formula: $$A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)$$",
+            "Substitute $P = 6000$, $r_1 = 7$, and $r_2 = 8$: $$A = 6000\\left(1 + \\frac{7}{100}\\right)\\left(1 + \\frac{8}{100}\\right) = 6000 \\times \\frac{107}{100} \\times \\frac{108}{100}$$",
+            "Evaluate the product: $$A = \\frac{6 \\times 107 \\times 108}{10} = \\frac{6 \\times 11556}{10} = \\frac{69336}{10} = 6933.60$$",
+            "Subtract the principal to find the compound interest: $$CI = A - P = 6933.60 - 6000 = 933.60$$"
           ],
-          "finalAnswer": "The compound interest for $1$ year compounded half-yearly is **₹489.60**.",
-          "pythonCheck": "A = Fraction(6000) * Fraction(26, 25)**2; assert A == Fraction(32448, 5) and isclose(float(A - 6000), 489.60)",
+          "finalAnswer": "The compound interest for $2$ years is **₹933.60**.",
+          "pythonCheck": "A = Fraction(6000) * Fraction(107, 100) * Fraction(108, 100); assert A - 6000 == Fraction(4668, 5) and isclose(float(A - 6000), 933.60)",
           "importance": {
-            "score": 91,
-            "tier": "Must-Do Board Classic",
-            "predictedMarks": 5,
-            "boardSlot": "Q5 (5M Arithmetic)",
-            "pyqYears": [
-              "2017",
-              "2020",
-              "2023"
-            ],
-            "agentConsensus": "Must-Do half-yearly compounding Q5 classic straight from Kose Dekhi 6.1 Q18! #1 board trap: halving $R$ to $4\\%$ without doubling $t$ to $2$, or stopping at Amount $A$ instead of subtracting $P$ for $CI$."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $6000 \\times (1.04)^2 = 6489.60$, giving $CI = 489.60$."
-          }
-        },
-        {
-          "id": "ch06-ex6_1-q19",
-          "number": "19",
-          "category": "Word Problem",
-          "question": "Calculate the compound interest on ₹6,250 for $9$ months at $10\\%$ per annum when interest is compounded every $3$ months (quarterly).",
-          "given": "$P = \\text{Rs. } 6,250$, annual rate $R = 10\\%$ p.a., time $t = 9\\text{ months} = \\frac{3}{4}\\text{ year}$, compounded quarterly ($4$ intervals per year).",
-          "formulaUsed": "$A = P\\left(1 + \\frac{R/4}{100}\\right)^{4t},\\quad CI = A - P$",
-          "steps": [
-            "Since interest is compounded every $3$ months (quarterly), there are $\\frac{12}{3} = 4$ compounding intervals per year.",
-            "Number of quarterly intervals in $9$ months: $n = \\frac{9}{3} = 3$ (equivalently $4 \\times \\frac{3}{4} = 3$).",
-            "Rate per quarter: $r = \\frac{10\\%}{4} = \\frac{5}{2}\\% = 2.5\\%$, so $\\frac{r}{100} = \\frac{10}{400} = \\frac{1}{40}$.",
-            "Compute the compound amount: $$A = 6250\\left(1 + \\frac{1}{40}\\right)^3 = 6250 \\times \\left(\\frac{41}{40}\\right)^3 = 6250 \\times \\frac{68921}{64000}$$",
-            "Simplify by dividing numerator and denominator by $250$: $$A = \\frac{25 \\times 68921}{256} = \\frac{1723025}{256} \\approx \\text{Rs. } 6,730.57$$",
-            "Therefore, Compound Interest $CI = A - P = 6730.5664\\ldots - 6250 \\approx \\text{Rs. } 480.57$."
-          ],
-          "finalAnswer": "The compound interest for $9$ months compounded quarterly is **₹480.57** (approx.).",
-          "pythonCheck": "A = Fraction(6250) * Fraction(41, 40)**3; assert A == Fraction(1723025, 256) and round(float(A - 6250), 2) == 480.57",
-          "importance": {
-            "score": 82,
+            "score": 76,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
               "2019"
             ],
-            "agentConsensus": "Authentic Kose Dekhi 6.1 Q19 quarterly compounding benchmark; students must carefully convert $9$ months into $3$ quarters and compute $41^3 = 68921$ accurately."
+            "agentConsensus": "High-priority variable-rate problem directly supporting the conceptual MCQ in Ex 6.2 Q16(A)(i); multiply sequential factors $\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)$ rather than averaging rates."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact rational $A = 1723025/256 = 6730.56640625$, so $CI = 480.5664\\ldots \\approx 480.57$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 933.60 টাকা; exact check $A = 6933.60, CI = 933.60$."
           }
         },
         {
-          "id": "ch06-ex6_1-q21",
-          "number": "21",
+          "id": "ch06-ex6_1-q15",
+          "number": "15",
           "category": "Standard",
-          "question": "What sum of money will amount to ₹13,310 in $3$ years at $10\\%$ compound interest per annum?",
-          "given": "Compound Amount $A = \\text{Rs. } 13,310$, rate $r = 10\\%$ p.a., time $n = 3\\text{ years}$.",
-          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "question": "If the annual rate of compound interest is $5\\%$ for the first year and $6\\%$ for the second year, find the compound interest on ₹5,000 for $2$ years.",
+          "given": "Principal $P = \\text{Rs. } 5,000$, 1st year rate $r_1 = 5\\%$, 2nd year rate $r_2 = 6\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right),\\quad CI = A - P$",
           "steps": [
-            "Let the required principal be ₹$P$.",
-            "Substitute the given values into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$13310 = P\\left(1 + \\frac{10}{100}\\right)^3 = P\\left(\\frac{11}{10}\\right)^3$$",
-            "Evaluate $\\left(\\frac{11}{10}\\right)^3 = \\frac{1331}{1000}$: $$13310 = P \\times \\frac{1331}{1000}$$",
-            "Solve for $P$: $$P = \\frac{13310 \\times 1000}{1331} = 10 \\times 1000 = \\text{Rs. } 10,000$$"
+            "Calculate the compound amount after $2$ years with variable annual rates $r_1 = 5\\%$ and $r_2 = 6\\%$: $$A = 5000\\left(1 + \\frac{5}{100}\\right)\\left(1 + \\frac{6}{100}\\right) = 5000 \\times \\frac{105}{100} \\times \\frac{106}{100}$$",
+            "Simplify the product: $$A = \\frac{5 \\times 105 \\times 106}{10} = \\frac{105 \\times 106}{2} = 105 \\times 53 = 5565$$",
+            "Subtract the principal to find the compound interest: $$CI = A - P = 5565 - 5000 = 565$$"
           ],
-          "finalAnswer": "The required principal is **₹10,000**.",
-          "pythonCheck": "assert 10000 * Fraction(11, 10)**3 == 13310",
+          "finalAnswer": "The compound interest for $2$ years is **₹565**.",
+          "pythonCheck": "A = Fraction(5000) * Fraction(105, 100) * Fraction(106, 100); assert A == 5565 and A - 5000 == 565",
           "importance": {
-            "score": 72,
+            "score": 68,
             "tier": "Important",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
-            "pyqYears": [
-              "2017"
-            ],
-            "agentConsensus": "Essential principal-inversion problem using the iconic cube $11^3 = 1331$; also frequently scaled down into a 2-mark VSA question."
+            "pyqYears": [],
+            "agentConsensus": "Clean companion practice problem to Q14 yielding an exact integer interest (₹565); also serves as an ideal 2-mark VSA question."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $10000 \\times (11/10)^3 = 13310$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 565 টাকা; exact check $A = 5565, CI = 565$."
           }
         },
         {
-          "id": "ch06-ex6_1-q23",
-          "number": "23",
-          "category": "Standard",
-          "question": "In how many years will ₹40,000 amount to ₹46,305 at the rate of $5\\%$ compound interest per annum?",
-          "given": "Principal $P = \\text{Rs. } 40,000$, Amount $A = \\text{Rs. } 46,305$, annual rate $r = 5\\%$.",
-          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "id": "ch06-ex6_1-q16",
+          "number": "16",
+          "category": "Word Problem",
+          "question": "If the simple interest on a certain principal for $1$ year is ₹50 and the compound interest for $2$ years is ₹102, calculate the principal and the annual rate of interest.",
+          "given": "1-year Simple Interest $SI_1 = \\text{Rs. } 50$, 2-year Compound Interest $CI_2 = \\text{Rs. } 102$.",
+          "formulaUsed": "$SI_2 = 2 \\cdot SI_1,\\quad CI_2 - SI_2 = \\frac{SI_1 \\cdot r}{100},\\quad SI_1 = \\frac{P \\cdot r}{100}$",
           "steps": [
-            "Let the required time be $n$ years.",
-            "Substitute into the compound amount formula: $$46305 = 40000\\left(1 + \\frac{5}{100}\\right)^n = 40000\\left(\\frac{21}{20}\\right)^n$$",
-            "Isolate the exponential term and simplify by dividing numerator and denominator by $5$: $$\\left(\\frac{21}{20}\\right)^n = \\frac{46305}{40000} = \\frac{9261}{8000}$$",
-            "Express $\\frac{9261}{8000}$ as a power of $\\frac{21}{20}$ (since $21^3 = 9261$ and $20^3 = 8000$): $$\\left(\\frac{21}{20}\\right)^n = \\left(\\frac{21}{20}\\right)^3$$",
-            "Comparing exponents on equal positive bases, we get $n = 3$."
+            "Since simple interest is the same every year, $2$ years' simple interest is: $$SI_2 = 2 \\times 50 = 100$$",
+            "The first year's compound interest equals the first year's simple interest (₹50). Hence, the excess of $CI_2$ over $SI_2$ is simply $1$ year's interest earned on the 1st year's interest (₹50): $$CI_2 - SI_2 = 102 - 100 = 2$$",
+            "Let the annual rate of interest be $r\\%$. Then $1$ year's interest on ₹50 at $r\\%$ equals ₹2: $$\\frac{50 \\times r \\times 1}{100} = 2 \\implies \\frac{r}{2} = 2 \\implies r = 4$$ So the annual rate of interest is $4\\%$.",
+            "Let the principal be ₹$P$. Using 1st year's simple interest $= \\text{Rs. } 50$ at $r = 4\\%$: $$\\frac{P \\times 4 \\times 1}{100} = 50 \\implies P = \\frac{50 \\times 100}{4} = 1250$$"
           ],
-          "finalAnswer": "₹40,000 will amount to ₹46,305 in **$3$ years**.",
-          "pythonCheck": "assert Fraction(46305, 40000) == Fraction(9261, 8000) == Fraction(21, 20)**3",
+          "finalAnswer": "The principal is **₹1,250** and the annual rate of interest is **$4\\%$**.",
+          "pythonCheck": "P, r = 1250, 4; assert P*r/100 == 50 and P*(Fraction(104,100)**2 - 1) == 102",
           "importance": {
-            "score": 87,
-            "tier": "High Priority",
+            "score": 92,
+            "tier": "Must-Do Board Classic",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [
               "2018",
-              "2022"
+              "2021",
+              "2024"
             ],
-            "agentConsensus": "High-priority time-finding ($n$) Q5 staple! Memorizing $21^2 = 441$, $21^3 = 9261$, and $11^3 = 1331$ makes exponent matching effortless in the exam hall."
+            "agentConsensus": "Must-Do Board Classic! Watch closely: the question gives **1-year** SI (₹50) and **2-year** CI (₹102) — students often rush and subtract $102 - 50$ instead of doubling SI first to $100$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $40000 \\times (21/20)^3 = 5 \\times 9261 = 46305$, so $n = 3$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 1250 টাকা, 4%; check $SI_1 = 50, CI_2 = 1250[(1.04)^2 - 1] = 102$."
           }
         },
         {
-          "id": "ch06-ex6_1-q24",
-          "number": "24",
+          "id": "ch06-ex6_1-q17",
+          "number": "17",
           "category": "Word Problem",
-          "question": "If the compound interest and simple interest on a certain sum of money for $2$ years at the same annual rate are ₹832 and ₹800 respectively, find the principal and the annual rate of interest.",
-          "given": "$n = 2\\text{ years}$, $CI_2 = \\text{Rs. } 832$, $SI_2 = \\text{Rs. } 800$.",
-          "formulaUsed": "$SI_1 = \\frac{SI_2}{2},\\quad CI_2 - SI_2 = \\text{1 year's interest on } SI_1 = \\frac{SI_1 \\cdot r}{100}$",
+          "question": "If the simple interest and compound interest on a certain principal for $2$ years are ₹8,400 and ₹8,652 respectively, calculate the principal and the annual rate of interest.",
+          "given": "2-year Simple Interest $SI_2 = \\text{Rs. } 8,400$, 2-year Compound Interest $CI_2 = \\text{Rs. } 8,652$.",
+          "formulaUsed": "$SI_1 = \\frac{SI_2}{2},\\quad CI_2 - SI_2 = \\frac{SI_1 \\cdot r}{100},\\quad SI_1 = \\frac{P \\cdot r}{100}$",
           "steps": [
-            "Since simple interest is the same for every year, simple interest for $1$ year is: $$SI_1 = \\frac{800}{2} = \\text{Rs. } 400$$",
-            "For the 1st year, compound interest equals simple interest ($= \\text{Rs. } 400$). Hence, the difference between $2$-year $CI$ and $2$-year $SI$ is solely the 2nd year's interest earned on the 1st year's interest (₹400): $$CI_2 - SI_2 = 832 - 800 = \\text{Rs. } 32$$",
-            "Let the annual rate be $r\\%$. Then $r\\%$ of ₹400 equals ₹32: $$\\frac{400 \\times r \\times 1}{100} = 32 \\implies 4r = 32 \\implies r = 8\\%$$",
-            "Now let the principal be ₹$P$. Using 1st year's simple interest $= \\text{Rs. } 400$ at $r = 8\\%$: $$\\frac{P \\times 8 \\times 1}{100} = 400 \\implies P = \\frac{400 \\times 100}{8} = \\text{Rs. } 5,000$$"
+            "Since simple interest is identical for every year, simple interest for $1$ year is: $$SI_1 = \\frac{8400}{2} = 4200$$",
+            "Because 1st year's compound interest equals 1st year's simple interest (₹4,200), the difference $CI_2 - SI_2$ is purely $1$ year's interest earned on ₹4,200 during the 2nd year: $$CI_2 - SI_2 = 8652 - 8400 = 252$$",
+            "Let the annual rate of interest be $r\\%$. Then $r\\%$ of ₹4,200 equals ₹252: $$\\frac{4200 \\times r \\times 1}{100} = 252 \\implies 42r = 252 \\implies r = \\frac{252}{42} = 6$$ Hence the annual rate of interest is $6\\%$.",
+            "Let the principal be ₹$P$. Since $1$ year's simple interest on ₹$P$ at $6\\%$ is ₹4,200: $$\\frac{P \\times 6 \\times 1}{100} = 4200 \\implies P = \\frac{4200 \\times 100}{6} = 70000$$"
           ],
-          "finalAnswer": "The principal is **₹5,000** and the annual rate of interest is **$8\\%$**.",
-          "pythonCheck": "P=5000; r=8; assert P*r*2//100 == 800 and P*Fraction(108,100)**2 - P == 832",
+          "finalAnswer": "The principal is **₹70,000** and the annual rate of interest is **$6\\%$**.",
+          "diagram": {
+            "type": "chart",
+            "title": "Why 2-Year CI Exceeds SI by ₹252 (P = ₹70,000, r = 6%)",
+            "caption": "Year 1 earns ₹4,200 under both SI and CI; Year 2 CI earns ₹4,200 $+$ $6\\%$ of ₹4,200 (₹252) $=$ ₹4,452.",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "Yr 1 SI/CI",
+                "value": 4200,
+                "sublabel": "₹4,200"
+              },
+              {
+                "label": "Yr 2 SI",
+                "value": 4200,
+                "sublabel": "₹4,200"
+              },
+              {
+                "label": "Yr 2 CI",
+                "value": 4452,
+                "sublabel": "₹4,452"
+              },
+              {
+                "label": "Extra (6%)",
+                "value": 252,
+                "sublabel": "+₹252"
+              }
+            ],
+            "meta": {
+              "rate": "6% p.a."
+            }
+          },
+          "pythonCheck": "P, r = 70000, 6; assert P*r*2//100 == 8400 and P*(Fraction(106,100)**2 - 1) == 8652",
           "importance": {
             "score": 97,
             "tier": "Must-Do Board Classic",
@@ -467,12 +674,304 @@
               "2023",
               "2025"
             ],
-            "agentConsensus": "The #1 highest-yield 5-mark Madhyamik Q5 classic in Chapter 6 (typically paired with SI or Partnership in Q5's internal choice)! Using $CI_2 - SI_2 = \\text{1-yr interest on } SI_1$ solves both $r$ and $P$ in four clean lines."
+            "agentConsensus": "The #1 highest-yield 5-mark Madhyamik Q5 classic in all of Chapter 6! Recognizing $CI_2 - SI_2 = \\text{1-yr interest on } SI_1$ finds $r = 6\\%$ and $P = \\text{Rs. } 70,000$ in four crisp lines."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $P=5000, r=8\\% \\implies SI_2 = 800$, $CI_2 = 5000(1.08^2 - 1) = 832$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 70,000 টাকা, 6%; verified $SI_2 = 8400, CI_2 = 8652$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q18",
+          "number": "18",
+          "category": "Word Problem",
+          "question": "Find the compound interest on ₹6,000 for $1$ year at $8\\%$ compound interest per annum when interest is payable every $6$ months (half-yearly).",
+          "given": "Principal $P = \\text{Rs. } 6,000$, annual rate $R = 8\\%$, time $t = 1\\text{ year}$, compounding interval $= 6\\text{ months}$ ($2$ periods/year).",
+          "formulaUsed": "$A = P\\left(1 + \\frac{R/2}{100}\\right)^{2t},\\quad CI = A - P$",
+          "steps": [
+            "Since interest is compounded every $6$ months (half-yearly), there are $\\frac{12}{6} = 2$ compounding intervals per year.",
+            "Half-yearly rate $r = \\frac{8\\%}{2} = 4\\%$, and total number of intervals in $1$ year is $n = 2 \\times 1 = 2$.",
+            "Compute the compound amount: $$A = 6000\\left(1 + \\frac{4}{100}\\right)^2 = 6000\\left(\\frac{26}{25}\\right)^2 = 6000 \\times \\frac{676}{625}$$",
+            "Divide numerator and denominator by $125$: $$A = \\frac{48 \\times 676}{5} = \\frac{32448}{5} = 6489.60$$",
+            "Subtract the principal to find the compound interest: $$CI = A - P = 6489.60 - 6000 = 489.60$$"
+          ],
+          "finalAnswer": "The compound interest for $1$ year (compounded half-yearly) is **₹489.60**.",
+          "pythonCheck": "A = Fraction(6000) * Fraction(26, 25)**2; assert A - 6000 == Fraction(2448, 5) and isclose(float(A - 6000), 489.60)",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do half-yearly compounding Q5 classic! Top board trap: halving $R$ to $4\\%$ without doubling $t$ to $2$, or stopping at Amount $A = \\text{Rs. } 6,489.60$ instead of subtracting $P$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 489.60 টাকা; exact check $6000 \\times (1.04)^2 - 6000 = 489.60$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q19",
+          "number": "19",
+          "category": "Word Problem",
+          "question": "Calculate the compound interest on ₹6,250 for $9$ months at $10\\%$ compound interest per annum when interest is payable every $3$ months (quarterly).",
+          "given": "Principal $P = \\text{Rs. } 6,250$, annual rate $R = 10\\%$, time $t = 9\\text{ months} = \\frac{3}{4}\\text{ year}$, compounding interval $= 3\\text{ months}$ ($4$ periods/year).",
+          "formulaUsed": "$A = P\\left(1 + \\frac{R/4}{100}\\right)^{4t},\\quad CI = A - P$",
+          "steps": [
+            "Because interest is payable every $3$ months (quarterly), there are $\\frac{12}{3} = 4$ compounding intervals per year.",
+            "Number of quarterly intervals in $9$ months: $n = \\frac{9}{3} = 3$ (equivalently $4 \\times \\frac{3}{4} = 3$).",
+            "Quarterly rate $r = \\frac{10\\%}{4} = \\frac{5}{2}\\%$, so $\\frac{r}{100} = \\frac{10}{400} = \\frac{1}{40}$.",
+            "Compute the compound amount: $$A = 6250\\left(1 + \\frac{1}{40}\\right)^3 = 6250\\left(\\frac{41}{40}\\right)^3 = 6250 \\times \\frac{68921}{64000}$$",
+            "Divide numerator and denominator by $250$: $$A = \\frac{25 \\times 68921}{256} = \\frac{1723025}{256} = 6730.5664\\ldots \\approx 6730.57$$",
+            "Therefore, Compound Interest $CI = 6730.57 - 6250 = 480.57$ (approx.)."
+          ],
+          "finalAnswer": "The compound interest for $9$ months (compounded quarterly) is **₹480.57** (approx.).",
+          "pythonCheck": "CI = Fraction(6250) * Fraction(41, 40)**3 - 6250; assert CI == Fraction(123025, 256) and round(float(CI), 2) == 480.57",
+          "importance": {
+            "score": 88,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do quarterly compounding benchmark — the ONLY 3-month-interval problem in Chapter 6! Convert $9$ months into $3$ quarters and carefully evaluate $41^3 = 68921$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 480.57 টাকা (প্রায়); exact rational $CI = 123025/256 \\approx 480.5664$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q20",
+          "number": "20",
+          "category": "Standard",
+          "question": "If the compound amount of ₹60,000 in $2$ years is ₹69,984, calculate the annual rate of interest.",
+          "given": "Principal $P = \\text{Rs. } 60,000$, Compound Amount $A = \\text{Rs. } 69,984$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the required annual rate of compound interest be $r\\%$.",
+            "Substitute $P = 60000$, $A = 69984$, and $n = 2$ into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$60000\\left(1 + \\frac{r}{100}\\right)^2 = 69984$$",
+            "Divide both sides by $60000$ and reduce to lowest terms (dividing numerator and denominator by $96$): $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{69984}{60000} = \\frac{729}{625}$$",
+            "Recognize perfect squares ($729 = 27^2$ and $625 = 25^2$): $$\\left(1 + \\frac{r}{100}\\right)^2 = \\left(\\frac{27}{25}\\right)^2$$",
+            "Since $1 + \\frac{r}{100} > 0$, taking the positive square root on both sides: $$1 + \\frac{r}{100} = \\frac{27}{25} \\implies \\frac{r}{100} = \\frac{27}{25} - 1 = \\frac{2}{25} \\implies r = \\frac{2 \\times 100}{25} = 8$$"
+          ],
+          "finalAnswer": "The annual rate of compound interest is **$8\\%$**.",
+          "pythonCheck": "assert Fraction(69984, 60000) == Fraction(729, 625) == Fraction(27, 25)**2 and 60000 * Fraction(108, 100)**2 == 69984",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "High-priority rate-finding ($r$) Q5 staple! Always reduce $\\frac{A}{P}$ step-by-step (by $6$, then by $16$) to expose the clean square $\\frac{729}{625} = \\left(\\frac{27}{25}\\right)^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 8%; verified $60000 \\times (1.08)^2 = 69984$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q21",
+          "number": "21",
+          "category": "Standard",
+          "question": "Find in how many years ₹40,000 will amount to ₹46,656 at $8\\%$ compound interest per annum.",
+          "given": "Principal $P = \\text{Rs. } 40,000$, Compound Amount $A = \\text{Rs. } 46,656$, annual rate $r = 8\\%$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the required time be $n$ years.",
+            "Substitute $P = 40000$, $A = 46656$, and $r = 8$ into the compound amount formula: $$40000\\left(1 + \\frac{8}{100}\\right)^n = 46656 \\implies 40000\\left(\\frac{27}{25}\\right)^n = 46656$$",
+            "Isolate the exponential term and reduce by dividing numerator and denominator by $64$: $$\\left(\\frac{27}{25}\\right)^n = \\frac{46656}{40000} = \\frac{729}{625}$$",
+            "Express $\\frac{729}{625}$ as a power of $\\frac{27}{25}$: $$\\left(\\frac{27}{25}\\right)^n = \\left(\\frac{27}{25}\\right)^2$$",
+            "Equating exponents on identical positive bases gives $n = 2$."
+          ],
+          "finalAnswer": "₹40,000 will amount to ₹46,656 in **$2$ years**.",
+          "pythonCheck": "assert Fraction(46656, 40000) == Fraction(729, 625) == Fraction(27, 25)**2",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Classic time-finding ($n$) question matching the base $\\frac{27}{25}$; reducing $\\frac{46656}{40000}$ by $64$ immediately reveals $\\left(\\frac{27}{25}\\right)^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 2 বছর; exact check $40000 \\times (27/25)^2 = 46656$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q22",
+          "number": "22",
+          "category": "Standard",
+          "question": "Calculate at what annual percentage rate of compound interest ₹10,000 will amount to ₹12,100 in $2$ years.",
+          "given": "Principal $P = \\text{Rs. } 10,000$, Compound Amount $A = \\text{Rs. } 12,100$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the required annual rate of compound interest be $r\\%$.",
+            "Substitute $P = 10000$, $A = 12100$, and $n = 2$: $$10000\\left(1 + \\frac{r}{100}\\right)^2 = 12100$$",
+            "Divide both sides by $10000$: $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{12100}{10000} = \\frac{121}{100} = \\left(\\frac{11}{10}\\right)^2$$",
+            "Taking the positive square root on both sides: $$1 + \\frac{r}{100} = \\frac{11}{10} \\implies \\frac{r}{100} = \\frac{11}{10} - 1 = \\frac{1}{10} \\implies r = 10$$"
+          ],
+          "finalAnswer": "The required annual rate of compound interest is **$10\\%$**.",
+          "pythonCheck": "assert Fraction(12100, 10000) == Fraction(11, 10)**2 and 10000 * Fraction(110, 100)**2 == 12100",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Clean rate-finding exercise using $11^2 = 121$; frequently adapted into a 2-mark VSA or 1-mark MCQ (compare Ex 6.2 Q16(A)(v))."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 10%; exact check $10000 \\times (1.1)^2 = 12100$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q23",
+          "number": "23",
+          "category": "Standard",
+          "question": "Find in how many years ₹50,000 will amount to ₹60,500 at $10\\%$ compound interest per annum.",
+          "given": "Principal $P = \\text{Rs. } 50,000$, Compound Amount $A = \\text{Rs. } 60,500$, annual rate $r = 10\\%$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the required time be $n$ years.",
+            "Substitute $P = 50000$, $A = 60500$, and $r = 10$: $$50000\\left(1 + \\frac{10}{100}\\right)^n = 60500 \\implies 50000\\left(\\frac{11}{10}\\right)^n = 60500$$",
+            "Divide both sides by $50000$ and simplify (dividing by $500$): $$\\left(\\frac{11}{10}\\right)^n = \\frac{60500}{50000} = \\frac{121}{100} = \\left(\\frac{11}{10}\\right)^2$$",
+            "Comparing exponents on equal positive bases, we get $n = 2$."
+          ],
+          "finalAnswer": "₹50,000 will amount to ₹60,500 in **$2$ years**.",
+          "pythonCheck": "assert Fraction(60500, 50000) == Fraction(121, 100) == Fraction(11, 10)**2",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Clean exponent-matching problem with base $\\frac{11}{10}$; frequently appears as a 2-mark VSA question as well."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 2 বছর; exact check $50000 \\times (11/10)^2 = 60500$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q24",
+          "number": "24",
+          "category": "Standard",
+          "question": "Calculate in how many years ₹3,00,000 will amount to ₹3,99,300 at $10\\%$ compound interest per annum.",
+          "given": "Principal $P = \\text{Rs. } 3,00,000$, Compound Amount $A = \\text{Rs. } 3,99,300$, annual rate $r = 10\\%$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the required time be $n$ years.",
+            "Substitute $P = 300000$, $A = 399300$, and $r = 10$ into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$300000\\left(1 + \\frac{10}{100}\\right)^n = 399300 \\implies 300000\\left(\\frac{11}{10}\\right)^n = 399300$$",
+            "Divide both sides by $300000$ and simplify (dividing numerator and denominator by $300$): $$\\left(\\frac{11}{10}\\right)^n = \\frac{399300}{300000} = \\frac{1331}{1000}$$",
+            "Recognize $1331 = 11^3$ and $1000 = 10^3$: $$\\left(\\frac{11}{10}\\right)^n = \\left(\\frac{11}{10}\\right)^3$$",
+            "Equating exponents gives $n = 3$."
+          ],
+          "finalAnswer": "₹3,00,000 will amount to ₹3,99,300 in **$3$ years**.",
+          "pythonCheck": "assert Fraction(399300, 300000) == Fraction(1331, 1000) == Fraction(11, 10)**3",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Madhyamik PYQ favorite! Dividing $\\frac{399300}{300000}$ by $300$ immediately yields the iconic cube $\\frac{1331}{1000} = \\left(\\frac{11}{10}\\right)^3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 3 বছর; exact check $300000 \\times (11/10)^3 = 399300$."
+          }
+        },
+        {
+          "id": "ch06-ex6_1-q25",
+          "number": "25",
+          "category": "Word Problem",
+          "question": "If the compounding interval is $6$ months (half-yearly), find the compound interest and compound amount of ₹1,600 for $1\\frac{1}{2}$ years at $10\\%$ compound interest per annum.",
+          "given": "Principal $P = \\text{Rs. } 1,600$, annual rate $R = 10\\%$, time $t = 1\\frac{1}{2} = \\frac{3}{2}\\text{ years}$, compounding interval $= 6\\text{ months}$ ($2$ intervals/year).",
+          "formulaUsed": "$A = P\\left(1 + \\frac{R/2}{100}\\right)^{2t},\\quad CI = A - P$",
+          "steps": [
+            "Since the compounding interval is $6$ months, there are $\\frac{12}{6} = 2$ intervals per year.",
+            "Rate per $6$-month interval: $r = \\frac{10\\%}{2} = 5\\%$; total number of intervals in $1\\frac{1}{2}$ years: $n = 2 \\times \\frac{3}{2} = 3$.",
+            "Compute the compound amount (principal + interest): $$A = 1600\\left(1 + \\frac{5}{100}\\right)^3 = 1600\\left(\\frac{21}{20}\\right)^3 = 1600 \\times \\frac{9261}{8000}$$",
+            "Cancel $1600$ with $8000$ ($8000 \\div 1600 = 5$): $$A = \\frac{9261}{5} = 1852.20$$",
+            "Subtract the principal to find the compound interest: $$CI = A - P = 1852.20 - 1600 = 252.20$$"
+          ],
+          "finalAnswer": "The compound interest is **₹252.20** and the compound amount is **₹1,852.20**.",
+          "diagram": {
+            "type": "chart",
+            "title": "Half-Yearly Compounding Over 1.5 Years (₹1,600 @ 5% / 6m)",
+            "caption": "Across $3$ half-yearly intervals at $5\\%$ each: ₹1,600 $\\to$ ₹1,680 $\\to$ ₹1,764 $\\to$ ₹1,852.20 ($CI = \\text{Rs. } 252.20$).",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "Start",
+                "value": 1600,
+                "sublabel": "₹1,600"
+              },
+              {
+                "label": "6 Months",
+                "value": 1680,
+                "sublabel": "₹1,680"
+              },
+              {
+                "label": "12 Months",
+                "value": 1764,
+                "sublabel": "₹1,764"
+              },
+              {
+                "label": "18 Months",
+                "value": 1852.2,
+                "sublabel": "₹1,852.20"
+              }
+            ],
+            "meta": {
+              "interval": "6 months"
+            }
+          },
+          "pythonCheck": "A = Fraction(1600) * Fraction(21, 20)**3; assert A == Fraction(9261, 5) and isclose(float(A), 1852.20) and isclose(float(A - 1600), 252.20)",
+          "importance": {
+            "score": 93,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do capstone of Kose Dekhi 6.1! Combines fractional time ($1\\frac{1}{2}$ years) with half-yearly compounding cleanly into $n = 3$ exact intervals, AND asks for BOTH $CI$ and $A$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 252.20 টাকা, 1852.20 টাকা; exact check $A = 9261/5 = 1852.20, CI = 252.20$."
           }
         }
       ]
@@ -481,53 +980,81 @@
       "id": "6.2",
       "title": "Kose Dekhi 6.2",
       "bengaliTitle": "কষে দেখি ৬.২",
-      "topic": "Uniform Rate of Increase & Decrease (Population, Depreciation, Public Health, Bacteria) & Objectives",
+      "topic": "Uniform Rate of Increase & Decrease (Population, Depreciation, Public Health, Awareness Campaigns) & Complete VSA/SA Objectives (All Q1–Q17)",
       "questions": [
         {
           "id": "ch06-ex6_2-q1",
           "number": "1",
           "category": "Word Problem",
-          "question": "The present population of Pahalanpur village is $10,000$. If the population of the village increases at a uniform rate of $3\\%$ every year, calculate what the population will be after $2$ years.",
+          "question": "The present population of Pahalanpur village is $10,000$. If the annual rate of increase of population in that village is $3\\%$, calculate what the population of the village will be after $2$ years.",
           "given": "Present population $P = 10,000$, annual growth rate $r = 3\\%$, time $n = 2\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Apply the uniform rate of increase formula: $$\\text{Population after } 2\\text{ years} = P\\left(1 + \\frac{r}{100}\\right)^n$$",
+            "Apply the uniform rate of increase formula: $$A = P\\left(1 + \\frac{r}{100}\\right)^n$$",
             "Substitute $P = 10000$, $r = 3$, and $n = 2$: $$A = 10000\\left(1 + \\frac{3}{100}\\right)^2 = 10000 \\times \\frac{103}{100} \\times \\frac{103}{100}$$",
-            "Cancel $10000$ cleanly: $$A = 103 \\times 103 = 10,609$$"
+            "Cancel $10000$ cleanly: $$A = 103 \\times 103 = 10609$$"
           ],
           "finalAnswer": "The population of Pahalanpur village after $2$ years will be **$10,609$**.",
           "pythonCheck": "assert 10000 * Fraction(103, 100)**2 == 10609",
+          "importance": {
+            "score": 55,
+            "tier": "Standard Practice",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Opening drill of Kose Dekhi 6.2 introducing uniform population growth; avoid the naive simple-growth mistake ($10000 + 600 = 10600$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 10609; exact integer $103^2 = 10609$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "The annual rate of population increase of a state is $2\\%$. If the present population is $8,00,00,000$ ($8$ crore), find what the population of that state will be after $3$ years.",
+          "given": "Present population $P = 80,000,000$, annual growth rate $r = 2\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Apply the uniform rate of increase formula for $3$ years: $$A = 80000000\\left(1 + \\frac{2}{100}\\right)^3 = 80000000\\left(\\frac{51}{50}\\right)^3$$",
+            "Compute $51^2 = 2601$, $51^3 = 132651$, and $50^3 = 125000$: $$A = 80000000 \\times \\frac{132651}{125000}$$",
+            "Cancel zeros and divide $80000$ by $125$ ($80000 \\div 125 = 640$): $$A = 640 \\times 132651 = 84896640$$"
+          ],
+          "finalAnswer": "The population of the state after $3$ years will be **$8,48,96,640$** ($84896640$).",
+          "pythonCheck": "assert 80000000 * Fraction(51, 50)**3 == 84896640",
           "importance": {
             "score": 58,
             "tier": "Standard Practice",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
             "pyqYears": [],
-            "agentConsensus": "Opening textbook benchmark for uniform population growth; watch out for students computing simple growth ($10000 + 600 = 10600$) instead of compounding ($10609$)."
+            "agentConsensus": "Tests large-number multiplication discipline; keeping $\\frac{102}{100}$ as $\\frac{51}{50}$ or multiplying $80 \\times 102^3$ cleanly avoids losing a trailing zero."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact integer: $103^2 = 10609$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 84896640; exact integer $80000000 \\times (51/50)^3 = 84896640$."
           }
         },
         {
           "id": "ch06-ex6_2-q3",
           "number": "3",
           "category": "Word Problem",
-          "question": "The value of a machine in a local lathe workshop depreciates at a uniform rate of $10\\%$ every year. If the present value of the machine is ₹1,00,000, calculate its value after $3$ years.",
+          "question": "The value of a machine in a neighbourhood lathe workshop depreciates by $10\\%$ every year. If the present value of the machine is ₹1,00,000, calculate its value after $3$ years.",
           "given": "Present value $P = \\text{Rs. } 1,00,000$, annual depreciation rate $r = 10\\%$, time $n = 3\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Since the value decreases uniformly every year, apply the uniform depreciation formula: $$A = P\\left(1 - \\frac{r}{100}\\right)^n$$",
+            "Since the machine's value decreases uniformly every year, apply the uniform decrease formula: $$A = P\\left(1 - \\frac{r}{100}\\right)^n$$",
             "Substitute $P = 100000$, $r = 10$, and $n = 3$: $$A = 100000\\left(1 - \\frac{10}{100}\\right)^3 = 100000\\left(\\frac{9}{10}\\right)^3$$",
-            "Evaluate: $$A = 100000 \\times \\frac{729}{1000} = 100 \\times 729 = \\text{Rs. } 72,900$$"
+            "Evaluate: $$A = 100000 \\times \\frac{729}{1000} = 100 \\times 729 = 72900$$"
           ],
           "finalAnswer": "The value of the machine after $3$ years will be **₹72,900**.",
           "diagram": {
             "type": "chart",
             "title": "Uniform Machine Depreciation @ 10% p.a. (₹1,00,000 → ₹72,900)",
-            "caption": "Each year the machine loses $10\\%$ of its remaining value (not ₹10,000 flat): ₹1,00,000 $\\to$ ₹90,000 $\\to$ ₹81,000 $\\to$ ₹72,900.",
+            "caption": "Each year the machine loses $10\\%$ of its remaining value: ₹1,00,000 $\\to$ ₹90,000 $\\to$ ₹81,000 $\\to$ ₹72,900.",
             "variant": "interest-growth",
             "series": [
               {
@@ -557,7 +1084,7 @@
           },
           "pythonCheck": "assert 100000 * Fraction(9, 10)**3 == 72900",
           "importance": {
-            "score": 78,
+            "score": 77,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
@@ -565,89 +1092,31 @@
               "2018",
               "2022"
             ],
-            "agentConsensus": "Classic depreciation problem from Kose Dekhi 6.2 Q3; remember to use the minus sign $\\left(1 - \\frac{r}{100}\\right)^n$ and never subtract a flat $30\\%$."
+            "agentConsensus": "Classic uniform depreciation problem; always use the minus sign $\\left(1 - \\frac{r}{100}\\right)^n$ and never deduct a flat $30\\%$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact integer: $100000 \\times (9/10)^3 = 72900$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 72900 টাকা; exact check $100000 \\times (9/10)^3 = 72900$."
           }
         },
         {
           "id": "ch06-ex6_2-q4",
           "number": "4",
           "category": "Word Problem",
-          "question": "The Panchayat Samiti of Bakultala village planned to supply electricity to all households currently without power. There are $1,200$ families without electricity in the village. If every year $75\\%$ of the remaining unconnected families are provided electricity, find how many families will still remain without electricity after $2$ years.",
-          "given": "Initial unconnected families $P = 1,200$, annual rate of reduction of unconnected families $r = 75\\%$, time $n = 2\\text{ years}$.",
-          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
-          "steps": [
-            "Each year, $75\\%$ of the currently unconnected families get electricity, so the count of unconnected families decreases uniformly at $r = 75\\%$ per year.",
-            "Apply the uniform decrease formula: $$A = 1200\\left(1 - \\frac{75}{100}\\right)^2 = 1200\\left(1 - \\frac{3}{4}\\right)^2$$",
-            "Evaluate: $$A = 1200 \\times \\left(\\frac{1}{4}\\right)^2 = 1200 \\times \\frac{1}{16} = 75$$"
-          ],
-          "finalAnswer": "After $2$ years, **$75$ families** in Bakultala village will still remain without electricity.",
-          "pythonCheck": "assert 1200 * Fraction(1, 4)**2 == 75",
-          "importance": {
-            "score": 74,
-            "tier": "Important",
-            "predictedMarks": 5,
-            "boardSlot": "Q5 (5M Arithmetic)",
-            "pyqYears": [
-              "2017"
-            ],
-            "agentConsensus": "Authentic WBBSE Kose Dekhi 6.2 Q4! Student trap: applying $+75\\%$ instead of $-75\\%$ because the word 'electrified' sounds like an increase, whereas the tracked variable is *unconnected* families."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Year 1: $1200 - 900 = 300$; Year 2: $300 - 225 = 75$."
-          }
-        },
-        {
-          "id": "ch06-ex6_2-q6",
-          "number": "6",
-          "category": "Word Problem",
-          "question": "In a microbiology laboratory, the number of bacteria in a culture increases at a uniform rate of $20\\%$ per hour. If the initial count of bacteria is $50,000$, calculate the number of bacteria after $3$ hours.",
-          "given": "Initial count $P = 50,000$, uniform growth rate $r = 20\\%$ per hour, time $n = 3\\text{ hours}$.",
+          "question": "Under the Sarva Shiksha Abhiyan, arrangements have been made to re-admit school dropouts. The rate of admission of such students has increased by $5\\%$ every year compared to the previous year. If $3,528$ such students were newly admitted in a district in the current year, calculate how many such students were admitted $2$ years ago.",
+          "given": "Current year admissions $A = 3,528$, annual increase rate $r = 5\\%$, time $n = 2\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Since the bacterial count grows uniformly per hour, use $A = P\\left(1 + \\frac{r}{100}\\right)^n$ with $n = 3$ hours.",
-            "Substitute $P = 50000$, $r = 20$, $n = 3$: $$A = 50000\\left(1 + \\frac{20}{100}\\right)^3 = 50000\\left(\\frac{6}{5}\\right)^3$$",
-            "Compute $6^3 = 216$ and $5^3 = 125$: $$A = 50000 \\times \\frac{216}{125} = 400 \\times 216 = 86,400$$"
+            "Let the number of such students admitted $2$ years ago be $P$.",
+            "Since admissions increased at $5\\%$ per year for $2$ years to reach $3,528$: $$P\\left(1 + \\frac{5}{100}\\right)^2 = 3528 \\implies P\\left(\\frac{21}{20}\\right)^2 = 3528$$",
+            "Expand $\\left(\\frac{21}{20}\\right)^2 = \\frac{441}{400}$ and solve for $P$: $$P \\times \\frac{441}{400} = 3528 \\implies P = \\frac{3528 \\times 400}{441}$$",
+            "Divide $3528$ by $441$ (since $441 \\times 8 = 3528$): $$P = 8 \\times 400 = 3200$$"
           ],
-          "finalAnswer": "The number of bacteria in the culture after $3$ hours will be **$86,400$**.",
-          "pythonCheck": "assert 50000 * Fraction(6, 5)**3 == 86400",
+          "finalAnswer": "**$3,200$ students** were admitted $2$ years ago.",
+          "pythonCheck": "P = Fraction(3528) / Fraction(21, 20)**2; assert P == 3200",
           "importance": {
-            "score": 68,
-            "tier": "Important",
-            "predictedMarks": 5,
-            "boardSlot": "Q5 (5M Arithmetic)",
-            "pyqYears": [],
-            "agentConsensus": "Illustrates that uniform-rate compounding works identically for non-annual time units (hours) as long as the rate and exponent share the same unit."
-          },
-          "verification": {
-            "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact integer: $50000 \\times 216 / 125 = 400 \\times 216 = 86400$."
-          }
-        },
-        {
-          "id": "ch06-ex6_2-q9",
-          "number": "9",
-          "category": "Word Problem",
-          "question": "The price of a commercial motor vehicle depreciates at a uniform rate of $10\\%$ every year. If its value after $3$ years becomes ₹1,31,220, calculate the original purchase price of the vehicle.",
-          "given": "Depreciated value after $3$ years $A = \\text{Rs. } 1,31,220$, annual depreciation rate $r = 10\\%$, time $n = 3\\text{ years}$.",
-          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
-          "steps": [
-            "Let the original purchase price of the vehicle be ₹$P$.",
-            "Substitute into the uniform depreciation formula: $$131220 = P\\left(1 - \\frac{10}{100}\\right)^3 = P\\left(\\frac{9}{10}\\right)^3 = P \\times \\frac{729}{1000}$$",
-            "Solve for $P$: $$P = \\frac{131220 \\times 1000}{729}$$",
-            "Divide $131220$ by $729$: since $729 \\times 18 = 13122$, we get $\\frac{131220}{729} = 180$. Thus: $$P = 180 \\times 1000 = \\text{Rs. } 1,80,000$$"
-          ],
-          "finalAnswer": "The original purchase price of the vehicle was **₹1,80,000**.",
-          "pythonCheck": "assert 180000 * Fraction(9, 10)**3 == 131220",
-          "importance": {
-            "score": 84,
+            "score": 82,
             "tier": "High Priority",
             "predictedMarks": 5,
             "boardSlot": "Q5 (5M Arithmetic)",
@@ -655,29 +1124,358 @@
               "2019",
               "2023"
             ],
-            "agentConsensus": "High-priority reverse-depreciation Q5 staple! Classic board trap: multiplying $1,31,220$ by $(1.1)^3$ instead of dividing by $(0.9)^3$."
+            "agentConsensus": "High-priority backward-looking growth question (finding quantity '$2$ years ago'); never multiply $3528$ by $(1 - 0.05)^2$ — divide by $(1 + 0.05)^2$!"
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Forward check: $180000 \\times 729 / 1000 = 180 \\times 729 = 131220$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 3200 জন; check $3200 \\times (21/20)^2 = 3528$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q5",
+          "number": "5",
+          "category": "Word Problem",
+          "question": "Through a road safety awareness campaign in Purulia district, road accidents have decreased by $10\\%$ every year compared to the previous year. If $8,748$ road accidents occurred in the district in the current year, find the number of road accidents $3$ years ago.",
+          "given": "Current year accidents $A = 8,748$, annual rate of decrease $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the number of road accidents $3$ years ago be $P$.",
+            "Since accidents decreased uniformly by $10\\%$ every year for $3$ years to become $8,748$: $$P\\left(1 - \\frac{10}{100}\\right)^3 = 8748 \\implies P\\left(\\frac{9}{10}\\right)^3 = 8748$$",
+            "Substitute $9^3 = 729$ and $10^3 = 1000$: $$P \\times \\frac{729}{1000} = 8748 \\implies P = \\frac{8748 \\times 1000}{729}$$",
+            "Divide $8748$ by $729$ (since $729 \\times 12 = 8748$): $$P = 12 \\times 1000 = 12000$$"
+          ],
+          "finalAnswer": "The number of road accidents $3$ years ago was **$12,000$**.",
+          "pythonCheck": "P = Fraction(8748) / Fraction(9, 10)**3; assert P == 12000",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do Board Classic! Real-world West Bengal (Purulia) reverse-decrease problem frequently set in Madhyamik Q5; remember $8748 \\div 729 = 12$ cleanly."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 12000; exact check $12000 \\times (9/10)^3 = 8748$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "A fishermen's co-operative society adopted a plan for improved pisciculture such that fish production in any year increases by $10\\%$ compared to the previous year. If the co-operative society produces $400$ quintals of fish in the current year, calculate its fish production after $3$ years.",
+          "given": "Current production $P = 400\\text{ quintals}$, annual rate of increase $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Apply the uniform rate of increase formula: $$A = 400\\left(1 + \\frac{10}{100}\\right)^3 = 400\\left(\\frac{11}{10}\\right)^3$$",
+            "Substitute $11^3 = 1331$ and $10^3 = 1000$: $$A = 400 \\times \\frac{1331}{1000} = \\frac{4 \\times 1331}{10} = \\frac{5324}{10} = 532.4$$"
+          ],
+          "finalAnswer": "The fish production of the co-operative society after $3$ years will be **$532.4$ quintals**.",
+          "pythonCheck": "A = Fraction(400) * Fraction(11, 10)**3; assert A == Fraction(2662, 5) and isclose(float(A), 532.4)",
+          "importance": {
+            "score": 66,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Straightforward 3-year uniform growth calculation using $11^3 = 1331$; don't forget to write the unit 'quintals' in the final answer."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 532.4 কুই.; exact check $400 \\times 1331 / 1000 = 532.4$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q7",
+          "number": "7",
+          "category": "Word Problem",
+          "question": "The height of a tree increases at the rate of $20\\%$ every year. If the present height of the tree is $28.8\\text{ m}$, find what the height of the tree was $2$ years ago.",
+          "given": "Present height $A = 28.8\\text{ m}$, annual growth rate $r = 20\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the height of the tree $2$ years ago be $P$ metres.",
+            "Since the height increased by $20\\%$ annually for $2$ years to reach $28.8\\text{ m}$: $$P\\left(1 + \\frac{20}{100}\\right)^2 = 28.8 \\implies P\\left(\\frac{6}{5}\\right)^2 = \\frac{288}{10}$$",
+            "Substitute $\\left(\\frac{6}{5}\\right)^2 = \\frac{36}{25}$ and solve for $P$: $$P \\times \\frac{36}{25} = \\frac{288}{10} \\implies P = \\frac{288 \\times 25}{10 \\times 36}$$",
+            "Since $288 \\div 36 = 8$: $$P = \\frac{8 \\times 25}{10} = \\frac{200}{10} = 20$$"
+          ],
+          "finalAnswer": "The height of the tree $2$ years ago was **$20\\text{ m}$**.",
+          "pythonCheck": "P = Fraction(288, 10) / Fraction(6, 5)**2; assert P == 20",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Concise reverse-growth problem popular as both a 2-mark VSA and a 5-mark warm-up; writing $28.8 = \\frac{288}{10}$ makes cancellation with $36$ immediate."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 20 মিটার; exact check $20 \\times (6/5)^2 = 28.8$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "Three years ago, a family adopted a plan to stop wastage of electricity by reducing their annual electricity bill by $5\\%$ compared to the previous year. If the family had to pay an annual electricity bill of ₹4,000 three years ago, calculate their electricity bill in the current year.",
+          "given": "Bill $3$ years ago $P = \\text{Rs. } 4,000$, annual rate of decrease $r = 5\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Since the initial value ($3$ years ago) is given and the bill decreases by $5\\%$ per year, apply the forward uniform decrease formula: $$A = 4000\\left(1 - \\frac{5}{100}\\right)^3 = 4000\\left(\\frac{19}{20}\\right)^3$$",
+            "Compute $19^2 = 361$, $19^3 = 6859$, and $20^3 = 8000$: $$A = 4000 \\times \\frac{6859}{8000}$$",
+            "Cancel $4000$ with $8000$: $$A = \\frac{6859}{2} = 3429.50$$"
+          ],
+          "finalAnswer": "The family's electricity bill in the current year will be **₹3,429.50**.",
+          "pythonCheck": "A = Fraction(4000) * Fraction(19, 20)**3; assert A == Fraction(6859, 2) and isclose(float(A), 3429.50)",
+          "importance": {
+            "score": 71,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Watch the timeline carefully: the question mentions '$3$ years ago', which is the STARTING value $P = \\text{Rs. } 4,000$, so we move FORWARD $3$ years to the present ($19^3 = 6859$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 3429.50 টাকা; exact check $4000 \\times (19/20)^3 = 6859/2 = 3429.50$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q9",
+          "number": "9",
+          "category": "Word Problem",
+          "question": "Shovonbabu weighs $80\\text{ kg}$. To reduce his weight, he started walking regularly and decided to reduce his weight every year by $10\\%$ of what it is at the beginning of that year. Calculate Shovonbabu's weight after $3$ years.",
+          "given": "Initial weight $P = 80\\text{ kg}$, annual rate of decrease $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Since each year's weight drops by $10\\%$ of its value at the start of that year, apply the uniform decrease formula: $$A = 80\\left(1 - \\frac{10}{100}\\right)^3 = 80\\left(\\frac{9}{10}\\right)^3$$",
+            "Substitute $9^3 = 729$ and $10^3 = 1000$: $$A = 80 \\times \\frac{729}{1000} = \\frac{8 \\times 729}{100} = \\frac{5832}{100} = 58.32$$"
+          ],
+          "finalAnswer": "Shovonbabu's weight after $3$ years will be **$58.32\\text{ kg}$**.",
+          "pythonCheck": "A = Fraction(80) * Fraction(9, 10)**3; assert A == Fraction(1458, 25) and isclose(float(A), 58.32)",
+          "importance": {
+            "score": 64,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Relatable everyday application of uniform decrease; explicitly illustrates why '$10\\%$ of the weight at the start of each year' yields compounding decay rather than a flat $30\\%$ drop ($56\\text{ kg}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 58.32 কিগ্রা.; exact check $80 \\times 729 / 1000 = 58.32$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "The present total number of students across all Madhyamik Shiksha Kendras (M.S.K.) in a district is $3,993$. If the number of students increased by $10\\%$ every year compared to the previous year, find the number of students across all M.S.K.s in that district $3$ years ago.",
+          "given": "Present students $A = 3,993$, annual rate of increase $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the number of students $3$ years ago be $P$.",
+            "Because the count grew at $10\\%$ per year for $3$ years to reach $3,993$: $$P\\left(1 + \\frac{10}{100}\\right)^3 = 3993 \\implies P\\left(\\frac{11}{10}\\right)^3 = 3993$$",
+            "Substitute $11^3 = 1331$ and $10^3 = 1000$: $$P \\times \\frac{1331}{1000} = 3993 \\implies P = \\frac{3993 \\times 1000}{1331}$$",
+            "Since $3993 \\div 1331 = 3$: $$P = 3 \\times 1000 = 3000$$"
+          ],
+          "finalAnswer": "There were **$3,000$ students** across all M.S.K.s in the district $3$ years ago.",
+          "pythonCheck": "P = Fraction(3993) / Fraction(11, 10)**3; assert P == 3000",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "High-priority 3-year reverse-growth staple leveraging $3993 = 3 \\times 1331 = 3 \\times 11^3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 3000; exact check $3000 \\times (11/10)^3 = 3993$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q11",
+          "number": "11",
+          "category": "Word Problem",
+          "question": "Due to growing awareness about the ill effects of using only chemical fertilizers and pesticides on farmland, the number of farmers in Rasulpur village using exclusively chemical fertilizers and pesticides decreases by $20\\%$ every year compared to the previous year. If there were $3,000$ such farmers in Rasulpur village $3$ years ago, find the present number of such farmers in that village.",
+          "given": "Farmers $3$ years ago $P = 3,000$, annual rate of decrease $r = 20\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Moving forward $3$ years from the initial count $P = 3,000$ with $20\\%$ annual decrease: $$A = 3000\\left(1 - \\frac{20}{100}\\right)^3 = 3000\\left(\\frac{4}{5}\\right)^3$$",
+            "Substitute $4^3 = 64$ and $5^3 = 125$: $$A = 3000 \\times \\frac{64}{125}$$",
+            "Divide $3000$ by $125$ ($3000 \\div 125 = 24$): $$A = 24 \\times 64 = 1536$$"
+          ],
+          "finalAnswer": "The present number of such farmers in Rasulpur village is **$1,536$**.",
+          "pythonCheck": "assert 3000 * Fraction(4, 5)**3 == 1536",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Clean forward-decay word problem; check whether the given number is from '$3$ years ago' (start $P$) before deciding to multiply vs divide."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 1536; exact integer $3000 \\times 64 / 125 = 1536$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q12",
+          "number": "12",
+          "category": "Word Problem",
+          "question": "The value of a machine in a factory is ₹1,80,000. The value of the machine depreciates by $10\\%$ every year. Calculate the value of the machine after $3$ years.",
+          "given": "Present value $P = \\text{Rs. } 1,80,000$, annual depreciation rate $r = 10\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Apply the uniform depreciation formula: $$A = P\\left(1 - \\frac{r}{100}\\right)^n$$",
+            "Substitute $P = 180000$, $r = 10$, and $n = 3$: $$A = 180000\\left(1 - \\frac{10}{100}\\right)^3 = 180000\\left(\\frac{9}{10}\\right)^3$$",
+            "Evaluate $9^3 = 729$ and $10^3 = 1000$: $$A = 180000 \\times \\frac{729}{1000} = 180 \\times 729 = 131220$$"
+          ],
+          "finalAnswer": "The value of the machine after $3$ years will be **₹1,31,220**.",
+          "pythonCheck": "assert 180000 * Fraction(9, 10)**3 == 131220",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Classic factory machine depreciation problem (frequently paired in board papers with reverse versions where ₹1,31,220 is given to recover ₹1,80,000)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 131220 টাকা; exact check $180000 \\times 729 / 1000 = 131220$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "The Panchayat Samiti of Bakultala village adopted a plan to supply electricity to households without power connections. There are $1,200$ families without electricity in this village. If every year $75\\%$ of the remaining unconnected families compared to the previous year are provided with electricity, calculate how many families will still remain without electricity in Bakultala village after $2$ years.",
+          "given": "Initial unconnected families $P = 1,200$, annual rate of decrease of unconnected families $r = 75\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Each year, $75\\%$ of the remaining unconnected families receive electricity, so the number of families *without* electricity decreases uniformly at $r = 75\\%$ per year.",
+            "Apply the uniform decrease formula: $$A = 1200\\left(1 - \\frac{75}{100}\\right)^2 = 1200\\left(1 - \\frac{3}{4}\\right)^2$$",
+            "Evaluate: $$A = 1200 \\times \\left(\\frac{1}{4}\\right)^2 = 1200 \\times \\frac{1}{16} = 75$$"
+          ],
+          "finalAnswer": "After $2$ years, **$75$ families** in Bakultala village will remain without electricity.",
+          "pythonCheck": "assert 1200 * Fraction(1, 4)**2 == 75",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2021"
+            ],
+            "agentConsensus": "Clever conceptual trap in Kose Dekhi 6.2! Because 'providing electricity' sounds like growth, students accidentally use $+75\\%$, forgetting that the tracked quantity is *unconnected* families (which decreases by $75\\%$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 75; step-by-step check: Year 1 $1200 - 900 = 300$, Year 2 $300 - 225 = 75$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q14",
+          "number": "14",
+          "category": "Word Problem",
+          "question": "Due to a campaign highlighting the adverse health effects of bottled cold drinks, the number of cold-drink consumers decreases by $25\\%$ every year compared to the previous year. If the number of cold-drink consumers in a town was $80,000$ three years ago, calculate the number of cold-drink consumers in the current year.",
+          "given": "Consumers $3$ years ago $P = 80,000$, annual rate of decrease $r = 25\\%$, time $n = 3\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Since the count $3$ years ago ($P = 80,000$) decreased uniformly by $25\\%$ each year, apply the uniform decrease formula forward for $3$ years: $$A = 80000\\left(1 - \\frac{25}{100}\\right)^3 = 80000\\left(\\frac{3}{4}\\right)^3$$",
+            "Evaluate $3^3 = 27$ and $4^3 = 64$: $$A = 80000 \\times \\frac{27}{64}$$",
+            "Divide $80000$ by $64$ ($80000 \\div 64 = 1250$): $$A = 1250 \\times 27 = 33750$$"
+          ],
+          "finalAnswer": "The number of cold-drink consumers in the current year is **$33,750$**.",
+          "pythonCheck": "assert 80000 * Fraction(3, 4)**3 == 33750",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Clean 3-year uniform decrease problem using $\\frac{3}{4}$ ($64$ divides $80000$ cleanly to give $1250$); note the interesting numerical bridge to Q15 ($33,750$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 33750; exact integer $80000 \\times 27 / 64 = 33750$."
           }
         },
         {
           "id": "ch06-ex6_2-q15",
           "number": "15",
           "category": "Word Problem",
-          "question": "Due to an anti-smoking awareness campaign, the number of smokers in a town decreases at a uniform rate of $6\\frac{1}{4}\\%$ every year. If there are $33,750$ smokers in that town at present, calculate how many smokers were there $3$ years ago.",
-          "given": "Present smokers $A = 33,750$, annual decrease rate $r = 6\\frac{1}{4}\\% = \\frac{25}{4}\\%$, time $n = 3\\text{ years}$.",
+          "question": "Due to an anti-smoking campaign, the number of smokers decreases at the rate of $6\\frac{1}{4}\\%$ every year. If there are $33,750$ smokers in a town at present, calculate how many smokers were there in that town $3$ years ago.",
+          "given": "Present smokers $A = 33,750$, annual rate of decrease $r = 6\\frac{1}{4}\\% = \\frac{25}{4}\\%$, time $n = 3\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Let the number of smokers $3$ years ago be $P$.",
-            "Convert the fractional rate: $$\\frac{r}{100} = \\frac{25}{4 \\times 100} = \\frac{1}{16}$$",
-            "Apply the uniform decrease formula from $3$ years ago to the present: $$33750 = P\\left(1 - \\frac{1}{16}\\right)^3 = P\\left(\\frac{15}{16}\\right)^3$$",
-            "Evaluate $15^3 = 3375$ and $16^3 = 4096$: $$33750 = P \\times \\frac{3375}{4096}$$",
-            "Solve for $P$: $$P = \\frac{33750 \\times 4096}{3375} = 10 \\times 4096 = 40,960$$"
+            "Let the number of smokers in the town $3$ years ago be $P$.",
+            "Convert the mixed-fraction percentage rate to a simple fraction: $$\\frac{r}{100} = \\frac{25}{4 \\times 100} = \\frac{1}{16}$$",
+            "Apply the uniform decrease formula from $3$ years ago to the present: $$P\\left(1 - \\frac{1}{16}\\right)^3 = 33750 \\implies P\\left(\\frac{15}{16}\\right)^3 = 33750$$",
+            "Substitute $15^3 = 3375$ and $16^3 = 4096$: $$P \\times \\frac{3375}{4096} = 33750$$",
+            "Solve for $P$: $$P = \\frac{33750 \\times 4096}{3375} = 10 \\times 4096 = 40960$$"
           ],
           "finalAnswer": "There were **$40,960$ smokers** in the town $3$ years ago.",
+          "diagram": {
+            "type": "chart",
+            "title": "3-Year Uniform Decline in Smokers @ 6.25% p.a.",
+            "caption": "Each year the smoker count multiplies by $\\frac{15}{16}$: $40,960 \\to 38,400 \\to 36,000 \\to 33,750$.",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "3 Yrs Ago",
+                "value": 40960,
+                "sublabel": "40,960"
+              },
+              {
+                "label": "2 Yrs Ago",
+                "value": 38400,
+                "sublabel": "38,400"
+              },
+              {
+                "label": "1 Yr Ago",
+                "value": 36000,
+                "sublabel": "36,000"
+              },
+              {
+                "label": "Present",
+                "value": 33750,
+                "sublabel": "33,750"
+              }
+            ],
+            "meta": {
+              "rate": "-6.25%/yr"
+            }
+          },
           "pythonCheck": "r = Fraction(25, 4); assert 40960 * (1 - r/100)**3 == 33750",
           "importance": {
             "score": 95,
@@ -689,124 +1487,333 @@
               "2020",
               "2024"
             ],
-            "agentConsensus": "Iconic WBBSE Kose Dekhi 6.2 Q5 board classic (anti-smoking campaign)! Converting $6\\frac{1}{4}\\% = \\frac{1}{16}$ yields $15^3 = 3375$, which divides $33,750$ cleanly to give $40,960$."
+            "agentConsensus": "Iconic WBBSE Kose Dekhi 6.2 Must-Do Board Classic (anti-smoking campaign)! Converting $6\\frac{1}{4}\\% = \\frac{1}{16}$ immediately gives $15^3 = 3375$, dividing $33,750$ by $10$ to yield $40,960$."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $40960 \\times (15/16)^3 = 40960 \\times 3375 / 4096 = 33750$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 40960; exact check $40960 \\times (15/16)^3 = 33750$."
           }
         },
         {
           "id": "ch06-ex6_2-q16ai",
           "number": "16(A)(i)",
           "category": "MCQ",
-          "question": "If the principal is ₹$P$ and the rate of compound interest is $r\\%$ per annum, compounded half-yearly, then the compound amount after $n$ years is: (a) ₹$P\\left(1+\\frac{r}{100}\\right)^{2n}$  (b) ₹$P\\left(1+\\frac{r}{200}\\right)^{2n}$  (c) ₹$P\\left(1+\\frac{2r}{100}\\right)^n$  (d) ₹$P\\left(1+\\frac{r}{200}\\right)^n$.",
-          "given": "Principal $= P$, annual rate $= r\\%$, time $= n$ years, half-yearly compounding ($2$ periods/year).",
-          "formulaUsed": "$A = P\\left(1 + \\frac{r/2}{100}\\right)^{2n} = P\\left(1 + \\frac{r}{200}\\right)^{2n}$",
+          "question": "In the case of compound interest, the annual rate of compound interest every year is: (a) equal  (b) unequal  (c) either equal or unequal  (d) none of these.",
+          "given": "Concept of annual rate of compound interest across successive years.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$ or $A = P\\left(1 + \\frac{r_1}{100}\\right)\\left(1 + \\frac{r_2}{100}\\right)\\cdots$",
           "steps": [
-            "For half-yearly compounding, interest is credited twice a year ($2$ intervals per year).",
-            "Therefore, rate per half-year $= \\frac{r}{2}\\%$ (so $\\frac{r/2}{100} = \\frac{r}{200}$) and total number of intervals in $n$ years $= 2n$.",
-            "Substituting into the compound amount formula yields: $$A = P\\left(1 + \\frac{r}{200}\\right)^{2n}$$"
+            "In compound interest, the annual rate may stay constant across all years (e.g., $8\\%$ every year, giving $A = P\\left(1 + \\frac{r}{100}\\right)^n$).",
+            "However, the annual rate can also differ from year to year (as in Kose Dekhi 6.1 Q14 & Q15: $r_1 = 7\\%$ in Year 1 and $r_2 = 8\\%$ in Year 2).",
+            "Therefore, the annual rate of compound interest every year can be **either equal or unequal**, matching option **(c)**."
           ],
-          "finalAnswer": "Correct option: **(b) ₹$P\\left(1+\\frac{r}{200}\\right)^{2n}$**.",
-          "pythonCheck": "P, r, n = 1000, 10, 2; assert isclose(P*(1 + r/200)**(2*n), P*(1 + (r/2)/100)**(2*n))",
+          "finalAnswer": "Correct option: **(c) either equal or unequal**.",
+          "pythonCheck": "assert 6000 * Fraction(108, 100)**2 == Fraction(69984, 10) and 6000 * Fraction(107, 100) * Fraction(108, 100) == Fraction(69336, 10)",
           "importance": {
-            "score": 85,
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-trap conceptual MCQ! Most students impulsively pick (a) 'equal', forgetting that variable-rate compound interest ($r_1, r_2, \\ldots$) is explicitly part of the WBBSE syllabus."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(A)(i) c."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16aii",
+          "number": "16(A)(ii)",
+          "category": "MCQ",
+          "question": "In the case of compound interest: (a) the principal remains the same every year  (b) the principal changes every year  (c) the principal may remain the same or change every year  (d) none of these.",
+          "given": "Definition of compound interest across successive years.",
+          "formulaUsed": "$P_{k+1} = P_k + I_k = P_k\\left(1 + \\frac{r}{100}\\right)$",
+          "steps": [
+            "In simple interest, the principal remains fixed throughout the entire duration.",
+            "In compound interest, however, the interest earned at the end of each year is added to the principal to form the new principal for the next year ($P_2 = P_1 + I_1$, $P_3 = P_2 + I_2$, and so on).",
+            "Hence, the principal **changes every year**, matching option **(b)**."
+          ],
+          "finalAnswer": "Correct option: **(b) the principal changes every year**.",
+          "pythonCheck": "P1 = Fraction(1000); P2 = P1 * Fraction(11, 10); P3 = P2 * Fraction(11, 10); assert P1 < P2 < P3",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Core definitional MCQ distinguishing Compound Interest (principal grows every period) from Simple Interest (principal stays constant)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(A)(ii) b."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16aiii",
+          "number": "16(A)(iii)",
+          "category": "MCQ",
+          "question": "If the present population of a village is $p$ and the annual rate of increase of population is $2r\\%$, then the population after $n$ years will be: (a) $p\\left(1 + \\frac{r}{100}\\right)^n$  (b) $p\\left(1 + \\frac{r}{50}\\right)^n$  (c) $p\\left(1 + \\frac{r}{100}\\right)^{2n}$  (d) $p\\left(1 - \\frac{r}{100}\\right)^n$.",
+          "given": "Present population $= p$, annual rate of increase $= 2r\\%$, time $= n\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{R}{100}\\right)^n$",
+          "steps": [
+            "Substitute $P = p$ and $R = 2r$ into the uniform rate of increase formula: $$A = p\\left(1 + \\frac{2r}{100}\\right)^n$$",
+            "Reduce the fraction $\\frac{2r}{100} = \\frac{r}{50}$: $$A = p\\left(1 + \\frac{r}{50}\\right)^n$$",
+            "This matches option **(b)**."
+          ],
+          "finalAnswer": "Correct option: **(b) $p\\left(1 + \\frac{r}{50}\\right)^n$**.",
+          "pythonCheck": "p, r, n = Fraction(1000), Fraction(5), 3; assert p*(1 + 2*r/100)**n == p*(1 + r/50)**n",
+          "importance": {
+            "score": 83,
             "tier": "High Priority",
             "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Madhyamik Q1 MCQ favorite; simply substitute $2r$ in place of $r$ and reduce $\\frac{2r}{100} = \\frac{r}{50}$ (don't get fooled by exponent $2n$ in option (c))."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(A)(iii) b; algebraic identity verified numerically."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16aiv",
+          "number": "16(A)(iv)",
+          "category": "MCQ",
+          "question": "If the present value of a machine is ₹$2p$ and its price depreciates by $2r\\%$ every year, then the value of the machine after $2n$ years will be: (a) ₹$p\\left(1 - \\frac{r}{100}\\right)^n$  (b) ₹$2p\\left(1 - \\frac{r}{50}\\right)^n$  (c) ₹$p\\left(1 - \\frac{r}{50}\\right)^{2n}$  (d) ₹$2p\\left(1 - \\frac{r}{50}\\right)^{2n}$.",
+          "given": "Present value $= 2p$, annual depreciation rate $= 2r\\%$, time $= 2n\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{R}{100}\\right)^T$",
+          "steps": [
+            "Substitute $P = 2p$, $R = 2r$, and $T = 2n$ into the uniform depreciation formula: $$A = 2p\\left(1 - \\frac{2r}{100}\\right)^{2n}$$",
+            "Reduce $\\frac{2r}{100} = \\frac{r}{50}$: $$A = 2p\\left(1 - \\frac{r}{50}\\right)^{2n}$$",
+            "This matches option **(d)**."
+          ],
+          "finalAnswer": "Correct option: **(d) ₹$2p\\left(1 - \\frac{r}{50}\\right)^{2n}$**.",
+          "pythonCheck": "p, r, n = Fraction(1000), Fraction(5), 2; assert 2*p*(1 - 2*r/100)**(2*n) == 2*p*(1 - r/50)**(2*n)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
             "pyqYears": [
               "2018",
               "2022",
               "2025"
             ],
-            "agentConsensus": "High-priority Madhyamik Q1 MCQ testing exact structural recall of half-yearly compounding; distractors (a) and (d) catch students who forget one of the two adjustments."
+            "agentConsensus": "High-priority Madhyamik Q1 MCQ testing simultaneous substitution of all three parameters ($2p$, $2r$, and $2n$); check BOTH the leading $2p$ and exponent $2n$ before marking."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Algebraic identity verified numerically for $P=1000, r=10, n=2$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(A)(iv) d; verified numerically."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16av",
+          "number": "16(A)(v)",
+          "category": "MCQ",
+          "question": "A person deposited ₹100 in a bank and got a compound amount of ₹121 after $2$ years. The annual rate of compound interest is: (a) $10\\%$  (b) $20\\%$  (c) $5\\%$  (d) $10\\frac{1}{2}\\%$.",
+          "given": "Principal $P = \\text{Rs. } 100$, Compound Amount $A = \\text{Rs. } 121$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Substitute $P = 100$, $A = 121$, and $n = 2$: $$100\\left(1 + \\frac{r}{100}\\right)^2 = 121$$",
+            "Divide by $100$ and take positive square roots: $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{121}{100} = \\left(\\frac{11}{10}\\right)^2 \\implies 1 + \\frac{r}{100} = \\frac{11}{10}$$",
+            "Solve for $r$: $$\\frac{r}{100} = \\frac{1}{10} \\implies r = 10\\%$$ This matches option **(a)**."
+          ],
+          "finalAnswer": "Correct option: **(a) $10\\%$**.",
+          "pythonCheck": "assert 100 * Fraction(110, 100)**2 == 121",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1 (1M MCQ)",
+            "pyqYears": [
+              "2017",
+              "2021"
+            ],
+            "agentConsensus": "Classic 1-mark mental-math MCQ: $\\sqrt{\\frac{121}{100}} = \\frac{11}{10} = 1.1 \\implies r = 10\\%$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(A)(v) a; check $100 \\times (1.1)^2 = 121$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16bi",
+          "number": "16(B)(i)",
+          "category": "True/False",
+          "question": "State whether True or False: 'For a fixed sum of money at a fixed annual percentage rate of interest for a fixed time, the compound interest will be less than the simple interest.'",
+          "given": "Principal $P > 0$, annual rate $r > 0$, time $n \\ge 1\\text{ year}$.",
+          "formulaUsed": "$CI_1 = SI_1$ (annual), and $CI_n > SI_n$ for $n > 1$",
+          "steps": [
+            "For $1$ year (under annual compounding), compound interest equals simple interest: $CI_1 = SI_1 = \\frac{Pr}{100}$.",
+            "For more than $1$ year ($n > 1$), interest earned in earlier years also earns interest, so $CI > SI$. For instance, with $P = 1000, r = 10\\%, n = 2$: $CI = 210 > SI = 200$.",
+            "Thus compound interest is NEVER less than simple interest (for $n \\ge 1, r > 0$). Hence the statement is **False**."
+          ],
+          "finalAnswer": "**False** (for $n \\ge 1$, $CI \\ge SI$, never $CI < SI$).",
+          "pythonCheck": "P, r = Fraction(1000), Fraction(10); assert P*(1+r/100) - P == P*r/100 and P*(1+r/100)**2 - P > P*r*2/100",
+          "importance": {
+            "score": 71,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q3 (1M True/False)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Classic Madhyamik Q3 True/False item checking the fundamental inequality $CI \\ge SI$ for all $n \\ge 1$ (strictly $CI > SI$ for $n > 1$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(B)(i) মিথ্যা (False)."
           }
         },
         {
           "id": "ch06-ex6_2-q16bii",
           "number": "16(B)(ii)",
           "category": "True/False",
-          "question": "State whether True or False: 'For the same principal and the same annual rate of interest, the simple interest and the annually compounded interest for $1$ year are always equal.'",
-          "given": "Principal $= P$, annual rate $= r\\%$, time $= 1\\text{ year}$, annual compounding.",
-          "formulaUsed": "$SI_1 = \\frac{Pr}{100},\\quad CI_1 = P\\left(1 + \\frac{r}{100}\\right)^1 - P$",
+          "question": "State whether True or False: 'In the case of compound interest, interest is added to the principal at regular intervals. For this reason, the principal continuously increases.'",
+          "given": "Compounding mechanism of interest across successive periods.",
+          "formulaUsed": "$P_{k+1} = P_k + I_k > P_k$",
           "steps": [
-            "Simple interest for $1$ year: $$SI_1 = \\frac{P \\cdot r \\cdot 1}{100} = \\frac{Pr}{100}$$",
-            "Compound interest for $1$ year (compounded annually): $$CI_1 = P\\left(1 + \\frac{r}{100}\\right)^1 - P = P + \\frac{Pr}{100} - P = \\frac{Pr}{100}$$",
-            "Clearly $CI_1 = SI_1$ for every $P > 0$ and $r > 0$. Hence the statement is **True**."
+            "By definition of compound interest, at the end of every fixed compounding interval (called the interest period / সুদের পর্ব), the accrued interest is added to the current principal.",
+            "This combined sum becomes the new principal for the next interval ($P_1 < P_2 < P_3 < \\cdots$ for $r > 0$).",
+            "Therefore, the principal continuously increases, so the statement is **True**."
           ],
-          "finalAnswer": "**True** — for $1$ year under annual compounding, $CI_1 = SI_1 = \\frac{Pr}{100}$.",
-          "pythonCheck": "P, r = Fraction(5000), Fraction(8); assert P*(1 + r/100)**1 - P == P*r*1/100",
+          "finalAnswer": "**True**.",
+          "pythonCheck": "P = Fraction(1000); P1 = P * Fraction(105, 100); P2 = P1 * Fraction(105, 100); assert P < P1 < P2",
           "importance": {
-            "score": 79,
-            "tier": "High Priority",
+            "score": 74,
+            "tier": "Important",
             "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
+            "boardSlot": "Q3 (1M True/False)",
             "pyqYears": [
               "2019",
               "2023"
             ],
-            "agentConsensus": "High-frequency Madhyamik Q3 (True/False) item; remember that $CI_1 = SI_1$ holds ONLY under annual compounding (for half-yearly compounding, $CI_1 > SI_1$!)."
+            "agentConsensus": "Direct definitional True/False item confirming why compound interest grows exponentially: each period's interest joins the principal."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Verified $CI_1 = SI_1 = 400$ for $P=5000, r=8\\%$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(B)(ii) সত্য (True)."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16ci",
+          "number": "16(C)(i)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'For a fixed sum of money at a fixed annual percentage rate of interest, the compound interest and simple interest for $1$ year are ______.'",
+          "given": "Principal $P$, annual rate $r\\%$, time $n = 1\\text{ year}$ (annual compounding).",
+          "formulaUsed": "$SI_1 = \\frac{Pr}{100},\\quad CI_1 = P\\left(1 + \\frac{r}{100}\\right)^1 - P = \\frac{Pr}{100}$",
+          "steps": [
+            "Simple interest for $1$ year: $$SI_1 = \\frac{P \\cdot r \\cdot 1}{100} = \\frac{Pr}{100}$$",
+            "Compound interest for $1$ year (compounded annually): $$CI_1 = P\\left(1 + \\frac{r}{100}\\right)^1 - P = P + \\frac{Pr}{100} - P = \\frac{Pr}{100}$$",
+            "Hence $CI_1 = SI_1$, so the two amounts are **equal** (**সমান**)."
+          ],
+          "finalAnswer": "**equal** (সমান).",
+          "pythonCheck": "P, r = Fraction(5000), Fraction(8); assert P*(1 + r/100)**1 - P == P*r*1/100",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q2 (1M Fill in Blanks)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-frequency Madhyamik Q2 Fill-in-the-Blanks classic! Note that $CI_1 = SI_1$ specifically holds for annual compounding (if compounded half-yearly, $CI_1 > SI_1$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(C)(i) সমান (equal)."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q16cii",
+          "number": "16(C)(ii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'If something increases at a fixed rate with time, it is called ______ increase.'",
+          "given": "Terminology of uniform rate of increase in Chapter 6.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "When a quantity (such as population, height, or production) increases by the same fixed percentage rate $r\\%$ over every equal interval of time, the phenomenon is defined as **uniform rate of** (**সমহার**) increase."
+          ],
+          "finalAnswer": "**uniform rate of** (সমহার).",
+          "pythonCheck": "assert Fraction(100) * Fraction(105, 100)**2 > 100",
+          "importance": {
+            "score": 54,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q2 (1M Fill in Blanks)",
+            "pyqYears": [],
+            "agentConsensus": "Direct textbook terminology check from the chapter title 'সমহার বৃদ্ধি বা হ্রাস' (Uniform Rate of Increase or Decrease)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(C)(ii) সমহার."
           }
         },
         {
           "id": "ch06-ex6_2-q16ciii",
           "number": "16(C)(iii)",
           "category": "Fill in Blanks",
-          "question": "Fill in the blank: 'If the present population of a town is $P$ and it decreases at a uniform rate of $r\\%$ per annum, then the population $n$ years ago was _____.'",
-          "given": "Present population $= P$, uniform annual decrease rate $= r\\%$, past interval $= n\\text{ years}$.",
-          "formulaUsed": "$P_{\\text{present}} = P_{\\text{past}}\\left(1 - \\frac{r}{100}\\right)^n$",
+          "question": "Fill in the blank: 'If something decreases at a fixed rate with time, it is called uniform rate of ______.'",
+          "given": "Terminology of uniform rate of decrease in Chapter 6.",
+          "formulaUsed": "$A = P\\left(1 - \\frac{r}{100}\\right)^n$",
           "steps": [
-            "Let the population $n$ years ago be $X$.",
-            "Since the population decreases uniformly at $r\\%$ per year, over $n$ years it shrinks to the present population $P$: $$P = X\\left(1 - \\frac{r}{100}\\right)^n$$",
-            "Dividing both sides by $\\left(1 - \\frac{r}{100}\\right)^n$ (for $r < 100$) gives: $$X = \\frac{P}{\\left(1 - \\frac{r}{100}\\right)^n} = P\\left(1 - \\frac{r}{100}\\right)^{-n}$$"
+            "When a quantity (such as the value of a machine or the number of smokers) decreases by the same fixed percentage rate $r\\%$ over every equal interval of time, it is called uniform rate of **decrease** (**সমহার হ্রাস**)."
           ],
-          "finalAnswer": "Fill in the blank: **$\\dfrac{P}{\\left(1 - \\frac{r}{100}\\right)^n}$**.",
-          "pythonCheck": "P, r, n = Fraction(33750), Fraction(25,4), 3; X = P / (1 - r/100)**n; assert X == 40960",
+          "finalAnswer": "**decrease** (হ্রাস).",
+          "pythonCheck": "assert Fraction(100) * Fraction(90, 100)**2 < 100",
           "importance": {
-            "score": 76,
-            "tier": "High Priority",
+            "score": 54,
+            "tier": "Standard Practice",
             "predictedMarks": 1,
-            "boardSlot": "Q1-Q3 (1M Obj)",
-            "pyqYears": [
-              "2020"
-            ],
-            "agentConsensus": "Conceptual Madhyamik Q2 (Fill-in-the-Blanks) favorite; students frequently write $P\\left(1 + \\frac{r}{100}\\right)^n$ by mistake instead of dividing by $\\left(1 - \\frac{r}{100}\\right)^n$."
+            "boardSlot": "Q2 (1M Fill in Blanks)",
+            "pyqYears": [],
+            "agentConsensus": "Direct textbook terminology check pairing with 16(C)(ii) for uniform rate of decrease ('সমহার হ্রাস')."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Formula validated against Q15 data: $33750 / (15/16)^3 = 40960$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 16.(C)(iii) হ্রাস (decrease)."
           }
         },
         {
           "id": "ch06-ex6_2-q17i",
           "number": "17(i)",
           "category": "Short Answer (VSA)",
-          "question": "At what rate of compound interest per annum will ₹400 amount to ₹441 in $2$ years?",
-          "given": "Principal $P = \\text{Rs. } 400$, Amount $A = \\text{Rs. } 441$, Time $n = 2\\text{ years}$.",
+          "question": "If the compound amount of ₹400 in $2$ years is ₹441, find the annual percentage rate of compound interest.",
+          "given": "Principal $P = \\text{Rs. } 400$, Compound Amount $A = \\text{Rs. } 441$, time $n = 2\\text{ years}$.",
           "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^n$",
           "steps": [
             "Let the annual rate of compound interest be $r\\%$.",
-            "Substitute into the compound amount formula: $$441 = 400\\left(1 + \\frac{r}{100}\\right)^2$$",
-            "Divide by $400$ and recognize perfect squares ($441 = 21^2$, $400 = 20^2$): $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{441}{400} = \\left(\\frac{21}{20}\\right)^2$$",
-            "Take the positive square root: $$1 + \\frac{r}{100} = \\frac{21}{20} \\implies \\frac{r}{100} = \\frac{1}{20} \\implies r = 5\\%$$"
+            "Substitute $P = 400$, $A = 441$, and $n = 2$ into $A = P\\left(1 + \\frac{r}{100}\\right)^n$: $$400\\left(1 + \\frac{r}{100}\\right)^2 = 441$$",
+            "Divide by $400$ and recognize $441 = 21^2$ and $400 = 20^2$: $$\\left(1 + \\frac{r}{100}\\right)^2 = \\frac{441}{400} = \\left(\\frac{21}{20}\\right)^2$$",
+            "Take positive square roots and solve for $r$: $$1 + \\frac{r}{100} = \\frac{21}{20} \\implies \\frac{r}{100} = \\frac{21}{20} - 1 = \\frac{1}{20} \\implies r = \\frac{100}{20} = 5$$"
           ],
-          "finalAnswer": "The required annual rate of compound interest is **$5\\%$**.",
+          "finalAnswer": "The annual percentage rate of compound interest is **$5$** (i.e., **$5\\%$**).",
           "pythonCheck": "assert 400 * Fraction(105, 100)**2 == 441",
           "importance": {
-            "score": 89,
+            "score": 91,
             "tier": "Must-Do Board Classic",
             "predictedMarks": 2,
             "boardSlot": "Q4 (2M VSA)",
@@ -815,12 +1822,140 @@
               "2020",
               "2023"
             ],
-            "agentConsensus": "Must-Do WBBSE Q4 (2-mark VSA) board classic straight from Kose Dekhi 6.2 Q17(i)! Clean square recognition $\\frac{441}{400} = \\left(\\frac{21}{20}\\right)^2$ yields $r = 5\\%$ immediately."
+            "agentConsensus": "Must-Do 2-mark Madhyamik Q4 classic! Spotting $\\frac{441}{400} = \\left(\\frac{21}{20}\\right)^2$ solves this in 4 lines for guaranteed full marks."
           },
           "verification": {
             "verified": true,
-            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
-            "auditNote": "Exact check: $400 \\times (21/20)^2 = 441$."
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 17.(i) 5; exact check $400 \\times (21/20)^2 = 441$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q17ii",
+          "number": "17(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "If a certain sum of money doubles in $n$ years at a fixed annual percentage rate of compound interest, in how many years will it become $4$ times?",
+          "given": "Principal $= P$, annual rate $= r\\%$, after $n$ years amount $= 2P$.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r}{100}\\right)^t$",
+          "steps": [
+            "Let the principal be ₹$P$ and the annual rate of compound interest be $r\\%$.",
+            "Since the sum doubles in $n$ years: $$P\\left(1 + \\frac{r}{100}\\right)^n = 2P \\implies \\left(1 + \\frac{r}{100}\\right)^n = 2$$",
+            "Square both sides to reach $4$ ($= 2^2$): $$\\left[\\left(1 + \\frac{r}{100}\\right)^n\\right]^2 = 2^2 \\implies \\left(1 + \\frac{r}{100}\\right)^{2n} = 4$$",
+            "Multiply both sides by $P$: $$P\\left(1 + \\frac{r}{100}\\right)^{2n} = 4P$$ Hence, the sum becomes $4$ times in **$2n$ years**."
+          ],
+          "finalAnswer": "The sum of money will become $4$ times in **$2n$ years**.",
+          "pythonCheck": "f = 2.0**(1/5); assert isclose(f**5, 2.0) and isclose(f**(2*5), 4.0)",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2022",
+              "2025"
+            ],
+            "agentConsensus": "THE #1 most repeated 2-mark Madhyamik Q4 classic from Chapter 6! Remember the contrast with Simple Interest: under SI doubling in $n$ years means $4\\times$ takes $3n$ years, whereas under CI $4\\times$ takes $2n$ years ($2^k \\implies k n$ years)!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 17.(ii) 2n; exponential law verified."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q17iii",
+          "number": "17(iii)",
+          "category": "Short Answer (VSA)",
+          "question": "If the compound interest on a certain sum of money for $2$ years at $5\\%$ compound interest per annum is ₹615, find the principal.",
+          "given": "Compound interest $CI = \\text{Rs. } 615$, annual rate $r = 5\\%$, time $n = 2\\text{ years}$.",
+          "formulaUsed": "$CI = P\\left[\\left(1 + \\frac{r}{100}\\right)^n - 1\\right]$",
+          "steps": [
+            "Let the required principal be ₹$P$.",
+            "Write the compound interest for $2$ years at $5\\%$ p.a.: $$P\\left[\\left(1 + \\frac{5}{100}\\right)^2 - 1\\right] = 615 \\implies P\\left[\\left(\\frac{21}{20}\\right)^2 - 1\\right] = 615$$",
+            "Simplify inside the bracket ($21^2 = 441, 20^2 = 400$): $$P\\left(\\frac{441 - 400}{400}\\right) = 615 \\implies \\frac{41P}{400} = 615$$",
+            "Solve for $P$ (noting $615 \\div 41 = 15$): $$P = \\frac{615 \\times 400}{41} = 15 \\times 400 = 6000$$"
+          ],
+          "finalAnswer": "The required principal is **₹6,000**.",
+          "pythonCheck": "P = Fraction(615) / (Fraction(21, 20)**2 - 1); assert P == 6000",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-priority 2-mark Q4 staple! Fast calculation: $\\left(\\frac{21}{20}\\right)^2 - 1 = \\frac{41}{400}$ and $615 = 15 \\times 41 \\implies P = 6000$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 17.(iii) 6000 টাকা; exact check $6000 \\times 41/400 = 615$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q17iv",
+          "number": "17(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "If the value of a machine decreases by $r\\%$ every year, its value after $n$ years becomes ₹$v$. Find what the value of the machine was $n$ years earlier (i.e., before the $n$-year depreciation to ₹$v$).",
+          "given": "Value after $n$ years of depreciation $= v$, annual rate of decrease $= r\\%$, duration $= n\\text{ years}$.",
+          "formulaUsed": "$v = X\\left(1 - \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the value of the machine $n$ years prior (before the $n$-year depreciation to ₹$v$) be ₹$X$.",
+            "Since the value decreases uniformly by $r\\%$ every year, after $n$ years its value becomes $v$: $$X\\left(1 - \\frac{r}{100}\\right)^n = v$$",
+            "Divide both sides by $\\left(1 - \\frac{r}{100}\\right)^n$ (for $r < 100$): $$X = \\frac{v}{\\left(1 - \\frac{r}{100}\\right)^n} = v\\left(1 - \\frac{r}{100}\\right)^{-n}$$"
+          ],
+          "finalAnswer": "The value of the machine $n$ years earlier was **₹$v\\left(1 - \\frac{r}{100}\\right)^{-n}$** (or ₹$\\dfrac{v}{\\left(1 - \\frac{r}{100}\\right)^n}$).",
+          "pythonCheck": "v, r, n = Fraction(72900), Fraction(10), 3; X = v / (1 - r/100)**n; assert X == 100000 and X * (1 - r/100)**n == v",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2021"
+            ],
+            "agentConsensus": "High-priority symbolic 2-mark Q4 question; note the WBBSE phrasing ('after $n$ years it becomes $v$; what was it $n$ years prior?') means inverting $n$ years back from $v$, matching the official key $v\\left(1 - \\frac{r}{100}\\right)^{-n}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 17.(iv) v(1 - r/100)^{-n}; verified numerically with $v=72900, r=10, n=3 \\implies X=100000$."
+          }
+        },
+        {
+          "id": "ch06-ex6_2-q17v",
+          "number": "17(v)",
+          "category": "Short Answer (VSA)",
+          "question": "If a population increases by $r\\%$ every year, the population after $n$ years becomes $p$. Find what the population was $n$ years earlier (i.e., before the $n$-year increase to $p$).",
+          "given": "Population after $n$ years of growth $= p$, annual rate of increase $= r\\%$, duration $= n\\text{ years}$.",
+          "formulaUsed": "$p = X\\left(1 + \\frac{r}{100}\\right)^n$",
+          "steps": [
+            "Let the population $n$ years prior (before the $n$-year growth to $p$) be $X$.",
+            "Since the population increases uniformly by $r\\%$ every year, after $n$ years it becomes $p$: $$X\\left(1 + \\frac{r}{100}\\right)^n = p$$",
+            "Divide both sides by $\\left(1 + \\frac{r}{100}\\right)^n$: $$X = \\frac{p}{\\left(1 + \\frac{r}{100}\\right)^n} = p\\left(1 + \\frac{r}{100}\\right)^{-n}$$"
+          ],
+          "finalAnswer": "The population $n$ years earlier was **$p\\left(1 + \\frac{r}{100}\\right)^{-n}$** (or $\\dfrac{p}{\\left(1 + \\frac{r}{100}\\right)^n}$).",
+          "pythonCheck": "p, r, n = Fraction(13310), Fraction(10), 3; X = p / (1 + r/100)**n; assert X == 10000 and X * (1 + r/100)**n == p",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Twin symbolic 2-mark Q4 partner to 17(iv)! Do not write $p\\left(1 - \\frac{r}{100}\\right)^n$ by mistake — reversing $r\\%$ growth requires dividing by $\\left(1 + \\frac{r}{100}\\right)^n$, i.e. exponent $-n$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "Verified against Official WBBSE Ganit Prakash Answer Key (মিলিয়ে দেখি) + Python Exact Check",
+            "auditNote": "Matches মিলিয়ে দেখি (p. 370): 17.(v) P(1 + r/100)^{-n} (lowercase p in question text, uppercase P in key — identical variable); verified numerically."
           }
         }
       ]

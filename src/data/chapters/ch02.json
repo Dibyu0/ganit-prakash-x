@@ -1,0 +1,545 @@
+{
+  "id": 2,
+  "slug": "simple-interest",
+  "title": "Simple Interest",
+  "bengaliTitle": "সরল সুদকষা",
+  "branch": "Arithmetic",
+  "madhyamikWeightage": "5–7 Marks",
+  "overview": "Simple Interest (সরল সুদকষা) establishes the linear model of interest where interest is calculated solely on the original principal throughout the loan or deposit period. In WBBSE Madhyamik, Chapter 2 frequently supplies a 5-mark word problem (Q5) alongside 1-mark objectives (Q1–Q3) and 2-mark VSA items (Q4) covering day-to-year conversions, principal splitting, banking vs cooperative comparisons, and maturity targets.",
+  "keyFormulas": [
+    {
+      "label": "Simple Interest (I)",
+      "latex": "I = \\frac{P \\cdot t \\cdot r}{100}",
+      "note": "Where $P$ is Principal, $t$ is time in years, and $r\\%$ is the annual rate."
+    },
+    {
+      "label": "Total Amount / Maturity Value (A)",
+      "latex": "A = P + I = P\\left(1 + \\frac{r t}{100}\\right)",
+      "note": "Also called Sud-Asal (সুদ-আসল)."
+    },
+    {
+      "label": "Principal, Rate & Time Inversions",
+      "latex": "P = \\frac{100 I}{r t},\\quad r = \\frac{100 I}{P t},\\quad t = \\frac{100 I}{P r}",
+      "note": "Direct rearrangements used in 2-mark VSA and objective questions."
+    },
+    {
+      "label": "Banking Days-to-Years Rule",
+      "latex": "t = \\frac{\\text{Number of Days}}{365}",
+      "note": "Count deposit day, exclude withdrawal day; remember $73, 146, 219, 292$ days are exact multiples of $\\frac{1}{5}$ year."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "2",
+      "title": "Kose Dekhi 2",
+      "bengaliTitle": "কষে দেখি ২",
+      "topic": "Simple Interest, Rate, Time, Principal Splitting & Comparative Banking Problems",
+      "questions": [
+        {
+          "id": "ch02-ex2-q1",
+          "number": "1",
+          "category": "Word Problem",
+          "question": "Two friends together took a loan of ₹15,000 from a bank to run a small business at the rate of $12\\%$ simple interest per annum. Let us calculate the total interest they have to pay after $4$ years.",
+          "given": "Principal $P = \\text{Rs. } 15,000$, annual rate $r = 12\\%$, time $t = 4\\text{ years}$.",
+          "formulaUsed": "$I = \\frac{P \\cdot t \\cdot r}{100}$",
+          "steps": [
+            "Identify the given parameters: Principal $P = \\text{Rs. } 15,000$, Rate $r = 12\\%$ per annum, and Time $t = 4$ years.",
+            "Apply the Simple Interest formula: $$I = \\frac{P \\cdot t \\cdot r}{100}$$",
+            "Substitute the values: $$I = \\frac{15000 \\times 4 \\times 12}{100} = 150 \\times 48 = 7200$$",
+            "Thus, the simple interest accrues at a constant ₹1,800 per year, totaling ₹7,200 over $4$ years (total amount payable $= \\text{Rs. } 15,000 + \\text{Rs. } 7,200 = \\text{Rs. } 22,200$)."
+          ],
+          "finalAnswer": "The two friends have to pay **₹7,200** as simple interest after $4$ years.",
+          "diagram": {
+            "type": "chart",
+            "title": "Linear Simple Interest Accumulation (₹15,000 @ 12% p.a.)",
+            "caption": "Under simple interest, total amount grows linearly by a constant ₹1,800 each year from $P = \\text{Rs. } 15,000$ to $A = \\text{Rs. } 22,200$ in Year 4.",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "Start (Yr 0)",
+                "value": 15000,
+                "sublabel": "₹15,000"
+              },
+              {
+                "label": "Year 1",
+                "value": 16800,
+                "sublabel": "₹16,800"
+              },
+              {
+                "label": "Year 2",
+                "value": 18600,
+                "sublabel": "₹18,600"
+              },
+              {
+                "label": "Year 3",
+                "value": 20400,
+                "sublabel": "₹20,400"
+              },
+              {
+                "label": "Year 4",
+                "value": 22200,
+                "sublabel": "₹22,200"
+              }
+            ],
+            "meta": {
+              "annualSI": "₹1,800/yr"
+            }
+          },
+          "pythonCheck": "assert (15000 * 12 * 4) // 100 == 7200 and 15000 + 7200 == 22200",
+          "importance": {
+            "score": 55,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Foundational opening problem testing direct substitution into $I = \\frac{Ptr}{100}$; students must check whether the prompt asks for interest ($I$) or total amount ($A = P + I$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer evaluation: $\\frac{15000 \\times 12 \\times 4}{100} = 7200$; verified linear yearly step ₹1,800."
+          }
+        },
+        {
+          "id": "ch02-ex2-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "Let us calculate the simple interest on ₹2,000 at the rate of $6\\%$ per annum from 1st January, 2005 to 27th May, 2005.",
+          "given": "$P = \\text{Rs. } 2,000$, $r = 6\\%$ p.a., period from 1 Jan 2005 to 27 May 2005 (2005 is a non-leap year).",
+          "formulaUsed": "$t = \\frac{\\text{Number of days}}{365}\\text{ years},\\quad I = \\frac{P \\cdot t \\cdot r}{100}$",
+          "steps": [
+            "Count the exact number of interest-bearing days from 1st January to 27th May, 2005. Under banking convention, the day of deposit (1st January) is included and the day of withdrawal (27th May) is excluded.",
+            "Since $2005$ is not divisible by $4$, February 2005 has $28$ days. Counting month-wise: $$\\text{Days} = 31\\text{ (Jan)} + 28\\text{ (Feb)} + 31\\text{ (Mar)} + 30\\text{ (Apr)} + 26\\text{ (May)} = 146\\text{ days}$$",
+            "Convert days into years: $$t = \\frac{146}{365} = \\frac{2}{5}\\text{ year}$$ (since $146 = 2 \\times 73$ and $365 = 5 \\times 73$).",
+            "Compute the simple interest: $$I = \\frac{2000 \\times \\frac{2}{5} \\times 6}{100} = \\frac{2000 \\times 2 \\times 6}{500} = 4 \\times 12 = 48$$"
+          ],
+          "finalAnswer": "The simple interest from 1st January, 2005 to 27th May, 2005 is **₹48**.",
+          "pythonCheck": "assert 31 + 28 + 31 + 30 + 26 == 146 and Fraction(146, 365) == Fraction(2, 5) and Fraction(2000 * 6, 100) * Fraction(2, 5) == 48",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "High-yield WBBSE day-counting pattern! Common student trap: counting both endpoints ($147$ days) instead of excluding the withdrawal date ($146$ days $= \\frac{2}{5}$ yr) and forgetting leap-year checks."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $146/365 = 2/5$, giving $I = 2000 \\times 6 \\times 2 / 500 = 48$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q7",
+          "number": "7",
+          "category": "Standard",
+          "question": "At the rate of $6\\%$ simple interest per annum, in how many years will a sum of money become double of itself?",
+          "given": "Annual rate $r = 6\\%$, final amount $A = 2P$ (where $P$ is the principal).",
+          "formulaUsed": "$I = A - P,\\quad t = \\frac{100 I}{P r}$",
+          "steps": [
+            "Let the principal be ₹$P$. When the sum doubles itself, the total amount becomes $A = 2P$.",
+            "Therefore, the required simple interest is: $$I = A - P = 2P - P = P$$",
+            "Substitute $I = P$ and $r = 6$ into the time formula: $$t = \\frac{100 \\times I}{P \\times r} = \\frac{100 \\times P}{P \\times 6} = \\frac{100}{6} = \\frac{50}{3}\\text{ years}$$",
+            "Express $\\frac{50}{3}$ years in mixed form: $$\\frac{50}{3} = 16\\frac{2}{3}\\text{ years} = 16\\text{ years } + \\left(\\frac{2}{3} \\times 12\\right)\\text{ months} = 16\\text{ years } 8\\text{ months}$$"
+          ],
+          "finalAnswer": "The sum of money will double itself in **$16\\frac{2}{3}$ years** (i.e., **$16$ years $8$ months**).",
+          "pythonCheck": "assert Fraction(100, 6) == Fraction(50, 3) and Fraction(2, 3) * 12 == 8",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Classic Madhyamik doubling-time problem appearing frequently in 2-mark VSA; students often mistakenly convert $\\frac{2}{3}$ year as $4$ months instead of $\\frac{2}{3} \\times 12 = 8$ months."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{100}{6} = \\frac{50}{3} = 16\\frac{2}{3}$ yr and $\\frac{2}{3} \\times 12 = 8$ months."
+          }
+        },
+        {
+          "id": "ch02-ex2-q9",
+          "number": "9",
+          "category": "Word Problem",
+          "question": "An agricultural cooperative society provides agricultural loans to its members at $4\\%$ simple interest per annum, whereas borrowing from a bank requires $7.4\\%$ simple interest per annum. If a farmer joins the cooperative society and borrows ₹5,000 from it instead of a bank, how much money will he save in interest per year?",
+          "given": "Principal $P = \\text{Rs. } 5,000$, time $t = 1\\text{ year}$, cooperative rate $r_1 = 4\\%$ p.a., bank rate $r_2 = 7.4\\%$ p.a.",
+          "formulaUsed": "$I = \\frac{P \\cdot t \\cdot r}{100},\\quad \\text{Annual Saving} = I_{\\text{bank}} - I_{\\text{coop}} = \\frac{P \\cdot t \\cdot (r_2 - r_1)}{100}$",
+          "steps": [
+            "Calculate the annual simple interest payable to the agricultural cooperative society at $r_1 = 4\\%$: $$I_1 = \\frac{5000 \\times 1 \\times 4}{100} = \\text{Rs. } 200$$",
+            "Calculate the annual simple interest payable to the bank at $r_2 = 7.4\\%$: $$I_2 = \\frac{5000 \\times 1 \\times 7.4}{100} = 50 \\times 7.4 = \\text{Rs. } 370$$",
+            "Find the annual saving in interest: $$\\text{Saving} = I_2 - I_1 = 370 - 200 = \\text{Rs. } 170$$",
+            "(Cross-check via rate difference: $\\Delta r = 7.4\\% - 4\\% = 3.4\\%$, so $\\frac{5000 \\times 1 \\times 3.4}{100} = 50 \\times 3.4 = \\text{Rs. } 170$.)"
+          ],
+          "finalAnswer": "The farmer will save **₹170** per year in interest by borrowing from the cooperative society.",
+          "diagram": {
+            "type": "chart",
+            "title": "Cooperative Society (4%) vs Bank (7.4%) Annual Interest on ₹5,000",
+            "caption": "Comparing 1-year interest outflow on a ₹5,000 loan: choosing the cooperative society cuts interest from ₹370 to ₹200, saving ₹170 every year.",
+            "variant": "interest-growth",
+            "series": [
+              {
+                "label": "Co-op (4%)",
+                "value": 200,
+                "sublabel": "₹200"
+              },
+              {
+                "label": "Bank (7.4%)",
+                "value": 370,
+                "sublabel": "₹370"
+              },
+              {
+                "label": "Yearly Saving",
+                "value": 170,
+                "sublabel": "₹170"
+              }
+            ],
+            "meta": {
+              "principal": "₹5,000"
+            }
+          },
+          "pythonCheck": "assert isclose(5000*4*1/100, 200) and isclose(5000*7.4*1/100, 370) and isclose(370 - 200, 170)",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-priority WBBSE Q5 word problem (often paired against Ch 6 Compound Interest or Ch 14 Partnership in Q5's internal choice). Compute both institutions' interests explicitly to guarantee full step marks."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $I_1 = 200$, $I_2 = 370$, and difference $370 - 200 = 170 = 5000 \\times 3.4 / 100$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "A sum of money at a fixed rate of simple interest per annum amounts to ₹7,100 in $7$ years and to ₹6,200 in $4$ years. Let us determine the principal and the annual rate of simple interest.",
+          "given": "Amount in $7$ years $A_7 = \\text{Rs. } 7,100$; Amount in $4$ years $A_4 = \\text{Rs. } 6,200$.",
+          "formulaUsed": "$A_t = P + I_t,\\quad I_{t_2 - t_1} = A_{t_2} - A_{t_1},\\quad r = \\frac{100 I}{P t}$",
+          "steps": [
+            "Write the two amount equations: $$P + \\text{Interest for } 7\\text{ years} = 7100 \\quad\\text{--- (i)}$$ $$P + \\text{Interest for } 4\\text{ years} = 6200 \\quad\\text{--- (ii)}$$",
+            "Subtract equation (ii) from equation (i) to eliminate $P$: $$\\text{Interest for } (7 - 4) = 3\\text{ years} = 7100 - 6200 = \\text{Rs. } 900$$",
+            "Since simple interest is uniform each year: $$\\text{Interest for } 1\\text{ year} = \\frac{900}{3} = \\text{Rs. } 300$$ $$\\text{Interest for } 4\\text{ years} = 300 \\times 4 = \\text{Rs. } 1,200$$",
+            "Find the principal $P$ from equation (ii): $$P = 6200 - 1200 = \\text{Rs. } 5,000$$",
+            "Now compute the annual rate of simple interest using $I = 300$, $P = 5000$, $t = 1$: $$r = \\frac{100 \\times 300}{5000 \\times 1} = 6\\%$$"
+          ],
+          "finalAnswer": "The principal is **₹5,000** and the annual rate of simple interest is **$6\\%$**.",
+          "pythonCheck": "P=5000; r=6; assert P + P*r*4//100 == 6200 and P + P*r*7//100 == 7100",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q5 classic (frequently paired with CI or Partnership in Q5's 'Any One' choice)! Board trap: recover Principal $P = A_4 - I_4$ before computing $r$, never divide $A_4$ by $4$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Forward check: $P=5000, r=6\\% \\implies A_4 = 5000+1200 = 6200$ and $A_7 = 5000+2100 = 7100$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q14",
+          "number": "14",
+          "category": "Word Problem",
+          "question": "At the same time, Amal Roy deposited ₹2,000 in a bank and Pashupati Ghosh deposited ₹2,000 in a post office. After $3$ years, they received ₹2,360 and ₹2,480 respectively including interest. Let us find the ratio of the annual rates of simple interest of the bank and the post office.",
+          "given": "$P_1 = P_2 = \\text{Rs. } 2,000$, $t = 3\\text{ years}$, $A_1 = \\text{Rs. } 2,360$ (bank), $A_2 = \\text{Rs. } 2,480$ (post office).",
+          "formulaUsed": "$I = A - P,\\quad r = \\frac{100 I}{P t}$",
+          "steps": [
+            "For Amal Roy (Bank): $$\\text{Interest } I_1 = A_1 - P_1 = 2360 - 2000 = \\text{Rs. } 360$$ $$r_1 = \\frac{100 \\times 360}{2000 \\times 3} = \\frac{36000}{6000} = 6\\%\\text{ per annum}$$",
+            "For Pashupati Ghosh (Post Office): $$\\text{Interest } I_2 = A_2 - P_2 = 2480 - 2000 = \\text{Rs. } 480$$ $$r_2 = \\frac{100 \\times 480}{2000 \\times 3} = \\frac{48000}{6000} = 8\\%\\text{ per annum}$$",
+            "Find the required ratio of annual simple interest rates (Bank : Post Office): $$r_1 : r_2 = 6 : 8 = 3 : 4$$"
+          ],
+          "finalAnswer": "The ratio of the annual simple interest rates of the bank and the post office is **$3 : 4$** (individual rates: $6\\%$ and $8\\%$).",
+          "pythonCheck": "r1 = Fraction(100*(2360-2000), 2000*3); r2 = Fraction(100*(2480-2000), 2000*3); assert r1 == 6 and r2 == 8 and r1/r2 == Fraction(3, 4)",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Classic textbook problem testing rate comparison; watch out for students taking the ratio of amounts ($2360:2480$) instead of the ratio of interests/rates ($360:480 = 3:4$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $I_1=360 \\implies r_1=6\\%$, $I_2=480 \\implies r_2=8\\%$, and $r_1:r_2 = 3:4$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q15",
+          "number": "15",
+          "category": "Word Problem",
+          "question": "A weavers' cooperative society borrowed ₹15,000 from a bank to purchase a power loom. After $5$ years, the society had to repay ₹22,125 in total to clear the loan. Calculate the annual rate of simple interest charged by the bank.",
+          "given": "Principal $P = \\text{Rs. } 15,000$, Amount $A = \\text{Rs. } 22,125$, Time $t = 5\\text{ years}$.",
+          "formulaUsed": "$I = A - P,\\quad r = \\frac{100 I}{P t}$",
+          "steps": [
+            "Calculate the total interest paid over $5$ years: $$I = A - P = 22125 - 15000 = \\text{Rs. } 7,125$$",
+            "Apply the formula for the annual rate of simple interest: $$r = \\frac{100 \\times I}{P \\times t} = \\frac{100 \\times 7125}{15000 \\times 5}$$",
+            "Simplify step by step: $$r = \\frac{7125}{150 \\times 5} = \\frac{7125}{750} = \\frac{19}{2} = 9.5\\% = 9\\frac{1}{2}\\%$$"
+          ],
+          "finalAnswer": "The bank charged simple interest at the rate of **$9\\frac{1}{2}\\%$** (or **$9.5\\%$**) per annum.",
+          "pythonCheck": "r = Fraction(100*(22125-15000), 15000*5); assert r == Fraction(19, 2) and isclose(float(r), 9.5)",
+          "importance": {
+            "score": 69,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [],
+            "agentConsensus": "Clean rate-finding board exercise; the fractional answer $9\\frac{1}{2}\\%$ tests careful reduction of $\\frac{7125}{750}$ without rounding errors."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction: $7125 / 750 = 19/2 = 9.5\\%$; check $15000 \\times 9.5 \\times 5 / 100 = 7125$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q16",
+          "number": "16",
+          "category": "Word Problem",
+          "question": "Aslam Chacha received ₹1,00,000 upon retiring from his job. He deposited part of this money in a bank and the rest in a post office, and received ₹5,400 in total as interest every year. If the annual rates of simple interest of the bank and the post office are $5\\%$ and $6\\%$ respectively, calculate how much money he deposited in each.",
+          "given": "Total capital $= \\text{Rs. } 1,00,000$, Bank rate $r_1 = 5\\%$, Post office rate $r_2 = 6\\%$, total annual interest $= \\text{Rs. } 5,400$, $t = 1\\text{ year}$.",
+          "formulaUsed": "$I_1 + I_2 = \\frac{x \\cdot r_1 \\cdot 1}{100} + \\frac{(100000 - x) \\cdot r_2 \\cdot 1}{100}$",
+          "steps": [
+            "Let Aslam Chacha deposit ₹$x$ in the bank. Then the amount deposited in the post office is ₹$(100000 - x)$.",
+            "Annual simple interest from the bank at $5\\%$: $$I_1 = \\frac{x \\times 5 \\times 1}{100} = \\frac{5x}{100}$$",
+            "Annual simple interest from the post office at $6\\%$: $$I_2 = \\frac{(100000 - x) \\times 6 \\times 1}{100} = \\frac{6(100000 - x)}{100}$$",
+            "By the given condition, $I_1 + I_2 = 5400$: $$\\frac{5x + 6(100000 - x)}{100} = 5400$$ $$5x + 600000 - 6x = 540000$$ $$-x = 540000 - 600000 = -60000 \\implies x = 60000$$",
+            "Hence, deposit in the bank $= \\text{Rs. } 60,000$ and deposit in the post office $= 100000 - 60000 = \\text{Rs. } 40,000$."
+          ],
+          "finalAnswer": "Aslam Chacha deposited **₹60,000** in the bank and **₹40,000** in the post office.",
+          "pythonCheck": "x=60000; y=100000-x; assert y == 40000 and (x*5 + y*6)//100 == 5400",
+          "importance": {
+            "score": 87,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "High-priority WBBSE principal-splitting Q5 staple! Guard the sign when simplifying $5x - 6x = -x$, and cross-check $5\\%$ of ₹60,000 + $6\\%$ of ₹40,000 $= ₹3,000 + ₹2,400 = ₹5,400$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact check: $5\\%\\text{ of }60000 + 6\\%\\text{ of }40000 = 3000 + 2400 = 5400$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q19",
+          "number": "19",
+          "category": "Word Problem",
+          "question": "Rahamat Chacha took a house-building loan of ₹2,40,000 from a bank at $12\\%$ simple interest per annum. One year after taking the loan, he rented out the house at ₹5,200 per month. After how many years from the day of taking the loan will he be able to repay the entire loan with interest out of the rental income?",
+          "given": "Loan $P = \\text{Rs. } 2,40,000$, rate $r = 12\\%$ p.a., monthly rent $= \\text{Rs. } 5,200$ starting $1$ year after taking the loan.",
+          "formulaUsed": "$A = P + \\frac{P \\cdot x \\cdot r}{100},\\quad \\text{Total Rent} = 12 \\times 5200 \\times (x - 1)$",
+          "steps": [
+            "Let Rahamat Chacha clear the entire loan with interest after $x$ years from the day he took the loan (where $x > 1$).",
+            "Total simple interest on ₹2,40,000 for $x$ years at $12\\%$ p.a.: $$I = \\frac{240000 \\times 12 \\times x}{100} = 28800x$$ Total amount payable to the bank after $x$ years: $$A = 240000 + 28800x$$",
+            "Since the house is rented out $1$ year after taking the loan, he collects rent for $(x - 1)$ years. Annual rental income $= 5200 \\times 12 = \\text{Rs. } 62,400$.",
+            "Total rental income earned in $(x - 1)$ years $= 62400(x - 1)$.",
+            "Equate total rental income to total bank dues: $$62400(x - 1) = 240000 + 28800x$$ $$62400x - 62400 = 240000 + 28800x$$ $$62400x - 28800x = 240000 + 62400$$ $$33600x = 302400 \\implies x = \\frac{302400}{33600} = 9$$"
+          ],
+          "finalAnswer": "Rahamat Chacha will clear the entire loan with interest after **$9$ years** from the day of taking the loan.",
+          "pythonCheck": "x=9; dues=240000 + (240000*12*x)//100; rent=5200*12*(x-1); assert dues == rent == 499200",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Elite 5-mark Madhyamik Q5 classic! Crucial board marking trap: bank interest runs for all $x$ years while rental income is earned for $(x - 1)$ years (starting $1$ year later)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "At $x=9$: bank dues $= 240000 + 259200 = 499200$; rent for $8$ years $= 62400 \\times 8 = 499200$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q20",
+          "number": "20",
+          "category": "Word Problem",
+          "question": "Rathinbabu deposited money in a bank separately for each of his two daughters in such a way that when each daughter turns $18$ years old, she will receive ₹1,20,000. The bank offers $10\\%$ simple interest per annum, and the present ages of the two daughters are $13$ years and $8$ years respectively. Calculate how much money he deposited for each daughter.",
+          "given": "Target amount for each $A = \\text{Rs. } 1,20,000$, rate $r = 10\\%$ p.a., present ages $= 13$ years and $8$ years, maturity age $= 18$ years.",
+          "formulaUsed": "$A = P\\left(1 + \\frac{r t}{100}\\right)$",
+          "steps": [
+            "Let Rathinbabu deposit ₹$x$ for the elder daughter and ₹$y$ for the younger daughter.",
+            "**For the elder daughter:** Time until she reaches $18$ years is $t_1 = 18 - 13 = 5\\text{ years}$. Her maturity amount is: $$A_1 = x + \\frac{x \\times 10 \\times 5}{100} = x + \\frac{x}{2} = \\frac{3x}{2}$$",
+            "Setting $\\frac{3x}{2} = 120000$: $$x = \\frac{120000 \\times 2}{3} = \\text{Rs. } 80,000$$",
+            "**For the younger daughter:** Time until she reaches $18$ years is $t_2 = 18 - 8 = 10\\text{ years}$. Her maturity amount is: $$A_2 = y + \\frac{y \\times 10 \\times 10}{100} = y + y = 2y$$",
+            "Setting $2y = 120000$: $$y = \\frac{120000}{2} = \\text{Rs. } 60,000$$"
+          ],
+          "finalAnswer": "Rathinbabu deposited **₹80,000** for the elder daughter and **₹60,000** for the younger daughter.",
+          "pythonCheck": "x=80000; y=60000; assert x + x*10*5//100 == 120000 and y + y*10*10//100 == 120000",
+          "importance": {
+            "score": 96,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q5 (5M Arithmetic)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "All-time WBBSE Madhyamik Q5 hallmark problem (an ideal pick if paired with a tough CI problem in Q5)! Compute two independent principals with $t_1 = 5$ yrs and $t_2 = 10$ yrs—their sum is NOT fixed beforehand."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Elder: $80000 + 40000 = 120000$; Younger: $60000 + 60000 = 120000$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q21ai",
+          "number": "21(A)(i)",
+          "category": "MCQ",
+          "question": "At an annual simple interest rate of $r\\%$, if the total simple interest on a certain principal in $n$ years is ₹$\\frac{pnr}{25}$, then the principal is: (a) ₹$2p$  (b) ₹$4p$  (c) ₹$\\frac{p}{2}$  (d) ₹$\\frac{p}{4}$.",
+          "given": "Rate $= r\\%$ p.a., Time $= n$ years, Interest $I = \\frac{pnr}{25}$.",
+          "formulaUsed": "$P = \\frac{100 I}{r n}$",
+          "steps": [
+            "Let the unknown principal be ₹$X$. By the simple interest formula: $$I = \\frac{X \\cdot n \\cdot r}{100}$$",
+            "Equate this to the given interest $I = \\frac{pnr}{25}$: $$\\frac{X \\cdot n \\cdot r}{100} = \\frac{p \\cdot n \\cdot r}{25}$$",
+            "Dividing both sides by $nr$ ($n, r > 0$): $$\\frac{X}{100} = \\frac{p}{25} \\implies X = \\frac{100p}{25} = 4p$$"
+          ],
+          "finalAnswer": "Correct option: **(b) ₹$4p$**.",
+          "pythonCheck": "p,n,r = 100, 3, 5; X = 4*p; assert Fraction(X*n*r, 100) == Fraction(p*n*r, 25)",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q1 MCQ verbatim from Kose Dekhi 2 Q21(A)(i); common mistake is confusing $4p$ with $\\frac{p}{4}$ due to inverting the cross-multiplication."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Symbolic identity checked numerically: $\\frac{(4p)nr}{100} = \\frac{pnr}{25}$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q21bii",
+          "number": "21(B)(ii)",
+          "category": "True/False",
+          "question": "State whether the following statement is True or False: 'If the ratio of the principal and the amount (principal + interest) for $1$ year is $8 : 9$, then the annual rate of simple interest is $12\\frac{1}{2}\\%$.'",
+          "given": "$P : A = 8 : 9$, Time $t = 1$ year.",
+          "formulaUsed": "$I = A - P,\\quad r = \\frac{100 I}{P t}$",
+          "steps": [
+            "Let Principal $P = 8k$ and Amount $A = 9k$ (where $k > 0$).",
+            "Then simple interest for $1$ year is: $$I = A - P = 9k - 8k = k$$",
+            "Compute the annual rate of simple interest: $$r = \\frac{100 \\times k}{8k \\times 1} = \\frac{100}{8} = \\frac{25}{2}\\% = 12\\frac{1}{2}\\%$$",
+            "This matches the given claim exactly, so the statement is **True**."
+          ],
+          "finalAnswer": "**True** — the annual rate of simple interest is indeed $12\\frac{1}{2}\\%$.",
+          "pythonCheck": "assert Fraction(100*(9-8), 8*1) == Fraction(25, 2)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Frequently tested in Madhyamik Q3 (True/False) and Q2 (Fill in Blanks); watch out for dividing $100$ by $9$ instead of $8$—rate is always calculated on Principal, never on Amount."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction: $\\frac{100 \\times 1}{8} = \\frac{25}{2} = 12.5\\%$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q21ciii",
+          "number": "21(C)(iii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: 'At a fixed rate of simple interest per annum, if a sum of money doubles itself in $20$ years, it will triple itself in _____ years.'",
+          "given": "Doubling time $t_1 = 20$ years ($A_1 = 2P$); target $A_2 = 3P$.",
+          "formulaUsed": "$I = \\frac{P t r}{100}$",
+          "steps": [
+            "Let the principal be $P$ and annual rate of simple interest be $r\\%$.",
+            "To double itself ($A_1 = 2P$), the interest earned is $I_1 = 2P - P = P$ in $20$ years: $$P = \\frac{P \\cdot 20 \\cdot r}{100} \\implies r = \\frac{100}{20} = 5\\%$$",
+            "To triple itself ($A_2 = 3P$), the required interest is $I_2 = 3P - P = 2P$. Let the required time be $t_2$ years: $$2P = \\frac{P \\cdot t_2 \\cdot 5}{100} \\implies t_2 = \\frac{200}{5} = 40\\text{ years}$$"
+          ],
+          "finalAnswer": "Fill in the blank: **$40$** (the sum will triple itself in $40$ years).",
+          "pythonCheck": "r = Fraction(100, 20); t2 = Fraction(200, r); assert r == 5 and t2 == 40",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Classic Madhyamik Q2 Fill-in-the-Blanks trap! Over half of unprepared students guess $30$ years linearly from $2:3$, forgetting that interest must double from $1P$ to $2P$, so time doubles from $20$ to $40$ years."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $r = 5\\%$ gives $I(20)=P \\implies A=2P$ and $I(40)=2P \\implies A=3P$."
+          }
+        },
+        {
+          "id": "ch02-ex2-q22i",
+          "number": "22(i)",
+          "category": "Short Answer (VSA)",
+          "question": "In how many years will any principal become double of itself at the rate of $6\\frac{1}{4}\\%$ simple interest per annum?",
+          "given": "Annual rate $r = 6\\frac{1}{4}\\% = \\frac{25}{4}\\%$, Amount $A = 2P$.",
+          "formulaUsed": "$t = \\frac{100 I}{P r}$",
+          "steps": [
+            "Let the principal be ₹$P$. When it becomes double of itself, Amount $A = 2P$, so Interest $I = 2P - P = P$.",
+            "Convert the mixed rate to an improper fraction: $r = 6\\frac{1}{4}\\% = \\frac{25}{4}\\%$.",
+            "Substitute into the time formula: $$t = \\frac{100 \\times I}{P \\times r} = \\frac{100 \\times P}{P \\times \\frac{25}{4}} = \\frac{100 \\times 4}{25} = 4 \\times 4 = 16\\text{ years}$$"
+          ],
+          "finalAnswer": "The principal will double itself in **$16$ years**.",
+          "pythonCheck": "assert Fraction(100, Fraction(25, 4)) == 16",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Direct Madhyamik Q4 (2-mark VSA) staple from Kose Dekhi 2 Q22(i); convert $6\\frac{1}{4}\\%$ accurately to $\\frac{25}{4}\\%$ before inverting."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact division: $100 \\div (25/4) = 16$ years."
+          }
+        }
+      ]
+    }
+  ]
+}

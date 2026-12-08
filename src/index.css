@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --bg-canvas: #faf7f2;
+    --bg-surface: #ffffff;
+    --bg-surface-alt: #f3ede2;
+    --bg-blueprint: #f5f9fa;
+    --ink-primary: #141a24;
+    --ink-secondary: #435061;
+    --ink-muted: #6c7a8d;
+    --border-subtle: rgba(20, 26, 36, 0.1);
+    --border-strong: rgba(20, 26, 36, 0.2);
+    --accent-vermilion: #c2412d;
+    --accent-teal: #0f5c6e;
+    --accent-gold: #b47b1b;
+    --accent-emerald: #177245;
+    --accent-indigo: #3949ab;
+    --grid-line: rgba(15, 92, 110, 0.06);
+  }
+
+  .dark {
+    --bg-canvas: #0b1118;
+    --bg-surface: #111a24;
+    --bg-surface-alt: #172331;
+    --bg-blueprint: #0e1924;
+    --ink-primary: #eef2f6;
+    --ink-secondary: #b6c3d4;
+    --ink-muted: #7f91a8;
+    --border-subtle: rgba(226, 236, 248, 0.1);
+    --border-strong: rgba(226, 236, 248, 0.2);
+    --accent-vermilion: #ef6f5a;
+    --accent-teal: #38b2c4;
+    --accent-gold: #e5b24d;
+    --accent-emerald: #34c38f;
+    --accent-indigo: #7c8cf8;
+    --grid-line: rgba(56, 178, 196, 0.07);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-bengali {
+  font-family: 'Noto Serif Bengali', 'Fraunces', serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.drafting-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.drafting-grid-fine {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* KaTeX refinement for both light and dark themes */
+.katex {
+  font-size: 1.04em;
+  color: inherit;
+}
+
+.katex-display {
+  margin: 0.65rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}

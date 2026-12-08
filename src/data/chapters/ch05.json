@@ -1,0 +1,1035 @@
+{
+  "id": 5,
+  "slug": "ratio-and-proportion",
+  "title": "Ratio and Proportion",
+  "bengaliTitle": "অনুপাত ও সমানুপাত",
+  "branch": "Algebra",
+  "madhyamikWeightage": "5–6 Marks",
+  "overview": "Master ratios, inverse and compound ratios, proportions, mean/third/fourth proportionals, continued proportions, and WBBSE Madhyamik's iconic Q8 proof techniques: the $k$-method, Componendo-Dividendo (যোগ-ভাগ প্রক্রিয়া), and the Addendo Theorem (সংযোজন প্রক্রিয়া).",
+  "keyFormulas": [
+    {
+      "label": "Types of Ratio (a : b)",
+      "latex": "a > b \\text{ (Guru)},\\quad a < b \\text{ (Laghu)},\\quad a = b \\text{ (Samyanupat)}",
+      "note": "Always convert both quantities to the same unit before simplifying $a:b$."
+    },
+    {
+      "label": "Inverse, Duplicate & Compound Ratio",
+      "latex": "\\text{Inv}(a:b) = b:a,\\quad \\text{Dup}(a:b) = a^2:b^2,\\quad (a:b)\\otimes(c:d) = ac:bd",
+      "note": "Sub-duplicate ratio of $a:b$ is $\\sqrt{a}:\\sqrt{b}$."
+    },
+    {
+      "label": "Proportion & Fourth Proportional",
+      "latex": "a : b :: c : d \\iff ad = bc \\implies d = \\frac{bc}{a}",
+      "note": "Product of extremes equals product of means."
+    },
+    {
+      "label": "Continued Proportion, Mean & Third Proportional",
+      "latex": "a : b = b : c \\iff b^2 = ac \\implies b = \\sqrt{ac},\\quad c = \\frac{b^2}{a}",
+      "note": "For four terms $a:b=b:c=c:d=k$, put $c=dk,\\; b=dk^2,\\; a=dk^3$."
+    },
+    {
+      "label": "Componendo and Dividendo (যোগ-ভাগ প্রক্রিয়া)",
+      "latex": "\\frac{a}{b} = \\frac{c}{d} \\implies \\frac{a + b}{a - b} = \\frac{c + d}{c - d}",
+      "note": "Essential shortcut for $x = \\frac{8ab}{a+b}$ and rational surd equations."
+    },
+    {
+      "label": "Addendo Theorem (সংযোজন প্রক্রিয়া)",
+      "latex": "\\frac{a}{b} = \\frac{c}{d} = \\frac{e}{f} = \\frac{pa + qc + re}{pb + qd + rf} \\quad (pb + qd + rf \\neq 0)",
+      "note": "Always check the separate zero-sum case ($pb + qd + rf = 0$) in proofs!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "5.1",
+      "title": "Kose Dekhi 5.1",
+      "bengaliTitle": "কষে দেখি ৫.১",
+      "topic": "Simple Ratios, Types of Ratio, Inverse, Duplicate & Compound Ratios, Chain Ratios",
+      "questions": [
+        {
+          "id": "ch05-ex5.1-q1",
+          "number": "1(i)-(iii)",
+          "category": "Standard",
+          "question": "Express each pair of quantities as a ratio in lowest terms and identify whether it is a ratio of greater inequality (Guru Anupat), lesser inequality (Laghu Anupat), or ratio of equality (Samyanupat): (i) $4\\text{ months}$ and $1\\text{ year } 6\\text{ months}$, (ii) $75\\text{ paise}$ and $\\text{Rs. } 1.25$, (iii) $60\\text{ cm}$ and $0.6\\text{ m}$.",
+          "given": "(i) $4\\text{ months}$ and $1\\text{ yr } 6\\text{ mo}$; (ii) $75\\text{ p}$ and $\\text{Rs. } 1.25$; (iii) $60\\text{ cm}$ and $0.6\\text{ m}$.",
+          "formulaUsed": "Convert both quantities to the same unit before dividing by $\\gcd(a,b)$. For $a:b$: $a>b \\Rightarrow$ greater inequality, $a<b \\Rightarrow$ lesser inequality, $a=b \\Rightarrow$ equality.",
+          "steps": [
+            "**(i)** Convert $1\\text{ year } 6\\text{ months}$ into months: $1 \\times 12 + 6 = 18\\text{ months}$. Thus the ratio is $4 : 18 = \\frac{4}{18} = \\frac{2}{9} = 2 : 9$. Since $2 < 9$, it is a **ratio of lesser inequality** (Laghu Anupat).",
+            "**(ii)** Convert $\\text{Rs. } 1.25$ into paise: $1.25 \\times 100 = 125\\text{ paise}$. Thus the ratio is $75 : 125 = \\frac{75}{125} = \\frac{3}{5} = 3 : 5$. Since $3 < 5$, it is a **ratio of lesser inequality** (Laghu Anupat).",
+            "**(iii)** Convert $0.6\\text{ m}$ into centimetres: $0.6 \\times 100 = 60\\text{ cm}$. Thus the ratio is $60 : 60 = 1 : 1$. Since antecedent $=$ consequent, it is a **ratio of equality** (Samyanupat)."
+          ],
+          "finalAnswer": "(i) $2:9$ (Ratio of lesser inequality); (ii) $3:5$ (Ratio of lesser inequality); (iii) $1:1$ (Ratio of equality).",
+          "pythonCheck": "assert Fraction(4, 18) == Fraction(2, 9) and Fraction(75, 125) == Fraction(3, 5) and Fraction(60, 60) == 1",
+          "importance": {
+            "score": 54,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Foundational unit-conversion question frequently used in 1M/2M objective slots; common trap is comparing $4$ and $1.6$ directly instead of converting $1\\text{ year } 6\\text{ months}$ to $18\\text{ months}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified reduced fractions $\\frac{4}{18}=\\frac{2}{9}$, $\\frac{75}{125}=\\frac{3}{5}$, and $\\frac{60}{60}=1$ using Python exact `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q2",
+          "number": "3(i)-(iii)",
+          "category": "Standard",
+          "question": "Find the **compound ratio** (মিশ্র অনুপাত) of: (i) $4:5$, $5:7$, and $9:11$; (ii) $(x+y):(x-y)$, $(x^2+y^2):(x+y)^2$, and $(x^2-y^2)^2:(x^4-y^4)$. Also write the **inverse ratio** of $3:5$, the **duplicate ratio** of $4:7$, and the **sub-duplicate ratio** of $16:49$.",
+          "given": "Three numeric ratios, three algebraic ratios, and three ratio-transformation definitions.",
+          "formulaUsed": "Compound ratio of $a:b$, $c:d$, $e:f$ is $ace : bdf$; inverse of $a:b$ is $b:a$; duplicate is $a^2:b^2$; sub-duplicate is $\\sqrt{a}:\\sqrt{b}$.",
+          "steps": [
+            "**(i) Numeric compound ratio:** Multiply antecedents and consequents separately: $(4 \\times 5 \\times 9) : (5 \\times 7 \\times 11) = 180 : 385$. Cancelling the common factor $5$ gives $36 : 77$.",
+            "**(ii) Algebraic compound ratio:** Antecedent product $= (x+y)(x^2+y^2)(x^2-y^2)^2 = (x+y)(x^2+y^2)(x+y)^2(x-y)^2 = (x+y)^3(x-y)^2(x^2+y^2)$.",
+            "Consequent product $= (x-y)(x+y)^2(x^4-y^4) = (x-y)(x+y)^2(x^2+y^2)(x+y)(x-y) = (x+y)^3(x-y)^2(x^2+y^2)$.",
+            "Since both products are identical (assuming $x \\neq \\pm y$), the compound ratio simplifies to $1 : 1$ (a ratio of equality).",
+            "**Transformations:** Inverse ratio of $3:5$ is $5:3$; duplicate ratio of $4:7$ is $4^2:7^2 = 16:49$; sub-duplicate ratio of $16:49$ is $\\sqrt{16}:\\sqrt{49} = 4:7$."
+          ],
+          "finalAnswer": "(i) $36:77$; (ii) $1:1$; Inverse of $3:5$ is $5:3$; Duplicate of $4:7$ is $16:49$; Sub-duplicate of $16:49$ is $4:7$.",
+          "pythonCheck": "x, y = 5, 2; num = (x+y)*(x**2+y**2)*(x**2-y**2)**2; den = (x-y)*(x+y)**2*(x**4-y**4); assert Fraction(4*5*9, 5*7*11) == Fraction(36, 77) and num == den and isclose(sqrt(16)/sqrt(49), 4/7)",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Classic Kose Dekhi 5.1 Q3(iii) factorization trick that cancels down to $1:1$; students often expand $x^4-y^4$ wrongly instead of factoring $(x^2+y^2)(x+y)(x-y)$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified numeric compound ratio $\\frac{36}{77}$ and algebraic identity cancellation at $(x,y)=(5,2)$ giving exact $1:1$."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q3",
+          "number": "4(i)-(iii)",
+          "category": "Standard",
+          "question": "(i) If $A : B = 6 : 7$ and $B : C = 8 : 7$, find $A : C$ and $A : B : C$. (ii) If $A : B = 2 : 3$, $B : C = 4 : 5$, and $C : D = 6 : 7$, find $A : D$ and $A : B : C : D$.",
+          "given": "(i) $A:B = 6:7$, $B:C = 8:7$; (ii) $A:B = 2:3$, $B:C = 4:5$, $C:D = 6:7$.",
+          "formulaUsed": "Equalize the common bridging term using $\\text{LCM}$, or multiply chain fractions $\\frac{A}{C} = \\frac{A}{B} \\times \\frac{B}{C}$.",
+          "steps": [
+            "**(i)** In $A:B = 6:7$ and $B:C = 8:7$, the bridging variable is $B$ with values $7$ and $8$. Since $\\text{LCM}(7, 8) = 56$, scale both ratios so $B = 56$.",
+            "$A : B = (6 \\times 8) : (7 \\times 8) = 48 : 56$, and $B : C = (8 \\times 7) : (7 \\times 7) = 56 : 49$.",
+            "Combining gives $A : B : C = 48 : 56 : 49$, and therefore $A : C = 48 : 49$.",
+            "**(ii)** For $A : D$, multiply the three ratios directly: $\\frac{A}{D} = \\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D} = \\frac{2}{3} \\times \\frac{4}{5} \\times \\frac{6}{7} = \\frac{48}{105} = \\frac{16}{35}$, so $A : D = 16 : 35$.",
+            "For $A:B:C:D$, align $B$ ($\\text{LCM}(3,4)=12$) to get $A:B:C = 8:12:15$, then align $C$ ($\\text{LCM}(15,6)=30$): $A:B:C = 16:24:30$ and $C:D = 30:35$, yielding $A:B:C:D = 16:24:30:35$."
+          ],
+          "finalAnswer": "(i) $A : C = 48 : 49$ and $A : B : C = 48 : 56 : 49$; (ii) $A : D = 16 : 35$ and $A : B : C : D = 16 : 24 : 30 : 35$.",
+          "diagram": {
+            "type": "chart",
+            "variant": "ratio-bars",
+            "title": "Combined Ratio Scaling: A : B : C = 48 : 56 : 49",
+            "caption": "Aligning the bridge term B to LCM(7, 8) = 56 preserves A:B = 6:7 and B:C = 8:7 simultaneously.",
+            "series": [
+              {
+                "label": "A",
+                "value": 48,
+                "sublabel": "48 parts"
+              },
+              {
+                "label": "B (Bridge)",
+                "value": 56,
+                "sublabel": "56 parts"
+              },
+              {
+                "label": "C",
+                "value": 49,
+                "sublabel": "49 parts"
+              }
+            ],
+            "meta": {
+              "rule": "LCM(7, 8) = 56"
+            }
+          },
+          "pythonCheck": "assert Fraction(48, 56) == Fraction(6, 7) and Fraction(56, 49) == Fraction(8, 7) and Fraction(2, 3)*Fraction(4, 5)*Fraction(6, 7) == Fraction(16, 35) and Fraction(16, 24) == Fraction(2, 3) and Fraction(24, 30) == Fraction(4, 5) and Fraction(30, 35) == Fraction(6, 7)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-frequency Madhyamik 1M MCQ and 2M VSA pattern; watch out for multiplying $A:B$ by $8$ without multiplying both antecedent and consequent."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified every pairwise sub-ratio inside $48:56:49$ and $16:24:30:35$ via Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q4",
+          "number": "5(i)-(ii)",
+          "category": "Standard",
+          "question": "(i) If $x : y = 3 : 4$, find the value of $(3y - x) : (2x + y)$. (ii) If $a : b = 8 : 7$, show that $(7a - 3b) : (11a - 9b) = 7 : 5$.",
+          "given": "(i) $x : y = 3 : 4$; (ii) $a : b = 8 : 7$.",
+          "formulaUsed": "Parametric $k$-substitution: if $x:y = m:n$, put $x = mk,\\; y = nk$ where $k \\neq 0$.",
+          "steps": [
+            "**(i)** Let $\\frac{x}{3} = \\frac{y}{4} = k$ (where $k \\neq 0$ is a non-zero proportional constant). Then $x = 3k$ and $y = 4k$.",
+            "Substitute into the required ratio: $\\frac{3y - x}{2x + y} = \\frac{3(4k) - 3k}{2(3k) + 4k} = \\frac{12k - 3k}{6k + 4k} = \\frac{9k}{10k} = \\frac{9}{10}$. Hence $(3y - x) : (2x + y) = 9 : 10$.",
+            "**(ii)** Let $\\frac{a}{8} = \\frac{b}{7} = k$ ($k \\neq 0$), so $a = 8k$ and $b = 7k$.",
+            "Then $\\text{LHS} = \\frac{7a - 3b}{11a - 9b} = \\frac{7(8k) - 3(7k)}{11(8k) - 9(7k)} = \\frac{56k - 21k}{88k - 63k} = \\frac{35k}{25k} = \\frac{7}{5} = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "(i) $(3y - x) : (2x + y) = 9 : 10$; (ii) Proved that $(7a - 3b) : (11a - 9b) = 7 : 5$.",
+          "pythonCheck": "assert Fraction(3*4 - 3, 2*3 + 4) == Fraction(9, 10) and Fraction(7*8 - 3*7, 11*8 - 9*7) == Fraction(7, 5)",
+          "importance": {
+            "score": 65,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Introduces the mandatory WBBSE $k$-substitution method; writing $x=3, y=4$ directly instead of $x=3k, y=4k$ ($k \\neq 0$) loses 0.5–1 mark in board grading."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified exact homogeneous ratio evaluations $\\frac{9}{10}$ and $\\frac{7}{5}$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q5",
+          "number": "6(i)-(ii)",
+          "category": "Standard",
+          "question": "(i) If $(5x - 3y) : (2x + 4y) = 11 : 12$, find $x : y$. (ii) If $(3a + 7b) : (5a - 3b) = 5 : 3$, find $a : b$.",
+          "given": "(i) $\\frac{5x - 3y}{2x + 4y} = \\frac{11}{12}$; (ii) $\\frac{3a + 7b}{5a - 3b} = \\frac{5}{3}$.",
+          "formulaUsed": "Cross-multiplication of equal ratios: $\\frac{p}{q} = \\frac{r}{s} \\implies ps = qr$.",
+          "steps": [
+            "**(i)** Write as an equation: $\\frac{5x - 3y}{2x + 4y} = \\frac{11}{12}$.",
+            "Cross-multiply: $12(5x - 3y) = 11(2x + 4y) \\implies 60x - 36y = 22x + 44y$.",
+            "Collect like terms: $60x - 22x = 44y + 36y \\implies 38x = 80y \\implies \\frac{x}{y} = \\frac{80}{38} = \\frac{40}{19}$. Hence $x : y = 40 : 19$.",
+            "**(ii)** Write $\\frac{3a + 7b}{5a - 3b} = \\frac{5}{3}$ and cross-multiply: $3(3a + 7b) = 5(5a - 3b) \\implies 9a + 21b = 25a - 15b$.",
+            "Transpose terms: $21b + 15b = 25a - 9a \\implies 36b = 16a \\implies \\frac{a}{b} = \\frac{36}{16} = \\frac{9}{4}$. Hence $a : b = 9 : 4$."
+          ],
+          "finalAnswer": "(i) $x : y = 40 : 19$; (ii) $a : b = 9 : 4$.",
+          "pythonCheck": "assert Fraction(5*40 - 3*19, 2*40 + 4*19) == Fraction(11, 12) and Fraction(3*9 + 7*4, 5*9 - 3*4) == Fraction(5, 3)",
+          "importance": {
+            "score": 70,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Classic linear ratio inversion problem; double-check sign flips when transposing $-36y$ and $-15b$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Back-substituted $(x,y)=(40,19)$ and $(a,b)=(9,4)$ into original ratios to confirm exact matches $\\frac{11}{12}$ and $\\frac{5}{3}$."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q6",
+          "number": "7(i)-(ii)",
+          "category": "Proof",
+          "question": "(i) If $(7x - 5y) : (3x + 4y) = 7 : 11$, show that $(3x - 2y) : (3x + 4y) = 137 : 473$. (ii) If $(10x + 3y) : (5x + 2y) = 9 : 5$, show that $(2x + y) : (x + 2y) = 11 : 13$.",
+          "given": "(i) $\\frac{7x - 5y}{3x + 4y} = \\frac{7}{11}$; (ii) $\\frac{10x + 3y}{5x + 2y} = \\frac{9}{5}$.",
+          "formulaUsed": "First isolate $x:y$ by cross-multiplication, then substitute $x = mk,\\; y = nk$ into the target ratio.",
+          "steps": [
+            "**(i)** From $\\frac{7x - 5y}{3x + 4y} = \\frac{7}{11}$, cross-multiplying yields $11(7x - 5y) = 7(3x + 4y) \\implies 77x - 55y = 21x + 28y$.",
+            "Simplifying gives $56x = 83y \\implies \\frac{x}{83} = \\frac{y}{56} = k$ ($k \\neq 0$), so $x = 83k$ and $y = 56k$.",
+            "Substitute into the LHS: $\\frac{3x - 2y}{3x + 4y} = \\frac{3(83k) - 2(56k)}{3(83k) + 4(56k)} = \\frac{249k - 112k}{249k + 224k} = \\frac{137k}{473k} = \\frac{137}{473} = \\text{RHS}$ (Proved).",
+            "**(ii)** From $\\frac{10x + 3y}{5x + 2y} = \\frac{9}{5}$, cross-multiplying yields $5(10x + 3y) = 9(5x + 2y) \\implies 50x + 15y = 45x + 18y \\implies 5x = 3y$.",
+            "Let $\\frac{x}{3} = \\frac{y}{5} = k$ ($k \\neq 0$), so $x = 3k,\\; y = 5k$. Then $\\text{LHS} = \\frac{2x + y}{x + 2y} = \\frac{2(3k) + 5k}{3k + 2(5k)} = \\frac{11k}{13k} = \\frac{11}{13} = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "(i) Proved $(3x - 2y) : (3x + 4y) = 137 : 473$; (ii) Proved $(2x + y) : (x + 2y) = 11 : 13$.",
+          "pythonCheck": "assert Fraction(7*83 - 5*56, 3*83 + 4*56) == Fraction(7, 11) and Fraction(3*83 - 2*56, 3*83 + 4*56) == Fraction(137, 473) and Fraction(10*3 + 3*5, 5*3 + 2*5) == Fraction(9, 5) and Fraction(2*3 + 5, 3 + 2*5) == Fraction(11, 13)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Standard 3-mark bridge between Ex 5.1 and Ex 5.3; students frequently make arithmetic errors computing $249 - 112 = 137$ and $249 + 224 = 473$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both $x:y$ solutions ($83:56$ and $3:5$) and target ratios ($\\frac{137}{473}$ and $\\frac{11}{13}$) with Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q7",
+          "number": "8(i)-(ii)",
+          "category": "Word Problem",
+          "question": "(i) What number must be added to both terms of the ratio $2 : 5$ so that the new ratio becomes $6 : 11$? (ii) What number must be subtracted from each term of the ratio $a : b$ so that the resulting ratio becomes $m : n$ (where $m \\neq n$)?",
+          "given": "(i) Initial ratio $2:5$, target ratio $6:11$; (ii) Initial ratio $a:b$, target ratio $m:n$ ($m \\neq n$).",
+          "formulaUsed": "Set up the rational equation $\\frac{2 + x}{5 + x} = \\frac{6}{11}$ and $\\frac{a - x}{b - x} = \\frac{m}{n}$.",
+          "steps": [
+            "**(i)** Let $x$ be added to each term of $2:5$. Then $\\frac{2 + x}{5 + x} = \\frac{6}{11}$.",
+            "Cross-multiply: $11(2 + x) = 6(5 + x) \\implies 22 + 11x = 30 + 6x \\implies 5x = 8 \\implies x = \\frac{8}{5} = 1\\frac{3}{5}$.",
+            "**(ii)** Let $x$ be subtracted from each term of $a:b$. Then $\\frac{a - x}{b - x} = \\frac{m}{n}$.",
+            "Cross-multiply: $n(a - x) = m(b - x) \\implies an - nx = bm - mx$.",
+            "Group $x$ terms: $mx - nx = bm - an \\implies x(m - n) = bm - an \\implies x = \\frac{bm - an}{m - n}$ (or equivalently $\\frac{an - bm}{n - m}$)."
+          ],
+          "finalAnswer": "(i) $\\frac{8}{5}$ (or $1\\frac{3}{5}$); (ii) $\\frac{bm - an}{m - n}$ (where $m \\neq n$).",
+          "pythonCheck": "x1 = Fraction(8, 5); a, b, m, n = 7, 11, 3, 5; x2 = Fraction(b*m - a*n, m - n); assert (2 + x1)/(5 + x1) == Fraction(6, 11) and (a - x2)/(b - x2) == Fraction(m, n)",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Part (ii) tests pure symbolic rearrangement; examiners specifically check whether students state the non-zero denominator condition $m \\neq n$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $x = \\frac{8}{5}$ yields exact $\\frac{6}{11}$ and tested symbolic formula at $(a,b,m,n)=(7,11,3,5)$ giving exact $\\frac{3}{5}$."
+          }
+        },
+        {
+          "id": "ch05-ex5.1-q8",
+          "number": "8(iii)",
+          "category": "Word Problem",
+          "question": "Two positive numbers are in the ratio $5 : 7$. If $6$ is subtracted from each number, the ratio of the new numbers becomes $2 : 3$. Find the two original numbers.",
+          "given": "Original ratio $= 5 : 7$; after subtracting $6$ from each, new ratio $= 2 : 3$.",
+          "formulaUsed": "Represent the two numbers as $5x$ and $7x$ ($x > 0$) and solve $\\frac{5x - 6}{7x - 6} = \\frac{2}{3}$.",
+          "steps": [
+            "Let the two numbers be $5x$ and $7x$ (where $x > 0$ is the common multiplier).",
+            "According to the problem, $\\frac{5x - 6}{7x - 6} = \\frac{2}{3}$.",
+            "Cross-multiply: $3(5x - 6) = 2(7x - 6) \\implies 15x - 18 = 14x - 12$.",
+            "Solving gives $15x - 14x = 18 - 12 \\implies x = 6$.",
+            "Therefore, the two original numbers are $5x = 5 \\times 6 = 30$ and $7x = 7 \\times 6 = 42$. (Check: $(30 - 6) : (42 - 6) = 24 : 36 = 2 : 3$.)"
+          ],
+          "finalAnswer": "The two numbers are $30$ and $42$.",
+          "pythonCheck": "x = 6; assert Fraction(5*x, 7*x) == Fraction(5, 7) and Fraction(5*x - 6, 7*x - 6) == Fraction(2, 3)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [],
+            "agentConsensus": "Clean 2-mark ratio word problem; common student error is setting the numbers to $5$ and $7$ or forgetting to multiply $x=6$ back by $5$ and $7$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $30:42 = 5:7$ and $(30-6):(42-6) = 24:36 = 2:3$ in Python."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "Kose Dekhi 5.2",
+      "bengaliTitle": "কষে দেখি ৫.২",
+      "topic": "Proportion, Fourth Proportional, Third Proportional, Mean Proportional & Continued Proportion",
+      "questions": [
+        {
+          "id": "ch05-ex5.2-q1",
+          "number": "1(i)-(ii)",
+          "category": "Standard",
+          "question": "Find the value of $x$ in the following proportions: (i) $10 : 35 :: x : 42$, (ii) $x : 50 :: 3 : 2$.",
+          "given": "(i) $10 : 35 :: x : 42$; (ii) $x : 50 :: 3 : 2$.",
+          "formulaUsed": "In any proportion $a : b :: c : d$, Product of Extremes $=$ Product of Means ($ad = bc$).",
+          "steps": [
+            "**(i)** Using $ad = bc$: $10 \\times 42 = 35 \\times x \\implies 35x = 420$.",
+            "Divide by $35$: $x = \\frac{420}{35} = 12$.",
+            "**(ii)** Using $ad = bc$: $x \\times 2 = 50 \\times 3 \\implies 2x = 150$.",
+            "Divide by $2$: $x = \\frac{150}{2} = 75$."
+          ],
+          "finalAnswer": "(i) $x = 12$; (ii) $x = 75$.",
+          "pythonCheck": "assert Fraction(10, 35) == Fraction(12, 42) and Fraction(75, 50) == Fraction(3, 2)",
+          "importance": {
+            "score": 52,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [],
+            "agentConsensus": "Direct application of the fundamental proportion identity $ad = bc$; quick warm-up for 1-mark objective slots."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{10}{35} = \\frac{12}{42} = \\frac{2}{7}$ and $\\frac{75}{50} = \\frac{3}{2}$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q2",
+          "number": "2(i)-(iv)",
+          "category": "Standard",
+          "question": "Find the **fourth proportional** (চতুর্থ সমানুপাতী) to: (i) $\\frac{1}{3},\\; \\frac{1}{4},\\; \\frac{1}{5}$; (ii) $9.6\\text{ kg},\\; 7.6\\text{ kg},\\; 28.8\\text{ kg}$; (iii) $x^2 y,\\; y^2 z,\\; z^2 x$; (iv) $(p - q),\\; (p^2 - q^2),\\; (p^2 - pq + q^2)$.",
+          "given": "Four triples $(a, b, c)$ for which $a : b :: c : d$.",
+          "formulaUsed": "Fourth proportional $d = \\frac{b \\times c}{a}$.",
+          "steps": [
+            "**(i)** Let the fourth proportional be $d$. Then $\\frac{1}{3} : \\frac{1}{4} :: \\frac{1}{5} : d \\implies d = \\frac{\\frac{1}{4} \\times \\frac{1}{5}}{\\frac{1}{3}} = \\frac{1}{20} \\times 3 = \\frac{3}{20}$.",
+            "**(ii)** $d = \\frac{7.6 \\times 28.8}{9.6}\\text{ kg} = 7.6 \\times 3\\text{ kg} = 22.8\\text{ kg}$ (since $\\frac{28.8}{9.6} = 3$).",
+            "**(iii)** $d = \\frac{y^2 z \\cdot z^2 x}{x^2 y} = \\frac{x y^2 z^3}{x^2 y} = \\frac{y z^3}{x}$ (for $x \\neq 0, y \\neq 0$).",
+            "**(iv)** $d = \\frac{(p^2 - q^2)(p^2 - pq + q^2)}{p - q} = \\frac{(p - q)(p + q)(p^2 - pq + q^2)}{p - q} = (p + q)(p^2 - pq + q^2) = p^3 + q^3$ (for $p \\neq q$)."
+          ],
+          "finalAnswer": "(i) $\\frac{3}{20}$; (ii) $22.8\\text{ kg}$; (iii) $\\frac{y z^3}{x}$; (iv) $p^3 + q^3$.",
+          "pythonCheck": "p, q, x, y, z = Fraction(5), Fraction(2), Fraction(2), Fraction(3), Fraction(5); assert (Fraction(1,4)*Fraction(1,5))/Fraction(1,3) == Fraction(3,20) and (Fraction(76,10)*Fraction(288,10))/Fraction(96,10) == Fraction(228,10) and (y**2*z)*(z**2*x)/(x**2*y) == y*z**3/x and ((p**2-q**2)*(p**2-p*q+q**2))/(p-q) == p**3 + q**3",
+          "importance": {
+            "score": 75,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Part (iv) is a board favourite combining proportion with the sum-of-cubes identity $(p+q)(p^2-pq+q^2) = p^3+q^3$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified numeric and algebraic fourth proportionals via Python `Fraction`, float check, and evaluation at $(p,q)=(5,2)$."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q3",
+          "number": "3(i)-(iv)",
+          "category": "Standard",
+          "question": "Find the **third proportional** (তৃতীয় সমানুপাতী) to: (i) $5$ and $10$; (ii) $0.24$ and $0.6$; (iii) $p^3 q^2$ and $q^2 r$; (iv) $(x - y)^2$ and $(x^2 - y^2)^2$.",
+          "given": "Four ordered pairs $(a, b)$ in continued proportion $a : b :: b : c$.",
+          "formulaUsed": "Third proportional $c = \\frac{b^2}{a}$.",
+          "steps": [
+            "**(i)** Let the third proportional be $c$. Then $5 : 10 :: 10 : c \\implies c = \\frac{10^2}{5} = \\frac{100}{5} = 20$.",
+            "**(ii)** $c = \\frac{(0.6)^2}{0.24} = \\frac{0.36}{0.24} = \\frac{36}{24} = \\frac{3}{2} = 1.5$.",
+            "**(iii)** $c = \\frac{(q^2 r)^2}{p^3 q^2} = \\frac{q^4 r^2}{p^3 q^2} = \\frac{q^2 r^2}{p^3}$ (for $p, q \\neq 0$).",
+            "**(iv)** Factor $(x^2 - y^2)^2 = (x - y)^2(x + y)^2$. Then $c = \\frac{[(x^2 - y^2)^2]^2}{(x - y)^2} = \\frac{(x - y)^4 (x + y)^4}{(x - y)^2} = (x - y)^2 (x + y)^4$ (for $x \\neq y$)."
+          ],
+          "finalAnswer": "(i) $20$; (ii) $1.5$; (iii) $\\frac{q^2 r^2}{p^3}$; (iv) $(x - y)^2 (x + y)^4$.",
+          "pythonCheck": "x, y, p, q, r = Fraction(5), Fraction(2), Fraction(2), Fraction(3), Fraction(7); assert Fraction(10**2, 5) == 20 and Fraction(6,10)**2/Fraction(24,100) == Fraction(3,2) and (q**2*r)**2/(p**3*q**2) == q**2*r**2/p**3 and ((x**2 - y**2)**4) / ((x - y)**2) == ((x - y)**2) * ((x + y)**4)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Students often confuse third proportional ($\\frac{b^2}{a}$) with mean proportional ($\\sqrt{ab}$); always write $a:b = b:c$ first."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $c=20$, $c=1.5$, and algebraic identity $(x^2-y^2)^4 / (x-y)^2 = (x-y)^2(x+y)^4$ at $(x,y)=(5,2)$."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q4",
+          "number": "4(i)-(iv)",
+          "category": "Standard",
+          "question": "Find the positive **mean proportional** (ধনাত্মক মধ্যসমানুপাতী) between: (i) $5$ and $80$; (ii) $8.1$ and $2.5$; (iii) $x^3 y$ and $x y^3$; (iv) $(x - y)^2$ and $(x + y)^2$ (given $x > y > 0$).",
+          "given": "Four positive pairs $(a, c)$ satisfying $a : b :: b : c$.",
+          "formulaUsed": "Positive mean proportional $b = \\sqrt{ac}$.",
+          "steps": [
+            "**(i)** Let the positive mean proportional be $b$. Then $b^2 = 5 \\times 80 = 400 \\implies b = \\sqrt{400} = 20$.",
+            "**(ii)** $b^2 = 8.1 \\times 2.5 = 20.25 \\implies b = \\sqrt{20.25} = \\sqrt{\\frac{2025}{100}} = \\frac{45}{10} = 4.5$.",
+            "**(iii)** $b^2 = (x^3 y)(x y^3) = x^4 y^4 = (x^2 y^2)^2 \\implies b = x^2 y^2$.",
+            "**(iv)** $b^2 = (x - y)^2 (x + y)^2 = [(x - y)(x + y)]^2 = (x^2 - y^2)^2 \\implies b = x^2 - y^2$ (since $x > y > 0$)."
+          ],
+          "finalAnswer": "(i) $20$; (ii) $4.5$; (iii) $x^2 y^2$; (iv) $x^2 - y^2$.",
+          "pythonCheck": "x, y = 7, 3; assert isclose(sqrt(5*80), 20) and isclose(sqrt(8.1*2.5), 4.5) and isclose(sqrt((x**3*y)*(x*y**3)), x**2*y**2) and isclose(sqrt((x-y)**2*(x+y)**2), x**2-y**2)",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Very common 1M/2M Madhyamik question; when the question specifically asks for 'positive mean proportional', reject the negative square root."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified all four square roots ($20$, $4.5$, $x^2 y^2$, $x^2-y^2$) numerically in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q5",
+          "number": "5",
+          "category": "Proof",
+          "question": "If $a : b$ and $c : d$ are equal ratios (i.e. $a, b, c, d$ are in proportion), prove that $(a^2 + c^2) : (b^2 + d^2) = ac : bd$.",
+          "given": "$\\frac{a}{b} = \\frac{c}{d}$ (with $b, d \\neq 0$).",
+          "formulaUsed": "$k$-method: set $\\frac{a}{b} = \\frac{c}{d} = k \\implies a = bk,\\; c = dk$.",
+          "steps": [
+            "Let $\\frac{a}{b} = \\frac{c}{d} = k$, where $k$ is a non-zero proportional constant. Then $a = bk$ and $c = dk$.",
+            "Evaluate the Left-Hand Side: $\\text{LHS} = \\frac{a^2 + c^2}{b^2 + d^2} = \\frac{(bk)^2 + (dk)^2}{b^2 + d^2} = \\frac{k^2(b^2 + d^2)}{b^2 + d^2} = k^2$.",
+            "Evaluate the Right-Hand Side: $\\text{RHS} = \\frac{ac}{bd} = \\frac{(bk)(dk)}{bd} = \\frac{k^2 bd}{bd} = k^2$.",
+            "Since $\\text{LHS} = \\text{RHS} = k^2$, it follows that $(a^2 + c^2) : (b^2 + d^2) = ac : bd$ (Proved)."
+          ],
+          "finalAnswer": "Proved that $(a^2 + c^2) : (b^2 + d^2) = ac : bd$ (both sides reduce identically to $k^2$).",
+          "pythonCheck": "b, d, k = 3, 5, Fraction(2, 7); a, c = b*k, d*k; assert (a**2 + c**2)/(b**2 + d**2) == (a*c)/(b*d) == k**2",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Classic introductory $k$-method proof; cleanly demonstrates why factoring $k^2$ cancels $(b^2+d^2)$ automatically."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified symbolically via $k$-method and numerically at $b=3, d=5, k=\\frac{2}{7}$ using exact `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q6",
+          "number": "6",
+          "category": "Standard",
+          "question": "What number must be added to each of the four numbers $6, 15, 20,$ and $43$ so that the resulting sums are in proportion?",
+          "given": "Four numbers $6, 15, 20, 43$.",
+          "formulaUsed": "$(6 + x) : (15 + x) :: (20 + x) : (43 + x) \\implies (6 + x)(43 + x) = (15 + x)(20 + x)$.",
+          "steps": [
+            "Let $x$ be the number to be added to each of $6, 15, 20,$ and $43$.",
+            "Then the new numbers $(6 + x), (15 + x), (20 + x), (43 + x)$ are in proportion: $\\frac{6 + x}{15 + x} = \\frac{20 + x}{43 + x}$.",
+            "Cross-multiply: $(6 + x)(43 + x) = (15 + x)(20 + x)$.",
+            "Expand both sides: $258 + 49x + x^2 = 300 + 35x + x^2$.",
+            "Cancel $x^2$ from both sides: $49x - 35x = 300 - 258 \\implies 14x = 42 \\implies x = 3$.",
+            "Check: the resulting numbers are $9, 18, 23, 46$, and $\\frac{9}{18} = \\frac{1}{2} = \\frac{23}{46}$."
+          ],
+          "finalAnswer": "The required number to be added is $3$.",
+          "pythonCheck": "x = 3; assert Fraction(6 + x, 15 + x) == Fraction(20 + x, 43 + x) == Fraction(1, 2)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "High-priority WBBSE Kose Dekhi 5.2 Q6 staple (often used in Q4 2M or Q8 3M). Notice how $x^2$ cancels cleanly, leaving a one-step linear equation $14x = 42$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $x=3$ produces proportion $9:18 :: 23:46$ (each equal to $\\frac{1}{2}$) in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q7",
+          "number": "7",
+          "category": "Standard",
+          "question": "Five numbers are in **continued proportion** (ক্রমিক সমানুপাতী). If the first number is $2$ and the second number is $6$, find the fifth number.",
+          "given": "Five numbers $a_1, a_2, a_3, a_4, a_5$ in continued proportion with $a_1 = 2$ and $a_2 = 6$.",
+          "formulaUsed": "$\\frac{a_1}{a_2} = \\frac{a_2}{a_3} = \\frac{a_3}{a_4} = \\frac{a_4}{a_5} \\implies a_n = a_1 r^{n-1}$ where $r = \\frac{a_2}{a_1}$.",
+          "steps": [
+            "Let the five numbers in continued proportion be $a_1, a_2, a_3, a_4, a_5$, where $a_1 = 2$ and $a_2 = 6$.",
+            "By definition of continued proportion, $\\frac{a_1}{a_2} = \\frac{a_2}{a_3} = \\frac{a_3}{a_4} = \\frac{a_4}{a_5} = \\frac{2}{6} = \\frac{1}{3}$, so each term is $3$ times the previous term.",
+            "Compute step by step: $a_3 = \\frac{a_2^2}{a_1} = \\frac{6^2}{2} = 18$.",
+            "Next, $a_4 = \\frac{a_3^2}{a_2} = \\frac{18^2}{6} = 54$.",
+            "Finally, $a_5 = \\frac{a_4^2}{a_3} = \\frac{54^2}{18} = 162$ (equivalently $a_5 = 2 \\times 3^4 = 162$)."
+          ],
+          "finalAnswer": "The fifth number is $162$.",
+          "pythonCheck": "assert Fraction(2, 6) == Fraction(6, 18) == Fraction(18, 54) == Fraction(54, 162) == Fraction(1, 3)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Board classic 2M VSA from Kose Dekhi 5.2; students occasionally stop at the 4th term ($54$) instead of computing the 5th term ($162$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified geometric chain $2:6 = 6:18 = 18:54 = 54:162 = 1:3$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.2-q8",
+          "number": "8",
+          "category": "Standard",
+          "question": "What number must be subtracted from each of the four numbers $23, 30, 57,$ and $78$ so that the remainders are in proportion?",
+          "given": "Four numbers $23, 30, 57, 78$.",
+          "formulaUsed": "$(23 - x) : (30 - x) :: (57 - x) : (78 - x) \\implies (23 - x)(78 - x) = (30 - x)(57 - x)$.",
+          "steps": [
+            "Let $x$ be subtracted from each of $23, 30, 57,$ and $78$.",
+            "Then $\\frac{23 - x}{30 - x} = \\frac{57 - x}{78 - x}$.",
+            "Cross-multiply: $(23 - x)(78 - x) = (30 - x)(57 - x)$.",
+            "Expand both sides: $1794 - 101x + x^2 = 1710 - 87x + x^2$.",
+            "Cancel $x^2$: $1794 - 1710 = 101x - 87x \\implies 84 = 14x \\implies x = 6$.",
+            "Check: the remainders are $17, 24, 51, 72$, and $\\frac{17}{24} = \\frac{51}{72}$."
+          ],
+          "finalAnswer": "The required number to be subtracted is $6$.",
+          "pythonCheck": "x = 6; assert Fraction(23 - x, 30 - x) == Fraction(57 - x, 78 - x) == Fraction(17, 24)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Mirror image of Q6 (subtraction instead of addition); watch out for sign mistakes when expanding $(23-x)(78-x)$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $x=6$ gives remainders $17, 24, 51, 72$ with $\\frac{17}{24} = \\frac{51}{72}$ via Python `Fraction`."
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "Kose Dekhi 5.3",
+      "bengaliTitle": "কষে দেখি ৫.৩",
+      "topic": "k-Method Proofs, Componendo-Dividendo, Addendo Theorem, Board Classics & Objective/VSA",
+      "questions": [
+        {
+          "id": "ch05-ex5.3-q1",
+          "number": "1(i)-(ii)",
+          "category": "Proof",
+          "question": "If $a : b = c : d$, prove that: (i) $(a^2 + b^2) : (a^2 - b^2) = (ac + bd) : (ac - bd)$, (ii) $(a^2 + ab + b^2) : (a^2 - ab + b^2) = (c^2 + cd + d^2) : (c^2 - cd + d^2)$.",
+          "given": "$\\frac{a}{b} = \\frac{c}{d}$ ($a \\neq \\pm b,\\; c \\neq \\pm d$).",
+          "formulaUsed": "$k$-method: $\\frac{a}{b} = \\frac{c}{d} = k \\implies a = bk,\\; c = dk$.",
+          "steps": [
+            "Let $\\frac{a}{b} = \\frac{c}{d} = k$ (non-zero constant), so $a = bk$ and $c = dk$.",
+            "**(i) LHS:** $\\frac{a^2 + b^2}{a^2 - b^2} = \\frac{b^2 k^2 + b^2}{b^2 k^2 - b^2} = \\frac{b^2(k^2 + 1)}{b^2(k^2 - 1)} = \\frac{k^2 + 1}{k^2 - 1}$.",
+            "**(i) RHS:** $\\frac{ac + bd}{ac - bd} = \\frac{(bk)(dk) + bd}{(bk)(dk) - bd} = \\frac{bd(k^2 + 1)}{bd(k^2 - 1)} = \\frac{k^2 + 1}{k^2 - 1}$. Hence $\\text{LHS} = \\text{RHS}$ (Proved).",
+            "**(ii) LHS:** $\\frac{a^2 + ab + b^2}{a^2 - ab + b^2} = \\frac{b^2 k^2 + b^2 k + b^2}{b^2 k^2 - b^2 k + b^2} = \\frac{b^2(k^2 + k + 1)}{b^2(k^2 - k + 1)} = \\frac{k^2 + k + 1}{k^2 - k + 1}$.",
+            "**(ii) RHS:** $\\frac{c^2 + cd + d^2}{c^2 - cd + d^2} = \\frac{d^2(k^2 + k + 1)}{d^2(k^2 - k + 1)} = \\frac{k^2 + k + 1}{k^2 - k + 1} = \\text{LHS}$ (Proved)."
+          ],
+          "finalAnswer": "Both identities proved via $k$-method: (i) both sides $= \\frac{k^2 + 1}{k^2 - 1}$; (ii) both sides $= \\frac{k^2 + k + 1}{k^2 - k + 1}$.",
+          "pythonCheck": "b, d, k = 3, 5, Fraction(4, 3); a, c = b*k, d*k; assert (a**2+b**2)/(a**2-b**2) == (a*c+b*d)/(a*c-b*d) and (a**2+a*b+b**2)/(a**2-a*b+b**2) == (c**2+c*d+d**2)/(c**2-c*d+d**2)",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Core WBBSE Q8(3M) $k$-method prototype (Q8 offers an 'Any One of Two' choice from Ch 5). Explicitly state '$k \\neq 0$' and evaluate LHS and RHS separately to secure full step credit."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both rational identities symbolically via $k$-method and numerically at $b=3, d=5, k=\\frac{4}{3}$."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q2",
+          "number": "4(i)-(ii)",
+          "category": "Proof",
+          "question": "If $a, b, c$ are in continued proportion ($a : b = b : c$), prove that: (i) $a^2 b^2 c^2 \\left(\\frac{1}{a^3} + \\frac{1}{b^3} + \\frac{1}{c^3}\\right) = a^3 + b^3 + c^3$, (ii) $\\frac{a + b}{b + c} = \\frac{a^2(b - c)}{b^2(a - b)}$.",
+          "given": "$\\frac{a}{b} = \\frac{b}{c} = k \\implies b = ck,\\; a = bk = ck^2$ ($c \\neq 0,\\; k \\neq 0, \\pm 1$).",
+          "formulaUsed": "Chain substitution for continued proportion: $b = ck$, $a = ck^2$, and $b^2 = ac$.",
+          "steps": [
+            "Let $\\frac{a}{b} = \\frac{b}{c} = k$ ($k \\neq 0$), so $b = ck$ and $a = bk = ck^2$ (note also $b^2 = ac$).",
+            "**(i) LHS:** $a^2 b^2 c^2 \\left(\\frac{1}{a^3} + \\frac{1}{b^3} + \\frac{1}{c^3}\\right) = \\frac{b^2 c^2}{a} + \\frac{a^2 c^2}{b} + \\frac{a^2 b^2}{c}$.",
+            "Substitute $b = ck,\\; a = ck^2$: $\\frac{c^2 k^2 \\cdot c^2}{ck^2} + \\frac{c^2 k^4 \\cdot c^2}{ck} + \\frac{c^2 k^4 \\cdot c^2 k^2}{c} = c^3 + c^3 k^3 + c^3 k^6$.",
+            "**(i) RHS:** $a^3 + b^3 + c^3 = (ck^2)^3 + (ck)^3 + c^3 = c^3 k^6 + c^3 k^3 + c^3 = \\text{LHS}$ (Proved).",
+            "**(ii) LHS:** $\\frac{a + b}{b + c} = \\frac{ck^2 + ck}{ck + c} = \\frac{ck(k + 1)}{c(k + 1)} = k$. **RHS:** $\\frac{a^2(b - c)}{b^2(a - b)} = \\frac{c^2 k^4 \\cdot c(k - 1)}{c^2 k^2 \\cdot ck(k - 1)} = \\frac{k^4}{k^3} = k = \\text{LHS}$ (Proved)."
+          ],
+          "finalAnswer": "Proved both identities for continued proportion $a:b = b:c$: (i) both sides $= c^3(k^6 + k^3 + 1)$; (ii) both sides $= k$.",
+          "pythonCheck": "c, k = Fraction(3, 1), Fraction(2, 1); b, a = c*k, c*k**2; lhs1 = (a**2*b**2*c**2)*(1/a**3 + 1/b**3 + 1/c**3); assert lhs1 == a**3 + b**3 + c**3 and (a + b)/(b + c) == (a**2*(b - c))/(b**2*(a - b)) == k",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Must-Do WBBSE Q8(3M) classic! Part (i) is one of the highest-probability board proofs; expressing everything in terms of the LAST term $c$ ($b=ck, a=ck^2$) keeps every step fraction-free."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both continued-proportion identities with exact `Fraction` arithmetic at $c=3, k=2$ ($a=12, b=6, c=3$)."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q3",
+          "number": "5(i)-(ii)",
+          "category": "Proof",
+          "question": "If $a, b, c, d$ are in continued proportion ($\\frac{a}{b} = \\frac{b}{c} = \\frac{c}{d}$), prove that: (i) $(a^2 + b^2 + c^2)(b^2 + c^2 + d^2) = (ab + bc + cd)^2$, (ii) $(b - c)^2 + (c - a)^2 + (b - d)^2 = (a - d)^2$.",
+          "given": "$\\frac{a}{b} = \\frac{b}{c} = \\frac{c}{d} = k \\implies c = dk,\\; b = dk^2,\\; a = dk^3$.",
+          "formulaUsed": "Express $a, b, c$ solely in powers of $k$ times $d$: $c = dk$, $b = dk^2$, $a = dk^3$.",
+          "steps": [
+            "Let $\\frac{a}{b} = \\frac{b}{c} = \\frac{c}{d} = k$ ($k \\neq 0$). Then $c = dk$, $b = dk^2$, and $a = dk^3$.",
+            "**(i) LHS:** $(d^2 k^6 + d^2 k^4 + d^2 k^2)(d^2 k^4 + d^2 k^2 + d^2) = d^2 k^2(k^4 + k^2 + 1) \\cdot d^2(k^4 + k^2 + 1) = d^4 k^2(k^4 + k^2 + 1)^2$.",
+            "**(i) RHS:** $(ab + bc + cd)^2 = (d^2 k^5 + d^2 k^3 + d^2 k)^2 = [d^2 k(k^4 + k^2 + 1)]^2 = d^4 k^2(k^4 + k^2 + 1)^2 = \\text{LHS}$ (Proved).",
+            "**(ii) LHS:** $(b - c)^2 + (c - a)^2 + (b - d)^2 = d^2[(k^2 - k)^2 + (k - k^3)^2 + (k^2 - 1)^2]$.",
+            "Expand inside brackets: $(k^4 - 2k^3 + k^2) + (k^2 - 2k^4 + k^6) + (k^4 - 2k^2 + 1) = k^6 + (1 - 2 + 1)k^4 - 2k^3 + (1 + 1 - 2)k^2 + 1 = k^6 - 2k^3 + 1 = (k^3 - 1)^2$.",
+            "**(ii) RHS:** $(a - d)^2 = (dk^3 - d)^2 = d^2(k^3 - 1)^2 = \\text{LHS}$ (Proved)."
+          ],
+          "finalAnswer": "Both four-term continued-proportion identities proved: (i) $d^4 k^2(k^4 + k^2 + 1)^2$; (ii) $d^2(k^3 - 1)^2$.",
+          "pythonCheck": "d, k = 2, 3; c, b, a = d*k, d*k**2, d*k**3; assert (a**2+b**2+c**2)*(b**2+c**2+d**2) == (a*b+b*c+c*d)**2 and (b-c)**2+(c-a)**2+(b-d)**2 == (a-d)**2",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Absolute Madhyamik Q8(3M) legend! Part (ii)'s exact cancellation of $k^4$ and $k^2$ terms appears repeatedly across WBBSE papers; always work from the last term $d$ ($c=dk, b=dk^2, a=dk^3$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both identities algebraically in $k$ and numerically for $(a,b,c,d)=(54,18,6,2)$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q4",
+          "number": "6(iii)",
+          "category": "Standard",
+          "question": "If $x = \\frac{8ab}{a + b}$ (where $a \\neq b$), find the value of $\\frac{x + 4a}{x - 4a} + \\frac{x + 4b}{x - 4b}$.",
+          "given": "$x = \\frac{8ab}{a + b}$ with $a \\neq b$ and $a, b, a + b \\neq 0$.",
+          "formulaUsed": "Componendo and Dividendo (যোগ-ভাগ প্রক্রিয়া): $\\frac{p}{q} = \\frac{r}{s} \\implies \\frac{p + q}{p - q} = \\frac{r + s}{r - s}$.",
+          "steps": [
+            "Divide both sides of $x = \\frac{8ab}{a + b}$ by $4a$: $\\frac{x}{4a} = \\frac{2b}{a + b}$.",
+            "Apply Componendo and Dividendo: $\\frac{x + 4a}{x - 4a} = \\frac{2b + (a + b)}{2b - (a + b)} = \\frac{3b + a}{b - a} \\quad \\text{--- (i)}$.",
+            "Similarly, divide $x = \\frac{8ab}{a + b}$ by $4b$: $\\frac{x}{4b} = \\frac{2a}{a + b}$.",
+            "Apply Componendo and Dividendo: $\\frac{x + 4b}{x - 4b} = \\frac{2a + (a + b)}{2a - (a + b)} = \\frac{3a + b}{a - b} = -\\frac{3a + b}{b - a} \\quad \\text{--- (ii)}$.",
+            "Add (i) and (ii): $\\frac{x + 4a}{x - 4a} + \\frac{x + 4b}{x - 4b} = \\frac{3b + a - (3a + b)}{b - a} = \\frac{2b - 2a}{b - a} = \\frac{2(b - a)}{b - a} = 2$."
+          ],
+          "finalAnswer": "$\\frac{x + 4a}{x - 4a} + \\frac{x + 4b}{x - 4b} = 2$.",
+          "pythonCheck": "a, b = Fraction(7, 1), Fraction(3, 1); x = 8*a*b/(a+b); assert (x+4*a)/(x-4*a) + (x+4*b)/(x-4*b) == 2",
+          "importance": {
+            "score": 95,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Top-tier Madhyamik Q8(3M) classic (a reliable fast scorer in Q8's internal choice)! Do NOT substitute $x$ directly—split $8ab = 4a \\cdot 2b$ and apply Componendo-Dividendo twice."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified exact sum equals $2$ for $(a,b)=(7,3)$ using Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q5",
+          "number": "6(vi)",
+          "category": "Proof",
+          "question": "If $\\frac{x + y}{3a - b} = \\frac{y + z}{3b - c} = \\frac{z + x}{3c - a}$, prove that $\\frac{x + y + z}{a + b + c} = \\frac{ax + by + cz}{a^2 + b^2 + c^2}$.",
+          "given": "$\\frac{x + y}{3a - b} = \\frac{y + z}{3b - c} = \\frac{z + x}{3c - a}$ (with $a + b + c \\neq 0$ and $a^2 + b^2 + c^2 \\neq 0$).",
+          "formulaUsed": "Set each ratio equal to $k$, sum all three to isolate $x + y + z$, then recover $x, y, z$ individually.",
+          "steps": [
+            "Let $\\frac{x + y}{3a - b} = \\frac{y + z}{3b - c} = \\frac{z + x}{3c - a} = k$, where $k$ is a proportional constant.",
+            "Then $x + y = k(3a - b)$, $y + z = k(3b - c)$, and $z + x = k(3c - a)$.",
+            "Add all three equations: $2(x + y + z) = k(3a - b + 3b - c + 3c - a) = 2k(a + b + c) \\implies x + y + z = k(a + b + c)$, so $\\frac{x + y + z}{a + b + c} = k \\quad \\text{--- (i)}$.",
+            "Subtract each individual equation from $x + y + z = k(a + b + c)$: $x = k(a - 2b + 2c)$, $y = k(2a + b - 2c)$, and $z = k(-2a + 2b + c)$.",
+            "Compute $ax + by + cz = k[a(a - 2b + 2c) + b(2a + b - 2c) + c(-2a + 2b + c)] = k[a^2 + b^2 + c^2 + (-2ab + 2ab) + (2ac - 2ac) + (-2bc + 2bc)] = k(a^2 + b^2 + c^2)$.",
+            "Dividing by $(a^2 + b^2 + c^2)$ gives $\\frac{ax + by + cz}{a^2 + b^2 + c^2} = k \\quad \\text{--- (ii)}$. From (i) and (ii), $\\frac{x + y + z}{a + b + c} = \\frac{ax + by + cz}{a^2 + b^2 + c^2}$ (Proved)."
+          ],
+          "finalAnswer": "Proved that $\\frac{x + y + z}{a + b + c} = \\frac{ax + by + cz}{a^2 + b^2 + c^2} = k$.",
+          "pythonCheck": "a, b, c, k = 2, 3, 5, 4; x = k*(a-2*b+2*c); y = k*(2*a+b-2*c); z = k*(-2*a+2*b+c); assert Fraction(x+y, 3*a-b) == Fraction(y+z, 3*b-c) == Fraction(z+x, 3*c-a) == k and Fraction(x+y+z, a+b+c) == Fraction(a*x+b*y+c*z, a**2+b**2+c**2) == k",
+          "importance": {
+            "score": 87,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "High-priority WBBSE Q8(3M) proof where every cross-term ($ab, bc, ca$) cancels to zero; isolating $x, y, z$ by subtracting each pair from $x+y+z$ is the cleanest exam route."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified every original ratio and both final ratios equal $k=4$ at $(a,b,c)=(2,3,5)$ via Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q6",
+          "number": "7(i)-(ii)",
+          "category": "Proof",
+          "question": "If $\\frac{x}{a} = \\frac{y}{b} = \\frac{z}{c}$, prove that: (i) $\\frac{x^3}{a^2} + \\frac{y^3}{b^2} + \\frac{z^3}{c^2} = \\frac{(x + y + z)^3}{(a + b + c)^2}$, (ii) $\\frac{x^2 - yz}{a^2 - bc} = \\frac{y^2 - zx}{b^2 - ca} = \\frac{z^2 - xy}{c^2 - ab}$.",
+          "given": "$\\frac{x}{a} = \\frac{y}{b} = \\frac{z}{c} = k$ (with $a + b + c \\neq 0$).",
+          "formulaUsed": "Set $x = ak,\\; y = bk,\\; z = ck$ and factor out powers of $k$.",
+          "steps": [
+            "Let $\\frac{x}{a} = \\frac{y}{b} = \\frac{z}{c} = k$ ($k \\neq 0$), so $x = ak$, $y = bk$, $z = ck$.",
+            "**(i) LHS:** $\\frac{x^3}{a^2} + \\frac{y^3}{b^2} + \\frac{z^3}{c^2} = \\frac{a^3 k^3}{a^2} + \\frac{b^3 k^3}{b^2} + \\frac{c^3 k^3}{c^2} = ak^3 + bk^3 + ck^3 = k^3(a + b + c)$.",
+            "**(i) RHS:** $\\frac{(x + y + z)^3}{(a + b + c)^2} = \\frac{[k(a + b + c)]^3}{(a + b + c)^2} = \\frac{k^3(a + b + c)^3}{(a + b + c)^2} = k^3(a + b + c) = \\text{LHS}$ (Proved).",
+            "**(ii) First ratio:** $\\frac{x^2 - yz}{a^2 - bc} = \\frac{a^2 k^2 - bck^2}{a^2 - bc} = \\frac{k^2(a^2 - bc)}{a^2 - bc} = k^2$.",
+            "By identical substitution, $\\frac{y^2 - zx}{b^2 - ca} = \\frac{k^2(b^2 - ca)}{b^2 - ca} = k^2$ and $\\frac{z^2 - xy}{c^2 - ab} = \\frac{k^2(c^2 - ab)}{c^2 - ab} = k^2$. Hence all three ratios are equal (Proved)."
+          ],
+          "finalAnswer": "Proved both identities: (i) both sides $= k^3(a + b + c)$; (ii) all three ratios $= k^2$.",
+          "pythonCheck": "a, b, c, k = 2, 3, 5, Fraction(3, 2); x, y, z = a*k, b*k, c*k; assert x**3/a**2 + y**3/b**2 + z**3/c**2 == (x+y+z)**3/(a+b+c)**2 and (x**2-y*z)/(a**2-b*c) == (y**2-z*x)/(b**2-c*a) == (z**2-x*y)/(c**2-a*b) == k**2",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Signature WBBSE Kose Dekhi 5.3 Q7 problem; clean, fast 3-mark scorer once $x=ak, y=bk, z=ck$ is substituted."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both cubic and quadratic equal-ratio identities using exact `Fraction` arithmetic at $k=\\frac{3}{2}$."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q7",
+          "number": "9",
+          "category": "Proof",
+          "question": "If $\\frac{x}{b + c - a} = \\frac{y}{c + a - b} = \\frac{z}{a + b - c}$, prove that $(b - c)x + (c - a)y + (a - b)z = 0$.",
+          "given": "$\\frac{x}{b + c - a} = \\frac{y}{c + a - b} = \\frac{z}{a + b - c}$.",
+          "formulaUsed": "$k$-method or Addendo multiplier property with multipliers $(b-c),\\; (c-a),\\; (a-b)$.",
+          "steps": [
+            "Let $\\frac{x}{b + c - a} = \\frac{y}{c + a - b} = \\frac{z}{a + b - c} = k$, where $k$ is a proportional constant.",
+            "Then $x = k(b + c - a)$, $y = k(c + a - b)$, and $z = k(a + b - c)$.",
+            "Substitute into the LHS: $(b - c)x + (c - a)y + (a - b)z = k[(b - c)(b + c - a) + (c - a)(c + a - b) + (a - b)(a + b - c)]$.",
+            "Split each product using $(u - v)(u + v - w) = (u^2 - v^2) - w(u - v)$: $= k[(b^2 - c^2 - ab + ac) + (c^2 - a^2 - bc + ab) + (a^2 - b^2 - ac + bc)]$.",
+            "Group terms: $(b^2 - b^2) + (c^2 - c^2) + (a^2 - a^2) + (-ab + ab) + (ac - ac) + (-bc + bc) = 0$.",
+            "Hence $\\text{LHS} = k \\times 0 = 0 = \\text{RHS}$ (Proved)."
+          ],
+          "finalAnswer": "Proved that $(b - c)x + (c - a)y + (a - b)z = 0$.",
+          "pythonCheck": "a, b, c, k = 3, 7, 11, 5; x, y, z = k*(b+c-a), k*(c+a-b), k*(a+b-c); assert (b-c)*x + (c-a)*y + (a-b)*z == 0",
+          "importance": {
+            "score": 96,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "THE signature WBBSE Madhyamik Q8(3M) Addendo/$k$-method board classic! Splitting $(b-c)(b+c-a) = (b^2-c^2) - a(b-c)$ eliminates sign blunders and earns full marks rapidly."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified cyclic zero-sum algebraically and numerically at $(a,b,c,k)=(3,7,11,5)$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q8",
+          "number": "10",
+          "category": "Proof",
+          "question": "If $\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y}$, prove that each ratio is equal to $\\frac{1}{2}$ (when $x + y + z \\neq 0$) or $-1$ (when $x + y + z = 0$).",
+          "given": "$\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y}$.",
+          "formulaUsed": "Addendo Theorem (সংযোজন প্রক্রিয়া): $\\frac{x}{y+z} = \\frac{y}{z+x} = \\frac{z}{x+y} = \\frac{x + y + z}{(y+z)+(z+x)+(x+y)}$ when the summed denominator is non-zero.",
+          "steps": [
+            "Let each equal ratio be $k$: $\\frac{x}{y + z} = \\frac{y}{z + x} = \\frac{z}{x + y} = k$.",
+            "Then $x = k(y + z)$, $y = k(z + x)$, and $z = k(x + y)$.",
+            "Add all three equations: $x + y + z = 2k(x + y + z) \\implies (x + y + z)(1 - 2k) = 0$.",
+            "**Case 1** ($x + y + z \\neq 0$): Dividing by $(x + y + z)$ gives $1 - 2k = 0 \\implies k = \\frac{1}{2}$.",
+            "**Case 2** ($x + y + z = 0$): Then $y + z = -x$, $z + x = -y$, and $x + y = -z$. Substituting into any ratio gives $k = \\frac{x}{-x} = -1$ (for $x, y, z \\neq 0$).",
+            "Therefore, each ratio equals either $\\frac{1}{2}$ or $-1$ (Proved)."
+          ],
+          "finalAnswer": "Proved: each ratio $= \\frac{1}{2}$ when $x + y + z \\neq 0$, and $= -1$ when $x + y + z = 0$.",
+          "pythonCheck": "assert Fraction(5, 5+5) == Fraction(1, 2) and Fraction(3, -1 + (-2)) == -1 and Fraction(-1, -2 + 3) == -1 and Fraction(-2, 3 + (-1)) == -1",
+          "importance": {
+            "score": 93,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q8 (3M Ratio)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Elite dual-case Addendo Q8(3M) classic! Board marking trap: students who apply Addendo blindly and cancel $(x+y+z)$ miss the $x+y+z=0 \\implies k=-1$ branch and lose 1 full mark out of 3."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both branches: $(x,y,z)=(5,5,5) \\Rightarrow \\frac{1}{2}$ and $(x,y,z)=(3,-1,-2) \\Rightarrow -1$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q9",
+          "number": "12(A)",
+          "category": "MCQ",
+          "question": "**Multiple Choice Questions (MCQ):** (i) If $3, 12,$ and $x$ are in continued proportion, $x =$ (a) $24$ (b) $36$ (c) $48$ (d) $16$. (ii) If $a:b = 2:3$ and $b:c = 4:5$, then $a:b:c =$ (a) $2:3:5$ (b) $8:12:15$ (c) $6:12:15$ (d) $8:15:12$. (iii) The fourth proportional to $3, 4, 6$ is (a) $8$ (b) $9$ (c) $12$ (d) $2$. (iv) If $\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{4} = \\frac{3x - 2y + 4z}{p}$, then $p =$ (a) $12$ (b) $14$ (c) $16$ (d) $18$. (v) If $2a = 3b = 4c$, then $a:b:c =$ (a) $2:3:4$ (b) $4:3:2$ (c) $6:4:3$ (d) $3:4:6$.",
+          "given": "Five official Madhyamik-pattern 1-mark MCQs from Kose Dekhi 5.3 Q12(A).",
+          "formulaUsed": "Third proportional $x = \\frac{b^2}{a}$; Addendo linear combination $p = 3(2) - 2(3) + 4(4)$; reciprocal LCM rule for $2a=3b=4c$.",
+          "steps": [
+            "**(i)** $3 : 12 :: 12 : x \\implies x = \\frac{12^2}{3} = \\frac{144}{3} = 48 \\Rightarrow$ **(c)**.",
+            "**(ii)** Equalize $b$ via $\\text{LCM}(3,4)=12$: $a:b = 8:12$ and $b:c = 12:15 \\implies a:b:c = 8:12:15 \\Rightarrow$ **(b)**.",
+            "**(iii)** Fourth proportional $= \\frac{4 \\times 6}{3} = 8 \\Rightarrow$ **(a)**.",
+            "**(iv)** By Addendo, $p = 3(2) - 2(3) + 4(4) = 6 - 6 + 16 = 16 \\Rightarrow$ **(c)**.",
+            "**(v)** Let $2a = 3b = 4c = 12k$ (using $\\text{LCM}(2,3,4)=12$). Then $a = 6k,\\; b = 4k,\\; c = 3k \\implies a:b:c = 6:4:3 \\Rightarrow$ **(c)**."
+          ],
+          "finalAnswer": "(i) (c) $48$; (ii) (b) $8:12:15$; (iii) (a) $8$; (iv) (c) $16$; (v) (c) $6:4:3$.",
+          "diagram": {
+            "type": "chart",
+            "variant": "ratio-bars",
+            "title": "Equal-Product Ratio: 2a = 3b = 4c => a : b : c = 6 : 4 : 3",
+            "caption": "Setting 2a = 3b = 4c = 12k gives inverse-coefficient parts: larger coefficient means smaller share.",
+            "series": [
+              {
+                "label": "a (coeff 2)",
+                "value": 6,
+                "sublabel": "6k"
+              },
+              {
+                "label": "b (coeff 3)",
+                "value": 4,
+                "sublabel": "4k"
+              },
+              {
+                "label": "c (coeff 4)",
+                "value": 3,
+                "sublabel": "3k"
+              }
+            ],
+            "meta": {
+              "lcm": "LCM(2,3,4) = 12"
+            }
+          },
+          "pythonCheck": "assert 12**2 // 3 == 48 and Fraction(8,12)==Fraction(2,3) and Fraction(12,15)==Fraction(4,5) and 4*6//3 == 8 and (3*2 - 2*3 + 4*4) == 16 and 2*6 == 3*4 == 4*3 == 12",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-yield Q1 MCQ collection! Part (v) ($2a=3b=4c \\implies 6:4:3$) is a notorious trap where rushed students pick $2:3:4$ or $4:3:2$ instead of taking $\\frac{1}{2}:\\frac{1}{3}:\\frac{1}{4}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified all 5 MCQ answers ($48$, $8:12:15$, $8$, $16$, $6:4:3$) computationally in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q10",
+          "number": "12(B)",
+          "category": "True/False",
+          "question": "**Write True or False with justification:** (i) The compound ratio of $ab : c^2$, $bc : a^2$, and $ca : b^2$ is $1 : 1$. (ii) $x^3 y,\\; x^2 y^2,$ and $x y^3$ are in continued proportion (for $x, y \\neq 0$).",
+          "given": "Two ratio-and-proportion statements from Kose Dekhi 5.3 Q12(B).",
+          "formulaUsed": "Compound ratio $= \\text{product of antecedents} : \\text{product of consequents}$; continued proportion test: $b^2 = ac$.",
+          "steps": [
+            "**(i)** Compound ratio $= (ab \\cdot bc \\cdot ca) : (c^2 \\cdot a^2 \\cdot b^2) = a^2 b^2 c^2 : a^2 b^2 c^2 = 1 : 1$ (for $a,b,c \\neq 0$). Hence the statement is **True**.",
+            "**(ii)** Check the continued proportion condition $b^2 = ac$: here $(x^2 y^2)^2 = x^4 y^4$ and $(x^3 y)(x y^3) = x^4 y^4$. Since both are identical, $x^3 y : x^2 y^2 = x^2 y^2 : x y^3 = x : y$. Hence the statement is **True**."
+          ],
+          "finalAnswer": "(i) **True**; (ii) **True**.",
+          "pythonCheck": "a, b, c, x, y = 2, 3, 5, 4, 7; assert (a*b)*(b*c)*(c*a) == c**2*a**2*b**2 and (x**2*y**2)**2 == (x**3*y)*(x*y**3)",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Direct Madhyamik Q3 (True/False) staples; always verify algebraic identities quickly with $a=2, b=3, c=5$ as a mental sanity check."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified both algebraic identities symbolically and at $(a,b,c,x,y)=(2,3,5,4,7)$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q11",
+          "number": "12(C)",
+          "category": "Fill in Blanks",
+          "question": "**Fill in the blanks:** (i) If three quantities are in continued proportion, the square of the middle term equals the _______ of the first and third terms. (ii) If $x : 2 = y : 5 = z : 8$, then $50\\%$ of $x = 20\\%$ of $y =$ _______ $\\%$ of $z$. (iii) If $(x + 2)$ and $(x - 3)$ have mean proportional $x$, then $x =$ _______.",
+          "given": "Three fill-in-the-blank items from Kose Dekhi 5.3 Q12(C).",
+          "formulaUsed": "Mean proportional: $b^2 = ac$; percentage conversion from $k$-method.",
+          "steps": [
+            "**(i)** By definition of continued proportion $a:b = b:c \\iff b^2 = ac$, the blank is **product**.",
+            "**(ii)** Let $\\frac{x}{2} = \\frac{y}{5} = \\frac{z}{8} = k$ ($k \\neq 0$), so $x = 2k,\\; y = 5k,\\; z = 8k$. Now $50\\%$ of $x = \\frac{50}{100}(2k) = k$ and $20\\%$ of $y = \\frac{20}{100}(5k) = k$. Let $p\\%$ of $z = k \\implies \\frac{p}{100}(8k) = k \\implies p = \\frac{100}{8} = 12.5$.",
+            "**(iii)** Since $x$ is the mean proportional between $(x + 2)$ and $(x - 3)$, we have $x^2 = (x + 2)(x - 3) \\implies x^2 = x^2 - x - 6 \\implies x = -6$."
+          ],
+          "finalAnswer": "(i) **product**; (ii) $12.5$ (or $12\\frac{1}{2}$); (iii) $-6$.",
+          "pythonCheck": "assert isclose(0.5*2, 0.2*5) and isclose(0.125*8, 1.0) and (-6)**2 == (-6 + 2)*(-6 - 3)",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Part (ii) ($12.5\\%$) and Part (iii) ($x = -6$) are classic WBBSE Q2 (Fill-in-the-Blanks) traps; notice $x^2$ cancels cleanly in Part (iii) and negative terms $-4, -6, -9$ still form a valid continued proportion."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $50\\%(2) = 20\\%(5) = 12.5\\%(8) = 1$ and $(-6)^2 = (-4)(-9) = 36$ in Python."
+          }
+        },
+        {
+          "id": "ch05-ex5.3-q12",
+          "number": "13(i)-(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "**Short Answer Questions (2M VSA):** (i) If $\\frac{a}{2} = \\frac{b}{3} = \\frac{c}{4} = \\frac{2a - 3b + 4c}{p}$, find $p$. (ii) If $\\frac{3x - 5y}{3x + 5y} = \\frac{1}{2}$, find the value of $\\frac{3x^2 - 5y^2}{3x^2 + 5y^2}$. (iii) If $a : b = 3 : 2$ and $b : c = 3 : 5$, find $a : b : c$. (iv) If $(a + b) : \\sqrt{ab} = 2 : 1$, find $a : b$.",
+          "given": "Four 2-mark Madhyamik VSA problems from Kose Dekhi 5.3 Q13.",
+          "formulaUsed": "Addendo theorem, cross-multiplication, LCM alignment, and $( \\sqrt{a} - \\sqrt{b} )^2 = 0$.",
+          "steps": [
+            "**(i)** By the Addendo property, $p = 2(2) - 3(3) + 4(4) = 4 - 9 + 16 = 11$.",
+            "**(ii)** Cross-multiply $\\frac{3x - 5y}{3x + 5y} = \\frac{1}{2}$: $6x - 10y = 3x + 5y \\implies 3x = 15y \\implies x = 5y$. Substitute $x = 5y$: $\\frac{3(25y^2) - 5y^2}{3(25y^2) + 5y^2} = \\frac{70y^2}{80y^2} = \\frac{7}{8}$.",
+            "**(iii)** Equalize $b$ via $\\text{LCM}(2, 3) = 6$: $a : b = 9 : 6$ and $b : c = 6 : 10 \\implies a : b : c = 9 : 6 : 10$.",
+            "**(iv)** From $\\frac{a + b}{\\sqrt{ab}} = \\frac{2}{1}$, we get $a + b = 2\\sqrt{ab} > 0$ (which with $ab > 0$ ensures $a, b > 0$). Rearranging gives $a - 2\\sqrt{ab} + b = 0 \\implies (\\sqrt{a} - \\sqrt{b})^2 = 0 \\implies \\sqrt{a} = \\sqrt{b} \\implies a = b \\implies a : b = 1 : 1$."
+          ],
+          "finalAnswer": "(i) $p = 11$; (ii) $\\frac{7}{8}$; (iii) $a : b : c = 9 : 6 : 10$; (iv) $a : b = 1 : 1$.",
+          "pythonCheck": "assert (2*2 - 3*3 + 4*4) == 11 and Fraction(3*25 - 5, 3*25 + 5) == Fraction(7, 8) and Fraction(9, 6) == Fraction(3, 2) and Fraction(6, 10) == Fraction(3, 5) and isclose((5 + 5)/sqrt(5*5), 2.0)",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do 2-mark Q4 VSA quartet from Kose Dekhi 5.3 Q13! Parts (i), (ii), and (iv) are perennial board favorites; in (iv), recognizing $(\\sqrt{a}-\\sqrt{b})^2=0$ solves it in two lines."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $p=11$, $\\frac{7}{8}$, $9:6:10$, and $a=b \\Rightarrow \\frac{a+b}{\\sqrt{ab}}=2$ via Python."
+          }
+        }
+      ]
+    }
+  ]
+}

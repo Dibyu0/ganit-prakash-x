@@ -1,0 +1,686 @@
+{
+  "id": 20,
+  "slug": "measurement-of-angle",
+  "title": "Trigonometry: Concept of Measurement of Angle",
+  "bengaliTitle": "ত্রিকোণমিতি: কোণ পরিমাপের ধারণা",
+  "branch": "Trigonometry",
+  "madhyamikWeightage": "3–5 Marks (Q1–Q4 & Q12)",
+  "overview": "Introduces trigonometric angle generation (positive anti-clockwise and negative clockwise rotations) and the two WBBSE measurement systems: the **Sexagesimal System** (degrees $^\\circ$, minutes $'$, seconds $''$) and the **Circular System** (radians $^c$), bridged by $180^\\circ = \\pi\\text{ rad}$ and the arc-length law $s = r\\theta$.",
+  "keyFormulas": [
+    {
+      "label": "Sexagesimal Subdivisions",
+      "latex": "1\\text{ right angle} = 90^\\circ,\\qquad 1^\\circ = 60',\\qquad 1' = 60''",
+      "note": "Multiply fractional degrees by $60$ to get minutes, and fractional minutes by $60$ to get seconds."
+    },
+    {
+      "label": "Sexagesimal ↔ Circular Conversion",
+      "latex": "180^\\circ = \\pi\\text{ rad} \\implies \\frac{D}{180} = \\frac{R}{\\pi}",
+      "note": "Degree to radian: multiply by $\\frac{\\pi}{180}$. Radian to degree: replace $\\pi$ by $180^\\circ$ or multiply by $\\frac{180}{\\pi}$."
+    },
+    {
+      "label": "Constant Value of 1 Radian",
+      "latex": "1^c = \\left(\\frac{180}{\\pi}\\right)^\\circ \\approx 57^\\circ 16' 22'' \\quad \\left(\\pi = \\frac{22}{7}\\right)",
+      "note": "A radian is a constant angle independent of the circle's radius."
+    },
+    {
+      "label": "Arc Length, Radius & Central Angle",
+      "latex": "s = r\\theta \\qquad (\\theta \\text{ strictly in radians})",
+      "note": "Always convert $\\theta$ to radians before applying $s = r\\theta$."
+    },
+    {
+      "label": "Clock Hand Angular Rates",
+      "latex": "\\text{Minute hand: } 6^\\circ/\\text{min} = \\frac{\\pi}{30}\\text{ rad/min};\\quad \\text{Hour hand: } 30^\\circ/\\text{hr} = \\frac{\\pi}{6}\\text{ rad/hr}",
+      "note": "Clockwise rotation carries a negative ($-$) sign in trigonometric convention."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "20",
+      "title": "Kose Dekhi 20",
+      "bengaliTitle": "কষে দেখি ২০",
+      "topic": "Sexagesimal & Circular Angle Conversions, Arc Length (s = rθ), Clock & Polygon Angles",
+      "questions": [
+        {
+          "id": "ch20-ex20-q1",
+          "number": "1(i), (v)",
+          "category": "Standard",
+          "question": "Express each of the following angles in degrees, minutes, and seconds (sexagesimal system): (a) $832'$ and (b) $72.04^\\circ$.",
+          "given": "(a) $832'$, (b) $72.04^\\circ$.",
+          "formulaUsed": "$1^\\circ = 60'$ and $1' = 60''$.",
+          "steps": [
+            "**Part (a):** Convert $832'$ into degrees and minutes by dividing by $60$.",
+            "$$832 \\div 60 = 13 \\text{ with remainder } 52 \\implies 832' = (13 \\times 60)' + 52' = 13^\\circ 52'$$",
+            "**Part (b):** Split $72.04^\\circ$ into its integer degree part and decimal fraction: $72.04^\\circ = 72^\\circ + 0.04^\\circ$.",
+            "Convert $0.04^\\circ$ into minutes: $0.04^\\circ = (0.04 \\times 60)' = 2.4' = 2' + 0.4'$.",
+            "Convert $0.4'$ into seconds: $0.4' = (0.4 \\times 60)'' = 24''$.",
+            "Combine all parts: $72.04^\\circ = 72^\\circ 2' 24''$."
+          ],
+          "finalAnswer": "(a) $832' = 13^\\circ 52'$; (b) $72.04^\\circ = 72^\\circ 2' 24''$.",
+          "pythonCheck": "assert 832 // 60 == 13 and 832 % 60 == 52 and isclose(72 + 2/60 + 24/3600, 72.04)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Warm-up sexagesimal conversion drill (Q4 2M foundation). Common beginner trap: writing $0.04^\\circ$ as $4'$ instead of multiplying by $60$ to get $2.4' = 2' 24''$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $13 \\times 60 + 52 = 832$ and $72 + \\frac{2}{60} + \\frac{24}{3600} = 72.04$ exactly."
+          }
+        },
+        {
+          "id": "ch20-ex20-q2",
+          "number": "2(iii), (v)",
+          "category": "Standard",
+          "question": "Determine the circular (radian) value of each of the following sexagesimal angles: (a) $-150^\\circ$ and (b) $22^\\circ 30'$.",
+          "given": "(a) $-150^\\circ$ (clockwise negative angle), (b) $22^\\circ 30'$.",
+          "formulaUsed": "$180^\\circ = \\pi\\text{ radians} \\implies D^\\circ = \\left(D \\times \\frac{\\pi}{180}\\right)\\text{ rad}$.",
+          "steps": [
+            "**Part (a):** Multiply $-150^\\circ$ by $\\frac{\\pi}{180^\\circ}$:",
+            "$$-150^\\circ = -150 \\times \\frac{\\pi}{180}\\text{ rad} = -\\frac{5\\pi}{6}\\text{ rad}$$",
+            "**Part (b):** First express $22^\\circ 30'$ purely in degrees using $30' = \\left(\\frac{30}{60}\\right)^\\circ = \\left(\\frac{1}{2}\\right)^\\circ$:",
+            "$$22^\\circ 30' = \\left(22 + \\frac{1}{2}\\right)^\\circ = \\frac{45^\\circ}{2}$$",
+            "Now convert $\\frac{45^\\circ}{2}$ into radians:",
+            "$$\\frac{45^\\circ}{2} = \\frac{45}{2} \\times \\frac{\\pi}{180}\\text{ rad} = \\frac{\\pi}{8}\\text{ rad}$$"
+          ],
+          "finalAnswer": "(a) $-\\frac{5\\pi}{6}\\text{ radians}$; (b) $\\frac{\\pi}{8}\\text{ radians}$.",
+          "pythonCheck": "assert isclose(radians(-150), -5*pi/6) and isclose(radians(22.5), pi/8)",
+          "importance": {
+            "score": 67,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Directly checks sexagesimal-to-circular conversion with negative sign and minutes. Students often forget to convert $30'$ into $0.5^\\circ$ before multiplying by $\\frac{\\pi}{180}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\text{radians}(-150) = -\\frac{5\\pi}{6}$ and $\\text{radians}(22.5) = \\frac{\\pi}{8}$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q3",
+          "number": "3(i), (v)",
+          "category": "Standard",
+          "question": "Express in the sexagesimal system (degrees, minutes, seconds): (a) $\\frac{3\\pi}{8}$ radians, and (b) $1\\text{ radian}$ (taking $\\pi = \\frac{22}{7}$).",
+          "given": "(a) $\\theta = \\frac{3\\pi}{8}\\text{ rad}$; (b) $\\theta = 1\\text{ rad}$ with $\\pi = \\frac{22}{7}$.",
+          "formulaUsed": "$\\pi\\text{ rad} = 180^\\circ \\implies R\\text{ rad} = \\left(R \\times \\frac{180}{\\pi}\\right)^\\circ$.",
+          "steps": [
+            "**Part (a):** Substitute $\\pi\\text{ rad} = 180^\\circ$:",
+            "$$\\frac{3\\pi}{8}\\text{ rad} = \\frac{3 \\times 180^\\circ}{8} = \\frac{135^\\circ}{2} = 67.5^\\circ = 67^\\circ 30'$$",
+            "**Part (b):** Convert $1\\text{ radian}$ using $\\pi = \\frac{22}{7}$:",
+            "$$1\\text{ rad} = \\frac{180^\\circ}{\\pi} = \\left(\\frac{180 \\times 7}{22}\\right)^\\circ = \\left(\\frac{630}{11}\\right)^\\circ = \\left(57\\frac{3}{11}\\right)^\\circ$$",
+            "Convert the fractional degree $\\left(\\frac{3}{11}\\right)^\\circ$ to minutes: $\\frac{3}{11} \\times 60' = \\frac{180}{11}' = 16\\frac{4}{11}'$.",
+            "Convert the fractional minute $\\frac{4}{11}'$ to seconds: $\\frac{4}{11} \\times 60'' = \\frac{240}{11}'' = 21\\frac{9}{11}'' \\approx 22''$.",
+            "Hence $1\\text{ rad} = 57^\\circ 16' 21\\frac{9}{11}'' \\approx 57^\\circ 16' 22''$."
+          ],
+          "finalAnswer": "(a) $67^\\circ 30'$; (b) $1\\text{ rad} = 57^\\circ 16' 21\\frac{9}{11}'' \\approx 57^\\circ 16' 22''$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Definition of 1 Radian (Arc Length s = Radius r)",
+            "caption": "When an arc $AB$ has length equal to the radius $r$, the central angle $\\angle AOB = 1\\text{ radian } (1^c) = \\frac{180^\\circ}{\\pi} \\approx 57^\\circ 16' 22''$.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "O",
+                "x": 220,
+                "y": 155,
+                "label": "O",
+                "dx": -14,
+                "dy": 12,
+                "style": "center"
+              },
+              {
+                "id": "A",
+                "x": 312.0,
+                "y": 155.0,
+                "label": "A",
+                "dx": 14,
+                "dy": 2,
+                "style": "vertex"
+              },
+              {
+                "id": "B",
+                "x": 269.71,
+                "y": 77.58,
+                "label": "B",
+                "dx": 12,
+                "dy": -12,
+                "style": "vertex"
+              }
+            ],
+            "circles": [
+              {
+                "cx": 220,
+                "cy": 155,
+                "r": 92,
+                "color": "teal",
+                "label": "Circle (O, r)"
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 220,
+                "cy": 155,
+                "r": 92,
+                "startAngle": 0,
+                "endAngle": 57.3,
+                "color": "vermilion",
+                "label": "s = r"
+              }
+            ],
+            "segments": [
+              {
+                "from": "O",
+                "to": "A",
+                "color": "primary",
+                "label": "r",
+                "labelOffset": [
+                  0,
+                  14
+                ],
+                "ticks": 1
+              },
+              {
+                "from": "O",
+                "to": "B",
+                "color": "primary",
+                "label": "r",
+                "labelOffset": [
+                  -15,
+                  -6
+                ],
+                "ticks": 1
+              }
+            ],
+            "angleMarkers": [
+              {
+                "vertex": "O",
+                "p1": "A",
+                "p2": "B",
+                "radius": 32,
+                "label": "1 rad",
+                "color": "vermilion"
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 274,
+                "text": "1 rad = 180°/π ≈ 57° 16′ 22″ (constant angle)",
+                "color": "teal"
+              }
+            ]
+          },
+          "pythonCheck": "assert isclose(degrees(3*pi/8), 67.5) and Fraction(180*7, 22) == Fraction(57) + Fraction(16, 60) + Fraction(240, 11*3600)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "High-priority derivation ($1\\text{ rad} \\approx 57^\\circ 16' 22''$ with $\\pi = \\frac{22}{7}$) frequently tested across Q12 (3M) and Q1–Q3 objectives. Never use $3.14$ unless explicitly stated."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $\\frac{630}{11} = 57 + \\frac{16}{60} + \\frac{240/11}{3600}$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q4",
+          "number": "4",
+          "category": "Word Problem",
+          "question": "In a right-angled triangle $ABC$ with $\\angle B = 90^\\circ$, the difference between the two acute angles is $\\frac{2\\pi}{5}\\text{ radians}$. Find the sexagesimal and circular values of both acute angles.",
+          "given": "$\\angle A + \\angle C = 90^\\circ$ and $\\angle A - \\angle C = \\frac{2\\pi}{5}\\text{ rad}$.",
+          "formulaUsed": "Sum of acute angles in a right triangle $= 90^\\circ$; $\\pi\\text{ rad} = 180^\\circ$.",
+          "steps": [
+            "Convert the given difference from radians to degrees:",
+            "$$\\frac{2\\pi}{5}\\text{ rad} = \\frac{2 \\times 180^\\circ}{5} = 72^\\circ$$",
+            "Let the two acute angles be $A$ and $C$ ($A > C$). Then:",
+            "$$A + C = 90^\\circ \\quad \\text{--- (i)}, \\qquad A - C = 72^\\circ \\quad \\text{--- (ii)}$$",
+            "Adding (i) and (ii): $2A = 162^\\circ \\implies A = 81^\\circ$.",
+            "Substituting $A = 81^\\circ$ into (i): $C = 90^\\circ - 81^\\circ = 9^\\circ$.",
+            "Convert both angles to circular measure:",
+            "$$A = 81 \\times \\frac{\\pi}{180} = \\frac{9\\pi}{20}\\text{ rad}, \\qquad C = 9 \\times \\frac{\\pi}{180} = \\frac{\\pi}{20}\\text{ rad}$$"
+          ],
+          "finalAnswer": "Sexagesimal values: $81^\\circ$ and $9^\\circ$; Circular values: $\\frac{9\\pi}{20}\\text{ rad}$ and $\\frac{\\pi}{20}\\text{ rad}$.",
+          "pythonCheck": "assert 81 + 9 == 90 and isclose(radians(81 - 9), 2*pi/5) and isclose(radians(81), 9*pi/20) and isclose(radians(9), pi/20)",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2017",
+              "2023"
+            ],
+            "agentConsensus": "THE #1 recurring Chapter 20 Q12 (3M) board classic (Q12 gives 2-of-3 choice across Ch 20, 23, 24)! Marking trap: forgetting to report BOTH sexagesimal ($81^\\circ, 9^\\circ$) AND circular ($\\frac{9\\pi}{20}, \\frac{\\pi}{20}$) measures loses $1$ full mark."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $81^\\circ + 9^\\circ = 90^\\circ$, $81^\\circ - 9^\\circ = 72^\\circ = \\frac{2\\pi}{5}$, and radian conversions."
+          }
+        },
+        {
+          "id": "ch20-ex20-q5",
+          "number": "6",
+          "category": "Standard",
+          "question": "The sum of two angles is $135^\\circ$ and their difference is $\\frac{\\pi}{12}\\text{ radians}$. Determine the sexagesimal and circular values of the two angles.",
+          "given": "$x + y = 135^\\circ$ and $x - y = \\frac{\\pi}{12}\\text{ rad}$.",
+          "formulaUsed": "$\\pi\\text{ rad} = 180^\\circ$; simultaneous linear equations.",
+          "steps": [
+            "Convert the difference into degrees: $\\frac{\\pi}{12}\\text{ rad} = \\frac{180^\\circ}{12} = 15^\\circ$.",
+            "Form the simultaneous equations for the two angles $x$ and $y$ ($x > y$):",
+            "$$x + y = 135^\\circ \\quad \\text{--- (i)}, \\qquad x - y = 15^\\circ \\quad \\text{--- (ii)}$$",
+            "Adding (i) and (ii): $2x = 150^\\circ \\implies x = 75^\\circ$.",
+            "Subtracting (ii) from (i): $2y = 120^\\circ \\implies y = 60^\\circ$.",
+            "Convert both values into circular measure:",
+            "$$x = 75 \\times \\frac{\\pi}{180} = \\frac{5\\pi}{12}\\text{ rad}, \\qquad y = 60 \\times \\frac{\\pi}{180} = \\frac{\\pi}{3}\\text{ rad}$$"
+          ],
+          "finalAnswer": "Sexagesimal values: $75^\\circ$ and $60^\\circ$; Circular values: $\\frac{5\\pi}{12}\\text{ rad}$ and $\\frac{\\pi}{3}\\text{ rad}$.",
+          "pythonCheck": "assert 75 + 60 == 135 and isclose(radians(75 - 60), pi/12) and isclose(radians(75), 5*pi/12) and isclose(radians(60), pi/3)",
+          "importance": {
+            "score": 88,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do mixed-unit linear system directly from Kose Dekhi 20 Q6 for Q12 (3M)! Always convert both equations to the SAME unit before adding/subtracting, and report answers in both systems."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $75^\\circ + 60^\\circ = 135^\\circ$, $75^\\circ - 60^\\circ = 15^\\circ = \\frac{\\pi}{12}$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q6",
+          "number": "7",
+          "category": "Word Problem",
+          "question": "The three interior angles of a triangle are in Arithmetic Progression (A.P.) such that the greatest angle is double the smallest angle (equivalently, in the ratio $2 : 3 : 4$). Find all three angles in both sexagesimal and circular measures.",
+          "given": "Angles of $\\triangle ABC$ are in A.P. with greatest $= 2 \\times \\text{smallest}$ (ratio $2 : 3 : 4$).",
+          "formulaUsed": "Sum of angles of a triangle $= 180^\\circ = \\pi\\text{ rad}$.",
+          "steps": [
+            "Let the three angles in A.P. be $(a - d)$, $a$, and $(a + d)$ where $d > 0$.",
+            "Since the sum of the interior angles of a triangle is $180^\\circ$:",
+            "$$(a - d) + a + (a + d) = 180^\\circ \\implies 3a = 180^\\circ \\implies a = 60^\\circ$$",
+            "By the given condition, the greatest angle is double the least angle:",
+            "$$a + d = 2(a - d) \\implies 60^\\circ + d = 120^\\circ - 2d \\implies 3d = 60^\\circ \\implies d = 20^\\circ$$",
+            "Hence the three angles in degrees are $60^\\circ - 20^\\circ = 40^\\circ$, $60^\\circ$, and $60^\\circ + 20^\\circ = 80^\\circ$ (ratio $40 : 60 : 80 = 2 : 3 : 4$).",
+            "Convert each angle to circular measure:",
+            "$$40^\\circ = \\frac{40\\pi}{180} = \\frac{2\\pi}{9}\\text{ rad},\\quad 60^\\circ = \\frac{\\pi}{3}\\text{ rad},\\quad 80^\\circ = \\frac{80\\pi}{180} = \\frac{4\\pi}{9}\\text{ rad}$$"
+          ],
+          "finalAnswer": "Sexagesimal: $40^\\circ, 60^\\circ, 80^\\circ$; Circular: $\\frac{2\\pi}{9}\\text{ rad}, \\frac{\\pi}{3}\\text{ rad}, \\frac{4\\pi}{9}\\text{ rad}$ (greatest angle $= \\frac{4\\pi}{9}\\text{ rad}$).",
+          "pythonCheck": "assert 40 + 60 + 80 == 180 and 80 == 2*40 and 60 - 40 == 80 - 60 and isclose(radians(40), 2*pi/9) and isclose(radians(60), pi/3) and isclose(radians(80), 4*pi/9)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2020"
+            ],
+            "agentConsensus": "Covers both the Kose Dekhi 20 ratio-of-angles problem and the A.P. triangle variant in one clean derivation. Taking symmetric A.P. terms $(a-d, a, a+d)$ finds $a = 60^\\circ$ immediately."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "2nd-pass audit tightened question wording and independently verified all three angles ($40^\\circ = \\frac{2\\pi}{9}$, $60^\\circ = \\frac{\\pi}{3}$, $80^\\circ = \\frac{4\\pi}{9}$) in Python."
+          }
+        },
+        {
+          "id": "ch20-ex20-q7",
+          "number": "8",
+          "category": "Standard",
+          "question": "The radius of a circle is $28\\text{ cm}$. Determine the circular measure (in radians) and sexagesimal measure of the central angle subtended by an arc of length $5.5\\text{ cm}$ (use $\\pi = \\frac{22}{7}$).",
+          "given": "Radius $r = 28\\text{ cm}$, arc length $s = 5.5\\text{ cm}$, $\\pi = \\frac{22}{7}$.",
+          "formulaUsed": "$s = r\\theta \\implies \\theta = \\frac{s}{r}$ (where $\\theta$ is in radians).",
+          "steps": [
+            "Apply the arc-length formula $s = r\\theta$ to find the central angle $\\theta$ in radians:",
+            "$$\\theta = \\frac{s}{r} = \\frac{5.5}{28} = \\frac{11}{56}\\text{ rad}$$",
+            "Express $\\frac{11}{56}$ in terms of $\\pi = \\frac{22}{7}$:",
+            "$$\\theta = \\frac{11}{56} = \\frac{1}{16} \\times \\frac{22}{7} = \\frac{\\pi}{16}\\text{ rad}$$",
+            "Convert $\\frac{\\pi}{16}\\text{ rad}$ to the sexagesimal system using $\\pi = 180^\\circ$:",
+            "$$\\theta = \\frac{180^\\circ}{16} = \\frac{45^\\circ}{4} = \\left(11\\frac{1}{4}\\right)^\\circ = 11^\\circ + \\left(\\frac{1}{4} \\times 60\\right)' = 11^\\circ 15'$$"
+          ],
+          "finalAnswer": "Circular measure $= \\frac{11}{56}\\text{ rad} = \\frac{\\pi}{16}\\text{ rad}$ (using $\\pi = \\frac{22}{7}$); Sexagesimal measure $= 11^\\circ 15'$.",
+          "pythonCheck": "assert Fraction(11, 56) == Fraction(22, 7) / 16 and isclose(180/16, 11 + 15/60)",
+          "importance": {
+            "score": 90,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do WBBSE Kose Dekhi 20 Q8 board classic for Q12 (3M) uniting $s = r\\theta$ with $\\pi = \\frac{22}{7}$ exact reduction ($\\frac{11}{56} = \\frac{\\pi}{16} = 11^\\circ 15'$)! Board trap: plugging degrees into $s = r\\theta$ instead of radians."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "2nd-pass audit clarified exact $\\theta = \\frac{11}{56}\\text{ rad}$ vs $\\frac{\\pi}{16}\\text{ rad}$ under $\\pi = \\frac{22}{7}$, and verified $180^\\circ/16 = 11^\\circ 15'$ via Python `Fraction`."
+          }
+        },
+        {
+          "id": "ch20-ex20-q8",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "The minute hand of a wall clock is $7\\text{ cm}$ long. Determine (i) the circular measure of the angle rotated by the minute hand in $20\\text{ minutes}$ and (ii) the arc distance traversed by its tip in that time (take $\\pi = \\frac{22}{7}$).",
+          "given": "Radius (minute hand length) $r = 7\\text{ cm}$, time $t = 20\\text{ min}$.",
+          "formulaUsed": "Minute hand sweeps $2\\pi\\text{ rad}$ ($360^\\circ$) in $60\\text{ min}$; arc distance $s = r\\theta$.",
+          "steps": [
+            "In $60\\text{ minutes}$, the minute hand completes one full clockwise rotation of $360^\\circ = 2\\pi\\text{ radians}$.",
+            "Therefore, in $20\\text{ minutes}$, the magnitude of the angle swept is:",
+            "$$\\theta = \\frac{20}{60} \\times 2\\pi = \\frac{2\\pi}{3}\\text{ rad} \\quad (= 120^\\circ)$$",
+            "(Note: Considering clockwise direction, the signed trigonometric angle is $-\\frac{2\\pi}{3}\\text{ rad}$.)",
+            "Now compute the arc length $s$ traversed by the tip using $s = r\\theta$ with $\\pi = \\frac{22}{7}$:",
+            "$$s = 7 \\times \\frac{2}{3} \\times \\frac{22}{7} = \\frac{44}{3}\\text{ cm} = 14\\frac{2}{3}\\text{ cm} \\approx 14.67\\text{ cm}$$"
+          ],
+          "finalAnswer": "Angle rotated $= \\frac{2\\pi}{3}\\text{ rad}$ (signed: $-\\frac{2\\pi}{3}\\text{ rad}$); tip distance $= \\frac{44}{3}\\text{ cm} = 14\\frac{2}{3}\\text{ cm} \\approx 14.67\\text{ cm}$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Clock Minute Hand Sweep: s = rθ (20 Minutes)",
+            "caption": "In $20\\text{ min}$, the minute hand of radius $r = 7\\text{ cm}$ rotates clockwise through $\\theta = 120^\\circ = \\frac{2\\pi}{3}\\text{ rad}$, tracing arc $s = r\\theta = \\frac{44}{3}\\text{ cm}$.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "O",
+                "x": 205,
+                "y": 148,
+                "label": "O",
+                "dx": -14,
+                "dy": 8,
+                "style": "center"
+              },
+              {
+                "id": "A",
+                "x": 205.0,
+                "y": 60.0,
+                "label": "12 (A)",
+                "dx": 0,
+                "dy": -14,
+                "style": "vertex"
+              },
+              {
+                "id": "B",
+                "x": 281.21,
+                "y": 192.0,
+                "label": "4 (B)",
+                "dx": 22,
+                "dy": 8,
+                "style": "vertex"
+              },
+              {
+                "id": "T3",
+                "x": 293.0,
+                "y": 148.0,
+                "label": "3",
+                "dx": 12,
+                "dy": 0,
+                "style": "dot"
+              },
+              {
+                "id": "T6",
+                "x": 205.0,
+                "y": 236.0,
+                "label": "6",
+                "dx": 0,
+                "dy": 14,
+                "style": "dot"
+              },
+              {
+                "id": "T9",
+                "x": 117.0,
+                "y": 148.0,
+                "label": "9",
+                "dx": -13,
+                "dy": 0,
+                "style": "dot"
+              }
+            ],
+            "circles": [
+              {
+                "cx": 205,
+                "cy": 148,
+                "r": 88,
+                "color": "teal"
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 205,
+                "cy": 148,
+                "r": 88,
+                "startAngle": -30,
+                "endAngle": 90,
+                "color": "vermilion",
+                "label": "s = 44/3 cm"
+              }
+            ],
+            "segments": [
+              {
+                "from": "O",
+                "to": "A",
+                "color": "primary",
+                "label": "r = 7 cm",
+                "labelOffset": [
+                  -34,
+                  0
+                ],
+                "thick": true
+              },
+              {
+                "from": "O",
+                "to": "B",
+                "color": "vermilion",
+                "label": "r = 7 cm",
+                "labelOffset": [
+                  -12,
+                  18
+                ],
+                "thick": true
+              }
+            ],
+            "angleMarkers": [
+              {
+                "vertex": "O",
+                "p1": "A",
+                "p2": "B",
+                "radius": 28,
+                "label": "2π/3",
+                "color": "vermilion"
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 274,
+                "text": "θ = 120° = 2π/3 rad  |  s = rθ = 7 × (2π/3) = 44/3 cm ≈ 14.67 cm",
+                "color": "teal"
+              }
+            ]
+          },
+          "pythonCheck": "assert Fraction(20, 60) * 2 == Fraction(2, 3) and Fraction(7) * Fraction(2, 3) * Fraction(22, 7) == Fraction(44, 3)",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2025"
+            ],
+            "agentConsensus": "High-priority Q12 (3M) clock + arc-length staple uniting $s = r\\theta$ and angular speed. Note the signed clockwise angle ($-\\frac{2\\pi}{3}\\text{ rad}$) alongside arc distance $\\frac{44}{3}\\text{ cm}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "2nd-pass audit fixed diagram annotation precision ('= 14.67 cm' -> '= 44/3 cm ≈ 14.67 cm'), verified clock coordinates & arc (-30° to 90°), and confirmed $s = \\frac{44}{3}\\text{ cm}$ in Python."
+          }
+        },
+        {
+          "id": "ch20-ex20-q9",
+          "number": "12",
+          "category": "Word Problem",
+          "question": "A rotating bicycle wheel makes $360$ complete revolutions in $1\\text{ minute}$. Through how many radians does a spoke of the wheel turn in $1\\text{ second}$? If the radius of the wheel is $35\\text{ cm}$, find the distance travelled in $1\\text{ second}$ ($\\pi = \\frac{22}{7}$).",
+          "given": "$360\\text{ revolutions/min}$, radius $r = 35\\text{ cm}$.",
+          "formulaUsed": "$1\\text{ revolution} = 2\\pi\\text{ rad}$; distance $s = r\\theta$.",
+          "steps": [
+            "Number of revolutions completed in $1\\text{ second}$ ($1\\text{ min} = 60\\text{ s}$):",
+            "$$n = \\frac{360}{60} = 6\\text{ revolutions per second}$$",
+            "Since $1$ complete revolution corresponds to $2\\pi\\text{ radians}$, the angle turned in $1\\text{ second}$ is:",
+            "$$\\theta = 6 \\times 2\\pi = 12\\pi\\text{ radians}$$",
+            "Linear distance travelled along the rim in $1\\text{ second}$ using $s = r\\theta$:",
+            "$$s = 35 \\times 12 \\times \\frac{22}{7} = 5 \\times 12 \\times 22 = 1320\\text{ cm} = 13.2\\text{ m}$$"
+          ],
+          "finalAnswer": "Angle turned in $1\\text{ second} = 12\\pi\\text{ radians}$; distance travelled $= 1320\\text{ cm} = 13.2\\text{ m}$.",
+          "pythonCheck": "assert (360 // 60) * 2 == 12 and 35 * 12 * Fraction(22, 7) == 1320",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Classic wheel-revolution rate problem from Kose Dekhi 20. Common student slip: forgetting to multiply revolutions by $2\\pi$ (using $\\pi$ instead of $2\\pi$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $360/60 = 6$ rev/s, $\\theta = 12\\pi$ rad, and $s = 35 \\times 12 \\times \\frac{22}{7} = 1320\\text{ cm}$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q10",
+          "number": "13",
+          "category": "Standard",
+          "question": "The measures of three angles of a quadrilateral are $\\frac{\\pi}{3}$, $\\frac{5\\pi}{6}$, and $90^\\circ$. Determine the fourth angle in both sexagesimal and circular measures.",
+          "given": "Three angles of a quadrilateral: $\\frac{\\pi}{3}$, $\\frac{5\\pi}{6}$, and $90^\\circ$.",
+          "formulaUsed": "Sum of four interior angles of a quadrilateral $= 360^\\circ = 2\\pi\\text{ rad}$.",
+          "steps": [
+            "Convert the radian measures into degrees using $\\pi = 180^\\circ$:",
+            "$$\\frac{\\pi}{3} = \\frac{180^\\circ}{3} = 60^\\circ, \\qquad \\frac{5\\pi}{6} = \\frac{5 \\times 180^\\circ}{6} = 150^\\circ$$",
+            "Sum of the three given angles $= 60^\\circ + 150^\\circ + 90^\\circ = 300^\\circ$.",
+            "Since the sum of all four angles of a quadrilateral is $360^\\circ$, the fourth angle is:",
+            "$$\\angle_4 = 360^\\circ - 300^\\circ = 60^\\circ$$",
+            "Convert $60^\\circ$ to circular measure: $60 \\times \\frac{\\pi}{180} = \\frac{\\pi}{3}\\text{ rad}$."
+          ],
+          "finalAnswer": "Fourth angle $= 60^\\circ$ (sexagesimal) $= \\frac{\\pi}{3}\\text{ radians}$ (circular).",
+          "pythonCheck": "assert 360 - (60 + 150 + 90) == 60 and isclose(radians(60), pi/3)",
+          "importance": {
+            "score": 80,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q4 (2M VSA) staple combining mixed radian-degree arithmetic with quadrilateral angle-sum ($360^\\circ$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $60^\\circ + 150^\\circ + 90^\\circ + 60^\\circ = 360^\\circ$ and $\\frac{\\pi}{3} + \\frac{5\\pi}{6} + \\frac{\\pi}{2} + \\frac{\\pi}{3} = 2\\pi$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q11",
+          "number": "14(A)",
+          "category": "MCQ",
+          "question": "**MCQ:** The circular measure of the angle rotated by the hour hand of a clock in $1\\text{ hour}$ (taking clockwise rotation as negative) is:\n(a) $\\frac{\\pi}{6}$   (b) $-\\frac{\\pi}{6}$   (c) $\\frac{\\pi}{12}$   (d) $-\\frac{\\pi}{12}$",
+          "given": "Hour hand completes $1$ full clockwise revolution ($-360^\\circ = -2\\pi\\text{ rad}$) in $12\\text{ hours}$.",
+          "formulaUsed": "Angle per hour $= \\frac{-2\\pi}{12}\\text{ rad}$.",
+          "steps": [
+            "The hour hand sweeps one complete clockwise circle ($-360^\\circ = -2\\pi\\text{ rad}$) in $12\\text{ hours}$.",
+            "In $1\\text{ hour}$, the angle traced is $\\frac{-2\\pi}{12} = -\\frac{\\pi}{6}\\text{ rad}$ (which equals $-30^\\circ$).",
+            "Thus option **(b)** is correct."
+          ],
+          "finalAnswer": "**(b)** $-\\frac{\\pi}{6}$ radians.",
+          "pythonCheck": "assert isclose(-2*pi/12, -pi/6) and isclose(degrees(-pi/6), -30.0)",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-probability Madhyamik Q1 MCQ testing sign convention for clockwise clock hands. Watch carefully whether the question specifies direction/sign."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $-2\\pi/12 = -\\pi/6 = -30^\\circ$."
+          }
+        },
+        {
+          "id": "ch20-ex20-q12",
+          "number": "14(B)-(C), 15",
+          "category": "Short Answer (VSA)",
+          "question": "**Objective & VSA Pack:** (i) **True/False:** A radian is a constant angle independent of the radius of the circle. (ii) **Fill in the blank:** The sexagesimal value of $\\frac{7\\pi}{12}$ is $\\underline{\\quad}$. (iii) **VSA (2M):** In a cyclic quadrilateral $ABCD$, if $\\angle A = 120^\\circ$, find the circular measure of $\\angle C$.",
+          "given": "(i) Definition of $1^c$; (ii) $\\frac{7\\pi}{12}\\text{ rad}$; (iii) Cyclic quadrilateral $ABCD$ with $\\angle A = 120^\\circ$.",
+          "formulaUsed": "$1^c = \\frac{2\\text{ right angles}}{\\pi}$; opposite angles of a cyclic quadrilateral are supplementary ($\\angle A + \\angle C = 180^\\circ$).",
+          "steps": [
+            "**(i) True/False:** Since $1\\text{ radian} = \\frac{180^\\circ}{\\pi}$ and both $180^\\circ$ and $\\pi$ are constants, a radian does not depend on the radius $r$. Hence the statement is **True**.",
+            "**(ii) Fill in the blank:** $\\frac{7\\pi}{12} = \\frac{7 \\times 180^\\circ}{12} = 7 \\times 15^\\circ = 105^\\circ$.",
+            "**(iii) 2M VSA:** In a cyclic quadrilateral $ABCD$, opposite angles sum to $180^\\circ$:",
+            "$$\\angle A + \\angle C = 180^\\circ \\implies \\angle C = 180^\\circ - 120^\\circ = 60^\\circ$$",
+            "Convert $\\angle C$ into circular measure: $60^\\circ = 60 \\times \\frac{\\pi}{180} = \\frac{\\pi}{3}\\text{ rad}$."
+          ],
+          "finalAnswer": "(i) **True**; (ii) $105^\\circ$; (iii) $\\angle C = \\frac{\\pi}{3}\\text{ radians}$.",
+          "pythonCheck": "assert isclose(degrees(7*pi/12), 105.0) and isclose(radians(180 - 120), pi/3)",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q1–Q4 objective & VSA pack covering the 3 most frequent short items from Ch 20: constancy of $1\\text{ rad}$, direct $\\frac{7\\pi}{12} = 105^\\circ$ conversion, and cyclic quadrilateral supplementary circular angle."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{7 \\times 180}{12} = 105^\\circ$ and $180^\\circ - 120^\\circ = 60^\\circ = \\frac{\\pi}{3}$."
+          }
+        }
+      ]
+    }
+  ]
+}

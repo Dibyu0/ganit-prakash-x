@@ -1,0 +1,2641 @@
+{
+  "id": 21,
+  "slug": "construction-mean-proportional",
+  "title": "Construction: Determination of Mean Proportional",
+  "bengaliTitle": "সম্পাদ্য: মধ্যসমানুপাতী নির্ণয়",
+  "branch": "Construction",
+  "madhyamikWeightage": "5 Marks (Q11)",
+  "overview": "Complete WBBSE Kose Dekhi 21 constructions for finding the geometric mean proportional √(ab) of two line segments, geometric square roots of composite and prime numbers (√21, √15, √24, √23), and constructing a square equal in area to a given rectangle or triangle — all powered by exact semicircle coordinates and an animated step-by-step Compass Construction Player.",
+  "keyFormulas": [
+    {
+      "label": "Semicircle Mean Proportional Theorem",
+      "latex": "BD^2 = AB \\cdot BC \\implies BD = \\sqrt{ab}",
+      "note": "On diameter $AC = a + b$, $\\angle ADC = 90^\\circ$ gives $\\triangle ABD \\sim \\triangle DBC$."
+    },
+    {
+      "label": "Geometric Square Root of Composite n",
+      "latex": "\\sqrt{n} = \\sqrt{a \\times b} \\quad (\\text{choose } a \\approx b)",
+      "note": "E.g. $\\sqrt{21} = \\sqrt{7 \\times 3}$, $\\sqrt{15} = \\sqrt{5 \\times 3}$, $\\sqrt{24} = \\sqrt{6 \\times 4}$."
+    },
+    {
+      "label": "Prime Number Decomposition Trick",
+      "latex": "p = 5 \\times \\frac{p}{5} \\quad \\text{e.g. } 23 = 5 \\times 4.6",
+      "note": "Dividing any prime by $5$ produces exact 1-decimal lengths that fit cleanly on an exam sheet."
+    },
+    {
+      "label": "Rectangle to Equal-Area Square",
+      "latex": "s = \\sqrt{\\ell \\cdot b} \\implies \\text{Area}(\\text{square}) = s^2 = \\ell b",
+      "note": "Swing breadth onto extended length, draw semicircle, erect perpendicular, and complete the square."
+    },
+    {
+      "label": "Triangle to Equal-Area Square",
+      "latex": "s = \\sqrt{\\left(\\frac{1}{2}\\text{base}\\right) \\times h} = \\sqrt{\\Delta}",
+      "note": "First convert $\\triangle ABC$ into an equal-area rectangle on half the base, then square that rectangle."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "21",
+      "title": "Kose Dekhi 21",
+      "bengaliTitle": "কষে দেখি ২১",
+      "topic": "Mean Proportional, Geometric Square Root & Equivalent Squares (মধ্যসমানুপাতী নির্ণয়)",
+      "questions": [
+        {
+          "id": "ch21-ex21-q1i",
+          "number": "1(i)",
+          "category": "Construction",
+          "question": "Determine geometrically the **mean proportional** of two line segments of lengths $4\\text{ cm}$ and $3\\text{ cm}$. Measure the obtained length using a scale and verify it arithmetically.",
+          "given": "Two line segments of lengths $a = 4\\text{ cm}$ and $b = 3\\text{ cm}$.",
+          "formulaUsed": "In semicircle on diameter $AC = a + b$, perpendicular $BD \\perp AC$ gives $BD^2 = AB \\cdot BC \\implies BD = \\sqrt{ab}$.",
+          "steps": [
+            "**Step 1 (Draw collinear segments $AB$ & $BC$):** Draw a long ray $AX$. Using a compass, cut off $AB = 4\\text{ cm}$ and adjacent segment $BC = 3\\text{ cm}$ along the same ray so that $AC = 4 + 3 = 7\\text{ cm}$.",
+            "**Step 2 (Bisect $AC$ at $O$):** Construct the perpendicular bisector of $AC$ using compass arcs (radius $> 3.5\\text{ cm}$) from $A$ and $C$ to find midpoint $O$ ($OA = OC = 3.5\\text{ cm}$).",
+            "**Step 3 (Draw semicircle on diameter $AC$):** With centre $O$ and radius $OA = 3.5\\text{ cm}$, draw the upper semicircle passing through $A$ and $C$.",
+            "**Step 4 (Erect perpendicular $BD \\perp AC$):** At point $B$, construct $\\angle CBD = 90^\\circ$ with compass ($60^\\circ, 120^\\circ$ bisector) so the perpendicular intersects the semicircle at $D$.",
+            "**Step 5 (Measure & verify $BD$):** Join $AD$ and $CD$ (optional verification). Since $\\angle ADC = 90^\\circ$ (angle in a semicircle), $\\triangle ABD \\sim \\triangle DBC$, giving $$BD = \\sqrt{AB \\cdot BC} = \\sqrt{4 \\times 3} = \\sqrt{12} = 2\\sqrt{3} \\approx 3.46\\text{ cm}.$$"
+          ],
+          "finalAnswer": "The required mean proportional is segment $BD = 2\\sqrt{3}\\text{ cm} \\approx 3.46\\text{ cm}$ (measured $\\approx 3.5\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Mean Proportional of 4 cm and 3 cm",
+            "caption": "Diameter AC = 4 + 3 = 7 cm (R = 3.5 cm); perpendicular BD = √(4 × 3) = 2√3 ≈ 3.46 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 244.2,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": -8,
+                "dy": -12,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 244.2,
+                "y": 33.7,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 244.2,
+                "cy": 201.1,
+                "r": 45.9,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 267.1,
+                "cy": 161.3,
+                "r": 45.9,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 221.2,
+                "cy": 161.3,
+                "r": 45.9,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "4 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "3 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = 2√3 ≈ 3.46 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 3.46 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 4 cm & BC = 3 cm",
+                "description": "On a straight ray, cut AB = 4 cm and adjacent segment BC = 3 cm so AC = 7 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 3.5 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 3.5 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = 2√3 ≈ 3.46 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 4 × 3 ⇒ BD ≈ 3.46 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(4 * 3); assert isclose(bd, 2 * sqrt(3)) and isclose(bd, 3.4641, rel_tol=1e-4)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2017",
+              "2020"
+            ],
+            "agentConsensus": "Introductory Kose Dekhi 21 warm-up for semicircle mean proportional construction. **Board habit:** Draw the two given segments ($4\\text{ cm}$ and $3\\text{ cm}$) neatly at the top-left before transferring them onto ray $AX$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $O = (3.5, 0)$, $R = 3.5$, $D = (4, \\sqrt{12})$ lies on semicircle: $0.5^2 + 12 = 12.25 = 3.5^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q1ii",
+          "number": "1(ii)",
+          "category": "Construction",
+          "question": "Find the mean proportional of $6\\text{ cm}$ and $3\\text{ cm}$ by geometric construction, and verify its numerical value.",
+          "given": "Two lengths $a = 6\\text{ cm}$ and $b = 3\\text{ cm}$.",
+          "formulaUsed": "Mean proportional $x = \\sqrt{ab} = \\sqrt{6 \\times 3} = \\sqrt{18} = 3\\sqrt{2}$.",
+          "steps": [
+            "**Step 1 (Cut collinear segments):** Draw ray $AX$ and cut off $AB = 6\\text{ cm}$ followed by $BC = 3\\text{ cm}$, giving total diameter $AC = 9\\text{ cm}$.",
+            "**Step 2 (Find midpoint $O$):** Draw the perpendicular bisector of $AC$ using compass arcs (radius $> 4.5\\text{ cm}$) to locate midpoint $O$ ($OA = OC = 4.5\\text{ cm}$).",
+            "**Step 3 (Draw semicircle):** With centre $O$ and radius $4.5\\text{ cm}$, draw the upper semicircle on diameter $AC$.",
+            "**Step 4 (Construct perpendicular at $B$):** Erect perpendicular $BD \\perp AC$ at $B$ using compass to meet the semicircle at $D$.",
+            "**Step 5 (Measure & verify):** Measure $BD$ with a ruler ($\\approx 4.2\\text{ cm}$). Analytically, $$BD = \\sqrt{6 \\times 3} = \\sqrt{18} = 3\\sqrt{2} \\approx 3 \\times 1.4142 = 4.24\\text{ cm}.$$"
+          ],
+          "finalAnswer": "The mean proportional of $6\\text{ cm}$ and $3\\text{ cm}$ is $BD = 3\\sqrt{2}\\text{ cm} \\approx 4.24\\text{ cm}$ (measured $\\approx 4.2\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Mean Proportional of 6 cm and 3 cm",
+            "caption": "Diameter AC = 6 + 3 = 9 cm (R = 4.5 cm); perpendicular BD = √(6 × 3) = 3√2 ≈ 4.24 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 276.4,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": 0,
+                "dy": 15,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 276.4,
+                "y": 41.7,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 276.4,
+                "cy": 201.1,
+                "r": 35.7,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 294.2,
+                "cy": 170.1,
+                "r": 35.7,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 258.5,
+                "cy": 170.1,
+                "r": 35.7,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "6 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "3 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = 3√2 ≈ 4.24 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 4.24 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 6 cm & BC = 3 cm",
+                "description": "On a straight ray, cut AB = 6 cm and adjacent segment BC = 3 cm so AC = 9 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 4.5 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 4.5 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = 3√2 ≈ 4.24 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 6 × 3 ⇒ BD ≈ 4.24 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(6 * 3); assert isclose(bd, 3 * sqrt(2)) and isclose(bd, 4.24264, rel_tol=1e-4)",
+          "importance": {
+            "score": 66,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Standard mean proportional drill ($\\sqrt{6 \\times 3} = \\sqrt{18} = 3\\sqrt{2} \\approx 4.24\\text{ cm}$). Notice $6 \\times 3$ gives a much cleaner semicircle intersection than $9 \\times 2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $O = (4.5, 0)$, $D = (6, \\sqrt{18})$ satisfies $(6 - 4.5)^2 + 18 = 2.25 + 18 = 20.25 = 4.5^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q2i",
+          "number": "2(i)",
+          "category": "Construction",
+          "question": "Find the value of $\\sqrt{21}$ geometrically (using ruler and compass only). Measure the resulting segment to obtain the approximate value of $\\sqrt{21}$.",
+          "given": "Target surd $\\sqrt{21}$; factorize $21 = 7 \\times 3$ so $a = 7\\text{ cm}$ and $b = 3\\text{ cm}$.",
+          "formulaUsed": "Choose two convenient factors $a, b$ with $a \\times b = 21$ (here $7 \\times 3$), then $\\sqrt{21} = \\sqrt{7 \\times 3} = BD$.",
+          "steps": [
+            "**Step 1 (Factorize & cut segments):** Write $21 = 7 \\times 3$. On ray $AX$, cut off $AB = 7\\text{ cm}$ and $BC = 3\\text{ cm}$ so $AC = 10\\text{ cm}$.",
+            "**Step 2 (Bisect $AC$ at $O$):** Construct the perpendicular bisector of $AC$ to find midpoint $O$ ($OA = OC = 5\\text{ cm}$).",
+            "**Step 3 (Draw semicircle on $AC$):** With centre $O$ and radius $5\\text{ cm}$, draw the semicircle passing through $A$ and $C$.",
+            "**Step 4 (Erect perpendicular $BD \\perp AC$):** At $B$, construct a $90^\\circ$ perpendicular meeting the semicircle at $D$.",
+            "**Step 5 (Measure & verify $\\sqrt{21}$):** By the mean proportional theorem, $$BD = \\sqrt{AB \\cdot BC} = \\sqrt{7 \\times 3} = \\sqrt{21} \\approx 4.583\\text{ cm}.$$ Ruler measurement gives $BD \\approx 4.6\\text{ cm}$, so $\\sqrt{21} \\approx 4.6$."
+          ],
+          "finalAnswer": "Segment $BD$ represents $\\sqrt{21}$ geometrically; exact value $\\sqrt{21} \\approx 4.58\\text{ cm}$ (measured $\\approx 4.6\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Geometric Value of √21 via 7 cm × 3 cm",
+            "caption": "Factor 21 = 7 × 3 ⇒ AC = 10 cm (R = 5 cm); perpendicular BD = √21 ≈ 4.58 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 287.6,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": 0,
+                "dy": 15,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 287.6,
+                "y": 46.1,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 287.6,
+                "cy": 201.1,
+                "r": 32.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 303.7,
+                "cy": 173.2,
+                "r": 32.1,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 271.6,
+                "cy": 173.2,
+                "r": 32.1,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "7 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "3 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = √21 ≈ 4.58 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 4.58 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 7 cm & BC = 3 cm",
+                "description": "On a straight ray, cut AB = 7 cm and adjacent segment BC = 3 cm so AC = 10 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 5 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 5 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = √21 ≈ 4.58 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 7 × 3 ⇒ BD ≈ 4.58 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(7 * 3); assert isclose(bd, sqrt(21)) and isclose(bd, 4.58258, rel_tol=1e-4)",
+          "importance": {
+            "score": 97,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "THE #1 most recurring Madhyamik Q11 (5M) construction of the last decade (often paired in internal choice against a Ch 11 circumcircle/incircle)! **Exam checklist:** State '$21 = 7 \\times 3$' clearly at the top, keep all compass bisector & $90^\\circ$ arcs visible, and conclude with '$\\sqrt{21} \\approx 4.6$ (approx.)'."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $O = (5, 0)$, $R = 5$, $D = (7, \\sqrt{21})$ satisfies $(7-5)^2 + 21 = 4 + 21 = 25 = 5^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q2ii",
+          "number": "2(ii)",
+          "category": "Construction",
+          "question": "Determine the value of $\\sqrt{15}$ geometrically by constructing the mean proportional of suitable segments.",
+          "given": "Target surd $\\sqrt{15}$; factorize $15 = 5 \\times 3$ so $a = 5\\text{ cm}$ and $b = 3\\text{ cm}$.",
+          "formulaUsed": "$\\sqrt{15} = \\sqrt{5 \\times 3} = BD$ on semicircle of diameter $AC = 5 + 3 = 8\\text{ cm}$.",
+          "steps": [
+            "**Step 1 (Factorize & lay out segments):** Express $15 = 5 \\times 3$. On ray $AX$, cut off $AB = 5\\text{ cm}$ and $BC = 3\\text{ cm}$ so $AC = 8\\text{ cm}$.",
+            "**Step 2 (Bisect $AC$):** Draw the perpendicular bisector of $AC$ to locate midpoint $O$ ($OA = OC = 4\\text{ cm}$).",
+            "**Step 3 (Draw semicircle):** With centre $O$ and radius $4\\text{ cm}$, draw the upper semicircle on $AC$.",
+            "**Step 4 (Erect perpendicular $BD \\perp AC$):** At $B$, construct $\\angle CBD = 90^\\circ$ with compass meeting the semicircle at $D$.",
+            "**Step 5 (Measure & verify):** $$BD = \\sqrt{5 \\times 3} = \\sqrt{15} \\approx 3.873\\text{ cm}.$$ Ruler measurement gives $BD \\approx 3.9\\text{ cm}$, so $\\sqrt{15} \\approx 3.9$."
+          ],
+          "finalAnswer": "Segment $BD$ gives the geometric value $\\sqrt{15} \\approx 3.87\\text{ cm}$ (measured $\\approx 3.9\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Geometric Value of √15 via 5 cm × 3 cm",
+            "caption": "Factor 15 = 5 × 3 ⇒ AC = 8 cm (R = 4 cm); perpendicular BD = √15 ≈ 3.87 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 262.3,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": 0,
+                "dy": 15,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 262.3,
+                "y": 37.4,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 262.3,
+                "cy": 201.1,
+                "r": 40.2,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 282.3,
+                "cy": 166.3,
+                "r": 40.2,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 242.2,
+                "cy": 166.3,
+                "r": 40.2,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "5 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "3 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = √15 ≈ 3.87 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 3.87 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 5 cm & BC = 3 cm",
+                "description": "On a straight ray, cut AB = 5 cm and adjacent segment BC = 3 cm so AC = 8 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 4 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 4 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = √15 ≈ 3.87 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 5 × 3 ⇒ BD ≈ 3.87 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(5 * 3); assert isclose(bd, sqrt(15)) and isclose(bd, 3.87298, rel_tol=1e-4)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Madhyamik Q11 alternative to $\\sqrt{21}$ with clean integer diameter $AC = 8\\text{ cm}$ and radius $4\\text{ cm}$. Sanity check: $\\sqrt{15} \\approx 3.87$ sits just under $4 = \\sqrt{16}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $O = (4, 0)$, $R = 4$, $D = (5, \\sqrt{15})$ satisfies $(5-4)^2 + 15 = 16 = 4^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q2iii",
+          "number": "2(iii)",
+          "category": "Construction",
+          "question": "Find the value of $\\sqrt{24}$ geometrically by ruler and compass construction, choosing the most balanced pair of factors.",
+          "given": "Target surd $\\sqrt{24}$; balanced integer factorization $24 = 6 \\times 4$ (better than $8 \\times 3$ or $12 \\times 2$).",
+          "formulaUsed": "$\\sqrt{24} = \\sqrt{6 \\times 4} = 2\\sqrt{6} \\approx 4.899\\text{ cm}$.",
+          "steps": [
+            "**Step 1 (Choose balanced factors & cut segments):** Write $24 = 6 \\times 4$ (gives the smallest diameter $10\\text{ cm}$ and keeps $B$ close to $O$, maximizing intersection precision with the semicircle!). Cut $AB = 6\\text{ cm}$ and $BC = 4\\text{ cm}$ collinearly ($AC = 10\\text{ cm}$).",
+            "**Step 2 (Bisect $AC$ at $O$):** Construct the perpendicular bisector of $AC$ to find midpoint $O$ ($OA = OC = 5\\text{ cm}$).",
+            "**Step 3 (Draw semicircle):** With centre $O$ and radius $5\\text{ cm}$, draw the upper semicircle on $AC$.",
+            "**Step 4 (Erect perpendicular $BD \\perp AC$):** At $B$, erect $BD \\perp AC$ using compass to meet the semicircle at $D$.",
+            "**Step 5 (Measure & verify):** $$BD = \\sqrt{6 \\times 4} = \\sqrt{24} = 2\\sqrt{6} \\approx 4.899\\text{ cm} \\approx 4.9\\text{ cm}.$$"
+          ],
+          "finalAnswer": "Segment $BD$ represents $\\sqrt{24}$ geometrically; exact value $2\\sqrt{6} \\approx 4.90\\text{ cm}$ (measured $\\approx 4.9\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Geometric Value of √24 via 6 cm × 4 cm",
+            "caption": "Factor 24 = 6 × 4 ⇒ AC = 10 cm (R = 5 cm); perpendicular BD = √24 = 2√6 ≈ 4.90 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 253.8,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": 0,
+                "dy": 15,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 253.8,
+                "y": 35.4,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 253.8,
+                "cy": 201.1,
+                "r": 32.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 269.9,
+                "cy": 173.2,
+                "r": 32.1,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 237.8,
+                "cy": 173.2,
+                "r": 32.1,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "6 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "4 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = √24 ≈ 4.90 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 4.90 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 6 cm & BC = 4 cm",
+                "description": "On a straight ray, cut AB = 6 cm and adjacent segment BC = 4 cm so AC = 10 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 5 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 5 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = √24 ≈ 4.90 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 6 × 4 ⇒ BD ≈ 4.90 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(6 * 4); assert isclose(bd, 2*sqrt(6)) and isclose(bd, 4.89898, rel_tol=1e-4)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2019",
+              "2021"
+            ],
+            "agentConsensus": "Solid Kose Dekhi 21 composite-surd practice ($24 = 6 \\times 4$). **Accuracy principle:** Always pick the most balanced factor pair ($6 \\times 4$ over $12 \\times 2$) so $BD$ meets the semicircle near its crown."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $O = (5, 0)$, $R = 5$, $D = (6, \\sqrt{24})$ satisfies $(6-5)^2 + 24 = 25 = 5^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q2iv",
+          "number": "2(iv)",
+          "category": "Construction",
+          "question": "Find the geometric value of $\\sqrt{23}$ (a prime number!) using ruler and compass without drawing an impractically long $23\\text{ cm}$ line segment.",
+          "given": "Prime number $23$; decompose cleanly as $23 = 5 \\times 4.6$ so $a = 5\\text{ cm}$ and $b = 4.6\\text{ cm}$.",
+          "formulaUsed": "For any prime $p$, divide by $5$ (or $4$ or $2$) to get clean 1-decimal factors: $23 = 5 \\times 4.6 \\implies \\sqrt{23} = \\sqrt{5 \\times 4.6}$.",
+          "steps": [
+            "**Step 1 (Smart prime factorization trick):** Since $23$ is prime, $23 \\times 1$ would require a $24\\text{ cm}$ diameter (too wide for an answer booklet!). Instead, divide $23$ by $5$: $$23 = 5 \\times 4.6.$$ Cut $AB = 5\\text{ cm}$ and $BC = 4.6\\text{ cm}$ collinearly on ray $AX$, giving a super-compact diameter $AC = 9.6\\text{ cm}$.",
+            "**Step 2 (Bisect $AC$ at $O$):** Construct the perpendicular bisector of $AC$ to find midpoint $O$ ($OA = OC = 4.8\\text{ cm}$).",
+            "**Step 3 (Draw semicircle on $AC$):** With centre $O$ and radius $4.8\\text{ cm}$, draw the upper semicircle through $A$ and $C$.",
+            "**Step 4 (Erect perpendicular $BD \\perp AC$):** At $B$, construct $BD \\perp AC$ using compass to meet the semicircle at $D$.",
+            "**Step 5 (Measure & verify $\\sqrt{23}$):** Because $B$ is only $0.2\\text{ cm}$ from $O$, $D$ sits right near the crown of the semicircle for maximum ruler accuracy! $$BD = \\sqrt{5 \\times 4.6} = \\sqrt{23} \\approx 4.796\\text{ cm} \\approx 4.8\\text{ cm}.$$"
+          ],
+          "finalAnswer": "Using $23 = 5 \\times 4.6$, perpendicular $BD$ gives $\\sqrt{23} \\approx 4.80\\text{ cm}$ (measured $\\approx 4.8\\text{ cm}$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Geometric Value of Prime Surd √23 via 5 cm × 4.6 cm",
+            "caption": "Prime trick: 23 = 5 × 4.6 ⇒ compact diameter AC = 9.6 cm (R = 4.8 cm), BD = √23 ≈ 4.80 cm!",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 50.9,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 227.0,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": 15,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 389.1,
+                "y": 201.1,
+                "style": "vertex",
+                "label": "C",
+                "dx": 12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "pb1",
+                "x": 220.0,
+                "y": 85.4,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "pb2",
+                "x": 220.0,
+                "y": 268.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 220.0,
+                "y": 201.1,
+                "style": "center",
+                "label": "O",
+                "dx": -8,
+                "dy": -12,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 227.0,
+                "y": 32.1,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": -14,
+                "step": 4
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 24.8,
+                "endAngle": 46.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": 133.2,
+                "endAngle": 155.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 50.9,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -46.8,
+                "endAngle": -24.8,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 389.1,
+                "cy": 201.1,
+                "r": 208.3,
+                "startAngle": -155.2,
+                "endAngle": -133.2,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 220.0,
+                "cy": 201.1,
+                "r": 169.1,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "teal",
+                "step": 3
+              },
+              {
+                "cx": 227.0,
+                "cy": 201.1,
+                "r": 33.5,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 243.8,
+                "cy": 172.1,
+                "r": 33.5,
+                "startAngle": 100.0,
+                "endAngle": 140.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 210.3,
+                "cy": 172.1,
+                "r": 33.5,
+                "startAngle": 40.0,
+                "endAngle": 80.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "5 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "4.6 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "pb1",
+                "to": "pb2",
+                "color": "muted",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "vermilion",
+                "label": "BD = √23 ≈ 4.80 cm",
+                "labelOffset": [
+                  -48,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "indigo",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "C",
+                "size": 10,
+                "step": 4
+              },
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 9,
+                "step": 5
+              }
+            ],
+            "annotations": [
+              {
+                "x": 358,
+                "y": 286,
+                "text": "BD ≈ 4.80 cm",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Cut AB = 5 cm & BC = 4.6 cm",
+                "description": "On a straight ray, cut AB = 5 cm and adjacent segment BC = 4.6 cm so AC = 9.6 cm."
+              },
+              {
+                "step": 2,
+                "title": "Bisect Diameter AC at O",
+                "description": "Draw the perpendicular bisector of AC using compass arcs to locate midpoint O (radius OA = OC = 4.8 cm)."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on AC",
+                "description": "With centre O and radius OA = 4.8 cm, draw the upper semicircle passing through A and C."
+              },
+              {
+                "step": 4,
+                "title": "Erect Perpendicular BD ⊥ AC",
+                "description": "At point B, construct a 90° perpendicular meeting the semicircle at D; BD is the required mean proportional."
+              },
+              {
+                "step": 5,
+                "title": "Measure & Verify BD = √23 ≈ 4.80 cm",
+                "description": "Join AD and CD. Since ∠ADC = 90° (semicircle), △ABD ~ △DBC ⇒ BD² = AB · BC = 5 × 4.6 ⇒ BD ≈ 4.80 cm."
+              }
+            ]
+          },
+          "pythonCheck": "bd = sqrt(5 * 4.6); assert isclose(bd, sqrt(23)) and isclose(bd, 4.79583, rel_tol=1e-4)",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2020",
+              "2023",
+              "2025"
+            ],
+            "agentConsensus": "High-priority Madhyamik prime-surd staple testing the divide-by-5 trick ($23 = 5 \\times 4.6$, $29 = 5 \\times 5.8$, $13 = 5 \\times 2.6$)! Dividing any prime by $5$ ALWAYS yields exact 1-decimal ruler lengths that fit cleanly on the exam sheet."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $5 \\times 4.6 = 23.0$, $O = (4.8, 0)$, $D = (5, \\sqrt{23})$ satisfies $0.2^2 + 23 = 23.04 = 4.8^2$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q3",
+          "number": "3",
+          "category": "Construction",
+          "question": "Construct a rectangle $ABCD$ of sides $6\\text{ cm}$ and $4\\text{ cm}$, and then draw a **square equal in area** to that rectangle using ruler and compass. Verify the side length and area.",
+          "given": "Rectangle $ABCD$ with length $AB = 6\\text{ cm}$ and breadth $BC = 4\\text{ cm}$ ($\\text{Area} = 24\\text{ cm}^2$).",
+          "formulaUsed": "If square side $s$ equals mean proportional of length $a$ and breadth $b$, then $s = \\sqrt{ab} \\implies s^2 = ab = \\text{Area}(\\text{rectangle})$.",
+          "steps": [
+            "**Step 1 (Construct rectangle $ABCD$):** Draw $AB = 6\\text{ cm}$. Erect $90^\\circ$ perpendiculars downward at $A$ and $B$, cut $AD = BC = 4\\text{ cm}$, and join $CD$ to complete rectangle $ABCD$ ($\\text{Area} = 6 \\times 4 = 24\\text{ cm}^2$).",
+            "**Step 2 (Extend $AB$ to $E$ with $BE = BC$):** Extend $AB$ rightward. With compass centre $B$ and radius $BC = 4\\text{ cm}$, swing a quarter-circle arc from $C$ onto the extension to mark $E$ so that $BE = 4\\text{ cm}$ and $AE = 10\\text{ cm}$.",
+            "**Step 3 (Draw semicircle on diameter $AE$):** Bisect $AE$ at midpoint $O$ ($OA = OE = 5\\text{ cm}$) and draw the upper semicircle on $AE$.",
+            "**Step 4 (Obtain square side $BF$):** Extend side $CB$ straight upward past $B$ to intersect the semicircle at $F$. By the mean proportional property, $$BF = \\sqrt{AB \\cdot BE} = \\sqrt{6 \\times 4} = \\sqrt{24} = 2\\sqrt{6} \\approx 4.90\\text{ cm}.$$",
+            "**Step 5 (Construct square $BFGH$):** Along ray $BE$ extended, cut off $BH = BF$. With centres $F$ and $H$ and compass radius $BF$, draw intersecting arcs to locate $G$. Join $FG$ and $GH$ to complete square $BFGH$. Verification: $$\\text{Area}(BFGH) = BF^2 = (\\sqrt{24})^2 = 24\\text{ cm}^2 = 6 \\times 4 = \\text{Area}(ABCD).$$"
+          ],
+          "finalAnswer": "Square $BFGH$ of side $BF = \\sqrt{24}\\text{ cm} \\approx 4.90\\text{ cm}$ has exact area $24\\text{ cm}^2$, equal to the area of rectangle $ABCD$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Square Equal in Area to 6 cm × 4 cm Rectangle",
+            "caption": "Mean proportional BF = √(6 × 4) = √24 ≈ 4.90 cm; Area(BFGH) = 24 cm² = Area(ABCD).",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 69.8,
+                "y": 163.8,
+                "style": "vertex",
+                "label": "A",
+                "dx": -12,
+                "dy": -8,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 235.2,
+                "y": 163.8,
+                "style": "vertex",
+                "label": "B",
+                "dx": -10,
+                "dy": 13,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 235.2,
+                "y": 274.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 10,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "D",
+                "x": 69.8,
+                "y": 274.0,
+                "style": "vertex",
+                "label": "D",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "E",
+                "x": 345.4,
+                "y": 163.8,
+                "style": "vertex",
+                "label": "E",
+                "dx": 0,
+                "dy": 15,
+                "step": 2
+              },
+              {
+                "id": "O",
+                "x": 207.6,
+                "y": 163.8,
+                "style": "center",
+                "label": "O",
+                "dx": -2,
+                "dy": 14,
+                "step": 3
+              },
+              {
+                "id": "F",
+                "x": 235.2,
+                "y": 28.8,
+                "style": "vertex",
+                "label": "F",
+                "dx": -10,
+                "dy": -10,
+                "step": 4
+              },
+              {
+                "id": "G",
+                "x": 370.2,
+                "y": 28.8,
+                "style": "vertex",
+                "label": "G",
+                "dx": 11,
+                "dy": -10,
+                "step": 5
+              },
+              {
+                "id": "H",
+                "x": 370.2,
+                "y": 163.8,
+                "style": "vertex",
+                "label": "H",
+                "dx": 11,
+                "dy": 13,
+                "step": 5
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 235.2,
+                "cy": 163.8,
+                "r": 110.2,
+                "startAngle": 270.0,
+                "endAngle": 360.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "cx": 69.8,
+                "cy": 163.8,
+                "r": 163.6,
+                "startAngle": 22.6,
+                "endAngle": 42.6,
+                "color": "gold",
+                "dashed": true,
+                "step": 3
+              },
+              {
+                "cx": 345.4,
+                "cy": 163.8,
+                "r": 163.6,
+                "startAngle": 137.4,
+                "endAngle": 157.4,
+                "color": "gold",
+                "dashed": true,
+                "step": 3
+              },
+              {
+                "cx": 207.6,
+                "cy": 163.8,
+                "r": 137.8,
+                "startAngle": 0.0,
+                "endAngle": 180.0,
+                "color": "indigo",
+                "dashed": true,
+                "step": 3
+              },
+              {
+                "cx": 235.2,
+                "cy": 28.8,
+                "r": 135.0,
+                "startAngle": -14.0,
+                "endAngle": 14.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "cx": 370.2,
+                "cy": 163.8,
+                "r": 135.0,
+                "startAngle": 76.0,
+                "endAngle": 104.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "label": "6 cm",
+                "labelOffset": [
+                  0,
+                  -11
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "label": "4 cm",
+                "labelOffset": [
+                  -20,
+                  0
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "teal",
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "teal",
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "color": "primary",
+                "label": "4 cm",
+                "labelOffset": [
+                  -8,
+                  14
+                ],
+                "thick": true,
+                "step": 2
+              },
+              {
+                "from": "B",
+                "to": "F",
+                "color": "vermilion",
+                "label": "BF = √24 ≈ 4.90",
+                "labelOffset": [
+                  -46,
+                  -4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "F",
+                "to": "G",
+                "color": "vermilion",
+                "thick": true,
+                "step": 5
+              },
+              {
+                "from": "G",
+                "to": "H",
+                "color": "vermilion",
+                "label": "4.90 cm",
+                "labelOffset": [
+                  26,
+                  0
+                ],
+                "thick": true,
+                "step": 5
+              },
+              {
+                "from": "H",
+                "to": "B",
+                "color": "vermilion",
+                "thick": true,
+                "step": 5
+              }
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.11)",
+                "step": 1
+              },
+              {
+                "points": [
+                  "B",
+                  "F",
+                  "G",
+                  "H"
+                ],
+                "fill": "rgba(181, 61, 46, 0.12)",
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 8,
+                "step": 1
+              },
+              {
+                "vertex": "B",
+                "p1": "F",
+                "p2": "E",
+                "size": 9,
+                "step": 4
+              }
+            ],
+            "annotations": [
+              {
+                "x": 98,
+                "y": 286,
+                "text": "Area(ABCD) = Area(BFGH) = 24 cm²",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Construct Rectangle ABCD (6 × 4 cm)",
+                "description": "Draw rectangle ABCD with AB = 6 cm and BC = 4 cm (Area = 24 cm²)."
+              },
+              {
+                "step": 2,
+                "title": "Extend AB to E (BE = 4 cm)",
+                "description": "Extend side AB rightward and swing compass arc of radius BC = 4 cm from C to E so AE = 10 cm."
+              },
+              {
+                "step": 3,
+                "title": "Draw Semicircle on Diameter AE",
+                "description": "Bisect AE at O (OA = OE = 5 cm) and draw the upper semicircle on AE."
+              },
+              {
+                "step": 4,
+                "title": "Find Mean Proportional BF",
+                "description": "Extend CB upward to cut the semicircle at F. Then BF = √(AB·BE) = √24 ≈ 4.90 cm."
+              },
+              {
+                "step": 5,
+                "title": "Construct Required Square BFGH",
+                "description": "Cut BH = BF along ray BE and locate G with compass arcs of radius BF from F and H to complete square BFGH (Area = 24 cm²)."
+              }
+            ]
+          },
+          "pythonCheck": "side = sqrt(6 * 4); assert isclose(side**2, 24.0) and isclose(side, 4.89898, rel_tol=1e-4)",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q11 (5M) Board Classic (Rectangle-to-Equal-Square construction)! **#1 Student trap:** Stopping after finding perpendicular $BF = \\sqrt{24}$ and forgetting Step 5 (actually constructing the four-sided square $BFGH$) loses 1.5–2 full marks!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $BF = \\sqrt{24} \\approx 4.8990\\text{ cm}$ and exact square vertices $B(6,0), F(6,\\sqrt{24}), G(6+\\sqrt{24},\\sqrt{24}), H(6+\\sqrt{24},0)$; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch21-ex21-q4",
+          "number": "4",
+          "category": "Construction",
+          "question": "Construct a triangle $\\triangle ABC$ whose sides are $5\\text{ cm}$, $6\\text{ cm}$, and $7\\text{ cm}$. Draw a **square equal in area** to $\\triangle ABC$ using ruler and compass, and verify its side length and area.",
+          "given": "Scalene $\\triangle ABC$ with $BC = 7\\text{ cm}$, $AB = 6\\text{ cm}$, and $AC = 5\\text{ cm}$.",
+          "formulaUsed": "Step A: Convert $\\triangle ABC$ to equal-area rectangle $MCED$ with base $MC = \\frac{1}{2}BC$ and height $h$ ($\\text{Area} = \\frac{1}{2}BC \\cdot h = \\Delta$). Step B: Square side $CG = \\sqrt{MC \\cdot CE} = \\sqrt{\\Delta}$.",
+          "steps": [
+            "**Step 1 (Construct $\\triangle ABC$):** Draw base $BC = 7\\text{ cm}$. Swing compass arcs of radius $6\\text{ cm}$ from $B$ and $5\\text{ cm}$ from $C$ intersecting at $A$. Join $AB$ and $AC$. By Heron's formula ($s = 9$), $\\Delta = \\sqrt{9 \\cdot 2 \\cdot 3 \\cdot 4} = 6\\sqrt{6} \\approx 14.70\\text{ cm}^2$, so altitude $h = \\frac{2\\Delta}{7} = \\frac{12\\sqrt{6}}{7} \\approx 4.20\\text{ cm}$.",
+            "**Step 2 (Convert $\\triangle ABC$ to equal-area rectangle $MCED$):** Bisect base $BC$ at midpoint $M$ ($MC = 3.5\\text{ cm}$). Draw a line through $A$ parallel to $BC$. Erect perpendiculars to $BC$ at $M$ and $C$ meeting this parallel line at $D$ and $E$. Then rectangle $MCED$ has $\\text{Area}(MCED) = MC \\cdot CE = \\frac{1}{2}BC \\cdot h = \\text{Area}(\\triangle ABC) = 6\\sqrt{6}\\text{ cm}^2$.",
+            "**Step 3 (Transfer height $CE$ along base line):** Extend $MC$ rightward past $C$. With centre $C$ and radius $CE = h$, swing a quarter-circle arc from $E$ onto the ray to mark $F$ ($CF = CE = h \\approx 4.20\\text{ cm}$).",
+            "**Step 4 (Find mean proportional $CG$):** Bisect segment $MF$ at midpoint $O$ and draw a semicircle on diameter $MF$ (below $MF$ to keep the figure clear). Extend $EC$ straight downward to intersect the semicircle at $G$. Then $$CG = \\sqrt{MC \\cdot CF} = \\sqrt{\\frac{7}{2} \\times \\frac{12\\sqrt{6}}{7}} = \\sqrt{6\\sqrt{6}} \\approx 3.83\\text{ cm}.$$",
+            "**Step 5 (Construct required square $CGHK$):** Cut $CK = CG$ along ray $CF$ and locate $H$ via compass arcs of radius $CG$ from $G$ and $K$ to complete square $CGHK$. Verification: $$\\text{Area}(CGHK) = CG^2 = 6\\sqrt{6}\\text{ cm}^2 \\approx 14.70\\text{ cm}^2 = \\text{Area}(\\triangle ABC).$$"
+          ],
+          "finalAnswer": "Square $CGHK$ of side $CG = \\sqrt{6\\sqrt{6}}\\text{ cm} \\approx 3.83\\text{ cm}$ (measured $\\approx 3.8\\text{ cm}$) has exact area $6\\sqrt{6} \\approx 14.70\\text{ cm}^2$, equal to the area of $\\triangle ABC$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Square Equal in Area to △ABC (5 cm, 6 cm, 7 cm)",
+            "caption": "△ABC → equal rectangle MCED (3.5 × 4.20 cm) → mean proportional CG = √(6√6) ≈ 3.83 cm → square CGHK.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 179.5,
+                "y": 26.0,
+                "style": "vertex",
+                "label": "A",
+                "dx": -4,
+                "dy": -12,
+                "step": 1
+              },
+              {
+                "id": "B",
+                "x": 47.5,
+                "y": 155.4,
+                "style": "vertex",
+                "label": "B",
+                "dx": -12,
+                "dy": 12,
+                "step": 1
+              },
+              {
+                "id": "C",
+                "x": 263.2,
+                "y": 155.4,
+                "style": "vertex",
+                "label": "C",
+                "dx": -10,
+                "dy": 13,
+                "step": 1
+              },
+              {
+                "id": "M",
+                "x": 155.3,
+                "y": 155.4,
+                "style": "vertex",
+                "label": "M",
+                "dx": 0,
+                "dy": 14,
+                "step": 2
+              },
+              {
+                "id": "D",
+                "x": 155.3,
+                "y": 26.0,
+                "style": "vertex",
+                "label": "D",
+                "dx": -10,
+                "dy": -11,
+                "step": 2
+              },
+              {
+                "id": "E",
+                "x": 263.2,
+                "y": 26.0,
+                "style": "vertex",
+                "label": "E",
+                "dx": 10,
+                "dy": -11,
+                "step": 2
+              },
+              {
+                "id": "parL",
+                "x": 62.9,
+                "y": 26.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "parR",
+                "x": 300.1,
+                "y": 26.0,
+                "style": "none",
+                "step": 2
+              },
+              {
+                "id": "F",
+                "x": 392.5,
+                "y": 155.4,
+                "style": "vertex",
+                "label": "F",
+                "dx": 11,
+                "dy": -8,
+                "step": 3
+              },
+              {
+                "id": "O",
+                "x": 273.9,
+                "y": 155.4,
+                "style": "center",
+                "label": "O",
+                "dx": 8,
+                "dy": -11,
+                "step": 4
+              },
+              {
+                "id": "G",
+                "x": 263.2,
+                "y": 273.5,
+                "style": "vertex",
+                "label": "G",
+                "dx": -11,
+                "dy": 11,
+                "step": 4
+              },
+              {
+                "id": "H",
+                "x": 381.3,
+                "y": 273.5,
+                "style": "vertex",
+                "label": "H",
+                "dx": 11,
+                "dy": 11,
+                "step": 5
+              },
+              {
+                "id": "K",
+                "x": 381.3,
+                "y": 155.4,
+                "style": "vertex",
+                "label": "K",
+                "dx": 6,
+                "dy": -12,
+                "step": 5
+              }
+            ],
+            "arcs": [
+              {
+                "cx": 263.2,
+                "cy": 155.4,
+                "r": 129.4,
+                "startAngle": 0.0,
+                "endAngle": 90.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 3
+              },
+              {
+                "cx": 273.9,
+                "cy": 155.4,
+                "r": 118.6,
+                "startAngle": 180.0,
+                "endAngle": 360.0,
+                "color": "teal",
+                "dashed": true,
+                "step": 4
+              },
+              {
+                "cx": 263.2,
+                "cy": 273.5,
+                "r": 118.1,
+                "startAngle": -14.0,
+                "endAngle": 14.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 5
+              },
+              {
+                "cx": 381.3,
+                "cy": 155.4,
+                "r": 118.1,
+                "startAngle": -104.0,
+                "endAngle": -76.0,
+                "color": "gold",
+                "dashed": true,
+                "step": 5
+              }
+            ],
+            "segments": [
+              {
+                "from": "B",
+                "to": "C",
+                "color": "primary",
+                "label": "7 cm",
+                "labelOffset": [
+                  -32,
+                  14
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "label": "6 cm",
+                "labelOffset": [
+                  -18,
+                  -8
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "primary",
+                "label": "5 cm",
+                "labelOffset": [
+                  14,
+                  -6
+                ],
+                "thick": true,
+                "step": 1
+              },
+              {
+                "from": "parL",
+                "to": "parR",
+                "color": "indigo",
+                "dashed": true,
+                "step": 2
+              },
+              {
+                "from": "M",
+                "to": "D",
+                "color": "indigo",
+                "thick": true,
+                "step": 2
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "color": "indigo",
+                "label": "h≈4.20",
+                "labelOffset": [
+                  22,
+                  0
+                ],
+                "thick": true,
+                "step": 2
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "color": "indigo",
+                "thick": true,
+                "step": 2
+              },
+              {
+                "from": "C",
+                "to": "F",
+                "color": "primary",
+                "thick": true,
+                "step": 3
+              },
+              {
+                "from": "C",
+                "to": "G",
+                "color": "vermilion",
+                "label": "CG ≈ 3.83",
+                "labelOffset": [
+                  -32,
+                  4
+                ],
+                "thick": true,
+                "step": 4
+              },
+              {
+                "from": "G",
+                "to": "H",
+                "color": "vermilion",
+                "thick": true,
+                "step": 5
+              },
+              {
+                "from": "H",
+                "to": "K",
+                "color": "vermilion",
+                "label": "3.83 cm",
+                "labelOffset": [
+                  26,
+                  2
+                ],
+                "thick": true,
+                "step": 5
+              },
+              {
+                "from": "K",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "step": 5
+              }
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(15, 92, 110, 0.10)",
+                "step": 1
+              },
+              {
+                "points": [
+                  "M",
+                  "C",
+                  "E",
+                  "D"
+                ],
+                "fill": "rgba(79, 70, 229, 0.12)",
+                "step": 2
+              },
+              {
+                "points": [
+                  "C",
+                  "G",
+                  "H",
+                  "K"
+                ],
+                "fill": "rgba(181, 61, 46, 0.13)",
+                "step": 5
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "M",
+                "p1": "D",
+                "p2": "C",
+                "size": 8,
+                "step": 2
+              },
+              {
+                "vertex": "C",
+                "p1": "E",
+                "p2": "M",
+                "size": 8,
+                "step": 2
+              },
+              {
+                "vertex": "C",
+                "p1": "G",
+                "p2": "F",
+                "size": 8,
+                "step": 4
+              }
+            ],
+            "annotations": [
+              {
+                "x": 95,
+                "y": 286,
+                "text": "Area(△ABC) = Area(CGHK) ≈ 14.70 cm²",
+                "color": "vermilion",
+                "step": 5
+              }
+            ],
+            "constructionSteps": [
+              {
+                "step": 1,
+                "title": "Construct △ABC (5, 6, 7 cm)",
+                "description": "Draw base BC = 7 cm and locate A via compass arcs of 6 cm (from B) and 5 cm (from C)."
+              },
+              {
+                "step": 2,
+                "title": "Convert △ABC to Equal Rectangle MCED",
+                "description": "Bisect BC at M (MC = 3.5 cm), draw a line through A parallel to BC, and erect perpendiculars at M & C to form rectangle MCED (Area = ½·BC·h = 6√6 cm²)."
+              },
+              {
+                "step": 3,
+                "title": "Transfer Height CE onto Ray BC",
+                "description": "Extend BC rightward to F by swinging compass arc of radius CE = h ≈ 4.20 cm from E to F."
+              },
+              {
+                "step": 4,
+                "title": "Draw Semicircle on MF & Find CG",
+                "description": "Bisect MF at O, draw a semicircle on MF, and extend EC downward to meet it at G. Then CG = √(MC·CF) = √(6√6) ≈ 3.83 cm."
+              },
+              {
+                "step": 5,
+                "title": "Construct Equivalent Square CGHK",
+                "description": "Cut CK = CG along ray CF and complete square CGHK with compass arcs of radius CG. Area(CGHK) = 6√6 ≈ 14.70 cm² = Area(△ABC)."
+              }
+            ]
+          },
+          "pythonCheck": "s = 9; area = sqrt(9*2*3*4); h = 2*area/7; cg = sqrt(3.5 * h); assert isclose(cg**2, area) and isclose(area, 6*sqrt(6)) and isclose(cg, 3.83366, rel_tol=1e-4)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 5,
+            "boardSlot": "Q11 (5M Construction)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority two-stage Q11 challenge (Triangle $\\to$ Equal Rectangle $\\to$ Equal Square). **Layout strategy:** Drawing the semicircle and final square *below* $MF$ avoids overlapping $\\triangle ABC$ and keeps the figure crystal clear for examiners."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Compass Geometry Recheck",
+            "auditNote": "Verified $\\Delta = 6\\sqrt{6} \\approx 14.6969\\text{ cm}^2$, $h = 12\\sqrt{6}/7 \\approx 4.1991\\text{ cm}$, and square side $CG = \\sqrt{6\\sqrt{6}} \\approx 3.8337\\text{ cm}$; independently verified in 2nd-pass audit."
+          }
+        }
+      ]
+    }
+  ]
+}

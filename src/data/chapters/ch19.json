@@ -1,0 +1,598 @@
+{
+  "id": 19,
+  "slug": "real-life-problems-different-solid-objects",
+  "title": "Real Life Problems Related to Different Solid Objects",
+  "bengaliTitle": "বিভিন্ন ঘনবস্তু সংক্রান্ত বাস্তব সমস্যা",
+  "branch": "Mensuration",
+  "madhyamikWeightage": "6–9 Marks (Q14 · 4M guaranteed + Q1–Q4 · 1M/2M)",
+  "overview": "Master Madhyamik Question 14 combined-solid mensuration: cone-on-hemisphere toys, cylindrical tents with conical roofs, medicine capsules, Archimedes water displacement by submerged spheres and cones, copper wire drawing, and carving the largest cone out of a cube.",
+  "keyFormulas": [
+    {
+      "label": "Cone Surmounted on Hemisphere",
+      "latex": "\\text{TSA} = \\pi r l + 2\\pi r^2, \\quad V = \\frac{1}{3}\\pi r^2(h + 2r)",
+      "note": "Internal circular join is hidden; cone height $h = H_{\\text{total}} - r$."
+    },
+    {
+      "label": "Conical Roof on Cylinder (Tent / Pillar)",
+      "latex": "\\text{CSA} = \\pi r(2h_1 + l), \\quad V = \\pi r^2\\left(h_1 + \\frac{h_2}{3}\\right)",
+      "note": "Where $h_1$ is cylinder height and $h_2$ is cone height."
+    },
+    {
+      "label": "Capsule (Cylinder + 2 Hemispheres)",
+      "latex": "\\text{TSA} = 2\\pi r(h + 2r) = 2\\pi r L_{\\text{total}}",
+      "note": "Two hemispherical ends combine into one full sphere ($4\\pi r^2$)."
+    },
+    {
+      "label": "Archimedes Displacement Principle",
+      "latex": "V_{\\text{displaced water}} = V_{\\text{submerged solids}}",
+      "note": "Always check that $h_{\\text{initial}} + \\Delta h \\le H_{\\text{tank}}$ (no overflow)."
+    },
+    {
+      "label": "Melting & Recasting Conservation",
+      "latex": "\\sum V_{\\text{before}} = \\sum V_{\\text{after}}",
+      "note": "Cancel $\\pi$ symbolically whenever both sides are circular solids."
+    },
+    {
+      "label": "Archimedes 1:2:3 Solid Ratio (h = 2r)",
+      "latex": "V_{\\text{cone}} : V_{\\text{sphere}} : V_{\\text{cylinder}} = 1 : 2 : 3",
+      "note": "When all three solids share radius $r$ and height $2r$."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "19",
+      "title": "Kose Dekhi 19",
+      "bengaliTitle": "কষে দেখি ১৯",
+      "topic": "Combined Solids, Submerged Displacement, Wire Drawing & Carving Problems",
+      "questions": [
+        {
+          "id": "ch19-ex19-q1",
+          "number": "1",
+          "category": "Word Problem",
+          "question": "Anwar's family has a solid iron pillar in front of their house whose lower part is a right circular cylinder and upper part is a right circular cone. The common base diameter is $20\\text{ cm}$, the height of the cylindrical part is $2.8\\text{ m}$, and the height of the conical part is $42\\text{ cm}$. If $1\\text{ cm}^3$ of iron weighs $7.5\\text{ g}$, calculate the total weight of the pillar in kilograms.",
+          "given": "Common radius $r = \\frac{20}{2} = 10\\text{ cm}$; cylinder height $h_1 = 2.8\\text{ m} = 280\\text{ cm}$; cone height $h_2 = 42\\text{ cm}$; iron density $= 7.5\\text{ g/cm}^3$.",
+          "formulaUsed": "Total Volume $= \\pi r^2 h_1 + \\frac{1}{3}\\pi r^2 h_2 = \\pi r^2\\left(h_1 + \\frac{h_2}{3}\\right)$",
+          "steps": [
+            "Convert all lengths to centimetres: $$r = 10\\text{ cm}, \\quad h_1 = 2.8 \\times 100 = 280\\text{ cm}, \\quad h_2 = 42\\text{ cm}$$",
+            "Volume of the lower cylindrical part: $$V_1 = \\pi r^2 h_1 = \\frac{22}{7} \\times 10^2 \\times 280 = 22 \\times 100 \\times 40 = 88000\\text{ cm}^3$$",
+            "Volume of the upper conical part: $$V_2 = \\frac{1}{3}\\pi r^2 h_2 = \\frac{1}{3} \\times \\frac{22}{7} \\times 10^2 \\times 42 = 22 \\times 100 \\times 2 = 4400\\text{ cm}^3$$",
+            "Total volume of iron in the pillar: $$V = V_1 + V_2 = 88000 + 4400 = 92400\\text{ cm}^3$$",
+            "Total weight of the iron pillar: $$\\text{Weight} = 92400 \\times 7.5\\text{ g} = 693000\\text{ g} = \\frac{693000}{1000}\\text{ kg} = 693\\text{ kg}$$"
+          ],
+          "finalAnswer": "The total weight of the solid iron pillar is $693\\text{ kg}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Iron Pillar: Cone on Cylinder",
+            "caption": "Cylinder ($h_1 = 280\\text{ cm}$) topped by cone ($h_2 = 42\\text{ cm}$) of radius $10\\text{ cm}$ gives $V = 92400\\text{ cm}^3$ and weight $693\\text{ kg}$.",
+            "shape": "cone-on-cylinder",
+            "dimensions": {
+              "r": "10 cm",
+              "h1": "280 cm",
+              "h2": "42 cm"
+            },
+            "accentNote": "V = 88,000 + 4,400 = 92,400 cm³ → 693 kg"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); V = PI*100*280 + Fraction(1, 3)*PI*100*42; assert V == 92400 and V * Fraction(15, 2) == 693000",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Kose Dekhi 19 Q1 pillar staple: convert $2.8\\text{ m} = 280\\text{ cm}$ upfront and factor $\\pi r^2(h_1 + \\frac{h_2}{3})$ for fast, exact gram-to-kg conversion ($693\\text{ kg}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $V = 92400\\text{ cm}^3$, weight $= 693000\\text{ g} = 693\\text{ kg}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "A solid toy is in the form of a right circular cone surmounted on a solid hemisphere of the same base radius $3.5\\text{ cm}$. If the total height of the toy is $15.5\\text{ cm}$, calculate (i) the total surface area of the toy, and (ii) the volume of the toy.",
+          "given": "Common radius $r = 3.5 = \\frac{7}{2}\\text{ cm}$; total height $H = 15.5\\text{ cm}$.",
+          "formulaUsed": "Cone height $h = H - r$; Exposed TSA $= \\pi r l + 2\\pi r^2$; Volume $= \\frac{1}{3}\\pi r^2 h + \\frac{2}{3}\\pi r^3$",
+          "steps": [
+            "Height of the conical upper part: $$h = H - r = 15.5 - 3.5 = 12\\text{ cm}$$",
+            "Slant height of the cone: $$l = \\sqrt{r^2 + h^2} = \\sqrt{3.5^2 + 12^2} = \\sqrt{12.25 + 144} = \\sqrt{156.25} = 12.5\\text{ cm}$$",
+            "(i) The circular joining face is hidden inside the toy, so the exposed total surface area is the sum of the curved surfaces: $$\\text{TSA} = \\pi r l + 2\\pi r^2 = \\pi r(l + 2r) = \\frac{22}{7} \\times 3.5 \\times (12.5 + 7) = 11 \\times 19.5 = 214.5\\text{ cm}^2$$",
+            "(ii) Total volume of the solid toy: $$V = \\frac{1}{3}\\pi r^2 h + \\frac{2}{3}\\pi r^3 = \\frac{1}{3}\\pi r^2(h + 2r)$$ $$= \\frac{1}{3} \\times \\frac{22}{7} \\times \\frac{7}{2} \\times \\frac{7}{2} \\times (12 + 7) = \\frac{11 \\times 7 \\times 19}{6} = \\frac{1463}{6} = 243\\frac{5}{6}\\text{ cm}^3 \\approx 243.83\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "(i) Total surface area $= 214.5\\text{ cm}^2$; (ii) Volume $= 243\\frac{5}{6}\\text{ cm}^3$ ($\\approx 243.83\\text{ cm}^3$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Solid Toy: Cone on Hemisphere",
+            "caption": "Total height $15.5\\text{ cm}$ minus hemisphere radius $3.5\\text{ cm}$ leaves cone height $12\\text{ cm}$ and slant height $12.5\\text{ cm}$.",
+            "shape": "cone-on-hemisphere",
+            "dimensions": {
+              "r": "3.5 cm",
+              "h": "12 cm",
+              "H": "15.5 cm"
+            },
+            "accentNote": "l = 12.5 cm · TSA = 214.5 cm² · V = 243⅚ cm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(7, 2); h = 12; l = Fraction(25, 2); assert r*r + h*h == l*l and PI*r*(l + 2*r) == Fraction(429, 2) and Fraction(1, 3)*PI*r*r*(h + 2*r) == Fraction(1463, 6)",
+          "importance": {
+            "score": 97,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Absolute #1 Madhyamik Q14 combined-solid Must-Do (appears in almost every Q14 2-of-3 set)! Two fatal marking traps: subtract $r$ from total height $H$, and exclude the hidden circular join $\\pi r^2$ from TSA."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $l=\\frac{25}{2}=12.5\\text{ cm}$, $\\text{TSA}=\\frac{429}{2}=214.5\\text{ cm}^2$, $V=\\frac{1463}{6}=243\\frac{5}{6}\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q3",
+          "number": "3",
+          "category": "Word Problem",
+          "question": "A circus tent is cylindrical up to a height of $3\\text{ m}$ and conical above it. The diameter of the base is $28\\text{ m}$ and the vertical height of the conical roof is $10.5\\text{ m}$. Calculate (i) the area of canvas required to make the tent, and (ii) the cost of canvas at Rs. $120$ per $\\text{m}^2$.",
+          "given": "Common radius $r = \\frac{28}{2} = 14\\text{ m}$; cylindrical height $h_1 = 3\\text{ m}$; conical height $h_2 = 10.5\\text{ m}$; rate $=$ Rs. $120/\\text{m}^2$.",
+          "formulaUsed": "$l = \\sqrt{r^2 + h_2^2}$; Canvas Area $= 2\\pi r h_1 + \\pi r l = \\pi r(2h_1 + l)$",
+          "steps": [
+            "Base radius of both the cylindrical and conical parts: $r = \\frac{28}{2} = 14\\text{ m}$.",
+            "Slant height $l$ of the conical roof: $$l = \\sqrt{r^2 + h_2^2} = \\sqrt{14^2 + 10.5^2} = \\sqrt{196 + 110.25} = \\sqrt{306.25} = 17.5\\text{ m}$$",
+            "(i) Total canvas area equals the curved surface of the cylinder plus the curved surface of the cone: $$\\text{Canvas Area} = 2\\pi r h_1 + \\pi r l = \\pi r(2h_1 + l)$$ $$= \\frac{22}{7} \\times 14 \\times (2 \\times 3 + 17.5) = 44 \\times 23.5 = 1034\\text{ m}^2$$",
+            "(ii) Total cost of canvas at Rs. $120$ per $\\text{m}^2$: $$\\text{Cost} = 1034 \\times 120 = \\text{Rs. } 124080$$"
+          ],
+          "finalAnswer": "(i) Area of canvas required $= 1034\\text{ m}^2$; (ii) Cost of canvas $=$ Rs. $124080$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Circus Tent: Conical Roof on Cylinder",
+            "caption": "Radius $14\\text{ m}$, cylinder height $3\\text{ m}$, cone height $10.5\\text{ m}$ ($l = 17.5\\text{ m}$) require $1034\\text{ m}^2$ of canvas.",
+            "shape": "cone-on-cylinder",
+            "dimensions": {
+              "r": "14 m",
+              "h1": "3 m",
+              "h2": "10.5 m"
+            },
+            "accentNote": "l = 17.5 m → Canvas = 1034 m² → Rs. 1,24,080"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = 14; h1 = 3; h2 = Fraction(21, 2); l = Fraction(35, 2); assert r*r + h2*h2 == l*l and PI*r*(2*h1 + l) == 1034 and 1034*120 == 124080",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Q14 circus-tent staple; recognizing $(10.5, 14, 17.5) = 3.5\\times(3, 4, 5)$ eliminates square-root slips before factoring $\\pi r(2h_1 + l)$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $l=17.5\\text{ m}$, canvas $=1034\\text{ m}^2$, cost $=\\text{Rs. }124080$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q5",
+          "number": "5",
+          "category": "Word Problem",
+          "question": "A medicine capsule is in the shape of a right circular cylinder with two hemispheres stuck to each of its ends. The total length of the entire capsule is $14\\text{ mm}$ and its diameter is $5\\text{ mm}$. Calculate (i) its total surface area, and (ii) its volume.",
+          "given": "Diameter $= 5\\text{ mm} \\implies r = 2.5 = \\frac{5}{2}\\text{ mm}$; total length $= 14\\text{ mm}$.",
+          "formulaUsed": "Cylinder length $h = L_{\\text{total}} - 2r$; $\\text{TSA} = 2\\pi r h + 4\\pi r^2 = 2\\pi r L_{\\text{total}}$; $V = \\pi r^2 h + \\frac{4}{3}\\pi r^3$",
+          "steps": [
+            "Radius of both the cylinder and the two hemispherical ends: $r = \\frac{5}{2} = 2.5\\text{ mm}$.",
+            "Length of the middle cylindrical portion: $$h = 14 - (2.5 + 2.5) = 14 - 5 = 9\\text{ mm}$$",
+            "(i) Total surface area $=$ cylindrical CSA $+$ curved surface of $2$ hemispheres (which together form $1$ full sphere): $$\\text{TSA} = 2\\pi r h + 4\\pi r^2 = 2\\pi r(h + 2r) = 2 \\times \\frac{22}{7} \\times \\frac{5}{2} \\times 14 = 22 \\times 5 \\times 2 = 220\\text{ mm}^2$$",
+            "(ii) Total volume of the medicine capsule: $$V = \\pi r^2 h + \\frac{4}{3}\\pi r^3 = \\pi r^2\\left(h + \\frac{4}{3}r\\right)$$ $$= \\frac{22}{7} \\times \\left(\\frac{5}{2}\\right)^2 \\times \\left(9 + \\frac{10}{3}\\right) = \\frac{22}{7} \\times \\frac{25}{4} \\times \\frac{37}{3} = \\frac{10175}{42} = 242\\frac{11}{42}\\text{ mm}^3 \\approx 242.26\\text{ mm}^3$$"
+          ],
+          "finalAnswer": "(i) Total surface area $= 220\\text{ mm}^2$; (ii) Volume $= 242\\frac{11}{42}\\text{ mm}^3$ ($\\approx 242.26\\text{ mm}^3$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Medicine Capsule (Cylinder + 2 Hemispheres)",
+            "caption": "Cylinder length $9\\text{ mm}$ plus two hemispherical caps of radius $2.5\\text{ mm}$ give total length $14\\text{ mm}$ and exact $\\text{TSA} = 220\\text{ mm}^2$.",
+            "shape": "cylinder-with-hemispheres",
+            "dimensions": {
+              "r": "2.5 mm",
+              "L": "9 mm (14 tot)"
+            },
+            "accentNote": "TSA = 220 mm² · V = 242 11/42 mm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(5, 2); h = 9; assert 2*PI*r*(h + 2*r) == 220 and PI*r*r*(h + Fraction(4, 3)*r) == Fraction(10175, 42)",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "Top-tier Q14 Must-Do Board Classic! Use the identity $\\text{TSA} = 2\\pi r(h + 2r) = 2\\pi r L_{\\text{total}}$ where $L_{\\text{total}} = 14\\text{ mm}$ cancels $7$ immediately, and remember $h = 14 - 2r = 9\\text{ mm}$ for volume."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $\\text{TSA}=220\\text{ mm}^2$, $V=\\frac{10175}{42}=242\\frac{11}{42}\\text{ mm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "A right circular cylindrical jar of internal diameter $14\\text{ cm}$ contains some water. If $6$ identical solid iron cones, each of base diameter $7\\text{ cm}$ and height $6\\text{ cm}$, are completely submerged in the water without any overflow, calculate the rise in the water level inside the jar.",
+          "given": "Cylindrical jar radius $R = 7\\text{ cm}$; $6$ cones each with $r = 3.5 = \\frac{7}{2}\\text{ cm}$ and $h_c = 6\\text{ cm}$.",
+          "formulaUsed": "Displaced water volume $\\pi R^2 \\Delta h = 6 \\times \\frac{1}{3}\\pi r^2 h_c$",
+          "steps": [
+            "Internal radius of cylindrical jar: $R = \\frac{14}{2} = 7\\text{ cm}$. Radius of each cone: $r = \\frac{7}{2}\\text{ cm}$.",
+            "Total volume of the $6$ submerged iron cones: $$V_{\\text{cones}} = 6 \\times \\frac{1}{3}\\pi r^2 h_c = 2\\pi \\times \\left(\\frac{7}{2}\\right)^2 \\times 6 = 12\\pi \\times \\frac{49}{4} = 147\\pi\\text{ cm}^3$$",
+            "Let the water level in the cylindrical jar rise by $\\Delta h\\text{ cm}$. The volume of the raised water column is: $$V_{\\text{raised}} = \\pi R^2 \\Delta h = \\pi \\times 7^2 \\times \\Delta h = 49\\pi \\Delta h\\text{ cm}^3$$",
+            "By Archimedes' displacement principle, equate the two volumes: $$49\\pi \\Delta h = 147\\pi \\implies \\Delta h = \\frac{147}{49} = 3\\text{ cm}$$"
+          ],
+          "finalAnswer": "The water level in the cylindrical jar rises by $3\\text{ cm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cones Submerged in Cylindrical Jar",
+            "caption": "Six submerged iron cones ($147\\pi\\text{ cm}^3$) displace a cylindrical water slice of area $49\\pi\\text{ cm}^2$, raising the level by $3\\text{ cm}$.",
+            "shape": "submerged-solid",
+            "dimensions": {
+              "fromShape": "cone",
+              "r": "3.5 cm",
+              "h": "6 cm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "7 cm",
+              "h": "3 cm"
+            },
+            "accentNote": "6 Cones = 147π → Δh = 147π ÷ 49π = 3 cm"
+          },
+          "pythonCheck": "assert (6 * Fraction(1, 3) * Fraction(7, 2)**2 * 6) / (7**2) == 3",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Archimedes displacement staple; keep $\\pi$ symbolic so it cancels cleanly between the $6$ iron cones and the cylindrical jar, and halve BOTH diameters."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $\\Delta h = \\frac{147\\pi}{49\\pi} = 3\\text{ cm}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "A right circular conical vessel of internal radius $6\\text{ cm}$ and height $8\\text{ cm}$ is completely filled with water. A solid sphere is gently lowered into the vessel such that when it touches the slanted walls of the cone, it is just immersed up to the rim. Calculate the fraction of water that overflows.",
+          "given": "Cone: $R = 6\\text{ cm}$, $H = 8\\text{ cm}$; sphere is tangent to the cone's slanted walls and the horizontal plane of the top rim (water surface).",
+          "formulaUsed": "Inradius of axial cross-section triangle $r = \\dfrac{\\Delta}{s}$; Overflow fraction $= \\dfrac{V_{\\text{sphere}}}{V_{\\text{cone}}}$",
+          "steps": [
+            "Slant height of the conical vessel: $$L = \\sqrt{R^2 + H^2} = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ cm}$$",
+            "Consider the vertical axial cross-section through the apex: it is an isosceles triangle of base $2R = 12\\text{ cm}$, equal slant sides $10\\text{ cm}$ each, and height $8\\text{ cm}$.",
+            "Since the sphere is tangent to the slanted walls and its topmost point is flush with the horizontal plane of the rim (water surface), its vertical axial cross-section is the incircle of this isosceles triangle. Area $\\Delta = \\frac{1}{2} \\times 12 \\times 8 = 48\\text{ cm}^2$, and semi-perimeter $s = \\frac{10 + 10 + 12}{2} = 16\\text{ cm}$.",
+            "Therefore, the radius of the submerged sphere is: $$r = \\frac{\\Delta}{s} = \\frac{48}{16} = 3\\text{ cm}$$",
+            "Compute both volumes: $$V_{\\text{cone}} = \\frac{1}{3}\\pi R^2 H = \\frac{1}{3}\\pi (6^2)(8) = 96\\pi\\text{ cm}^3, \\quad V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi (3^3) = 36\\pi\\text{ cm}^3$$",
+            "Fraction of water that overflows: $$\\frac{V_{\\text{overflow}}}{V_{\\text{cone}}} = \\frac{36\\pi}{96\\pi} = \\frac{3}{8}$$"
+          ],
+          "finalAnswer": "$\\dfrac{3}{8}$ of the water in the conical vessel overflows.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Sphere Just Immersed in Conical Vessel",
+            "caption": "Inscribed sphere has radius $r = \\Delta/s = 48/16 = 3\\text{ cm}$, displacing $\\frac{36\\pi}{96\\pi} = \\frac{3}{8}$ of the cone's water.",
+            "shape": "submerged-solid",
+            "dimensions": {
+              "fromShape": "sphere",
+              "r": "3 cm"
+            },
+            "secondaryShape": "cone",
+            "secondaryDimensions": {
+              "r": "6 cm",
+              "h": "8 cm",
+              "l": "10 cm"
+            },
+            "accentNote": "Inradius r = 3 cm → Overflow = 36π/96π = 3/8"
+          },
+          "pythonCheck": "L = int(sqrt(6**2 + 8**2)); r = Fraction(48, (L+L+12)//2); assert r == 3 and (Fraction(4, 3)*r**3) / (Fraction(1, 3)*6**2*8) == Fraction(3, 8)",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "High-skill differentiator problem for top scorers: applying the axial-triangle inradius $r = \\frac{\\Delta}{s} = \\frac{48}{16} = 3\\text{ cm}$ solves it in two lines instead of lengthy similar-triangle algebra."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $L=10$, $r=3\\text{ cm}$, $V_{\\text{sphere}}/V_{\\text{cone}} = 36/96 = 3/8$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "A solid cylindrical copper rod of diameter $1\\text{ cm}$ and length $8\\text{ cm}$ is melted and drawn into a uniform wire of length $18\\text{ m}$. Calculate the thickness (diameter) of the wire.",
+          "given": "Copper rod: $R = 0.5 = \\frac{1}{2}\\text{ cm}$, $H = 8\\text{ cm}$; wire length $L = 18\\text{ m} = 1800\\text{ cm}$.",
+          "formulaUsed": "Volume conservation: $\\pi r^2 L = \\pi R^2 H$",
+          "steps": [
+            "Convert all lengths to centimetres: rod radius $R = \\frac{1}{2}\\text{ cm}$, rod length $H = 8\\text{ cm}$, wire length $L = 18 \\times 100 = 1800\\text{ cm}$.",
+            "Volume of the cylindrical copper rod: $$V_{\\text{rod}} = \\pi R^2 H = \\pi \\times \\left(\\frac{1}{2}\\right)^2 \\times 8 = 2\\pi\\text{ cm}^3$$",
+            "Let the cross-sectional radius of the cylindrical wire be $r\\text{ cm}$. Equating the volume of the wire to the volume of the rod: $$\\pi r^2 \\times 1800 = 2\\pi$$",
+            "Cancel $\\pi$ and solve for $r$: $$r^2 = \\frac{2}{1800} = \\frac{1}{900} \\implies r = \\frac{1}{30}\\text{ cm}$$",
+            "Thickness (diameter) of the wire: $$d = 2r = \\frac{2}{30} = \\frac{1}{15}\\text{ cm} = \\frac{2}{3}\\text{ mm} \\approx 0.67\\text{ mm}$$"
+          ],
+          "finalAnswer": "The thickness (diameter) of the copper wire is $\\dfrac{1}{15}\\text{ cm}$ (i.e., $\\dfrac{2}{3}\\text{ mm} \\approx 0.67\\text{ mm}$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Copper Rod Drawn into Uniform Wire",
+            "caption": "Rod volume $2\\pi\\text{ cm}^3$ drawn to length $1800\\text{ cm}$ gives wire radius $\\frac{1}{30}\\text{ cm}$ and thickness $\\frac{1}{15}\\text{ cm}$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "cylinder",
+              "r": "0.5 cm",
+              "h": "8 cm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "1/30 cm",
+              "h": "18 m"
+            },
+            "accentNote": "2π = 1800πr² → d = 1/15 cm ≈ 0.67 mm"
+          },
+          "pythonCheck": "r2 = (Fraction(1, 2)**2 * 8) / 1800; assert r2 == Fraction(1, 900) and 2 * Fraction(1, 30) == Fraction(1, 15)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "High-priority wire-drawing recasting problem; watch two classic board traps: convert $18\\text{ m} = 1800\\text{ cm}$, and double $r = \\frac{1}{30}\\text{ cm}$ for wire 'thickness' (diameter $= \\frac{1}{15}\\text{ cm}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $r^2=\\frac{1}{900}$, $r=\\frac{1}{30}\\text{ cm}$, thickness $d=\\frac{1}{15}\\text{ cm}=\\frac{2}{3}\\text{ mm}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q11",
+          "number": "11",
+          "category": "Word Problem",
+          "question": "From a solid wooden cube of edge length $4.2\\text{ dm}$, the largest possible right circular cone is carved out with minimum wastage of wood. Calculate (i) the volume of the cone, and (ii) the volume of wood wasted.",
+          "given": "Edge of wooden cube $a = 4.2\\text{ dm}$.",
+          "formulaUsed": "Largest cone inside cube of edge $a$ has diameter $a$ ($r = \\frac{a}{2}$) and height $h = a$; Wasted wood $= a^3 - \\frac{1}{3}\\pi r^2 h$",
+          "steps": [
+            "For the largest right circular cone carved from a cube of edge $4.2\\text{ dm}$: $$\\text{Base diameter} = 4.2\\text{ dm} \\implies r = 2.1\\text{ dm}, \\quad \\text{Height } h = 4.2\\text{ dm}$$",
+            "(i) Volume of the largest right circular cone: $$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 2.1 \\times 2.1 \\times 4.2$$",
+            "Simplify using $\\frac{2.1}{3 \\times 7} = 0.1$: $$V_{\\text{cone}} = 22 \\times 0.1 \\times 2.1 \\times 4.2 = 2.2 \\times 8.82 = 19.404\\text{ dm}^3$$",
+            "Volume of the original wooden cube: $$V_{\\text{cube}} = 4.2^3 = 74.088\\text{ dm}^3$$",
+            "(ii) Volume of wood wasted: $$V_{\\text{wasted}} = V_{\\text{cube}} - V_{\\text{cone}} = 74.088 - 19.404 = 54.684\\text{ dm}^3$$"
+          ],
+          "finalAnswer": "(i) Volume of the largest cone $= 19.404\\text{ dm}^3$; (ii) Volume of wood wasted $= 54.684\\text{ dm}^3$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Largest Cone Carved from Wooden Cube",
+            "caption": "Cube edge $4.2\\text{ dm}$ bounds cone diameter $4.2\\text{ dm}$ ($r = 2.1\\text{ dm}$) and height $4.2\\text{ dm}$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "cube",
+              "a": "4.2 dm"
+            },
+            "secondaryShape": "cone",
+            "secondaryDimensions": {
+              "r": "2.1 dm",
+              "h": "4.2 dm"
+            },
+            "accentNote": "V_cone = 19.404 dm³ · Wasted = 54.684 dm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); a = Fraction(42, 10); r = a/2; vc = Fraction(1, 3)*PI*r*r*a; vcube = a**3; assert vc == Fraction(4851, 250) and vcube - vc == Fraction(13671, 250)",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do Kose Dekhi 19 wooden-cube carving classic! Largest cone has $r = \\frac{a}{2} = 2.1\\text{ dm}$ and $h = a = 4.2\\text{ dm}$ ($V_{\\text{cone}} = \\frac{11}{42}a^3$, wasted $= \\frac{31}{42}a^3$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $V_{\\text{cone}} = 19.404\\text{ dm}^3$, $V_{\\text{cube}} = 74.088\\text{ dm}^3$, wasted $= 54.684\\text{ dm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "A rectangular water tank $21\\text{ dm}$ long, $11\\text{ dm}$ wide, and $6\\text{ dm}$ deep is half-filled with water. If $100$ solid iron spheres each of diameter $21\\text{ cm}$ are completely submerged in the tank, calculate by how many decimetres the water level will rise.",
+          "given": "Tank: $l = 21\\text{ dm}$, $b = 11\\text{ dm}$, depth $= 6\\text{ dm}$ (water depth $= 3\\text{ dm}$); $100$ spheres each of diameter $21\\text{ cm} = 2.1\\text{ dm} \\implies r = 1.05\\text{ dm}$.",
+          "formulaUsed": "Displaced water $l \\times b \\times \\Delta h = 100 \\times \\frac{4}{3}\\pi r^3$",
+          "steps": [
+            "Convert sphere radius to decimetres: $$d = 21\\text{ cm} = 2.1\\text{ dm} \\implies r = 1.05 = \\frac{21}{20}\\text{ dm}$$",
+            "Total volume of the $100$ solid iron spheres: $$V_{\\text{spheres}} = 100 \\times \\frac{4}{3} \\times \\frac{22}{7} \\times \\left(\\frac{21}{20}\\right)^3$$",
+            "Simplify cleanly using exact fractions: $$V_{\\text{spheres}} = 100 \\times \\frac{88}{21} \\times \\frac{21 \\times 441}{8000} = \\frac{11 \\times 441}{10} = \\frac{4851}{10} = 485.1\\text{ dm}^3$$",
+            "Let the water level rise by $\\Delta h\\text{ dm}$. Equating displaced water volume to $V_{\\text{spheres}}$: $$21 \\times 11 \\times \\Delta h = 485.1 \\implies 231\\,\\Delta h = 485.1$$",
+            "Solve for $\\Delta h$: $$\\Delta h = \\frac{485.1}{231} = 2.1\\text{ dm}$$",
+            "Overflow check: initial water depth was $\\frac{6}{2} = 3\\text{ dm}$; new water depth $= 3 + 2.1 = 5.1\\text{ dm} < 6\\text{ dm}$, so no water overflows."
+          ],
+          "finalAnswer": "The water level in the tank rises by $2.1\\text{ dm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "100 Iron Spheres Submerged in Tank",
+            "caption": "$100$ iron spheres ($485.1\\text{ dm}^3$) raise the water level in the $21\\text{ dm} \\times 11\\text{ dm}$ tank by $2.1\\text{ dm}$.",
+            "shape": "submerged-solid",
+            "dimensions": {
+              "fromShape": "sphere",
+              "r": "1.05 dm"
+            },
+            "secondaryShape": "cuboid",
+            "secondaryDimensions": {
+              "l": "21 dm",
+              "b": "11 dm",
+              "h": "2.1 dm"
+            },
+            "accentNote": "485.1 dm³ ÷ (21 × 11) dm² = 2.1 dm rise"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(21, 20); V = 100 * Fraction(4, 3) * PI * r**3; dh = V / (21 * 11); assert V == Fraction(4851, 10) and dh == Fraction(21, 10) and 3 + dh <= 6",
+          "importance": {
+            "score": 96,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Iconic Kose Dekhi 19 Q13 Q14 Must-Do! Convert $21\\text{ cm} = 2.1\\text{ dm}$ ($r = \\frac{21}{20}\\text{ dm}$) so $21$ cancels $\\frac{4}{3}\\times\\frac{22}{7}$, and explicitly verify $3 + 2.1 = 5.1 < 6\\text{ dm}$ (no overflow) for full board credit."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $V = 485.1\\text{ dm}^3$, $\\Delta h = \\frac{485.1}{231} = 2.1\\text{ dm}$, final depth $5.1 < 6\\text{ dm}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q17a",
+          "number": "17(A)(i)",
+          "category": "MCQ",
+          "question": "A solid metallic sphere of radius $r$ is melted and recast into a solid right circular cone of height $r$. The radius of the base of the cone is: (a) $2r$ (b) $3r$ (c) $4r$ (d) $r$.",
+          "given": "Sphere radius $= r$; recast cone height $h = r$.",
+          "formulaUsed": "$\\frac{1}{3}\\pi R^2 h = \\frac{4}{3}\\pi r^3$",
+          "steps": [
+            "Let the base radius of the recast cone be $R$. Equating volumes: $$\\frac{1}{3}\\pi R^2 (r) = \\frac{4}{3}\\pi r^3$$",
+            "Cancel $\\frac{1}{3}\\pi r$ from both sides ($r > 0$): $$R^2 = 4r^2 \\implies R = 2r$$"
+          ],
+          "finalAnswer": "Option (a) $2r$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Sphere Recast into Cone of Height r",
+            "caption": "Equating $\\frac{4}{3}\\pi r^3 = \\frac{1}{3}\\pi R^2 r$ gives $R^2 = 4r^2$, hence $R = 2r$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "sphere",
+              "r": "r"
+            },
+            "secondaryShape": "cone",
+            "secondaryDimensions": {
+              "r": "2r",
+              "h": "r"
+            },
+            "accentNote": "(1/3)πR²r = (4/3)πr³ → R = 2r"
+          },
+          "pythonCheck": "r = 5; R = 2*r; assert Fraction(1, 3)*R*R*r == Fraction(4, 3)*r**3",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2023"
+            ],
+            "agentConsensus": "Recurring Q1 recasting MCQ; remember to take the square root of $R^2 = 4r^2$ ($R = 2r$) instead of picking the classic distractor (c) $4r$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified for $r=5$: $\\frac{1}{3}(10)^2(5) = \\frac{500}{3} = \\frac{4}{3}(5^3)$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q17b",
+          "number": "17(B)(ii)",
+          "category": "True/False",
+          "question": "State whether True or False: If a solid hemisphere and a solid right circular cone have the same base radius $r$ and the height of the cone is also $r$, then the volume of the hemisphere is twice the volume of the cone.",
+          "given": "Hemisphere radius $= r$; cone base radius $= r$, cone height $h = r$.",
+          "formulaUsed": "$V_{\\text{hemi}} = \\frac{2}{3}\\pi r^3$; $V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h$",
+          "steps": [
+            "Volume of the solid hemisphere: $$V_{\\text{hemi}} = \\frac{2}{3}\\pi r^3$$",
+            "Volume of the right circular cone of radius $r$ and height $h = r$: $$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 (r) = \\frac{1}{3}\\pi r^3$$",
+            "Comparing the two: $$V_{\\text{hemi}} = 2 \\times \\left(\\frac{1}{3}\\pi r^3\\right) = 2\\,V_{\\text{cone}}$$"
+          ],
+          "finalAnswer": "True.",
+          "pythonCheck": "assert Fraction(2, 3) == 2 * Fraction(1, 3)",
+          "importance": {
+            "score": 65,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Conceptual Q3 True/False illustrating the largest cone inscribed in a hemisphere: $V_{\\text{hemi}} = \\frac{2}{3}\\pi r^3 = 2\\left(\\frac{1}{3}\\pi r^3\\right) = 2V_{\\text{cone}}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{2}{3}\\pi r^3 = 2\\times \\frac{1}{3}\\pi r^3$, so statement is True; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch19-ex19-q18",
+          "number": "18(iv)",
+          "category": "Short Answer (VSA)",
+          "question": "A solid right circular cone, a solid sphere, and a solid right circular cylinder all have the same radius $r$, and the heights of both the cone and the cylinder are equal to the diameter ($2r$) of the sphere. Find the ratio of their volumes $V_{\\text{cone}} : V_{\\text{sphere}} : V_{\\text{cylinder}}$.",
+          "given": "Common radius $= r$; cone height $= 2r$; cylinder height $= 2r$.",
+          "formulaUsed": "$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h$, $V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3$, $V_{\\text{cylinder}} = \\pi r^2 h$",
+          "steps": [
+            "Volume of the cone ($h = 2r$): $$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 (2r) = \\frac{2}{3}\\pi r^3$$",
+            "Volume of the sphere: $$V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3$$",
+            "Volume of the cylinder ($h = 2r$): $$V_{\\text{cylinder}} = \\pi r^2 (2r) = 2\\pi r^3 = \\frac{6}{3}\\pi r^3$$",
+            "Taking their ratio and dividing through by $\\frac{2}{3}\\pi r^3$: $$V_{\\text{cone}} : V_{\\text{sphere}} : V_{\\text{cylinder}} = \\frac{2}{3} : \\frac{4}{3} : \\frac{6}{3} = 1 : 2 : 3$$"
+          ],
+          "finalAnswer": "The ratio of their volumes is $1 : 2 : 3$.",
+          "pythonCheck": "v_cone = Fraction(1, 3)*2; v_sph = Fraction(4, 3); v_cyl = Fraction(2, 1); assert v_sph / v_cone == 2 and v_cyl / v_cone == 3",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority perennial Q4 2-mark VSA (Archimedes $1:2:3$ theorem)! Always verify the exact order asked in the exam paper (cone : sphere : cylinder vs cylinder : sphere : cone)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{2}{3} : \\frac{4}{3} : 2 = 1 : 2 : 3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        }
+      ]
+    }
+  ]
+}

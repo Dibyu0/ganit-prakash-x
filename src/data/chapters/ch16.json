@@ -1,0 +1,515 @@
+{
+  "id": 16,
+  "slug": "right-circular-cone",
+  "title": "Right Circular Cone",
+  "bengaliTitle": "লম্ব বৃত্তাকার শঙ্কু",
+  "branch": "Mensuration",
+  "madhyamikWeightage": "4–7 Marks (Q14 · 4M + Q1–Q4 · 1M/2M)",
+  "overview": "Complete WBBSE Chapter 16 mastery of right circular cones: Pythagoras slant-height triangles, conical tents and canvas widths, wheat/paddy heaps, wooden toy polishing costs, right-triangle revolution solids, and sphere-to-cone recasting.",
+  "keyFormulas": [
+    {
+      "label": "Slant Height Relation",
+      "latex": "l = \\sqrt{r^2 + h^2}",
+      "note": "Axial cross-section forms a right triangle with hypotenuse $l$."
+    },
+    {
+      "label": "Curved Surface Area (CSA)",
+      "latex": "\\text{CSA} = \\pi r l",
+      "note": "Used for tents, tarpaulin, and conical heaps ($\\pi = \\frac{22}{7}$)."
+    },
+    {
+      "label": "Total Surface Area (Solid Cone)",
+      "latex": "\\text{TSA} = \\pi r(r + l)",
+      "note": "Curved surface $\\pi r l$ plus circular base $\\pi r^2$."
+    },
+    {
+      "label": "Volume of a Cone",
+      "latex": "V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} A h",
+      "note": "One-third the volume of a cylinder with identical base $A$ and height $h$."
+    },
+    {
+      "label": "Canvas Cloth Length",
+      "latex": "L_{\\text{canvas}} = \\frac{\\pi r l}{\\text{width}}",
+      "note": "Rectangular cloth area equals the cone's curved surface area."
+    },
+    {
+      "label": "Common WBBSE Slant Triples",
+      "latex": "(3,4,5), \\quad (5,12,13), \\quad (7,24,25), \\quad (6,8,10)",
+      "note": "Recognizing these $(r, h, l)$ triples speeds up board exams."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "16",
+      "title": "Kose Dekhi 16",
+      "bengaliTitle": "কষে দেখি ১৬",
+      "topic": "Right Circular Cone: Slant Height, Tents, Wheat Heaps, Toys & Recasting",
+      "questions": [
+        {
+          "id": "ch16-ex16-q1",
+          "number": "1",
+          "category": "Standard",
+          "question": "A closed right circular cone has a base radius of $15\\text{ cm}$ and a slant height of $24\\text{ cm}$. Calculate its curved surface area and total surface area.",
+          "given": "Base radius $r = 15\\text{ cm}$; slant height $l = 24\\text{ cm}$.",
+          "formulaUsed": "$\\text{CSA} = \\pi r l$; $\\text{TSA} = \\pi r(r + l)$ with $\\pi = \\frac{22}{7}$",
+          "steps": [
+            "Curved surface area of the cone: $$\\text{CSA} = \\pi r l = \\frac{22}{7} \\times 15 \\times 24 = \\frac{7920}{7} = 1131\\frac{3}{7}\\text{ cm}^2 \\approx 1131.43\\text{ cm}^2$$",
+            "Total surface area of the closed cone (including circular base): $$\\text{TSA} = \\pi r(r + l) = \\frac{22}{7} \\times 15 \\times (15 + 24) = \\frac{22}{7} \\times 15 \\times 39$$",
+            "Compute the exact value: $$\\text{TSA} = \\frac{12870}{7} = 1838\\frac{4}{7}\\text{ cm}^2 \\approx 1838.57\\text{ cm}^2$$"
+          ],
+          "finalAnswer": "Curved surface area $= 1131\\frac{3}{7}\\text{ cm}^2$ ($\\approx 1131.43\\text{ cm}^2$); Total surface area $= 1838\\frac{4}{7}\\text{ cm}^2$ ($\\approx 1838.57\\text{ cm}^2$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Closed Right Circular Cone",
+            "caption": "Given $r = 15\\text{ cm}$ and $l = 24\\text{ cm}$, $\\text{CSA} = \\frac{7920}{7}\\text{ cm}^2$ and $\\text{TSA} = \\frac{12870}{7}\\text{ cm}^2$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "15 cm",
+              "l": "24 cm",
+              "h": "3√39 cm"
+            },
+            "accentNote": "CSA = 1131.43 cm² · TSA = 1838.57 cm²"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); assert PI*15*24 == Fraction(7920, 7) and PI*15*(15+24) == Fraction(12870, 7)",
+          "importance": {
+            "score": 53,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Introductory cone formula drill (Kose Dekhi 16 Q1); expressing exact mixed fractions ($1131\\frac{3}{7}$, $1838\\frac{4}{7}$) alongside $2$-decimal values secures full WBBSE credit."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $\\text{CSA}=\\frac{7920}{7}$, $\\text{TSA}=\\frac{12870}{7}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q2",
+          "number": "2",
+          "category": "Standard",
+          "question": "The perpendicular height and slant height of a right circular cone are $6\\text{ cm}$ and $10\\text{ cm}$ respectively. Calculate the base radius and volume of the cone.",
+          "given": "Height $h = 6\\text{ cm}$; slant height $l = 10\\text{ cm}$.",
+          "formulaUsed": "$l^2 = r^2 + h^2 \\implies r = \\sqrt{l^2 - h^2}$; $V = \\frac{1}{3}\\pi r^2 h$",
+          "steps": [
+            "Use Pythagoras' theorem in the axial right-angled triangle of the cone: $$r = \\sqrt{l^2 - h^2} = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8\\text{ cm}$$",
+            "Now calculate the volume of the cone: $$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 8^2 \\times 6$$",
+            "Simplify: $$V = \\frac{22}{7} \\times 64 \\times 2 = \\frac{2816}{7} = 402\\frac{2}{7}\\text{ cm}^3 \\approx 402.29\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "Base radius $= 8\\text{ cm}$ and volume $= 402\\frac{2}{7}\\text{ cm}^3$ ($\\approx 402.29\\text{ cm}^3$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Cone Volume via 6–8–10 Right Triangle",
+            "caption": "From $h = 6\\text{ cm}$ and $l = 10\\text{ cm}$, Pythagoras gives $r = 8\\text{ cm}$ and $V = 402\\frac{2}{7}\\text{ cm}^3$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "8 cm",
+              "h": "6 cm",
+              "l": "10 cm"
+            },
+            "accentNote": "r = √(10² - 6²) = 8 cm → V = 402 2/7 cm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = int(sqrt(10**2 - 6**2)); assert r == 8 and Fraction(1, 3)*PI*r*r*6 == Fraction(2816, 7)",
+          "importance": {
+            "score": 64,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Standard Q4 2-mark drill linking the $(6, 8, 10)$ axial right triangle ($r = \\sqrt{l^2 - h^2}$) with $V = \\frac{1}{3}\\pi r^2 h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $r=8\\text{ cm}$ and $V=\\frac{2816}{7}=402\\frac{2}{7}\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "$77\\text{ m}^2$ of tarpaulin was required to make a right circular conical tent. If the slant height of the tent is $7\\text{ m}$, calculate the base area of the tent.",
+          "given": "Tarpaulin area ($\\text{CSA}$) $= 77\\text{ m}^2$; slant height $l = 7\\text{ m}$.",
+          "formulaUsed": "$\\text{CSA} = \\pi r l$; Base area $= \\pi r^2$",
+          "steps": [
+            "Let the base radius of the conical tent be $r\\text{ m}$. Since tarpaulin covers only the curved surface: $$\\pi r l = 77$$",
+            "Substitute $\\pi = \\frac{22}{7}$ and $l = 7$: $$\\frac{22}{7} \\times r \\times 7 = 77 \\implies 22r = 77 \\implies r = \\frac{77}{22} = \\frac{7}{2} = 3.5\\text{ m}$$",
+            "Area of the circular base of the tent: $$\\text{Base Area} = \\pi r^2 = \\frac{22}{7} \\times \\frac{7}{2} \\times \\frac{7}{2} = \\frac{77}{2} = 38.5\\text{ m}^2$$"
+          ],
+          "finalAnswer": "The base area of the conical tent is $38.5\\text{ m}^2$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Conical Tent Tarpaulin & Base Area",
+            "caption": "Tarpaulin $\\pi r l = 77\\text{ m}^2$ with $l = 7\\text{ m}$ yields $r = 3.5\\text{ m}$ and floor area $38.5\\text{ m}^2$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "3.5 m",
+              "l": "7 m",
+              "h": "3.5√3 m"
+            },
+            "accentNote": "πrl = 77 → r = 3.5 m → Base = 38.5 m²"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(77, 1) / (PI * 7); assert r == Fraction(7, 2) and PI * r * r == Fraction(77, 2)",
+          "importance": {
+            "score": 81,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Kose Dekhi 16 Q6 staple (frequently set in Q4 2M or Q14 4M): tarpaulin equals CSA ($\\pi r l$), not TSA, and $l = 7\\text{ m}$ cancels $\\frac{22}{7}$ immediately."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $r=\\frac{7}{2}\\text{ m}$, base area $=\\frac{77}{2}=38.5\\text{ m}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q7",
+          "number": "7",
+          "category": "Word Problem",
+          "question": "A right circular conical tent has a base radius of $7\\text{ m}$ and a vertical height of $24\\text{ m}$. Calculate (i) the volume of air inside the tent, and (ii) the length of $5\\text{ m}$ wide canvas cloth required to make the tent.",
+          "given": "Base radius $r = 7\\text{ m}$; height $h = 24\\text{ m}$; canvas width $w = 5\\text{ m}$.",
+          "formulaUsed": "$l = \\sqrt{r^2 + h^2}$; $V = \\frac{1}{3}\\pi r^2 h$; Canvas length $= \\dfrac{\\pi r l}{\\text{width}}$",
+          "steps": [
+            "Find the slant height $l$ of the conical tent: $$l = \\sqrt{r^2 + h^2} = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25\\text{ m}$$",
+            "(i) Volume of air inside the tent: $$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 7 \\times 7 \\times 24 = 22 \\times 7 \\times 8 = 1232\\text{ m}^3$$",
+            "(ii) Curved surface area of the tent (area of canvas needed): $$\\text{CSA} = \\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550\\text{ m}^2$$",
+            "Length of $5\\text{ m}$ wide canvas cloth required: $$\\text{Length} = \\frac{\\text{Area}}{\\text{Width}} = \\frac{550}{5} = 110\\text{ m}$$"
+          ],
+          "finalAnswer": "(i) Volume of air $= 1232\\text{ m}^3$; (ii) Length of $5\\text{ m}$ wide canvas required $= 110\\text{ m}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Conical Tent (7–24–25 Right Triangle)",
+            "caption": "With $r = 7\\text{ m}$, $h = 24\\text{ m}$, slant height $l = 25\\text{ m}$, giving $\\text{CSA} = 550\\text{ m}^2$ and $V = 1232\\text{ m}^3$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "7 m",
+              "h": "24 m",
+              "l": "25 m"
+            },
+            "accentNote": "V = 1232 m³ · 5 m wide canvas = 110 m"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r, h = 7, 24; l = int(sqrt(r*r + h*h)); assert l == 25 and Fraction(1, 3)*PI*r*r*h == 1232 and (PI*r*l)/5 == 110",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q14 canvas-width tent staple; spotting the $(7, 24, 25)$ triple instantly yields $l = 25\\text{ m}$ and exact canvas length $\\frac{550}{5} = 110\\text{ m}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $l=25\\text{ m}$, $V=1232\\text{ m}^3$, $\\text{CSA}=550\\text{ m}^2$, canvas length $=110\\text{ m}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "The base diameter of a solid right circular conical wooden toy is $10\\text{ cm}$. It costs Rs. $429$ to polish the curved surface of the toy at the rate of Rs. $2.10$ per $\\text{cm}^2$. Calculate (i) the height of the toy, and (ii) the volume of wood required to make the toy.",
+          "given": "Base diameter $d = 10\\text{ cm} \\implies r = 5\\text{ cm}$; polishing cost $=$ Rs. $429$; rate $=$ Rs. $2.10/\\text{cm}^2$.",
+          "formulaUsed": "$\\text{CSA} = \\pi r l = \\dfrac{\\text{Cost}}{\\text{Rate}}$; $h = \\sqrt{l^2 - r^2}$; $V = \\frac{1}{3}\\pi r^2 h$",
+          "steps": [
+            "Base radius of the conical toy: $r = \\frac{10}{2} = 5\\text{ cm}$.",
+            "Curved surface area of the toy: $$\\text{CSA} = \\frac{429}{2.10} = \\frac{4290}{21} = \\frac{1430}{7}\\text{ cm}^2$$",
+            "Equate $\\pi r l$ to the curved surface area to find slant height $l$: $$\\frac{22}{7} \\times 5 \\times l = \\frac{1430}{7} \\implies 110l = 1430 \\implies l = \\frac{1430}{110} = 13\\text{ cm}$$",
+            "(i) Vertical height $h$ of the toy using Pythagoras' theorem: $$h = \\sqrt{l^2 - r^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$$",
+            "(ii) Volume of wood used in the solid toy: $$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 5^2 \\times 12 = \\frac{22}{7} \\times 25 \\times 4 = \\frac{2200}{7} = 314\\frac{2}{7}\\text{ cm}^3 \\approx 314.29\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "(i) Height of the toy $= 12\\text{ cm}$; (ii) Volume of wood $= 314\\frac{2}{7}\\text{ cm}^3$ ($\\approx 314.29\\text{ cm}^3$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Polished Conical Wooden Toy",
+            "caption": "Polishing cost gives $l = 13\\text{ cm}$; with $r = 5\\text{ cm}$, the $5$–$12$–$13$ triangle yields $h = 12\\text{ cm}$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "5 cm",
+              "h": "12 cm",
+              "l": "13 cm"
+            },
+            "accentNote": "l = 13 cm, h = 12 cm → V = 314 2/7 cm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); csa = Fraction(429, Fraction(21, 10)); l = csa / (PI * 5); h = int(sqrt(int(l)**2 - 5**2)); assert l == 13 and h == 12 and Fraction(1, 3)*PI*25*h == Fraction(2200, 7)",
+          "importance": {
+            "score": 95,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Premier Kose Dekhi 16 Q8 board classic (top Q14 choice for cones)! Keep $\\text{CSA} = \\frac{1430}{7}$ as an exact fraction so $7$ cancels cleanly to give $l = 13\\text{ cm}$ and $h = 12\\text{ cm}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational check: $\\text{CSA}=\\frac{1430}{7}$, $l=13\\text{ cm}$, $h=12\\text{ cm}$, $V=\\frac{2200}{7}=314\\frac{2}{7}\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q9",
+          "number": "9",
+          "category": "Word Problem",
+          "question": "A solid metallic sphere of radius $6\\text{ cm}$ is melted and recast into identical solid right circular cones each of base radius $3\\text{ cm}$ and height $4\\text{ cm}$. Calculate how many solid cones can be made and the slant height of each cone.",
+          "given": "Sphere radius $R = 6\\text{ cm}$; each cone has radius $r = 3\\text{ cm}$, height $h = 4\\text{ cm}$.",
+          "formulaUsed": "Number of cones $n = \\dfrac{\\frac{4}{3}\\pi R^3}{\\frac{1}{3}\\pi r^2 h} = \\dfrac{4R^3}{r^2 h}$; $l = \\sqrt{r^2 + h^2}$",
+          "steps": [
+            "Volume of the solid metallic sphere: $$V_{\\text{sphere}} = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi \\times 6^3 = \\frac{4}{3}\\pi \\times 216 = 288\\pi\\text{ cm}^3$$",
+            "Volume of one solid right circular cone: $$V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\times 3^2 \\times 4 = 12\\pi\\text{ cm}^3$$",
+            "Number of solid cones obtained by melting and recasting: $$n = \\frac{V_{\\text{sphere}}}{V_{\\text{cone}}} = \\frac{288\\pi}{12\\pi} = 24$$",
+            "Slant height of each cone: $$l = \\sqrt{r^2 + h^2} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\text{ cm}$$"
+          ],
+          "finalAnswer": "$24$ solid cones can be made, each with slant height $5\\text{ cm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Sphere Melted & Recast into Cones",
+            "caption": "Sphere of volume $288\\pi\\text{ cm}^3$ recasts into $24$ cones of volume $12\\pi\\text{ cm}^3$ each ($3$–$4$–$5$ cone).",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "sphere",
+              "r": "6 cm"
+            },
+            "secondaryShape": "cone",
+            "secondaryDimensions": {
+              "r": "3 cm",
+              "h": "4 cm",
+              "l": "5 cm"
+            },
+            "accentNote": "288π ÷ 12π = 24 solid cones (l = 5 cm)"
+          },
+          "pythonCheck": "assert (Fraction(4, 3)*6**3) / (Fraction(1, 3)*3**2*4) == 24 and int(sqrt(3**2 + 4**2)) == 5",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "High-priority sphere-to-cone volume conservation problem; cancel $\\frac{1}{3}\\pi$ directly and remember to also state the slant height $l = 5\\text{ cm}$ asked in the prompt."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $288\\pi / 12\\pi = 24$ cones, slant height $l = 5\\text{ cm}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "A right circular conical tent can accommodate $11$ persons. Each person requires $4\\text{ m}^2$ of ground space and $20\\text{ m}^3$ of air to breathe. Determine the height of the tent built exactly for these $11$ persons.",
+          "given": "Persons $= 11$; ground area per person $= 4\\text{ m}^2$; air volume per person $= 20\\text{ m}^3$.",
+          "formulaUsed": "Base area $= \\pi r^2$; Volume of cone $= \\frac{1}{3}(\\text{Base Area}) \\times h$",
+          "steps": [
+            "Total ground space required for $11$ persons equals the base area of the conical tent: $$\\pi r^2 = 11 \\times 4 = 44\\text{ m}^2$$",
+            "Total air required for $11$ persons equals the volume of the conical tent: $$\\frac{1}{3}\\pi r^2 h = 11 \\times 20 = 220\\text{ m}^3$$",
+            "Substitute $\\pi r^2 = 44$ directly into the volume equation: $$\\frac{1}{3} \\times 44 \\times h = 220$$",
+            "Solve for the height $h$: $$h = \\frac{220 \\times 3}{44} = 5 \\times 3 = 15\\text{ m}$$"
+          ],
+          "finalAnswer": "The height of the conical tent is $15\\text{ m}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Conical Tent for 11 Persons",
+            "caption": "Base area $\\pi r^2 = 44\\text{ m}^2$ and air volume $V = 220\\text{ m}^3$ directly give $h = \\frac{3V}{\\pi r^2} = 15\\text{ m}$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "√14 m",
+              "h": "15 m"
+            },
+            "accentNote": "h = 3 × 220 ÷ 44 = 15 m (no r needed!)"
+          },
+          "pythonCheck": "base = 11 * 4; vol = 11 * 20; assert Fraction(3 * vol, base) == 15",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do Kose Dekhi 16 Q10 board favorite! Pro exam shortcut: never solve for $r = \\sqrt{14}\\text{ m}$—substitute $\\pi r^2 = 44$ straight into $\\frac{1}{3}(\\pi r^2)h = 220$ to get $h = 15\\text{ m}$ cleanly."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $h = \\frac{3\\times 220}{44} = 15\\text{ m}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q12",
+          "number": "12",
+          "category": "Word Problem",
+          "question": "A heap of wheat is in the form of a right circular cone whose base diameter is $9\\text{ m}$ and height is $3.5\\text{ m}$. Calculate (i) the total volume of wheat, and (ii) the minimum area of plastic sheet required to cover the heap (given $\\sqrt{130} \\approx 11.402$).",
+          "given": "Base diameter $d = 9\\text{ m} \\implies r = 4.5 = \\frac{9}{2}\\text{ m}$; height $h = 3.5 = \\frac{7}{2}\\text{ m}$.",
+          "formulaUsed": "$V = \\frac{1}{3}\\pi r^2 h$; $l = \\sqrt{r^2 + h^2}$; Plastic sheet area $= \\text{CSA} = \\pi r l$",
+          "steps": [
+            "Express radius and height as exact fractions: $$r = \\frac{9}{2}\\text{ m}, \\quad h = \\frac{7}{2}\\text{ m}$$",
+            "(i) Total volume of wheat in the conical heap: $$V = \\frac{1}{3} \\times \\frac{22}{7} \\times \\frac{9}{2} \\times \\frac{9}{2} \\times \\frac{7}{2} = \\frac{11 \\times 3 \\times 9}{4} = \\frac{297}{4} = 74.25\\text{ m}^3$$",
+            "(ii) Compute the slant height $l$ of the heap: $$l = \\sqrt{\\left(\\frac{9}{2}\\right)^2 + \\left(\\frac{7}{2}\\right)^2} = \\sqrt{\\frac{81 + 49}{4}} = \\frac{\\sqrt{130}}{2} \\approx \\frac{11.402}{2} = 5.701\\text{ m}$$",
+            "Minimum area of plastic sheet required equals the curved surface area: $$\\text{CSA} = \\pi r l = \\frac{22}{7} \\times \\frac{9}{2} \\times \\frac{\\sqrt{130}}{2} = \\frac{99\\sqrt{130}}{14} \\approx \\frac{99 \\times 11.402}{14} \\approx 80.63\\text{ m}^2$$",
+            "(Note: Using the textbook rounded value $l \\approx 5.7\\text{ m}$ yields $\\frac{22}{7} \\times 4.5 \\times 5.7 \\approx 80.61\\text{ m}^2$.)"
+          ],
+          "finalAnswer": "(i) Volume of wheat $= 74.25\\text{ m}^3$; (ii) Minimum plastic sheet area $\\approx 80.63\\text{ m}^2$ ($80.61\\text{ m}^2$ using $l = 5.7\\text{ m}$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Conical Heap of Wheat & Plastic Cover",
+            "caption": "Base diameter $9\\text{ m}$, height $3.5\\text{ m}$ give exact volume $74.25\\text{ m}^3$ and slant height $l = \\frac{\\sqrt{130}}{2} \\approx 5.70\\text{ m}$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "4.5 m",
+              "h": "3.5 m",
+              "l": "5.70 m"
+            },
+            "accentNote": "Wheat = 74.25 m³ · Sheet ≈ 80.63 m²"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); V = Fraction(1, 3)*PI*Fraction(9, 2)**2*Fraction(7, 2); csa_exact = float(PI)*4.5*sqrt(32.5); csa_given = (99*11.402)/14; csa_57 = float(PI)*4.5*5.7; assert V == Fraction(297, 4) and round(csa_exact, 2) == 80.63 and round(csa_given, 2) == 80.63 and round(csa_57, 2) == 80.61",
+          "importance": {
+            "score": 89,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do Kose Dekhi 16 Q12 wheat-heap classic! Write $r = \\frac{9}{2}, h = \\frac{7}{2}$ so $7$ cancels for exact $V = 74.25\\text{ m}^3$; show both exact surd $\\frac{99\\sqrt{130}}{14}$ and $80.63\\text{ m}^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified exact $V = \\frac{297}{4} = 74.25\\text{ m}^3$ and $\\text{CSA} = \\frac{99\\sqrt{130}}{14} \\approx 80.627\\text{ m}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q13a",
+          "number": "13(A)(ii)",
+          "category": "MCQ",
+          "question": "If the slant height of a right circular cone is $15\\text{ cm}$ and the base diameter is $16\\text{ cm}$, then the curved surface area of the cone is: (a) $60\\pi\\text{ cm}^2$ (b) $68\\pi\\text{ cm}^2$ (c) $120\\pi\\text{ cm}^2$ (d) $136\\pi\\text{ cm}^2$.",
+          "given": "Slant height $l = 15\\text{ cm}$; base diameter $d = 16\\text{ cm} \\implies r = 8\\text{ cm}$.",
+          "formulaUsed": "$\\text{CSA} = \\pi r l$",
+          "steps": [
+            "Base radius $r = \\frac{16}{2} = 8\\text{ cm}$.",
+            "Curved surface area of the cone: $$\\text{CSA} = \\pi r l = \\pi \\times 8 \\times 15 = 120\\pi\\text{ cm}^2$$"
+          ],
+          "finalAnswer": "Option (c) $120\\pi\\text{ cm}^2$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Conical CSA in Terms of π",
+            "caption": "With $r = 8\\text{ cm}$ and $l = 15\\text{ cm}$, $\\text{CSA} = \\pi r l = 120\\pi\\text{ cm}^2$.",
+            "shape": "cone",
+            "dimensions": {
+              "r": "8 cm",
+              "l": "15 cm",
+              "h": "√161 cm"
+            },
+            "accentNote": "CSA = π × 8 × 15 = 120π cm²"
+          },
+          "pythonCheck": "assert (16 // 2) * 15 == 120",
+          "importance": {
+            "score": 67,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Standard Q1 cone MCQ; halve diameter $16\\text{ cm}$ to $r = 8\\text{ cm}$ and use slant height $l = 15\\text{ cm}$ directly in $\\pi r l$ without wasting time finding $h$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $r=8$, $\\text{CSA} = 8\\times 15\\pi = 120\\pi\\text{ cm}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q13c",
+          "number": "13(C)(ii)",
+          "category": "Fill in Blanks",
+          "question": "Fill in the blank: If a right-angled triangle with perpendicular sides $3\\text{ cm}$ and $4\\text{ cm}$ is revolved completely about the side of length $4\\text{ cm}$, the volume of the right circular cone formed is $\\underline{\\hspace{2cm}}\\,\\pi\\text{ cm}^3$.",
+          "given": "Axis of revolution (height) $h = 4\\text{ cm}$; other leg (base radius) $r = 3\\text{ cm}$.",
+          "formulaUsed": "$V = \\frac{1}{3}\\pi r^2 h$",
+          "steps": [
+            "Revolving the right-angled triangle about the $4\\text{ cm}$ side produces a right circular cone of height $h = 4\\text{ cm}$ and base radius $r = 3\\text{ cm}$.",
+            "Volume of the cone: $$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\times 3^2 \\times 4 = 12\\pi\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "$12$ (volume $= 12\\pi\\text{ cm}^3$).",
+          "pythonCheck": "assert Fraction(1, 3) * 3**2 * 4 == 12",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2024"
+            ],
+            "agentConsensus": "Important Q2 revolution trap: the side ABOUT which the right triangle revolves becomes the cone's HEIGHT ($h = 4\\text{ cm}$), while the perpendicular leg becomes RADIUS ($r = 3\\text{ cm}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\frac{1}{3}(3^2)(4) = 12$, giving $12\\pi\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch16-ex16-q14",
+          "number": "14(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "The volume of a right circular cone is $V$ cubic units, its base area is $A$ sq. units, and its height is $H$ units. Find the numerical value of $\\dfrac{AH}{V}$.",
+          "given": "Base area $A = \\pi r^2$; height $= H$; volume $V = \\frac{1}{3}\\pi r^2 H$.",
+          "formulaUsed": "$V = \\frac{1}{3} A H$",
+          "steps": [
+            "For any right circular cone with base radius $r$ and height $H$, the base area is $A = \\pi r^2$.",
+            "Therefore, the volume is: $$V = \\frac{1}{3}\\pi r^2 H = \\frac{1}{3} A H$$",
+            "Dividing both sides by $V$ and multiplying by $3$: $$\\frac{AH}{V} = 3$$"
+          ],
+          "finalAnswer": "The numerical value of $\\dfrac{AH}{V}$ is $3$.",
+          "pythonCheck": "PI = Fraction(22, 7); r, H = 7, 12; A = PI*r*r; V = Fraction(1, 3)*A*H; assert Fraction(A*H, V) == 3",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority Q4 2-mark VSA testing the fundamental $V = \\frac{1}{3}AH$ cone-cylinder identity."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified algebraically and for $r=7, H=12$: $\\frac{AH}{V} = 3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        }
+      ]
+    }
+  ]
+}

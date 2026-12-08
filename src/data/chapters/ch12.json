@@ -1,0 +1,508 @@
+{
+  "id": 12,
+  "slug": "sphere",
+  "title": "Sphere",
+  "bengaliTitle": "গোলক",
+  "branch": "Mensuration",
+  "madhyamikWeightage": "4–7 Marks (Q14 · 4M + Q1–Q4 · 1M/2M)",
+  "overview": "Complete WBBSE Chapter 12 solutions for solid spheres, open and solid hemispheres, hollow spherical shells, melting three spheres into one, pouring liquid from hemispherical bowls into bottles, and quadratic/cubic scaling laws.",
+  "keyFormulas": [
+    {
+      "label": "Surface Area of a Sphere",
+      "latex": "\\text{TSA} = 4\\pi r^2",
+      "note": "A sphere has only one curved surface ($\\pi = \\frac{22}{7}$)."
+    },
+    {
+      "label": "Volume of a Sphere",
+      "latex": "V = \\frac{4}{3}\\pi r^3",
+      "note": "Scales as the cube of radius ($V \\propto r^3$)."
+    },
+    {
+      "label": "Curved Surface Area (Hemisphere)",
+      "latex": "\\text{CSA}_{\\text{hemi}} = 2\\pi r^2",
+      "note": "Use for open hemispherical bowls and dome roofs."
+    },
+    {
+      "label": "Total Surface Area (Solid Hemisphere)",
+      "latex": "\\text{TSA}_{\\text{hemi}} = 3\\pi r^2",
+      "note": "Includes the flat circular face $\\pi r^2$ along with $2\\pi r^2$."
+    },
+    {
+      "label": "Volume of a Hemisphere",
+      "latex": "V_{\\text{hemi}} = \\frac{2}{3}\\pi r^3",
+      "note": "Exactly half the volume of a full sphere."
+    },
+    {
+      "label": "Hollow Spherical Shell Volume",
+      "latex": "V_{\\text{shell}} = \\frac{4}{3}\\pi(R^3 - r^3)",
+      "note": "Where $R$ is external radius and $r = R - \\text{thickness}$ is internal radius."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "12",
+      "title": "Kose Dekhi 12",
+      "bengaliTitle": "কষে দেখি ১২",
+      "topic": "Sphere, Hemisphere & Hollow Shell: Surface Area, Volume, Recasting & Scaling",
+      "questions": [
+        {
+          "id": "ch12-ex12-q1",
+          "number": "1",
+          "category": "Standard",
+          "question": "Calculate the total surface area and volume of a solid sphere whose radius is $10.5\\text{ cm}$.",
+          "given": "Radius of the sphere, $r = 10.5\\text{ cm} = \\frac{21}{2}\\text{ cm}$.",
+          "formulaUsed": "Surface area $= 4\\pi r^2$; Volume $= \\frac{4}{3}\\pi r^3$ ($\\pi = \\frac{22}{7}$)",
+          "steps": [
+            "Write the radius as an exact fraction: $$r = 10.5 = \\frac{21}{2}\\text{ cm}$$",
+            "Total surface area of the sphere: $$\\text{TSA} = 4\\pi r^2 = 4 \\times \\frac{22}{7} \\times \\frac{21}{2} \\times \\frac{21}{2} = 22 \\times 3 \\times 21 = 1386\\text{ cm}^2$$",
+            "Volume of the sphere: $$V = \\frac{4}{3}\\pi r^3 = \\frac{4}{3} \\times \\frac{22}{7} \\times \\frac{21}{2} \\times \\frac{21}{2} \\times \\frac{21}{2} = \\frac{22 \\times 21 \\times 21}{2} = 11 \\times 441 = 4851\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "Total surface area $= 1386\\text{ cm}^2$ and volume $= 4851\\text{ cm}^3$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Solid Sphere Surface Area & Volume",
+            "caption": "For $r = 10.5\\text{ cm} = \\frac{21}{2}\\text{ cm}$, $\\text{TSA} = 1386\\text{ cm}^2$ and $V = 4851\\text{ cm}^3$.",
+            "shape": "sphere",
+            "dimensions": {
+              "r": "10.5 cm"
+            },
+            "accentNote": "TSA = 1386 cm² · Volume = 4851 cm³"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = Fraction(21, 2); assert 4*PI*r**2 == 1386 and Fraction(4, 3)*PI*r**3 == 4851",
+          "importance": {
+            "score": 51,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Introductory sphere formula drill; rewriting $10.5\\text{ cm}$ as $\\frac{21}{2}\\text{ cm}$ cancels both $7$ and $3$ cleanly for exact integer answers."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $4\\times\\frac{22}{7}\\times(\\frac{21}{2})^2=1386$, $\\frac{4}{3}\\times\\frac{22}{7}\\times(\\frac{21}{2})^3=4851$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "It costs Rs. $431.20$ to make a leather ball at the rate of Rs. $17.50$ per $\\text{cm}^2$. Calculate the length of the diameter of the ball.",
+          "given": "Total cost $=$ Rs. $431.20$; rate $=$ Rs. $17.50/\\text{cm}^2$.",
+          "formulaUsed": "Surface area of sphere $= 4\\pi r^2 = \\dfrac{\\text{Total cost}}{\\text{Rate per cm}^2}$",
+          "steps": [
+            "Total surface area of the spherical leather ball: $$S = \\frac{431.20}{17.50} = \\frac{4312}{175} = \\frac{616}{25} = 24.64\\text{ cm}^2$$",
+            "Let the radius of the ball be $r\\text{ cm}$. Equating $4\\pi r^2$ to the surface area: $$4 \\times \\frac{22}{7} \\times r^2 = \\frac{616}{25}$$",
+            "Solve for $r^2$: $$r^2 = \\frac{616 \\times 7}{25 \\times 4 \\times 22} = \\frac{7 \\times 7}{25} = \\frac{49}{25}$$",
+            "Taking the positive square root: $$r = \\frac{7}{5} = 1.4\\text{ cm}$$",
+            "Therefore, the length of the diameter of the ball is: $$d = 2r = 2 \\times 1.4 = 2.8\\text{ cm}$$"
+          ],
+          "finalAnswer": "The diameter of the leather ball is $2.8\\text{ cm}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Leather Ball Diameter from Cost",
+            "caption": "Surface area $= 431.20 / 17.50 = 24.64\\text{ cm}^2$ gives $r = 1.4\\text{ cm}$ and diameter $2.8\\text{ cm}$.",
+            "shape": "sphere",
+            "dimensions": {
+              "r": "1.4 cm"
+            },
+            "accentNote": "4πr² = 24.64 cm² → r = 1.4 cm, d = 2.8 cm"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); S = Fraction(43120, 1750); r = Fraction(7, 5); assert S == Fraction(616, 25) and 4*PI*r*r == S and 2*r == Fraction(14, 5)",
+          "importance": {
+            "score": 71,
+            "tier": "Important",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Solid Kose Dekhi 12 reverse-cost problem; reduce $\\frac{4312}{175} = \\frac{616}{25}$ so $88$ divides $616$ cleanly, and remember to double $r = 1.4\\text{ cm}$ for diameter ($2.8\\text{ cm}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $\\frac{431.20}{17.50}=\\frac{616}{25}=4\\times\\frac{22}{7}\\times(\\frac{7}{5})^2$, $d=2.8\\text{ cm}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q4",
+          "number": "4",
+          "category": "Word Problem",
+          "question": "An open hemispherical bowl made of thin brass sheet has an internal diameter of $28\\text{ cm}$. Calculate (i) the area of brass sheet required to make the open bowl, and (ii) the total surface area and volume of a solid hemisphere of the same radius.",
+          "given": "Diameter $d = 28\\text{ cm} \\implies r = 14\\text{ cm}$.",
+          "formulaUsed": "Open hemisphere CSA $= 2\\pi r^2$; Solid hemisphere TSA $= 3\\pi r^2$; Volume $= \\frac{2}{3}\\pi r^3$",
+          "steps": [
+            "Radius of the hemisphere: $$r = \\frac{28}{2} = 14\\text{ cm}$$",
+            "(i) Since the hemispherical bowl is open at the top, brass sheet is needed only for its curved surface: $$\\text{CSA} = 2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 14 \\times 14 = 44 \\times 28 = 1232\\text{ cm}^2$$",
+            "(ii) For a solid hemisphere of radius $14\\text{ cm}$, the flat circular base adds another $\\pi r^2$, giving: $$\\text{TSA} = 3\\pi r^2 = 3 \\times \\frac{22}{7} \\times 14 \\times 14 = 66 \\times 28 = 1848\\text{ cm}^2$$",
+            "Volume of the solid hemisphere: $$V = \\frac{2}{3}\\pi r^3 = \\frac{2}{3} \\times \\frac{22}{7} \\times 14 \\times 14 \\times 14 = \\frac{17248}{3} = 5749\\frac{1}{3}\\text{ cm}^3$$"
+          ],
+          "finalAnswer": "(i) Brass sheet area $= 1232\\text{ cm}^2$; (ii) Solid hemisphere TSA $= 1848\\text{ cm}^2$ and volume $= 5749\\frac{1}{3}\\text{ cm}^3$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Open Bowl vs Solid Hemisphere",
+            "caption": "Open hemispherical bowl has area $2\\pi r^2 = 1232\\text{ cm}^2$; solid hemisphere has $\\text{TSA} = 3\\pi r^2 = 1848\\text{ cm}^2$ and $V = 5749\\frac{1}{3}\\text{ cm}^3$.",
+            "shape": "hemisphere",
+            "dimensions": {
+              "r": "14 cm"
+            },
+            "accentNote": "Open CSA = 1232 cm² · Solid TSA = 1848 cm²"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = 14; assert 2*PI*r**2 == 1232 and 3*PI*r**2 == 1848 and Fraction(2, 3)*PI*r**3 == Fraction(17248, 3)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-priority hemisphere conceptual staple contrasting open-bowl CSA ($2\\pi r^2$) against solid-hemisphere TSA ($3\\pi r^2$); watch the extra flat circular base $\\pi r^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact rational verification: $\\text{CSA}=1232$, $\\text{TSA}=1848$, $V=\\frac{17248}{3}=5749\\frac{1}{3}\\text{ cm}^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q6",
+          "number": "6",
+          "category": "Word Problem",
+          "question": "A hemispherical bowl of internal radius $9\\text{ cm}$ is completely full of liquid. This liquid is to be filled into identical cylindrical bottles each of base diameter $3\\text{ cm}$ and height $4\\text{ cm}$. Calculate how many bottles are needed to empty the bowl.",
+          "given": "Bowl radius $R = 9\\text{ cm}$; cylindrical bottle radius $r = \\frac{3}{2} = 1.5\\text{ cm}$, height $h = 4\\text{ cm}$.",
+          "formulaUsed": "Number of bottles $n = \\dfrac{\\frac{2}{3}\\pi R^3}{\\pi r^2 h}$",
+          "steps": [
+            "Volume of liquid in the hemispherical bowl: $$V_{\\text{bowl}} = \\frac{2}{3}\\pi R^3 = \\frac{2}{3}\\pi \\times 9^3 = \\frac{2}{3}\\pi \\times 729 = 486\\pi\\text{ cm}^3$$",
+            "Base radius of each cylindrical bottle: $r = \\frac{3}{2} = 1.5\\text{ cm}$.",
+            "Volume of liquid held by $1$ cylindrical bottle: $$V_{\\text{bottle}} = \\pi r^2 h = \\pi \\times \\left(\\frac{3}{2}\\right)^2 \\times 4 = \\pi \\times \\frac{9}{4} \\times 4 = 9\\pi\\text{ cm}^3$$",
+            "Number of cylindrical bottles required to empty the bowl: $$n = \\frac{V_{\\text{bowl}}}{V_{\\text{bottle}}} = \\frac{486\\pi}{9\\pi} = 54$$"
+          ],
+          "finalAnswer": "$54$ cylindrical bottles are needed to empty the bowl.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Hemispherical Bowl Poured into Bottles",
+            "caption": "Liquid volume $486\\pi\\text{ cm}^3$ divided by $9\\pi\\text{ cm}^3$ per bottle gives exactly $54$ bottles.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "hemisphere",
+              "r": "9 cm"
+            },
+            "secondaryShape": "cylinder",
+            "secondaryDimensions": {
+              "r": "1.5 cm",
+              "h": "4 cm"
+            },
+            "accentNote": "486π ÷ 9π = 54 cylindrical bottles"
+          },
+          "pythonCheck": "assert (Fraction(2, 3) * 9**3) / (Fraction(3, 2)**2 * 4) == 54",
+          "importance": {
+            "score": 90,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Must-Do Q14 liquid-transfer board classic (often paired with Ch 16/19 in Q14): keep $\\pi$ symbolic so it cancels cleanly, and halve bottle diameter $3\\text{ cm}$ to $r = 1.5\\text{ cm}$!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $\\frac{(2/3)\\times 729}{(9/4)\\times 4} = \\frac{486}{9} = 54$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q8",
+          "number": "8",
+          "category": "Word Problem",
+          "question": "A hollow metallic sphere has an external diameter of $12\\text{ cm}$ and is made of iron sheet of uniform thickness $1\\text{ cm}$. If $1\\text{ cm}^3$ of iron weighs $7.5\\text{ g}$, calculate (i) the volume of iron in the hollow sphere, and (ii) the total weight of the hollow sphere in kilograms.",
+          "given": "External diameter $= 12\\text{ cm} \\implies R = 6\\text{ cm}$; thickness $t = 1\\text{ cm} \\implies r = 6 - 1 = 5\\text{ cm}$; iron density $= 7.5\\text{ g/cm}^3$.",
+          "formulaUsed": "Volume of hollow spherical shell $= \\dfrac{4}{3}\\pi (R^3 - r^3)$",
+          "steps": [
+            "External radius $R = \\frac{12}{2} = 6\\text{ cm}$. Internal radius $r = R - t = 6 - 1 = 5\\text{ cm}$.",
+            "Compute $R^3 - r^3 = 6^3 - 5^3 = 216 - 125 = 91\\text{ cm}^3$.",
+            "Volume of iron in the hollow spherical shell: $$V = \\frac{4}{3}\\pi(R^3 - r^3) = \\frac{4}{3} \\times \\frac{22}{7} \\times 91 = \\frac{4}{3} \\times 22 \\times 13 = \\frac{1144}{3} = 381\\frac{1}{3}\\text{ cm}^3$$",
+            "Total weight of iron at $7.5\\text{ g/cm}^3$: $$\\text{Weight} = \\frac{1144}{3} \\times 7.5 = 1144 \\times 2.5 = 2860\\text{ g} = 2.86\\text{ kg}$$"
+          ],
+          "finalAnswer": "(i) Volume of iron $= 381\\frac{1}{3}\\text{ cm}^3$; (ii) Total weight $= 2.86\\text{ kg}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Hollow Metallic Spherical Shell",
+            "caption": "Outer radius $R = 6\\text{ cm}$, inner radius $r = 5\\text{ cm}$; $R^3 - r^3 = 91$ cancels cleanly with $7$.",
+            "shape": "spherical-shell",
+            "dimensions": {
+              "R": "6 cm",
+              "r": "5 cm"
+            },
+            "accentNote": "V = 381⅓ cm³ · Weight = 2.86 kg"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); V = Fraction(4, 3)*PI*(6**3 - 5**3); assert V == Fraction(1144, 3) and V * Fraction(15, 2) == 2860",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2019",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority hollow spherical shell staple! Watch the #1 board mistake: use $R^3 - r^3 = 6^3 - 5^3 = 91$ (divisible by $7$), NEVER $(R - r)^3$, and convert grams to kg."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $V=\\frac{1144}{3}\\text{ cm}^3$, weight $=2860\\text{ g}=2.86\\text{ kg}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q9",
+          "number": "9",
+          "category": "Word Problem",
+          "question": "Three solid copper spheres of radii $3\\text{ cm}$, $4\\text{ cm}$, and $5\\text{ cm}$ are melted to form a single large solid sphere. Calculate the radius and total surface area of the large sphere.",
+          "given": "Radii of the three spheres: $r_1 = 3\\text{ cm}$, $r_2 = 4\\text{ cm}$, $r_3 = 5\\text{ cm}$.",
+          "formulaUsed": "Volume conservation: $\\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi(r_1^3 + r_2^3 + r_3^3) \\implies R^3 = r_1^3 + r_2^3 + r_3^3$",
+          "steps": [
+            "Let the radius of the new large sphere be $R\\text{ cm}$.",
+            "Equating the volume of the large sphere to the sum of the volumes of the three smaller spheres: $$\\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi r_1^3 + \\frac{4}{3}\\pi r_2^3 + \\frac{4}{3}\\pi r_3^3$$",
+            "Cancel $\\frac{4}{3}\\pi$ from both sides: $$R^3 = 3^3 + 4^3 + 5^3 = 27 + 64 + 125 = 216$$",
+            "Taking the cube root: $$R = \\sqrt[3]{216} = 6\\text{ cm}$$",
+            "Total surface area of the large sphere: $$\\text{TSA} = 4\\pi R^2 = 4 \\times \\frac{22}{7} \\times 6^2 = \\frac{3168}{7} = 452\\frac{4}{7}\\text{ cm}^2 \\approx 452.57\\text{ cm}^2$$"
+          ],
+          "finalAnswer": "Radius of the large sphere $= 6\\text{ cm}$; total surface area $= 452\\frac{4}{7}\\text{ cm}^2$ ($\\approx 452.57\\text{ cm}^2$).",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Three Copper Spheres Melted into One",
+            "caption": "Conservation of volume yields $R^3 = 3^3 + 4^3 + 5^3 = 216 \\implies R = 6\\text{ cm}$ and $\\text{TSA} = 452\\frac{4}{7}\\text{ cm}^2$.",
+            "shape": "melt-recast",
+            "dimensions": {
+              "fromShape": "sphere",
+              "r": "3, 4, 5 cm"
+            },
+            "secondaryShape": "sphere",
+            "secondaryDimensions": {
+              "r": "6 cm"
+            },
+            "accentNote": "R = 6 cm (3³+4³+5³=6³) · TSA = 452 4/7 cm²"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); R = 6; assert 3**3 + 4**3 + 5**3 == R**3 and 4*PI*R*R == Fraction(3168, 7)",
+          "importance": {
+            "score": 93,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2022"
+            ],
+            "agentConsensus": "Premier Kose Dekhi 12 Q9 board classic! Cancel $\\frac{4}{3}\\pi$ symbolically before computing $R^3 = 3^3+4^3+5^3=216$, and don't forget to compute the final TSA ($452\\frac{4}{7}\\text{ cm}^2$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $3^3+4^3+5^3=216=6^3$ and $\\text{TSA}=\\frac{3168}{7}=452\\frac{4}{7}\\text{ cm}^2$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q10",
+          "number": "10",
+          "category": "Word Problem",
+          "question": "The base circumference of a hemispherical dome of a building is $44\\text{ m}$. Calculate the cost of painting the outer curved surface of the dome at Rs. $35$ per $\\text{m}^2$.",
+          "given": "Base circumference $2\\pi r = 44\\text{ m}$; painting rate $=$ Rs. $35/\\text{m}^2$.",
+          "formulaUsed": "Circumference $= 2\\pi r$; Outer curved surface area of hemisphere $= 2\\pi r^2$",
+          "steps": [
+            "Find the radius $r$ of the hemispherical dome from its base circumference: $$2 \\times \\frac{22}{7} \\times r = 44 \\implies \\frac{44}{7}r = 44 \\implies r = 7\\text{ m}$$",
+            "Outer curved surface area of the dome: $$\\text{CSA} = 2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 7 \\times 7 = 44 \\times 7 = 308\\text{ m}^2$$",
+            "Total cost of painting at Rs. $35$ per $\\text{m}^2$: $$\\text{Cost} = 308 \\times 35 = \\text{Rs. } 10780$$"
+          ],
+          "finalAnswer": "The total cost of painting the hemispherical dome is Rs. $10780$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Hemispherical Dome Painting",
+            "caption": "Base circumference $44\\text{ m}$ gives $r = 7\\text{ m}$ and curved surface area $2\\pi r^2 = 308\\text{ m}^2$.",
+            "shape": "hemisphere",
+            "dimensions": {
+              "r": "7 m"
+            },
+            "accentNote": "CSA = 308 m² · Painting Cost = Rs. 10,780"
+          },
+          "pythonCheck": "PI = Fraction(22, 7); r = 7; assert 2*PI*r == 44 and 2*PI*r*r == 308 and 308*35 == 10780",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Standard dome-painting practice problem; use $2\\pi r^2$ (outer curved surface only), not $3\\pi r^2$, because the circular base rests on the building."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact integer check: $r=7\\text{ m}$, $\\text{CSA}=308\\text{ m}^2$, cost $=308\\times 35=\\text{Rs. }10780$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q13",
+          "number": "13",
+          "category": "Word Problem",
+          "question": "If the radius of a solid sphere is increased by $50\\%$, calculate the percentage increase in (i) its curved surface area, and (ii) its volume.",
+          "given": "Initial radius $= r$; new radius $R = r + 50\\%\\text{ of } r = 1.5r = \\frac{3}{2}r$.",
+          "formulaUsed": "$S = 4\\pi r^2$, $V = \\frac{4}{3}\\pi r^3$; $\\%\\text{ increase} = \\dfrac{\\text{New} - \\text{Old}}{\\text{Old}} \\times 100\\%$",
+          "steps": [
+            "Let the original radius be $r$. After a $50\\%$ increase, the new radius is: $$R = r + \\frac{50}{100}r = \\frac{3}{2}r$$",
+            "(i) Original surface area $S_1 = 4\\pi r^2$. New surface area: $$S_2 = 4\\pi \\left(\\frac{3}{2}r\\right)^2 = \\frac{9}{4}(4\\pi r^2) = \\frac{9}{4}S_1$$",
+            "Percentage increase in surface area: $$\\frac{S_2 - S_1}{S_1} \\times 100\\% = \\left(\\frac{9}{4} - 1\\right) \\times 100\\% = \\frac{5}{4} \\times 100\\% = 125\\%$$",
+            "(ii) Original volume $V_1 = \\frac{4}{3}\\pi r^3$. New volume: $$V_2 = \\frac{4}{3}\\pi \\left(\\frac{3}{2}r\\right)^3 = \\frac{27}{8}\\left(\\frac{4}{3}\\pi r^3\\right) = \\frac{27}{8}V_1$$",
+            "Percentage increase in volume: $$\\frac{V_2 - V_1}{V_1} \\times 100\\% = \\left(\\frac{27}{8} - 1\\right) \\times 100\\% = \\frac{19}{8} \\times 100\\% = 237.5\\%$$"
+          ],
+          "finalAnswer": "(i) Surface area increases by $125\\%$; (ii) Volume increases by $237.5\\%$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Percentage Scaling of Sphere Area & Volume",
+            "caption": "Scaling radius by $1.5\\times$ scales surface area by $1.5^2 = 2.25$ ($+125\\%$) and volume by $1.5^3 = 3.375$ ($+237.5\\%$).",
+            "shape": "sphere",
+            "dimensions": {
+              "R": "1.5r"
+            },
+            "accentNote": "Area +125% (×2.25) · Volume +237.5% (×3.375)"
+          },
+          "pythonCheck": "k = Fraction(3, 2); assert (k**2 - 1)*100 == 125 and (k**3 - 1)*100 == Fraction(475, 2)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 4,
+            "boardSlot": "Q14 (4M Mensuration)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-priority percentage-scaling problem (appears in both Q4 2M and Q14 4M); the classic marking trap is writing $225\\%$ instead of subtracting $100\\%$ to get $+125\\%$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Exact fraction check: $(\\frac{9}{4}-1)\\times 100 = 125\\%$ and $(\\frac{27}{8}-1)\\times 100 = 237.5\\%$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q15a",
+          "number": "15(A)(iii)",
+          "category": "MCQ",
+          "question": "If the numerical value of the surface area of a solid sphere is equal to the numerical value of its volume, then the radius of the sphere is: (a) $1\\text{ unit}$ (b) $2\\text{ units}$ (c) $3\\text{ units}$ (d) $4\\text{ units}$.",
+          "given": "$4\\pi r^2 = \\frac{4}{3}\\pi r^3$ ($r > 0$).",
+          "formulaUsed": "Surface area $= 4\\pi r^2$; Volume $= \\frac{4}{3}\\pi r^3$",
+          "steps": [
+            "By the given condition: $$4\\pi r^2 = \\frac{4}{3}\\pi r^3$$",
+            "Since $r > 0$, divide both sides by $4\\pi r^2$: $$1 = \\frac{r}{3} \\implies r = 3\\text{ units}$$"
+          ],
+          "finalAnswer": "Option (c) $3\\text{ units}$.",
+          "diagram": {
+            "type": "solid3d",
+            "title": "Sphere with Numerically Equal Area & Volume",
+            "caption": "Setting $4\\pi r^2 = \\frac{4}{3}\\pi r^3$ uniquely yields $r = 3\\text{ units}$ ($S = V = 36\\pi$).",
+            "shape": "sphere",
+            "dimensions": {
+              "r": "3 units"
+            },
+            "accentNote": "4πr² = (4/3)πr³ → r = 3 units"
+          },
+          "pythonCheck": "r = 3; assert 4 * r**2 == Fraction(4, 3) * r**3",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2017",
+              "2021",
+              "2023"
+            ],
+            "agentConsensus": "Recurring Q1 MCQ classic; read carefully whether the board paper asks for RADIUS ($3\\text{ units}$) or DIAMETER ($6\\text{ units}$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $4(3)^2 = 36 = \\frac{4}{3}(3)^3$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q15b",
+          "number": "15(B)(i)",
+          "category": "True/False",
+          "question": "State whether True or False: If the radius of a solid sphere is doubled, then its volume becomes twice the original volume.",
+          "given": "New radius $R = 2r$.",
+          "formulaUsed": "$V = \\frac{4}{3}\\pi r^3$",
+          "steps": [
+            "Original volume of the sphere: $V = \\frac{4}{3}\\pi r^3$.",
+            "New volume when radius is doubled ($R = 2r$): $$V' = \\frac{4}{3}\\pi (2r)^3 = 8 \\times \\frac{4}{3}\\pi r^3 = 8V$$",
+            "Thus the volume becomes $8$ times, not $2$ times, the original volume."
+          ],
+          "finalAnswer": "False (the volume becomes $8$ times the original volume).",
+          "pythonCheck": "assert 2**3 == 8 and 2**3 != 2",
+          "importance": {
+            "score": 56,
+            "tier": "Standard Practice",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019"
+            ],
+            "agentConsensus": "Foundational Q3 True/False scaling check: doubling radius multiplies area by $2^2 = 4$ and volume by $2^3 = 8$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $2^3 = 8 \\neq 2$, so statement is False; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        },
+        {
+          "id": "ch12-ex12-q16",
+          "number": "16(iii)",
+          "category": "Short Answer (VSA)",
+          "question": "The ratio of the curved surface areas of two solid spheres is $16 : 9$. Calculate the ratio of their volumes.",
+          "given": "Ratio of surface areas $S_1 : S_2 = 16 : 9$.",
+          "formulaUsed": "$\\dfrac{S_1}{S_2} = \\left(\\dfrac{r_1}{r_2}\\right)^2$; $\\dfrac{V_1}{V_2} = \\left(\\dfrac{r_1}{r_2}\\right)^3$",
+          "steps": [
+            "Let the radii of the two spheres be $r_1$ and $r_2$.",
+            "From the ratio of their surface areas: $$\\frac{4\\pi r_1^2}{4\\pi r_2^2} = \\frac{16}{9} \\implies \\left(\\frac{r_1}{r_2}\\right)^2 = \\left(\\frac{4}{3}\\right)^2 \\implies \\frac{r_1}{r_2} = \\frac{4}{3}$$",
+            "Now find the ratio of their volumes: $$\\frac{V_1}{V_2} = \\frac{\\frac{4}{3}\\pi r_1^3}{\\frac{4}{3}\\pi r_2^3} = \\left(\\frac{r_1}{r_2}\\right)^3 = \\left(\\frac{4}{3}\\right)^3 = \\frac{64}{27}$$"
+          ],
+          "finalAnswer": "The ratio of their volumes is $64 : 27$.",
+          "pythonCheck": "assert Fraction(4, 3)**2 == Fraction(16, 9) and Fraction(4, 3)**3 == Fraction(64, 27)",
+          "importance": {
+            "score": 77,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-priority Q4 2-mark VSA scaling staple: take the square root of area ratio first ($16:9 \\to 4:3$), then cube ($64:27$) for volumes."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $(\\frac{4}{3})^2 = \\frac{16}{9}$ and $(\\frac{4}{3})^3 = \\frac{64}{27}$; independent 2nd-pass math, unit & diagram recheck passed."
+          }
+        }
+      ]
+    }
+  ]
+}

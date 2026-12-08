@@ -1,0 +1,473 @@
+{
+  "id": 24,
+  "slug": "trigonometric-ratios-of-complementary-angle",
+  "title": "Trigonometric Ratios of Complementary Angle",
+  "bengaliTitle": "পূরক কোণের ত্রিকোণমিতিক অনুপাত",
+  "branch": "Trigonometry",
+  "madhyamikWeightage": "3–5 Marks (Q1–Q4 & Q12)",
+  "overview": "Explores how the six trigonometric ratios pair up across complementary angles ($\\alpha + \\beta = 90^\\circ$). High-scoring Madhyamik chapter delivering rapid marks in Q1–Q4 objectives and Q12 proofs involving non-standard angles, telescoping tangent products, triangles, and cyclic quadrilaterals.",
+  "keyFormulas": [
+    {
+      "label": "Sine–Cosine Co-Function Rule",
+      "latex": "\\sin(90^\\circ - \\theta) = \\cos\\theta,\\qquad \\cos(90^\\circ - \\theta) = \\sin\\theta",
+      "note": "Valid for $0^\\circ \\le \\theta \\le 90^\\circ$."
+    },
+    {
+      "label": "Tangent–Cotangent Co-Function Rule",
+      "latex": "\\tan(90^\\circ - \\theta) = \\cot\\theta,\\qquad \\cot(90^\\circ - \\theta) = \\tan\\theta",
+      "note": "Gives the instant shortcut $\\tan\\alpha \\cdot \\tan\\beta = 1$ whenever $\\alpha + \\beta = 90^\\circ$."
+    },
+    {
+      "label": "Secant–Cosecant Co-Function Rule",
+      "latex": "\\sec(90^\\circ - \\theta) = \\csc\\theta,\\qquad \\csc(90^\\circ - \\theta) = \\sec\\theta",
+      "note": "Used to solve angle equations like $\\sec 4A = \\csc(A - 20^\\circ)$."
+    },
+    {
+      "label": "Complementary Squares Sum",
+      "latex": "\\alpha + \\beta = 90^\\circ \\implies \\sin^2\\alpha + \\sin^2\\beta = 1,\\quad \\cos^2\\alpha + \\cos^2\\beta = 1",
+      "note": "Convert one angle using $90^\\circ - \\theta$ and apply $\\sin^2\\theta + \\cos^2\\theta = 1$."
+    },
+    {
+      "label": "Triangle & Cyclic Quad Half-Angles",
+      "latex": "\\triangle ABC:\\;\\frac{B+C}{2} = 90^\\circ - \\frac{A}{2};\\qquad \\text{Cyclic } ABCD:\\;\\frac{A}{2} + \\frac{C}{2} = 90^\\circ",
+      "note": "Essential for proving $\\sin\\left(\\frac{B+C}{2}\\right)=\\cos\\frac{A}{2}$ and $\\tan\\frac{A}{2}\\tan\\frac{C}{2}=1$."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "24",
+      "title": "Kose Dekhi 24",
+      "bengaliTitle": "কষে দেখি ২৪",
+      "topic": "Complementary Co-Function Identities, Evaluations, Angle Equations & Geometric Proofs",
+      "questions": [
+        {
+          "id": "ch24-ex24-q1",
+          "number": "1(i)-(iii)",
+          "category": "Standard",
+          "question": "Evaluate each of the following using complementary angle relations: (a) $\\frac{\\sin 38^\\circ}{\\cos 52^\\circ}$, (b) $\\frac{\\csc 79^\\circ}{\\sec 11^\\circ}$, and (c) $\\frac{\\tan 27^\\circ}{\\cot 63^\\circ}$.",
+          "given": "Complementary pairs: $38^\\circ + 52^\\circ = 90^\\circ$, $79^\\circ + 11^\\circ = 90^\\circ$, $27^\\circ + 63^\\circ = 90^\\circ$.",
+          "formulaUsed": "$\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\csc(90^\\circ - \\theta) = \\sec\\theta$, $\\tan(90^\\circ - \\theta) = \\cot\\theta$.",
+          "steps": [
+            "**(a)** Notice $38^\\circ = 90^\\circ - 52^\\circ$. Convert the numerator:",
+            "$$\\frac{\\sin 38^\\circ}{\\cos 52^\\circ} = \\frac{\\sin(90^\\circ - 52^\\circ)}{\\cos 52^\\circ} = \\frac{\\cos 52^\\circ}{\\cos 52^\\circ} = 1$$",
+            "**(b)** Notice $79^\\circ = 90^\\circ - 11^\\circ$:",
+            "$$\\frac{\\csc 79^\\circ}{\\sec 11^\\circ} = \\frac{\\csc(90^\\circ - 11^\\circ)}{\\sec 11^\\circ} = \\frac{\\sec 11^\\circ}{\\sec 11^\\circ} = 1$$",
+            "**(c)** Notice $27^\\circ = 90^\\circ - 63^\\circ$:",
+            "$$\\frac{\\tan 27^\\circ}{\\cot 63^\\circ} = \\frac{\\tan(90^\\circ - 63^\\circ)}{\\cot 63^\\circ} = \\frac{\\cot 63^\\circ}{\\cot 63^\\circ} = 1$$"
+          ],
+          "finalAnswer": "(a) $1$; (b) $1$; (c) $1$.",
+          "diagram": {
+            "type": "heights",
+            "title": "Right Triangle Complementary Angles θ and (90° − θ)",
+            "caption": "In right $\\triangle ABC$ ($\\angle B = 90^\\circ$), $\\angle A = 90^\\circ - \\theta$, so $\\sin(90^\\circ - \\theta) = \\frac{BC}{AC} = \\cos\\theta$.",
+            "scene": "right-triangle",
+            "labels": {
+              "topLabel": "A (90°−θ)",
+              "footLabel": "B",
+              "p1Label": "C",
+              "height": "AB = P",
+              "base": "BC = B",
+              "hypotenuse": "AC = H",
+              "angle1": "θ"
+            }
+          },
+          "pythonCheck": "assert isclose(sin(radians(38))/cos(radians(52)), 1.0) and isclose((1/sin(radians(79)))/(1/cos(radians(11))), 1.0) and isclose(tan(radians(27))/(1/tan(radians(63))), 1.0)",
+          "importance": {
+            "score": 55,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2022"
+            ],
+            "agentConsensus": "Direct Kose Dekhi 24 Q1 foundation: change ONLY ONE angle in each complementary pair, never both simultaneously!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified all three ratios equal $1.0$ to floating-point precision."
+          }
+        },
+        {
+          "id": "ch24-ex24-q2",
+          "number": "2(i), (iii)",
+          "category": "Proof",
+          "question": "Show that: (a) $\\sin 66^\\circ - \\cos 24^\\circ = 0$ and (b) $\\cos^2 57^\\circ + \\cos^2 33^\\circ = 1$.",
+          "given": "$66^\\circ + 24^\\circ = 90^\\circ$ and $57^\\circ + 33^\\circ = 90^\\circ$.",
+          "formulaUsed": "$\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\cos(90^\\circ - \\theta) = \\sin\\theta$, $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+          "steps": [
+            "**(a)** Rewrite $66^\\circ = 90^\\circ - 24^\\circ$:",
+            "$$\\text{LHS} = \\sin(90^\\circ - 24^\\circ) - \\cos 24^\\circ = \\cos 24^\\circ - \\cos 24^\\circ = 0 = \\text{RHS}$$",
+            "**(b)** Rewrite $57^\\circ = 90^\\circ - 33^\\circ$ so that $\\cos 57^\\circ = \\cos(90^\\circ - 33^\\circ) = \\sin 33^\\circ$:",
+            "$$\\text{LHS} = \\cos^2(90^\\circ - 33^\\circ) + \\cos^2 33^\\circ = \\sin^2 33^\\circ + \\cos^2 33^\\circ = 1 = \\text{RHS}$$"
+          ],
+          "finalAnswer": "Both identities proved: (a) $0$, (b) $1$.",
+          "pythonCheck": "assert isclose(sin(radians(66)) - cos(radians(24)), 0.0, abs_tol=1e-9) and isclose(cos(radians(57))**2 + cos(radians(33))**2, 1.0)",
+          "importance": {
+            "score": 58,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018"
+            ],
+            "agentConsensus": "Authentic Kose Dekhi 24 Q2 pattern combining complementary identities with $\\sin^2\\theta + \\cos^2\\theta = 1$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified numerically: $\\sin 66^\\circ - \\cos 24^\\circ = 0$ and $\\cos^2 57^\\circ + \\cos^2 33^\\circ = 1$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q3",
+          "number": "3(i)-(ii)",
+          "category": "Proof",
+          "question": "If $\\alpha$ and $\\beta$ are complementary angles ($\\alpha + \\beta = 90^\\circ$), prove that: (i) $\\sin^2\\alpha + \\sin^2\\beta = 1$ and (ii) $\\cot\\beta + \\cos\\beta = \\frac{\\cos\\beta}{\\cos\\alpha}(1 + \\sin\\beta)$.",
+          "given": "$\\alpha + \\beta = 90^\\circ \\implies \\alpha = 90^\\circ - \\beta$.",
+          "formulaUsed": "$\\sin(90^\\circ - \\beta) = \\cos\\beta$ and $\\cos(90^\\circ - \\beta) = \\sin\\beta$.",
+          "steps": [
+            "Since $\\alpha$ and $\\beta$ are positive complementary angles ($0^\\circ < \\alpha, \\beta < 90^\\circ$, $\\alpha + \\beta = 90^\\circ$), we have $\\alpha = 90^\\circ - \\beta$ and $\\cos\\alpha = \\sin\\beta > 0$.",
+            "**Part (i):** Substitute $\\alpha = 90^\\circ - \\beta$ into the LHS:",
+            "$$\\sin^2\\alpha + \\sin^2\\beta = \\sin^2(90^\\circ - \\beta) + \\sin^2\\beta = \\cos^2\\beta + \\sin^2\\beta = 1 \\quad \\text{(Proved)}$$",
+            "**Part (ii):** Using $\\cos\\alpha = \\cos(90^\\circ - \\beta) = \\sin\\beta$, simplify the RHS:",
+            "$$\\text{RHS} = \\frac{\\cos\\beta}{\\cos\\alpha}(1 + \\sin\\beta) = \\frac{\\cos\\beta}{\\sin\\beta}(1 + \\sin\\beta) = \\frac{\\cos\\beta}{\\sin\\beta} + \\frac{\\cos\\beta \\cdot \\sin\\beta}{\\sin\\beta}$$",
+            "$$= \\cot\\beta + \\cos\\beta = \\text{LHS} \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Both complementary identities proved.",
+          "pythonCheck": "assert all(isclose(sin(a)**2 + sin(pi/2-a)**2, 1.0) and isclose(1/tan(pi/2-a) + cos(pi/2-a), (cos(pi/2-a)/cos(a))*(1+sin(pi/2-a))) for a in [0.3, 0.7, 1.1])",
+          "importance": {
+            "score": 76,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Iconic Kose Dekhi 24 Q3 proof! Starting from the RHS in Part (ii) and replacing $\\cos\\alpha$ with $\\sin\\beta$ makes the proof effortless."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Spot-checked both identities for $\\alpha \\in \\{0.3, 0.7, 1.1\\}\\text{ rad}$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q4",
+          "number": "4",
+          "category": "Proof",
+          "question": "If $\\sin 17^\\circ = \\frac{x}{y}$, prove that $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$.",
+          "given": "$\\sin 17^\\circ = \\frac{x}{y}$ ($0 < x < y$).",
+          "formulaUsed": "$\\cos 17^\\circ = \\sqrt{1 - \\sin^2 17^\\circ}$ and $\\sin 73^\\circ = \\sin(90^\\circ - 17^\\circ) = \\cos 17^\\circ$.",
+          "steps": [
+            "Find $\\cos 17^\\circ$ using $\\cos\\theta = \\sqrt{1 - \\sin^2\\theta}$:",
+            "$$\\cos 17^\\circ = \\sqrt{1 - \\frac{x^2}{y^2}} = \\frac{\\sqrt{y^2 - x^2}}{y}$$",
+            "Convert $\\sin 73^\\circ$ using complementary angle $73^\\circ = 90^\\circ - 17^\\circ$:",
+            "$$\\sin 73^\\circ = \\sin(90^\\circ - 17^\\circ) = \\cos 17^\\circ$$",
+            "Now simplify the LHS in terms of $17^\\circ$ alone:",
+            "$$\\text{LHS} = \\sec 17^\\circ - \\sin 73^\\circ = \\frac{1}{\\cos 17^\\circ} - \\cos 17^\\circ = \\frac{1 - \\cos^2 17^\\circ}{\\cos 17^\\circ} = \\frac{\\sin^2 17^\\circ}{\\cos 17^\\circ}$$",
+            "Substitute $\\sin 17^\\circ = \\frac{x}{y}$ and $\\cos 17^\\circ = \\frac{\\sqrt{y^2 - x^2}}{y}$:",
+            "$$\\text{LHS} = \\frac{x^2 / y^2}{\\sqrt{y^2 - x^2} / y} = \\frac{x^2}{y^2} \\times \\frac{y}{\\sqrt{y^2 - x^2}} = \\frac{x^2}{y\\sqrt{y^2 - x^2}} = \\text{RHS} \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Proved: $\\sec 17^\\circ - \\sin 73^\\circ = \\frac{x^2}{y\\sqrt{y^2 - x^2}}$.",
+          "pythonCheck": "assert isclose(1/cos(radians(17)) - sin(radians(73)), (sin(radians(17))**2) / sqrt(1 - sin(radians(17))**2))",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Star Madhyamik Q12 complementary classic (Kose Dekhi 24 Q4, often paired against Ch 23 identity in Q12)! Simplify $\\frac{1}{\\cos 17^\\circ} - \\cos 17^\\circ = \\frac{\\sin^2 17^\\circ}{\\cos 17^\\circ}$ BEFORE substituting $x, y$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified numerically at $17^\\circ$ and $73^\\circ$ with $x = \\sin 17^\\circ, y = 1$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q5",
+          "number": "5",
+          "category": "Standard",
+          "question": "Determine the exact values of: (a) $\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\cdots \\tan 89^\\circ$, and (b) $\\cos 1^\\circ \\cdot \\cos 2^\\circ \\cdot \\cos 3^\\circ \\cdots \\cos 90^\\circ$.",
+          "given": "(a) Product of tangents from $1^\\circ$ to $89^\\circ$; (b) Product of cosines from $1^\\circ$ to $90^\\circ$.",
+          "formulaUsed": "$\\tan(90^\\circ - \\theta) = \\cot\\theta \\implies \\tan\\theta \\cdot \\tan(90^\\circ - \\theta) = 1$; $\\tan 45^\\circ = 1$; $\\cos 90^\\circ = 0$.",
+          "steps": [
+            "**Part (a):** Pair each angle $\\theta$ from $1^\\circ$ to $44^\\circ$ with its complement $(90^\\circ - \\theta)$ from $89^\\circ$ down to $46^\\circ$, leaving $\\tan 45^\\circ$ in the middle:",
+            "$$= (\\tan 1^\\circ \\tan 89^\\circ)(\\tan 2^\\circ \\tan 88^\\circ)\\cdots(\\tan 44^\\circ \\tan 46^\\circ) \\cdot \\tan 45^\\circ$$",
+            "For each pair, $\\tan(90^\\circ - k^\\circ) = \\cot k^\\circ$, so $\\tan k^\\circ \\cdot \\tan(90^\\circ - k^\\circ) = \\tan k^\\circ \\cdot \\cot k^\\circ = 1$.",
+            "Since there are $44$ such pairs and $\\tan 45^\\circ = 1$:",
+            "$$= \\underbrace{1 \\times 1 \\times \\cdots \\times 1}_{44\\text{ pairs}} \\times 1 = 1$$",
+            "**Part (b):** In the product $\\cos 1^\\circ \\cdot \\cos 2^\\circ \\cdots \\cos 89^\\circ \\cdot \\cos 90^\\circ$, the last factor is $\\cos 90^\\circ = 0$.",
+            "Multiplying any finite product by $0$ gives $0$."
+          ],
+          "finalAnswer": "(a) $1$; (b) $0$.",
+          "pythonCheck": "assert all(isclose(tan(radians(k))*tan(radians(90-k)), 1.0) for k in range(1, 45)) and isclose(tan(radians(45)), 1.0) and isclose(cos(radians(90)), 0.0, abs_tol=1e-12)",
+          "importance": {
+            "score": 88,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2020",
+              "2023",
+              "2025"
+            ],
+            "agentConsensus": "Must-Do Madhyamik Q4/Q1 telescoping product! Watch Part (b)'s famous board trap: students try pairing cosines and miss that $\\cos 90^\\circ = 0$ immediately annihilates the entire product."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified all 44 complementary tangent pairs equal $1$, $\\tan 45^\\circ = 1$, and $\\cos 90^\\circ = 0$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q6",
+          "number": "6",
+          "category": "Standard",
+          "question": "If $\\sec 4A = \\csc(A - 20^\\circ)$, where $4A$ is a positive acute angle, determine the value of $A$.",
+          "given": "$\\sec 4A = \\csc(A - 20^\\circ)$, with $0^\\circ < 4A < 90^\\circ$.",
+          "formulaUsed": "$\\sec\\theta = \\csc(90^\\circ - \\theta)$.",
+          "steps": [
+            "Convert $\\sec 4A$ into cosecant using the complementary angle identity $\\sec\\theta = \\csc(90^\\circ - \\theta)$:",
+            "$$\\csc(90^\\circ - 4A) = \\csc(A - 20^\\circ)$$",
+            "Since both $(90^\\circ - 4A)$ and $(A - 20^\\circ)$ are acute angles, equate them directly:",
+            "$$90^\\circ - 4A = A - 20^\\circ$$",
+            "Collect like terms:",
+            "$$90^\\circ + 20^\\circ = A + 4A \\implies 5A = 110^\\circ \\implies A = 22^\\circ$$",
+            "Verification: $4A = 88^\\circ$ is indeed a positive acute angle, and $A - 20^\\circ = 2^\\circ = 90^\\circ - 88^\\circ$."
+          ],
+          "finalAnswer": "$A = 22^\\circ$.",
+          "pythonCheck": "assert isclose(1/cos(radians(4*22)), 1/sin(radians(22-20))) and 0 < 4*22 < 90",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2017",
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Extremely high-probability Madhyamik equation from Kose Dekhi 24. Common sign error: moving $-20^\\circ$ across the equals sign as $-20^\\circ$ instead of $+20^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\sec 88^\\circ = \\csc 2^\\circ$ and $4A = 88^\\circ < 90^\\circ$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q7",
+          "number": "7",
+          "category": "Proof",
+          "question": "If $\\angle P + \\angle Q = 90^\\circ$, prove that $\\sqrt{\\frac{\\sin P}{\\cos Q} - \\sin P \\cos Q} = \\cos P$.",
+          "given": "$\\angle P + \\angle Q = 90^\\circ$ (both positive acute angles).",
+          "formulaUsed": "$\\cos Q = \\cos(90^\\circ - P) = \\sin P$ and $1 - \\sin^2 P = \\cos^2 P$.",
+          "steps": [
+            "Since $P + Q = 90^\\circ$, we have $Q = 90^\\circ - P$, so:",
+            "$$\\cos Q = \\cos(90^\\circ - P) = \\sin P$$",
+            "Substitute $\\cos Q = \\sin P$ into the LHS:",
+            "$$\\text{LHS} = \\sqrt{\\frac{\\sin P}{\\sin P} - \\sin P \\cdot \\sin P} = \\sqrt{1 - \\sin^2 P}$$",
+            "Apply the Pythagorean identity $1 - \\sin^2 P = \\cos^2 P$:",
+            "$$= \\sqrt{\\cos^2 P} = \\cos P = \\text{RHS} \\quad (\\text{since } 0^\\circ < P < 90^\\circ \\implies \\cos P > 0)$$"
+          ],
+          "finalAnswer": "Proved: $\\sqrt{\\frac{\\sin P}{\\cos Q} - \\sin P \\cos Q} = \\cos P$.",
+          "pythonCheck": "assert all(isclose(sqrt(sin(p)/cos(pi/2-p) - sin(p)*cos(pi/2-p)), cos(p)) for p in [0.25, 0.7, 1.2])",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Authentic Kose Dekhi 24 Q6 proof combining complementary substitution with $1 - \\sin^2 P = \\cos^2 P$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Numerically checked across $P \\in \\{0.25, 0.7, 1.2\\}\\text{ rad}$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q8",
+          "number": "9",
+          "category": "Proof",
+          "question": "If $A, B, C$ are the three interior angles of $\\triangle ABC$, prove that: (i) $\\sin\\left(\\frac{B + C}{2}\\right) = \\cos\\frac{A}{2}$ and (ii) $\\tan\\left(\\frac{B + C}{2}\\right) = \\cot\\frac{A}{2}$.",
+          "given": "$A, B, C$ are interior angles of $\\triangle ABC$, so $A + B + C = 180^\\circ$.",
+          "formulaUsed": "$\\frac{B+C}{2} = 90^\\circ - \\frac{A}{2}$; $\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\tan(90^\\circ - \\theta) = \\cot\\theta$.",
+          "steps": [
+            "In any triangle $ABC$, the sum of the three interior angles is $180^\\circ$:",
+            "$$A + B + C = 180^\\circ \\implies B + C = 180^\\circ - A$$",
+            "Divide both sides by $2$:",
+            "$$\\frac{B + C}{2} = 90^\\circ - \\frac{A}{2}$$",
+            "**(i)** Take sine on both sides:",
+            "$$\\sin\\left(\\frac{B + C}{2}\\right) = \\sin\\left(90^\\circ - \\frac{A}{2}\\right) = \\cos\\frac{A}{2} \\quad \\text{(Proved)}$$",
+            "**(ii)** Take tangent on both sides:",
+            "$$\\tan\\left(\\frac{B + C}{2}\\right) = \\tan\\left(90^\\circ - \\frac{A}{2}\\right) = \\cot\\frac{A}{2} \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Proved: $\\sin\\left(\\frac{B+C}{2}\\right) = \\cos\\frac{A}{2}$ and $\\tan\\left(\\frac{B+C}{2}\\right) = \\cot\\frac{A}{2}$.",
+          "pythonCheck": "assert isclose(sin(radians((50+70)/2)), cos(radians(60/2))) and isclose(tan(radians((50+70)/2)), 1/tan(radians(60/2)))",
+          "importance": {
+            "score": 91,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "Must-Do WBBSE Kose Dekhi 24 Q9 geometry-trigonometry proof for Q12! Always state '$A + B + C = 180^\\circ$ (angle-sum property of a triangle)' in Step 1 to secure full 3 marks."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Checked on triangle $(A, B, C) = (60^\\circ, 50^\\circ, 70^\\circ)$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q9",
+          "number": "11",
+          "category": "Proof",
+          "question": "If $ABCD$ is a cyclic quadrilateral, prove that: (i) $\\tan\\frac{A}{2} \\cdot \\tan\\frac{C}{2} = 1$ and (ii) $\\sin^2\\frac{A}{2} + \\sin^2\\frac{C}{2} = 1$.",
+          "given": "$ABCD$ is a cyclic quadrilateral, so opposite angles satisfy $A + C = 180^\\circ$.",
+          "formulaUsed": "Opposite angles of a cyclic quadrilateral are supplementary ($A + C = 180^\\circ \\implies \\frac{A}{2} + \\frac{C}{2} = 90^\\circ$).",
+          "steps": [
+            "By the cyclic quadrilateral theorem (Theorem 38), opposite angles are supplementary:",
+            "$$A + C = 180^\\circ$$",
+            "Divide both sides by $2$: $\\frac{A}{2} + \\frac{C}{2} = 90^\\circ \\implies \\frac{C}{2} = 90^\\circ - \\frac{A}{2}$.",
+            "**(i)** Evaluate $\\tan\\frac{A}{2} \\cdot \\tan\\frac{C}{2}$:",
+            "$$\\tan\\frac{A}{2} \\cdot \\tan\\left(90^\\circ - \\frac{A}{2}\\right) = \\tan\\frac{A}{2} \\cdot \\cot\\frac{A}{2} = 1 \\quad \\text{(Proved)}$$",
+            "**(ii)** Evaluate $\\sin^2\\frac{A}{2} + \\sin^2\\frac{C}{2}$:",
+            "$$\\sin^2\\frac{A}{2} + \\sin^2\\left(90^\\circ - \\frac{A}{2}\\right) = \\sin^2\\frac{A}{2} + \\cos^2\\frac{A}{2} = 1 \\quad \\text{(Proved)}$$"
+          ],
+          "finalAnswer": "Proved: $\\tan\\frac{A}{2} \\cdot \\tan\\frac{C}{2} = 1$ and $\\sin^2\\frac{A}{2} + \\sin^2\\frac{C}{2} = 1$.",
+          "pythonCheck": "assert isclose(tan(radians(55))*tan(radians(35)), 1.0) and isclose(sin(radians(55))**2 + sin(radians(35))**2, 1.0)",
+          "importance": {
+            "score": 82,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q12 (3M Trig)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Classic Kose Dekhi 24 Q11 fusing Circle Theorem 38 ($A + C = 180^\\circ$) with complementary trigonometry."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified with cyclic opposite angles $A = 110^\\circ, C = 70^\\circ$ ($\\frac{A}{2} = 55^\\circ, \\frac{C}{2} = 35^\\circ$)."
+          }
+        },
+        {
+          "id": "ch24-ex24-q10",
+          "number": "12(A)(iii)",
+          "category": "MCQ",
+          "question": "**MCQ:** If $\\sin 10\\theta = \\cos 8\\theta$ and $10\\theta$ is a positive acute angle, then the value of $\\tan 9\\theta$ is:\n(a) $\\frac{1}{\\sqrt{3}}$   (b) $1$   (c) $\\sqrt{3}$   (d) $0$",
+          "given": "$\\sin 10\\theta = \\cos 8\\theta$, $0^\\circ < 10\\theta < 90^\\circ$.",
+          "formulaUsed": "$\\cos 8\\theta = \\sin(90^\\circ - 8\\theta)$; $\\tan 45^\\circ = 1$.",
+          "steps": [
+            "Rewrite $\\cos 8\\theta$ as $\\sin(90^\\circ - 8\\theta)$:",
+            "$$\\sin 10\\theta = \\sin(90^\\circ - 8\\theta)$$",
+            "Equate the acute angles: $10\\theta = 90^\\circ - 8\\theta \\implies 18\\theta = 90^\\circ \\implies 9\\theta = 45^\\circ$ (and $\\theta = 5^\\circ$).",
+            "Therefore, $\\tan 9\\theta = \\tan 45^\\circ = 1$, which is option **(b)**."
+          ],
+          "finalAnswer": "**(b)** $1$.",
+          "pythonCheck": "assert isclose(sin(radians(10*5)), cos(radians(8*5))) and isclose(tan(radians(9*5)), 1.0)",
+          "importance": {
+            "score": 79,
+            "tier": "High Priority",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2022",
+              "2024"
+            ],
+            "agentConsensus": "High-yield Madhyamik Q1 MCQ directly from Kose Dekhi 24 Q12(A). Shortcut: $\\sin A = \\cos B \\implies A + B = 90^\\circ \\implies 18\\theta = 90^\\circ \\implies 9\\theta = 45^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\theta = 5^\\circ \\implies \\sin 50^\\circ = \\cos 40^\\circ$ and $\\tan 45^\\circ = 1$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q11",
+          "number": "12(B)-(C)",
+          "category": "Fill in Blanks",
+          "question": "**True/False & Fill in Blanks:** (i) **True/False:** The value of $\\cos^2 20^\\circ + \\cos^2 70^\\circ$ is $1$. (ii) **Fill in the blank:** If $\\tan 2\\theta \\cdot \\tan 3\\theta = 1$ (where $3\\theta$ is acute), then $\\theta = \\underline{\\quad}$.",
+          "given": "(i) $\\cos^2 20^\\circ + \\cos^2 70^\\circ$; (ii) $\\tan 2\\theta \\cdot \\tan 3\\theta = 1$.",
+          "formulaUsed": "$\\cos 70^\\circ = \\sin 20^\\circ$; $\\tan A \\cdot \\tan B = 1 \\implies A + B = 90^\\circ$.",
+          "steps": [
+            "**(i) True/False:** Since $\\cos 70^\\circ = \\cos(90^\\circ - 20^\\circ) = \\sin 20^\\circ$, we get $\\cos^2 20^\\circ + \\sin^2 20^\\circ = 1$. Hence the statement is **True**.",
+            "**(ii) Fill in the blank:** Rewrite $\\tan 2\\theta \\cdot \\tan 3\\theta = 1$ as:",
+            "$$\\tan 2\\theta = \\frac{1}{\\tan 3\\theta} = \\cot 3\\theta = \\tan(90^\\circ - 3\\theta)$$",
+            "Equate the acute angles: $2\\theta = 90^\\circ - 3\\theta \\implies 5\\theta = 90^\\circ \\implies \\theta = 18^\\circ$."
+          ],
+          "finalAnswer": "(i) **True**; (ii) $\\theta = 18^\\circ$.",
+          "pythonCheck": "assert isclose(cos(radians(20))**2 + cos(radians(70))**2, 1.0) and isclose(tan(radians(36))*tan(radians(54)), 1.0)",
+          "importance": {
+            "score": 71,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Must-know 1M shortcut for Q2–Q3: for acute angles, $\\tan A \\tan B = 1 \\iff A + B = 90^\\circ$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\cos^2 20^\\circ + \\cos^2 70^\\circ = 1$ and $\\tan 36^\\circ \\tan 54^\\circ = 1$."
+          }
+        },
+        {
+          "id": "ch24-ex24-q12",
+          "number": "13(ii)",
+          "category": "Short Answer (VSA)",
+          "question": "**VSA (2M):** If $\\tan 35^\\circ \\cdot \\tan 55^\\circ = \\sin\\theta$, find the least positive value of $\\theta$.",
+          "given": "$\\tan 35^\\circ \\cdot \\tan 55^\\circ = \\sin\\theta$.",
+          "formulaUsed": "$\\tan(90^\\circ - \\alpha) = \\cot\\alpha$, $\\tan\\alpha \\cot\\alpha = 1$, and $\\sin 90^\\circ = 1$.",
+          "steps": [
+            "Notice $55^\\circ = 90^\\circ - 35^\\circ$, so $\\tan 55^\\circ = \\tan(90^\\circ - 35^\\circ) = \\cot 35^\\circ$.",
+            "Simplify the left-hand side:",
+            "$$\\tan 35^\\circ \\cdot \\tan 55^\\circ = \\tan 35^\\circ \\cdot \\cot 35^\\circ = 1$$",
+            "Thus $\\sin\\theta = 1 = \\sin 90^\\circ$, giving the least positive angle $\\theta = 90^\\circ$."
+          ],
+          "finalAnswer": "$\\theta = 90^\\circ$.",
+          "pythonCheck": "assert isclose(tan(radians(35))*tan(radians(55)), sin(radians(90)))",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2024"
+            ],
+            "agentConsensus": "Clean 2-mark VSA from Kose Dekhi 24 Q13 linking complementary tangent products with standard angle $\\sin 90^\\circ = 1$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified $\\tan 35^\\circ \\tan 55^\\circ = 1 = \\sin 90^\\circ$."
+          }
+        }
+      ]
+    }
+  ]
+}

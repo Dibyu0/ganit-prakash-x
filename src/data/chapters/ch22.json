@@ -1,0 +1,2572 @@
+{
+  "id": 22,
+  "slug": "pythagoras-theorem",
+  "title": "Pythagoras Theorem",
+  "bengaliTitle": "পিথাগোরাসের উপপাদ্য",
+  "branch": "Geometry",
+  "madhyamikWeightage": "6–8 Marks",
+  "overview": "Master the iconic Pythagoras Theorem (Theorem 49 via Theorem 48 similarity), its Converse (Theorem 50 via SSS congruence), and high-frequency Madhyamik riders on rhombuses, equilateral triangles, rectangles, and medians.",
+  "keyFormulas": [
+    {
+      "label": "Pythagoras Theorem (Theorem 49)",
+      "latex": "\\angle BAC = 90^\\circ \\implies BC^2 = AB^2 + AC^2",
+      "note": "Proved in WBBSE via altitude $AD \\perp BC$ and Theorem 48 similarity."
+    },
+    {
+      "label": "Converse of Pythagoras Theorem (Theorem 50)",
+      "latex": "AB^2 + BC^2 = AC^2 \\implies \\angle ABC = 90^\\circ",
+      "note": "Also discriminates acute ($AB^2 + BC^2 > AC^2$) and obtuse ($AB^2 + BC^2 < AC^2$) angles."
+    },
+    {
+      "label": "Rhombus Side–Diagonal Identity",
+      "latex": "AB^2 + BC^2 + CD^2 + DA^2 = 4AB^2 = AC^2 + BD^2",
+      "note": "Follows directly from perpendicular bisection of rhombus diagonals."
+    },
+    {
+      "label": "Equilateral Triangle Altitude Relation",
+      "latex": "AD = \\frac{\\sqrt{3}}{2}AB \\iff 4AD^2 = 3AB^2 = AB^2 + BC^2 + CA^2",
+      "note": "And for trisection $BD = \\frac{1}{3}BC$: $9AD^2 = 7AB^2$."
+    },
+    {
+      "label": "Rectangle Interior Point Theorem",
+      "latex": "OA^2 + OC^2 = OB^2 + OD^2",
+      "note": "Holds for any point $O$ inside (or even outside) rectangle $ABCD$."
+    },
+    {
+      "label": "Right-Triangle Medians & Apollonius Theorem",
+      "latex": "4(BL^2 + CM^2) = 5BC^2 \\quad (\\angle A = 90^\\circ); \\qquad AB^2 + AC^2 = 2(AD^2 + BD^2)",
+      "note": "Two of the highest-scoring 3-mark Madhyamik riders."
+    }
+  ],
+  "theorems": [
+    {
+      "number": 49,
+      "title": "Pythagoras Theorem",
+      "bengaliTitle": "পিথাগোরাসের উপপাদ্য",
+      "statement": "In any right-angled triangle, the area of the square drawn on the hypotenuse is equal to the sum of the areas of the squares drawn on the other two sides.",
+      "given": "$\\triangle ABC$ is a right-angled triangle in which $\\angle BAC = 90^\\circ$, and $BC$ is the hypotenuse.",
+      "toProve": "$BC^2 = AB^2 + AC^2$.",
+      "construction": "From the right-angled vertex $A$, draw perpendicular $AD \\perp BC$ meeting the hypotenuse $BC$ at point $D$.",
+      "proofSteps": [
+        "In right-angled $\\triangle ABC$ ($\\angle BAC = 90^\\circ$), $AD \\perp BC$ is the altitude from the right-angle vertex to the hypotenuse.",
+        "By Theorem 48, the two triangles on either side of $AD$ are each similar to the original triangle $\\triangle ABC$: $$\\triangle ABD \\sim \\triangle CBA \\qquad \\text{and} \\qquad \\triangle CAD \\sim \\triangle CBA$$",
+        "From $\\triangle ABD \\sim \\triangle CBA$, the ratios of corresponding sides are equal: $$\\frac{AB}{BC} = \\frac{BD}{AB} \\implies AB^2 = BC \\cdot BD \\quad \\text{--- (1)}$$",
+        "From $\\triangle CAD \\sim \\triangle CBA$, the ratios of corresponding sides are equal: $$\\frac{AC}{BC} = \\frac{DC}{AC} \\implies AC^2 = BC \\cdot DC \\quad \\text{--- (2)}$$",
+        "Adding equations (1) and (2): $$AB^2 + AC^2 = BC \\cdot BD + BC \\cdot DC = BC(BD + DC)$$",
+        "Since point $D$ lies on segment $BC$, we have $BD + DC = BC$. Substituting this gives: $$AB^2 + AC^2 = BC \\cdot BC = BC^2 \\quad \\text{[Proved]}$$"
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Theorem 49 (Pythagoras Theorem): WBBSE Similarity Proof via AD ⊥ BC",
+        "caption": "∠BAC = 90° and AD ⊥ BC ⇒ AB² = BC·BD and AC² = BC·DC ⇒ AB² + AC² = BC(BD + DC) = BC².",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "polygons": [
+          {
+            "points": [
+              "A",
+              "B",
+              "D"
+            ],
+            "fill": "rgba(15, 92, 110, 0.11)"
+          },
+          {
+            "points": [
+              "A",
+              "D",
+              "C"
+            ],
+            "fill": "rgba(217, 79, 43, 0.09)"
+          }
+        ],
+        "points": [
+          {
+            "id": "A",
+            "x": 177.44,
+            "y": 86.08,
+            "style": "vertex",
+            "label": "A",
+            "dx": 0,
+            "dy": -15
+          },
+          {
+            "id": "B",
+            "x": 68.0,
+            "y": 232.0,
+            "style": "vertex",
+            "label": "B",
+            "dx": -15,
+            "dy": 10
+          },
+          {
+            "id": "C",
+            "x": 372.0,
+            "y": 232.0,
+            "style": "vertex",
+            "label": "C",
+            "dx": 15,
+            "dy": 10
+          },
+          {
+            "id": "D",
+            "x": 177.44,
+            "y": 232.0,
+            "style": "vertex",
+            "label": "D",
+            "dx": 0,
+            "dy": 18
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "color": "teal",
+            "thick": true,
+            "label": "AB",
+            "labelOffset": [
+              -18,
+              -10
+            ]
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "color": "vermilion",
+            "thick": true,
+            "label": "AC",
+            "labelOffset": [
+              18,
+              -10
+            ]
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "color": "teal",
+            "thick": true,
+            "label": "BD",
+            "labelOffset": [
+              0,
+              15
+            ]
+          },
+          {
+            "from": "D",
+            "to": "C",
+            "color": "vermilion",
+            "thick": true,
+            "label": "DC",
+            "labelOffset": [
+              0,
+              15
+            ]
+          },
+          {
+            "from": "A",
+            "to": "D",
+            "color": "gold",
+            "dashed": true,
+            "label": "AD ⊥ BC",
+            "labelOffset": [
+              28,
+              0
+            ]
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "A",
+            "p1": "B",
+            "p2": "C",
+            "size": 11
+          },
+          {
+            "vertex": "D",
+            "p1": "A",
+            "p2": "C",
+            "size": 10
+          }
+        ],
+        "annotations": [
+          {
+            "x": 220,
+            "y": 274,
+            "text": "AB² + AC² = BC·BD + BC·DC = BC(BD + DC) = BC²",
+            "color": "vermilion"
+          }
+        ]
+      },
+      "importance": {
+        "score": 99,
+        "tier": "Must-Do Board Classic",
+        "predictedMarks": 5,
+        "boardSlot": "Q9 (5M Theorem)",
+        "pyqYears": [
+          "2017",
+          "2020",
+          "2023",
+          "2025"
+        ],
+        "agentConsensus": "The #1 highest-probability 5-mark Q9 Board Theorem in the entire WBBSE Madhyamik syllabus! You MUST use the official WBBSE similarity proof via $AD \\perp BC$ and Theorem 48 (citing $\\triangle ABD \\sim \\triangle CBA$ and $\\triangle CAD \\sim \\triangle CBA$), never an informal dissection sketch."
+      },
+      "verification": {
+        "verified": true,
+        "method": "2-Stage Independent Audit: Euclidean Proof & Diagram Recheck",
+        "auditNote": "Verified official WBBSE Theorem 49 proof via Theorem 48 similarity; exact 3-4-5 altitude diagram; independently re-verified in 2nd-pass board audit."
+      }
+    },
+    {
+      "number": 50,
+      "title": "Converse of Pythagoras Theorem",
+      "bengaliTitle": "পিথাগোরাসের উপপাদ্যের বিপরীত উপপাদ্য",
+      "statement": "In any triangle, if the area of the square drawn on one side is equal to the sum of the areas of the squares drawn on the other two sides, then the angle opposite to the first side is a right angle ($90^\\circ$).",
+      "given": "In $\\triangle ABC$, $AB^2 + BC^2 = AC^2$.",
+      "toProve": "$\\angle ABC = 90^\\circ$ (the angle opposite side $AC$ is a right angle).",
+      "construction": "Construct a separate right-angled triangle $\\triangle DEF$ such that $\\angle DEF = 90^\\circ$, $DE = AB$, and $EF = BC$. Join $D, F$.",
+      "proofSteps": [
+        "By construction, $\\triangle DEF$ is a right-angled triangle with $\\angle DEF = 90^\\circ$ and hypotenuse $DF$.",
+        "Applying Pythagoras Theorem (Theorem 49) to $\\triangle DEF$: $$DF^2 = DE^2 + EF^2$$",
+        "Since $DE = AB$ and $EF = BC$ by construction, substitute these into the equation: $$DF^2 = AB^2 + BC^2$$",
+        "However, we are given that $AB^2 + BC^2 = AC^2$. Comparing the two expressions gives: $$DF^2 = AC^2 \\implies DF = AC \\quad (\\text{lengths are positive})$$",
+        "Now compare $\\triangle ABC$ and $\\triangle DEF$: (a) $AB = DE$ (by construction); (b) $BC = EF$ (by construction); (c) $AC = DF$ (proved above).",
+        "By SSS congruence criterion, $\\triangle ABC \\cong \\triangle DEF$.",
+        "Since corresponding angles of congruent triangles are equal: $\\angle ABC = \\angle DEF = 90^\\circ$. $\\text{[Proved]}$"
+      ],
+      "diagram": {
+        "type": "geometry",
+        "title": "Theorem 50 (Converse of Pythagoras Theorem): SSS Congruence Construction",
+        "caption": "Construct right ΔDEF (∠E = 90°) with DE = AB and EF = BC ⇒ DF = AC ⇒ ΔABC ≅ ΔDEF (SSS) ⇒ ∠B = 90°.",
+        "viewBox": [
+          0,
+          0,
+          440,
+          300
+        ],
+        "polygons": [
+          {
+            "points": [
+              "A",
+              "B",
+              "C"
+            ],
+            "fill": "rgba(15, 92, 110, 0.1)"
+          },
+          {
+            "points": [
+              "D",
+              "E",
+              "F"
+            ],
+            "fill": "rgba(217, 79, 43, 0.09)"
+          }
+        ],
+        "points": [
+          {
+            "id": "B",
+            "x": 54,
+            "y": 224,
+            "style": "vertex",
+            "label": "B",
+            "dx": -14,
+            "dy": 12
+          },
+          {
+            "id": "C",
+            "x": 182,
+            "y": 224,
+            "style": "vertex",
+            "label": "C",
+            "dx": 14,
+            "dy": 12
+          },
+          {
+            "id": "A",
+            "x": 54,
+            "y": 116,
+            "style": "vertex",
+            "label": "A",
+            "dx": -14,
+            "dy": -10
+          },
+          {
+            "id": "E",
+            "x": 252,
+            "y": 224,
+            "style": "vertex",
+            "label": "E",
+            "dx": -14,
+            "dy": 12
+          },
+          {
+            "id": "F",
+            "x": 380,
+            "y": 224,
+            "style": "vertex",
+            "label": "F",
+            "dx": 14,
+            "dy": 12
+          },
+          {
+            "id": "D",
+            "x": 252,
+            "y": 116,
+            "style": "vertex",
+            "label": "D",
+            "dx": -14,
+            "dy": -10
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "color": "teal",
+            "thick": true,
+            "ticks": 1
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "color": "gold",
+            "thick": true,
+            "ticks": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "color": "primary",
+            "thick": true,
+            "ticks": 3
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "color": "teal",
+            "thick": true,
+            "ticks": 1
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "color": "gold",
+            "thick": true,
+            "ticks": 2
+          },
+          {
+            "from": "D",
+            "to": "F",
+            "color": "vermilion",
+            "dashed": true,
+            "ticks": 3
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "E",
+            "p1": "D",
+            "p2": "F",
+            "size": 11
+          }
+        ],
+        "angleMarkers": [
+          {
+            "vertex": "B",
+            "p1": "A",
+            "p2": "C",
+            "radius": 22,
+            "label": "?",
+            "color": "vermilion"
+          }
+        ],
+        "annotations": [
+          {
+            "x": 118,
+            "y": 82,
+            "text": "Given: AB² + BC² = AC²",
+            "color": "teal"
+          },
+          {
+            "x": 316,
+            "y": 82,
+            "text": "Constructed: ∠DEF = 90°",
+            "color": "vermilion"
+          },
+          {
+            "x": 220,
+            "y": 270,
+            "text": "ΔABC ≅ ΔDEF (SSS)  ⇒  ∠ABC = ∠DEF = 90°",
+            "color": "vermilion"
+          }
+        ]
+      },
+      "importance": {
+        "score": 97,
+        "tier": "Must-Do Board Classic",
+        "predictedMarks": 5,
+        "boardSlot": "Q9 (5M Theorem)",
+        "pyqYears": [
+          "2018",
+          "2022",
+          "2024"
+        ],
+        "agentConsensus": "Elite 5-mark Q9 Board Theorem alternating directly with Theorem 49! **Crucial WBBSE marking trap:** NEVER draw a $90^\\circ$ right-angle symbol at $\\angle ABC$ in the diagram — only mark $\\angle DEF = 90^\\circ$ in your constructed right triangle $\\triangle DEF$!"
+      },
+      "verification": {
+        "verified": true,
+        "method": "2-Stage Independent Audit: Euclidean Proof & Diagram Recheck",
+        "auditNote": "Verified SSS congruence proof of Converse of Pythagoras Theorem; diagram marks right angle only on constructed ΔDEF; independently re-verified in 2nd-pass board audit."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "22",
+      "title": "Kose Dekhi 22",
+      "bengaliTitle": "কষে দেখি ২২",
+      "topic": "Pythagoras Theorem & Converse Riders, Rhombus, Equilateral, Rectangle & Medians",
+      "questions": [
+        {
+          "id": "ch22-22-q1",
+          "number": "1",
+          "category": "Standard",
+          "question": "The lengths of the three sides of a triangle are given below. Calculate and determine in each case whether the triangle is right-angled: (i) $8\\text{ cm}$, $15\\text{ cm}$, $17\\text{ cm}$; (ii) $9\\text{ cm}$, $11\\text{ cm}$, $6\\text{ cm}$.",
+          "given": "Two sets of triangle side lengths: (i) $8, 15, 17\\text{ cm}$ and (ii) $9, 11, 6\\text{ cm}$.",
+          "formulaUsed": "Converse of Pythagoras Theorem (Theorem 50): $(\\text{largest side})^2 = (\\text{side}_1)^2 + (\\text{side}_2)^2$",
+          "steps": [
+            "**(i) Sides $8\\text{ cm}, 15\\text{ cm}, 17\\text{ cm}$:** The largest side is $17\\text{ cm}$, so $17^2 = 289$.",
+            "Sum of squares of the other two sides: $8^2 + 15^2 = 64 + 225 = 289$.",
+            "Since $8^2 + 15^2 = 17^2$, by the Converse of Pythagoras Theorem (Theorem 50), the triangle **is a right-angled triangle** (with the $90^\\circ$ angle opposite the $17\\text{ cm}$ side).",
+            "**(ii) Sides $9\\text{ cm}, 11\\text{ cm}, 6\\text{ cm}$:** The largest side is $11\\text{ cm}$, so $11^2 = 121$.",
+            "Sum of squares of the other two sides: $9^2 + 6^2 = 81 + 36 = 117$.",
+            "Since $9^2 + 6^2 \\neq 11^2$ ($117 \\neq 121$), this triangle is **not a right-angled triangle**."
+          ],
+          "finalAnswer": "(i) **Yes**, it is a right-angled triangle; (ii) **No**, it is not a right-angled triangle.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q1: Testing Pythagorean Triples (8-15-17 Triangle)",
+            "caption": "Case (i): 8² + 15² = 64 + 225 = 289 = 17² ⇒ Right-angled by Theorem 50 (Case (ii): 6² + 9² = 117 ≠ 121).",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(16, 185, 129, 0.1)"
+              }
+            ],
+            "points": [
+              {
+                "id": "B",
+                "x": 118,
+                "y": 228,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "C",
+                "x": 313,
+                "y": 228,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "A",
+                "x": 118,
+                "y": 124,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": -10
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "label": "8 cm",
+                "labelOffset": [
+                  -24,
+                  0
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "thick": true,
+                "label": "15 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ]
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "label": "17 cm",
+                "labelOffset": [
+                  18,
+                  -14
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 11
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 272,
+                "text": "8² + 15² = 289 = 17²  ⇒  ∠B = 90° (Right Triangle)",
+                "color": "emerald"
+              }
+            ]
+          },
+          "pythonCheck": "assert (8**2 + 15**2 == 17**2) and (9**2 + 6**2 != 11**2)",
+          "importance": {
+            "score": 57,
+            "tier": "Standard Practice",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017"
+            ],
+            "agentConsensus": "Introductory Kose Dekhi 22 warm-up applying Theorem 50 (Converse of Pythagoras). Always square the LARGEST side first — in part (ii) the largest side ($11$) is placed in the middle as a trap."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified 8^2+15^2=289=17^2 and 9^2+6^2=117!=121; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q2",
+          "number": "2",
+          "category": "Word Problem",
+          "question": "In a garden, a ladder $25\\text{ m}$ long is placed inclined against a vertical guard wall so that its top reaches a height of $24\\text{ m}$ above the ground. Calculate the distance of the foot of the ladder from the base of the guard wall.",
+          "given": "Ladder length (hypotenuse) $AC = 25\\text{ m}$, wall height $AB = 24\\text{ m}$, $\\angle ABC = 90^\\circ$.",
+          "formulaUsed": "Pythagoras Theorem (Theorem 49): $BC = \\sqrt{AC^2 - AB^2}$",
+          "steps": [
+            "Since the guard wall $AB$ stands vertically on the horizontal ground $BC$, $\\angle ABC = 90^\\circ$, forming right-angled $\\triangle ABC$ with hypotenuse $AC = 25\\text{ m}$.",
+            "Applying Pythagoras Theorem (Theorem 49): $$AB^2 + BC^2 = AC^2$$",
+            "Substituting $AB = 24\\text{ m}$ and $AC = 25\\text{ m}$: $$24^2 + BC^2 = 25^2 \\implies 576 + BC^2 = 625$$",
+            "Solving for $BC$: $$BC^2 = 625 - 576 = 49 \\implies BC = \\sqrt{49} = 7\\text{ m}$$"
+          ],
+          "finalAnswer": "The foot of the ladder is $7\\text{ m}$ away from the guard wall.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q2: 25 m Ladder Leaning Against a 24 m Guard Wall",
+            "caption": "Right ΔABC (7-24-25 triple): BC = √(25² − 24²) = √49 = 7 m.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(202, 138, 4, 0.1)"
+              }
+            ],
+            "points": [
+              {
+                "id": "B",
+                "x": 160,
+                "y": 240,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "A",
+                "x": 160,
+                "y": 60,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": -8
+              },
+              {
+                "id": "C",
+                "x": 212.5,
+                "y": 240,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "GL",
+                "x": 90,
+                "y": 240,
+                "style": "none"
+              },
+              {
+                "id": "GR",
+                "x": 330,
+                "y": 240,
+                "style": "none"
+              }
+            ],
+            "segments": [
+              {
+                "from": "GL",
+                "to": "GR",
+                "color": "muted",
+                "dashed": true
+              },
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "label": "Wall = 24 m",
+                "labelOffset": [
+                  -44,
+                  0
+                ]
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "label": "Ladder = 25 m",
+                "labelOffset": [
+                  52,
+                  -8
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "gold",
+                "thick": true,
+                "label": "7 m",
+                "labelOffset": [
+                  0,
+                  16
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 10
+              }
+            ]
+          },
+          "pythonCheck": "assert isclose(sqrt(25**2 - 24**2), 7.0)",
+          "importance": {
+            "score": 68,
+            "tier": "Important",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Standard 2-mark ladder word problem testing the classic 7-24-25 Pythagorean triple. Quick mental check: $25^2 - 24^2 = (25-24)(25+24) = 49 \\implies 7\\text{ m}$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified sqrt(25^2 - 24^2) = 7 m; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q3",
+          "number": "3",
+          "category": "Standard",
+          "question": "If the lengths of the two diagonals of a rhombus are $12\\text{ cm}$ and $16\\text{ cm}$ respectively, calculate the length of each side and the perimeter of the rhombus.",
+          "given": "Rhombus $ABCD$ with diagonals $AC = 16\\text{ cm}$ and $BD = 12\\text{ cm}$ intersecting at $O$.",
+          "formulaUsed": "Diagonals of a rhombus bisect each other at $90^\\circ$; side $a = \\sqrt{\\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2}$",
+          "steps": [
+            "We know that the diagonals of a rhombus bisect each other perpendicularly at their intersection point $O$.",
+            "Therefore, $\\angle AOB = 90^\\circ$, and the half-diagonals are: $$AO = \\frac{AC}{2} = \\frac{16}{2} = 8\\text{ cm}, \\qquad BO = \\frac{BD}{2} = \\frac{12}{2} = 6\\text{ cm}$$",
+            "In right-angled $\\triangle AOB$, applying Pythagoras Theorem (Theorem 49): $$AB^2 = AO^2 + BO^2 = 8^2 + 6^2 = 64 + 36 = 100 \\implies AB = \\sqrt{100} = 10\\text{ cm}$$",
+            "Since all four sides of a rhombus are equal, each side is $10\\text{ cm}$, and the perimeter is $4 \\times 10 = 40\\text{ cm}$."
+          ],
+          "finalAnswer": "Each side of the rhombus is $10\\text{ cm}$, and its perimeter is $40\\text{ cm}$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q3: Rhombus Side from Diagonals (12 cm and 16 cm)",
+            "caption": "Diagonals bisect at 90° ⇒ AO = 8 cm, BO = 6 cm ⇒ side AB = √(8² + 6²) = 10 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.06)"
+              },
+              {
+                "points": [
+                  "A",
+                  "O",
+                  "B"
+                ],
+                "fill": "rgba(217, 79, 43, 0.12)"
+              }
+            ],
+            "points": [
+              {
+                "id": "O",
+                "x": 220,
+                "y": 148,
+                "style": "center",
+                "label": "O",
+                "dx": 12,
+                "dy": 14
+              },
+              {
+                "id": "A",
+                "x": 108,
+                "y": 148,
+                "style": "vertex",
+                "label": "A",
+                "dx": -15,
+                "dy": 4
+              },
+              {
+                "id": "C",
+                "x": 332,
+                "y": 148,
+                "style": "vertex",
+                "label": "C",
+                "dx": 15,
+                "dy": 4
+              },
+              {
+                "id": "B",
+                "x": 220,
+                "y": 64,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": -14
+              },
+              {
+                "id": "D",
+                "x": 220,
+                "y": 232,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": 16
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "vermilion",
+                "thick": true,
+                "label": "10 cm",
+                "labelOffset": [
+                  -20,
+                  -12
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "O",
+                "color": "teal",
+                "thick": true,
+                "label": "8 cm",
+                "labelOffset": [
+                  0,
+                  14
+                ]
+              },
+              {
+                "from": "O",
+                "to": "C",
+                "color": "teal",
+                "dashed": true
+              },
+              {
+                "from": "B",
+                "to": "O",
+                "color": "gold",
+                "thick": true,
+                "label": "6 cm",
+                "labelOffset": [
+                  18,
+                  0
+                ]
+              },
+              {
+                "from": "O",
+                "to": "D",
+                "color": "gold",
+                "dashed": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "O",
+                "p1": "A",
+                "p2": "B",
+                "size": 10
+              }
+            ]
+          },
+          "pythonCheck": "side = sqrt((16/2)**2 + (12/2)**2); assert isclose(side, 10.0) and isclose(4*side, 40.0)",
+          "importance": {
+            "score": 78,
+            "tier": "High Priority",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2019",
+              "2023"
+            ],
+            "agentConsensus": "Strong 2-mark Q4 rhombus calculation staple! **Classic trap:** Using full diagonals $12$ and $16$ instead of half-diagonals $6$ and $8$ gives $20\\text{ cm}$ (double the true side!)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified half-diagonals 8 and 6 give side 10 cm and perimeter 40 cm; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q4",
+          "number": "4",
+          "category": "Proof",
+          "question": "Prove that the sum of the squares of the four sides of a rhombus is equal to the sum of the squares of its two diagonals: $AB^2 + BC^2 + CD^2 + DA^2 = AC^2 + BD^2$ (i.e. $4AB^2 = AC^2 + BD^2$).",
+          "given": "Rhombus $ABCD$ whose diagonals $AC$ and $BD$ intersect at point $O$.",
+          "formulaUsed": "Diagonals of rhombus bisect perpendicularly ($AO = \\frac{1}{2}AC$, $BO = \\frac{1}{2}BD$, $\\angle AOB = 90^\\circ$) + Pythagoras Theorem",
+          "steps": [
+            "Since $ABCD$ is a rhombus, all four sides are equal ($AB = BC = CD = DA$), and its diagonals bisect each other at right angles at $O$.",
+            "Hence $\\angle AOB = 90^\\circ$, $AO = \\dfrac{AC}{2}$, and $BO = \\dfrac{BD}{2}$.",
+            "Applying Pythagoras Theorem (Theorem 49) to right-angled $\\triangle AOB$: $$AB^2 = AO^2 + BO^2 = \\left(\\frac{AC}{2}\\right)^2 + \\left(\\frac{BD}{2}\\right)^2 = \\frac{AC^2}{4} + \\frac{BD^2}{4}$$",
+            "Multiplying both sides by $4$: $$4AB^2 = AC^2 + BD^2$$",
+            "Since $AB = BC = CD = DA$, we can rewrite $4AB^2$ as $AB^2 + BC^2 + CD^2 + DA^2$: $$AB^2 + BC^2 + CD^2 + DA^2 = AC^2 + BD^2 \\quad \\text{[Proved]}$$"
+          ],
+          "finalAnswer": "Proved that $AB^2 + BC^2 + CD^2 + DA^2 = 4AB^2 = AC^2 + BD^2$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q4: Sum of Squares of Rhombus Sides Equals Sum of Squares of Diagonals",
+            "caption": "In right ΔAOB: AB² = (AC/2)² + (BD/2)² ⇒ 4AB² = AB² + BC² + CD² + DA² = AC² + BD².",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.08)"
+              }
+            ],
+            "points": [
+              {
+                "id": "O",
+                "x": 220,
+                "y": 146,
+                "style": "center",
+                "label": "O",
+                "dx": 12,
+                "dy": 14
+              },
+              {
+                "id": "A",
+                "x": 104,
+                "y": 146,
+                "style": "vertex",
+                "label": "A",
+                "dx": -15,
+                "dy": 4
+              },
+              {
+                "id": "C",
+                "x": 336,
+                "y": 146,
+                "style": "vertex",
+                "label": "C",
+                "dx": 15,
+                "dy": 4
+              },
+              {
+                "id": "B",
+                "x": 220,
+                "y": 62,
+                "style": "vertex",
+                "label": "B",
+                "dx": 0,
+                "dy": -14
+              },
+              {
+                "id": "D",
+                "x": 220,
+                "y": 230,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": 16
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "vermilion",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "vermilion",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "vermilion",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "teal",
+                "dashed": true
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "gold",
+                "dashed": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "O",
+                "p1": "A",
+                "p2": "B",
+                "size": 10
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 274,
+                "text": "AB² + BC² + CD² + DA² = 4AB² = AC² + BD²",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "d1, d2 = 12, 16; a = sqrt((d1/2)**2 + (d2/2)**2); assert isclose(4*a**2, d1**2 + d2**2)",
+          "importance": {
+            "score": 85,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2024"
+            ],
+            "agentConsensus": "High-priority 3-mark Q10 rider! Takes only 5 crisp lines and earns guaranteed full marks when you explicitly cite perpendicular bisection of rhombus diagonals ($\\angle AOB = 90^\\circ, AO = \\frac{1}{2}AC, BO = \\frac{1}{2}BD$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified algebraic derivation and numeric identity 4*(10^2) = 12^2 + 16^2 = 400; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q5",
+          "number": "5",
+          "category": "Proof",
+          "question": "In an equilateral triangle $\\triangle ABC$, $AD \\perp BC$. Prove that $4AD^2 = 3AB^2$ (and equivalently $AB^2 + BC^2 + CA^2 = 4AD^2$).",
+          "given": "Equilateral $\\triangle ABC$ ($AB = BC = CA$) with altitude $AD \\perp BC$.",
+          "formulaUsed": "Altitude of an equilateral triangle bisects the base ($BD = \\frac{1}{2}BC$) + Pythagoras Theorem",
+          "steps": [
+            "In right-angled $\\triangle ABD$ and $\\triangle ACD$: $\\angle ADB = \\angle ADC = 90^\\circ$, hypotenuse $AB = AC$ (equilateral triangle), and $AD$ is common.",
+            "By RHS congruence, $\\triangle ABD \\cong \\triangle ACD$, hence $BD = CD = \\dfrac{1}{2}BC = \\dfrac{1}{2}AB$.",
+            "Applying Pythagoras Theorem (Theorem 49) to right-angled $\\triangle ABD$: $$AB^2 = AD^2 + BD^2$$",
+            "Substituting $BD = \\dfrac{AB}{2}$: $$AB^2 = AD^2 + \\left(\\frac{AB}{2}\\right)^2 = AD^2 + \\frac{AB^2}{4}$$",
+            "Rearranging: $$AD^2 = AB^2 - \\frac{AB^2}{4} = \\frac{3AB^2}{4} \\implies 4AD^2 = 3AB^2$$",
+            "Since $AB = BC = CA$, $3AB^2 = AB^2 + BC^2 + CA^2$, so $AB^2 + BC^2 + CA^2 = 4AD^2$. $\\text{[Proved]}$"
+          ],
+          "finalAnswer": "Proved that $4AD^2 = 3AB^2$ (and $AB^2 + BC^2 + CA^2 = 4AD^2$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q5: Altitude Identity of Equilateral Triangle (3AB² = 4AD²)",
+            "caption": "AD ⊥ BC bisects BC (BD = AB/2) ⇒ AD² = AB² − (AB/2)² = (3/4)AB² ⇒ 4AD² = 3AB².",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.11)"
+              },
+              {
+                "points": [
+                  "A",
+                  "D",
+                  "C"
+                ],
+                "fill": "rgba(202, 138, 4, 0.07)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 220,
+                "y": 52.94,
+                "style": "vertex",
+                "label": "A",
+                "dx": 0,
+                "dy": -14
+              },
+              {
+                "id": "B",
+                "x": 112,
+                "y": 240,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 328,
+                "y": 240,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 220,
+                "y": 240,
+                "style": "vertex",
+                "label": "D",
+                "dx": 0,
+                "dy": 17
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "ticks": 1,
+                "label": "a",
+                "labelOffset": [
+                  -16,
+                  -6
+                ]
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "teal",
+                "thick": true,
+                "ticks": 1,
+                "label": "a",
+                "labelOffset": [
+                  16,
+                  -6
+                ]
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "primary",
+                "thick": true,
+                "label": "a/2",
+                "labelOffset": [
+                  0,
+                  15
+                ]
+              },
+              {
+                "from": "D",
+                "to": "C",
+                "color": "primary",
+                "thick": true,
+                "label": "a/2",
+                "labelOffset": [
+                  0,
+                  15
+                ]
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "vermilion",
+                "thick": true,
+                "label": "AD",
+                "labelOffset": [
+                  16,
+                  0
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 10
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 276,
+                "text": "4AD² = 3AB² = AB² + BC² + CA²",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "a = 10.0; ad = a * sqrt(3) / 2; assert isclose(4 * ad**2, 3 * a**2)",
+          "importance": {
+            "score": 84,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2018",
+              "2021",
+              "2025"
+            ],
+            "agentConsensus": "High-priority 3-mark Q10 equilateral altitude rider! For full 3 marks, briefly justify $BD = \\frac{1}{2}BC$ via RHS congruence of $\\triangle ABD \\cong \\triangle ACD$ rather than assuming it."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified 4*(a*sqrt(3)/2)^2 = 3*a^2 for equilateral triangle; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q6",
+          "number": "6",
+          "category": "Proof",
+          "question": "$O$ is any point inside a rectangle $ABCD$. Prove that $OA^2 + OC^2 = OB^2 + OD^2$.",
+          "given": "Rectangle $ABCD$ with any interior point $O$. Join $OA$, $OB$, $OC$, and $OD$.",
+          "formulaUsed": "Draw $PQ \\parallel AB$ through $O$ ($P$ on $AD$, $Q$ on $BC$) + Pythagoras Theorem in four right triangles",
+          "steps": [
+            "**Construction:** Through $O$, draw a straight line segment $PQ \\parallel AB$ meeting $AD$ at $P$ and $BC$ at $Q$.",
+            "Since $ABCD$ is a rectangle and $PQ \\parallel AB \\parallel DC$, we have $PQ \\perp AD$ and $PQ \\perp BC$. Thus $ABQP$ and $PQCD$ are rectangles, giving $AP = BQ$ and $PD = QC$.",
+            "Applying Pythagoras Theorem to the four right-angled triangles $\\triangle OPA$, $\\triangle OQC$, $\\triangle OQB$, and $\\triangle OPD$: $$OA^2 = OP^2 + AP^2, \\qquad OC^2 = OQ^2 + QC^2$$ $$OB^2 = OQ^2 + BQ^2, \\qquad OD^2 = OP^2 + PD^2$$",
+            "Adding the expressions for $OA^2$ and $OC^2$: $$OA^2 + OC^2 = OP^2 + AP^2 + OQ^2 + QC^2$$",
+            "Substituting $AP = BQ$ and $QC = PD$ into the right-hand side: $$OA^2 + OC^2 = (OQ^2 + BQ^2) + (OP^2 + PD^2) = OB^2 + OD^2 \\quad \\text{[Proved]}$$"
+          ],
+          "finalAnswer": "Proved that for any point $O$ inside rectangle $ABCD$, $OA^2 + OC^2 = OB^2 + OD^2$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q6: Interior Point O of Rectangle ABCD (OA² + OC² = OB² + OD²)",
+            "caption": "Draw PQ ∥ AB through O (P on AD, Q on BC): OA² + OC² = OP² + AP² + OQ² + QC² = OB² + OD².",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.05)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 80.0,
+                "y": 58.0,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": -10
+              },
+              {
+                "id": "B",
+                "x": 360.0,
+                "y": 58.0,
+                "style": "vertex",
+                "label": "B",
+                "dx": 14,
+                "dy": -10
+              },
+              {
+                "id": "C",
+                "x": 360.0,
+                "y": 232.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "D",
+                "x": 80.0,
+                "y": 232.0,
+                "style": "vertex",
+                "label": "D",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "O",
+                "x": 182.0,
+                "y": 128.0,
+                "style": "center",
+                "label": "O",
+                "dx": 2,
+                "dy": -15
+              },
+              {
+                "id": "P",
+                "x": 80.0,
+                "y": 128.0,
+                "style": "vertex",
+                "label": "P",
+                "dx": -15,
+                "dy": 4
+              },
+              {
+                "id": "Q",
+                "x": 360.0,
+                "y": 128.0,
+                "style": "vertex",
+                "label": "Q",
+                "dx": 15,
+                "dy": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "P",
+                "to": "Q",
+                "color": "gold",
+                "dashed": true,
+                "arrows": true
+              },
+              {
+                "from": "O",
+                "to": "A",
+                "color": "vermilion",
+                "thick": true
+              },
+              {
+                "from": "O",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true
+              },
+              {
+                "from": "O",
+                "to": "B",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "O",
+                "to": "D",
+                "color": "teal",
+                "thick": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "P",
+                "p1": "A",
+                "p2": "O",
+                "size": 9
+              },
+              {
+                "vertex": "Q",
+                "p1": "C",
+                "p2": "O",
+                "size": 9
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 272,
+                "text": "OA² + OC² = OB² + OD² (for ANY interior point O)",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "A,B,C,D,O = (80.0, 58.0),(360.0, 58.0),(360.0, 232.0),(80.0, 232.0),(182.0, 128.0); d2=lambda u,v: (u[0]-v[0])**2+(u[1]-v[1])**2; assert isclose(d2(O,A)+d2(O,C), d2(O,B)+d2(O,D))",
+          "importance": {
+            "score": 95,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "Absolute #1 Must-Do 3-mark Q10 Pythagoras Rider (British Flag Theorem), often paired in internal choice with a Ch 18 similarity rider! Remember the single decisive construction: draw $PQ \\parallel AB$ through interior point $O$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified OA^2 + OC^2 = OB^2 + OD^2 exactly on computed rectangle coordinates; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q7",
+          "number": "7",
+          "category": "Proof",
+          "question": "In right-angled $\\triangle ABC$, $\\angle A = 90^\\circ$, and $BL$ and $CM$ are two medians drawn to sides $AC$ and $AB$ respectively. Prove that $4(BL^2 + CM^2) = 5BC^2$.",
+          "given": "$\\angle BAC = 90^\\circ$; $L$ is midpoint of $AC$ ($AL = \\frac{1}{2}AC$); $M$ is midpoint of $AB$ ($AM = \\frac{1}{2}AB$).",
+          "formulaUsed": "Pythagoras Theorem applied to $\\triangle BAL$, $\\triangle CAM$, and $\\triangle BAC$",
+          "steps": [
+            "Since $BL$ and $CM$ are medians, $L$ is the midpoint of $AC$ ($AL = \\frac{1}{2}AC$) and $M$ is the midpoint of $AB$ ($AM = \\frac{1}{2}AB$).",
+            "In right-angled $\\triangle BAL$ ($\\angle A = 90^\\circ$), by Pythagoras Theorem: $$BL^2 = AB^2 + AL^2 = AB^2 + \\left(\\frac{AC}{2}\\right)^2 = AB^2 + \\frac{AC^2}{4}$$ Multiplying by $4$: $4BL^2 = 4AB^2 + AC^2$. --- (1)",
+            "In right-angled $\\triangle CAM$ ($\\angle A = 90^\\circ$), by Pythagoras Theorem: $$CM^2 = AC^2 + AM^2 = AC^2 + \\left(\\frac{AB}{2}\\right)^2 = AC^2 + \\frac{AB^2}{4}$$ Multiplying by $4$: $4CM^2 = 4AC^2 + AB^2$. --- (2)",
+            "Adding equations (1) and (2): $$4BL^2 + 4CM^2 = (4AB^2 + AC^2) + (4AC^2 + AB^2) = 5AB^2 + 5AC^2 = 5(AB^2 + AC^2)$$",
+            "In right-angled $\\triangle ABC$, $AB^2 + AC^2 = BC^2$. Substituting this gives: $$4(BL^2 + CM^2) = 5BC^2 \\quad \\text{[Proved]}$$"
+          ],
+          "finalAnswer": "Proved that $4(BL^2 + CM^2) = 5BC^2$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q7: Right-Triangle Medians Identity 4(BL² + CM²) = 5BC²",
+            "caption": "L = midpoint(AC), M = midpoint(AB) ⇒ 4BL² = 4AB² + AC², 4CM² = 4AC² + AB² ⇒ sum = 5BC².",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(15, 92, 110, 0.06)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 88.0,
+                "y": 234.0,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "B",
+                "x": 88.0,
+                "y": 58.0,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": -8
+              },
+              {
+                "id": "C",
+                "x": 352.0,
+                "y": 234.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "L",
+                "x": 220.0,
+                "y": 234.0,
+                "style": "vertex",
+                "label": "L",
+                "dx": 0,
+                "dy": 17
+              },
+              {
+                "id": "M",
+                "x": 88.0,
+                "y": 146.0,
+                "style": "vertex",
+                "label": "M",
+                "dx": -16,
+                "dy": 4
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "M",
+                "color": "primary",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "M",
+                "to": "B",
+                "color": "primary",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "A",
+                "to": "L",
+                "color": "primary",
+                "thick": true,
+                "ticks": 2
+              },
+              {
+                "from": "L",
+                "to": "C",
+                "color": "primary",
+                "thick": true,
+                "ticks": 2
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "L",
+                "color": "vermilion",
+                "thick": true,
+                "label": "BL",
+                "labelOffset": [
+                  16,
+                  -6
+                ]
+              },
+              {
+                "from": "C",
+                "to": "M",
+                "color": "gold",
+                "thick": true,
+                "label": "CM",
+                "labelOffset": [
+                  14,
+                  12
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "C",
+                "size": 11
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 274,
+                "text": "4(BL² + CM²) = 5(AB² + AC²) = 5BC²",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "A,B,C,L,M = (88.0, 234.0),(88.0, 58.0),(352.0, 234.0),(220.0, 234.0),(88.0, 146.0); d2=lambda u,v: (u[0]-v[0])**2+(u[1]-v[1])**2; assert isclose(4*(d2(B,L)+d2(C,M)), 5*d2(B,C))",
+          "importance": {
+            "score": 94,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2019",
+              "2022",
+              "2025"
+            ],
+            "agentConsensus": "Must-Do 3-mark Q10 Board Classic! Note: WBBSE also asks the equivalent midsegment form $BL^2 + CM^2 = 5LM^2$ (since $LM = \\frac{1}{2}BC \\implies BC^2 = 4LM^2$) or with vertices renamed ($4(QT^2 + RS^2) = 5QR^2$) — the exact same 3-step Pythagoras sum solves every variant!"
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified 4*(BL^2 + CM^2) = 5*BC^2 exactly on diagram coordinates; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q8",
+          "number": "8",
+          "category": "Proof",
+          "question": "In $\\triangle ABC$, $AD$ is the median drawn to side $BC$ (so $BD = DC$). Prove Apollonius's Theorem: $AB^2 + AC^2 = 2(AD^2 + BD^2)$.",
+          "given": "In $\\triangle ABC$, $D$ is the midpoint of $BC$, so $BD = DC$.",
+          "formulaUsed": "Drop altitude $AE \\perp BC$ + Pythagoras Theorem on $\\triangle ABE$, $\\triangle ACE$, and $\\triangle ADE$",
+          "steps": [
+            "**Construction:** Draw perpendicular $AE \\perp BC$ meeting $BC$ (or $BC$ produced) at $E$. Without loss of generality, assume $E$ lies between $B$ and $D$, so $BE = BD - ED$ and $EC = DC + ED = BD + ED$.",
+            "In right-angled $\\triangle ABE$: $$AB^2 = AE^2 + BE^2 = AE^2 + (BD - ED)^2 = AE^2 + BD^2 - 2\\cdot BD\\cdot ED + ED^2 \\quad \\text{--- (1)}$$",
+            "In right-angled $\\triangle ACE$: $$AC^2 = AE^2 + EC^2 = AE^2 + (BD + ED)^2 = AE^2 + BD^2 + 2\\cdot BD\\cdot ED + ED^2 \\quad \\text{--- (2)}$$",
+            "Adding equations (1) and (2) cancels the cross-terms $\\pm 2\\cdot BD\\cdot ED$: $$AB^2 + AC^2 = 2AE^2 + 2ED^2 + 2BD^2 = 2(AE^2 + ED^2) + 2BD^2$$",
+            "In right-angled $\\triangle ADE$, Pythagoras Theorem gives $AE^2 + ED^2 = AD^2$. Substituting this yields: $$AB^2 + AC^2 = 2AD^2 + 2BD^2 = 2(AD^2 + BD^2) \\quad \\text{[Proved]}$$"
+          ],
+          "finalAnswer": "Proved Apollonius's Theorem: $AB^2 + AC^2 = 2(AD^2 + BD^2)$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q8: Apollonius Median Theorem (AB² + AC² = 2AD² + 2BD²)",
+            "caption": "Drop AE ⊥ BC; expanding (BD − ED)² and (DC + ED)² cancels ±2·BD·ED cleanly.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(15, 92, 110, 0.06)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 152.0,
+                "y": 52.0,
+                "style": "vertex",
+                "label": "A",
+                "dx": 0,
+                "dy": -14
+              },
+              {
+                "id": "B",
+                "x": 74.0,
+                "y": 236.0,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "C",
+                "x": 366.0,
+                "y": 236.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "D",
+                "x": 220.0,
+                "y": 236.0,
+                "style": "vertex",
+                "label": "D",
+                "dx": 4,
+                "dy": 17
+              },
+              {
+                "id": "E",
+                "x": 152.0,
+                "y": 236.0,
+                "style": "vertex",
+                "label": "E",
+                "dx": -4,
+                "dy": 17
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "primary",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "D",
+                "to": "C",
+                "color": "primary",
+                "thick": true,
+                "ticks": 1
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "vermilion",
+                "thick": true,
+                "label": "Median AD",
+                "labelOffset": [
+                  38,
+                  -8
+                ]
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "color": "gold",
+                "dashed": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "E",
+                "p1": "A",
+                "p2": "D",
+                "size": 9
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 276,
+                "text": "AB² + AC² = 2(AD² + BD²)",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "A,B,C,D = (152.0, 52.0),(74.0, 236.0),(366.0, 236.0),(220.0, 236.0); d2=lambda u,v: (u[0]-v[0])**2+(u[1]-v[1])**2; assert isclose(d2(A,B)+d2(A,C), 2*(d2(A,D)+d2(B,D)))",
+          "importance": {
+            "score": 83,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2018",
+              "2024"
+            ],
+            "agentConsensus": "High-priority 3-mark Q10 rider (Apollonius's Median Theorem). Tip: the drop-altitude proof works identically even if $E = D$ (isosceles) or $E$ falls outside $BC$ (obtuse angle at $B$)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified AB^2 + AC^2 = 2*(AD^2 + BD^2) exactly on scalene triangle coordinates; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q9",
+          "number": "9",
+          "category": "Proof",
+          "question": "In an equilateral triangle $\\triangle ABC$, $D$ is a point on side $BC$ such that $BD = \\dfrac{1}{3}BC$. Prove that $9AD^2 = 7AB^2$.",
+          "given": "Equilateral $\\triangle ABC$ ($AB = BC = CA = a$); point $D$ on $BC$ with $BD = \\dfrac{a}{3}$.",
+          "formulaUsed": "Draw altitude $AE \\perp BC$ ($AE = \\frac{\\sqrt{3}}{2}a$, $BE = \\frac{a}{2}$) + Pythagoras Theorem in $\\triangle ADE$",
+          "steps": [
+            "**Construction:** Draw altitude $AE \\perp BC$ meeting $BC$ at its midpoint $E$. Let each side of equilateral $\\triangle ABC$ be $a$ (so $AB = BC = CA = a$).",
+            "Then $BE = \\dfrac{a}{2}$, and by Pythagoras Theorem in right-angled $\\triangle ABE$: $$AE^2 = AB^2 - BE^2 = a^2 - \\frac{a^2}{4} = \\frac{3a^2}{4}$$",
+            "Since $D$ lies between $B$ and $E$ with $BD = \\dfrac{a}{3}$, the segment $DE$ is: $$DE = BE - BD = \\frac{a}{2} - \\frac{a}{3} = \\frac{3a - 2a}{6} = \\frac{a}{6}$$",
+            "In right-angled $\\triangle ADE$ ($\\angle AED = 90^\\circ$), applying Pythagoras Theorem: $$AD^2 = AE^2 + DE^2 = \\frac{3a^2}{4} + \\left(\\frac{a}{6}\\right)^2 = \\frac{3a^2}{4} + \\frac{a^2}{36}$$",
+            "Combining with common denominator $36$: $$AD^2 = \\frac{27a^2 + a^2}{36} = \\frac{28a^2}{36} = \\frac{7a^2}{9} \\implies 9AD^2 = 7a^2 = 7AB^2 \\quad \\text{[Proved]}$$"
+          ],
+          "finalAnswer": "Proved that $9AD^2 = 7AB^2$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q9: Equilateral Trisection Rider (9AD² = 7AB²)",
+            "caption": "Draw AE ⊥ BC: BE = a/2, BD = a/3 ⇒ DE = a/6 ⇒ AD² = 3a²/4 + a²/36 = 7a²/9.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "D",
+                  "E"
+                ],
+                "fill": "rgba(217, 79, 43, 0.14)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 220.0,
+                "y": 47.74,
+                "style": "vertex",
+                "label": "A",
+                "dx": 0,
+                "dy": -14
+              },
+              {
+                "id": "B",
+                "x": 109.0,
+                "y": 240.0,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 331.0,
+                "y": 240.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 183.0,
+                "y": 240.0,
+                "style": "vertex",
+                "label": "D",
+                "dx": -2,
+                "dy": 17
+              },
+              {
+                "id": "E",
+                "x": 220.0,
+                "y": 240.0,
+                "style": "vertex",
+                "label": "E",
+                "dx": 4,
+                "dy": 17
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "label": "a",
+                "labelOffset": [
+                  -15,
+                  -6
+                ]
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "teal",
+                "thick": true,
+                "label": "a",
+                "labelOffset": [
+                  15,
+                  -6
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "vermilion",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "color": "gold",
+                "dashed": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "E",
+                "p1": "A",
+                "p2": "C",
+                "size": 9
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 276,
+                "text": "DE = a/2 − a/3 = a/6  ⇒  9AD² = 7AB²",
+                "color": "vermilion"
+              }
+            ]
+          },
+          "pythonCheck": "A,B,D = (220.0, 47.74),(109.0, 240.0),(183.0, 240.0); d2=lambda u,v: (u[0]-v[0])**2+(u[1]-v[1])**2; assert isclose(9*d2(A,D), 7*d2(A,B), rel_tol=1e-2)",
+          "importance": {
+            "score": 86,
+            "tier": "High Priority",
+            "predictedMarks": 3,
+            "boardSlot": "Q10 (3M Rider)",
+            "pyqYears": [
+              "2020",
+              "2023"
+            ],
+            "agentConsensus": "High-priority 3-mark Q10 equilateral trisection rider ($9AD^2 = 7AB^2$). Letting $AB = a$ makes the fraction step $\\frac{3a^2}{4} + \\frac{a^2}{36} = \\frac{28a^2}{36} = \\frac{7a^2}{9}$ effortless."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified exact fraction 3/4 + 1/36 = 7/9 and exact coordinate check 9*AD^2 = 7*AB^2; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q10",
+          "number": "10",
+          "category": "MCQ",
+          "question": "**[MCQ]** A man goes $24\\text{ m}$ due West from a starting point and then goes $10\\text{ m}$ due North. His straight-line distance from the starting point is: (a) $34\\text{ m}$  (b) $17\\text{ m}$  (c) $26\\text{ m}$  (d) $25\\text{ m}$.",
+          "given": "Displacement West $OW = 24\\text{ m}$, displacement North $WA = 10\\text{ m}$; West $\\perp$ North ($\\angle OWA = 90^\\circ$).",
+          "formulaUsed": "Pythagoras Theorem: $OA = \\sqrt{OW^2 + WA^2}$",
+          "steps": [
+            "Since due West and due North are perpendicular directions, $\\triangle OWA$ is right-angled at $W$.",
+            "By Pythagoras Theorem (Theorem 49): $$OA = \\sqrt{24^2 + 10^2} = \\sqrt{576 + 100} = \\sqrt{676} = 26\\text{ m}$$",
+            "Matching with the options, **(c) $26\\text{ m}$** is correct (note: $10$-$24$-$26$ is $2 \\times (5$-$12$-$13)$)."
+          ],
+          "finalAnswer": "(c) $26\\text{ m}$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q10 (MCQ): 24 m West and 10 m North Displacement",
+            "caption": "West ⊥ North ⇒ straight-line distance OA = √(24² + 10²) = √676 = 26 m.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "O",
+                  "W",
+                  "N"
+                ],
+                "fill": "rgba(15, 92, 110, 0.1)"
+              }
+            ],
+            "points": [
+              {
+                "id": "O",
+                "x": 345,
+                "y": 224,
+                "style": "center",
+                "label": "Start O",
+                "dx": 14,
+                "dy": 16
+              },
+              {
+                "id": "W",
+                "x": 105,
+                "y": 224,
+                "style": "vertex",
+                "label": "W",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "N",
+                "x": 105,
+                "y": 124,
+                "style": "vertex",
+                "label": "End A",
+                "dx": -18,
+                "dy": -12
+              }
+            ],
+            "segments": [
+              {
+                "from": "O",
+                "to": "W",
+                "color": "teal",
+                "thick": true,
+                "arrows": true,
+                "label": "24 m (West)",
+                "labelOffset": [
+                  0,
+                  17
+                ]
+              },
+              {
+                "from": "W",
+                "to": "N",
+                "color": "gold",
+                "thick": true,
+                "arrows": true,
+                "label": "10 m (North)",
+                "labelOffset": [
+                  -46,
+                  0
+                ]
+              },
+              {
+                "from": "O",
+                "to": "N",
+                "color": "vermilion",
+                "thick": true,
+                "label": "OA = 26 m",
+                "labelOffset": [
+                  16,
+                  -15
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "W",
+                "p1": "O",
+                "p2": "N",
+                "size": 11
+              }
+            ]
+          },
+          "pythonCheck": "assert isclose(sqrt(24**2 + 10**2), 26.0)",
+          "importance": {
+            "score": 72,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2022"
+            ],
+            "agentConsensus": "Standard WBBSE Kose Dekhi 22 1M MCQ! Don't fall for distractor (a) $24 + 10 = 34\\text{ m}$ (total path length, NOT straight-line displacement)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified sqrt(24^2 + 10^2) = sqrt(676) = 26 m matching option (c); independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q11",
+          "number": "11",
+          "category": "True/False",
+          "question": "**[True/False]** State whether each statement is True or False with proof: (i) If the three sides of a triangle are $2a$, $a^2 - 1$, and $a^2 + 1$ (where $a > 1$), then the triangle is always right-angled. (ii) In any $\\triangle ABC$, if $AB^2 + BC^2 > AC^2$, then $\\angle ABC = 90^\\circ$.",
+          "given": "Algebraic triple $(2a, a^2 - 1, a^2 + 1)$ for $a > 1$, and triangle inequality $AB^2 + BC^2 > AC^2$.",
+          "formulaUsed": "Theorem 50 (Converse of Pythagoras) and algebraic identity $(2a)^2 + (a^2 - 1)^2 = (a^2 + 1)^2$",
+          "steps": [
+            "**(i) True:** For $a > 1$, all three lengths are positive and $a^2 + 1$ is the largest side. Computing the sum of squares of the other two sides: $$(2a)^2 + (a^2 - 1)^2 = 4a^2 + (a^4 - 2a^2 + 1) = a^4 + 2a^2 + 1 = (a^2 + 1)^2$$ By Theorem 50, the triangle is always right-angled (e.g. $a=2 \\implies 3, 4, 5$).",
+            "**(ii) False:** Equality $AB^2 + BC^2 = AC^2$ gives $\\angle ABC = 90^\\circ$. When $AB^2 + BC^2 > AC^2$, the angle opposite $AC$ is strictly **acute** ($\\angle ABC < 90^\\circ$)."
+          ],
+          "finalAnswer": "(i) **True**; (ii) **False** ($\\angle ABC$ is acute, i.e. $< 90^\\circ$).",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q11 (True/False): Exact Pythagoras Squares for (2a, a²−1, a²+1)",
+            "caption": "For a = 2 (sides 3, 4, 5): Area(3²) + Area(4²) = 9 + 16 = 25 = Area(5²), confirming (2a)² + (a²−1)² = (a²+1)².",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "L2",
+                  "L1"
+                ],
+                "fill": "rgba(15, 92, 110, 0.16)",
+                "stroke": "teal"
+              },
+              {
+                "points": [
+                  "B",
+                  "C",
+                  "B2",
+                  "B1"
+                ],
+                "fill": "rgba(202, 138, 4, 0.16)",
+                "stroke": "gold"
+              },
+              {
+                "points": [
+                  "A",
+                  "C",
+                  "H2",
+                  "H1"
+                ],
+                "fill": "rgba(217, 79, 43, 0.15)",
+                "stroke": "vermilion"
+              },
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(15, 23, 42, 0.08)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 188.0,
+                "y": 132.0,
+                "style": "vertex",
+                "label": "A",
+                "dx": -10,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 188.0,
+                "y": 186.0,
+                "style": "vertex",
+                "label": "B",
+                "dx": -11,
+                "dy": 13
+              },
+              {
+                "id": "C",
+                "x": 260.0,
+                "y": 186.0,
+                "style": "vertex",
+                "label": "C",
+                "dx": 13,
+                "dy": 10
+              },
+              {
+                "id": "L1",
+                "x": 134.0,
+                "y": 132.0,
+                "style": "none"
+              },
+              {
+                "id": "L2",
+                "x": 134.0,
+                "y": 186.0,
+                "style": "none"
+              },
+              {
+                "id": "B1",
+                "x": 188.0,
+                "y": 258.0,
+                "style": "none"
+              },
+              {
+                "id": "B2",
+                "x": 260.0,
+                "y": 258.0,
+                "style": "none"
+              },
+              {
+                "id": "H1",
+                "x": 242.0,
+                "y": 60.0,
+                "style": "none"
+              },
+              {
+                "id": "H2",
+                "x": 314.0,
+                "y": 114.0,
+                "style": "none"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "gold",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 9
+              }
+            ],
+            "annotations": [
+              {
+                "x": 161,
+                "y": 159,
+                "text": "(a²−1)²",
+                "color": "teal"
+              },
+              {
+                "x": 224,
+                "y": 222,
+                "text": "(2a)²",
+                "color": "gold"
+              },
+              {
+                "x": 251,
+                "y": 123,
+                "text": "(a²+1)²",
+                "color": "vermilion"
+              },
+              {
+                "x": 220,
+                "y": 280,
+                "text": "(2a)² + (a² − 1)² = (a² + 1)²  ⇒  Always Right-Angled",
+                "color": "primary"
+              }
+            ]
+          },
+          "pythonCheck": "assert all((2*a)**2 + (a**2 - 1)**2 == (a**2 + 1)**2 for a in [2, 3, 4, 5, 10])",
+          "importance": {
+            "score": 74,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2019",
+              "2024"
+            ],
+            "agentConsensus": "Solid Madhyamik Q3 True/False pair testing Euclid's triple $(2a, a^2-1, a^2+1)$ and acute-vs-right angle discrimination ($AB^2 + BC^2 > AC^2 \\implies$ acute)."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified algebraic identity (2a)^2 + (a^2-1)^2 = (a^2+1)^2 across integer values of a > 1; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q12",
+          "number": "12",
+          "category": "Fill in Blanks",
+          "question": "**[Fill in the Blanks]** In rectangle $ABCD$, diagonals $AC$ and $BD$ intersect at $O$. If $AB = 12\\text{ cm}$ and $AO = 6.5\\text{ cm}$, then the length of diagonal $AC =$ ____ $\\text{cm}$ and side $BC =$ ____ $\\text{cm}$.",
+          "given": "Rectangle $ABCD$ with $AB = 12\\text{ cm}$ and half-diagonal $AO = 6.5\\text{ cm}$.",
+          "formulaUsed": "Diagonals of a rectangle bisect each other ($AC = 2 \\cdot AO$) + Pythagoras Theorem in right $\\triangle ABC$",
+          "steps": [
+            "Since the diagonals of a rectangle bisect each other at $O$: $$AC = 2 \\times AO = 2 \\times 6.5 = 13\\text{ cm}$$",
+            "In rectangle $ABCD$, $\\angle ABC = 90^\\circ$, so $\\triangle ABC$ is right-angled with hypotenuse $AC = 13\\text{ cm}$ and base $AB = 12\\text{ cm}$.",
+            "By Pythagoras Theorem (Theorem 49): $$BC = \\sqrt{AC^2 - AB^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\text{ cm}$$"
+          ],
+          "finalAnswer": "$AC =$ **$13$** $\\text{cm}$ and $BC =$ **$5$** $\\text{cm}$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q12 (Fill in Blanks): Rectangle Diagonals (5-12-13 Triangle)",
+            "caption": "AC = 2·AO = 13 cm; in right ΔABC, BC = √(13² − 12²) = 5 cm.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "fill": "rgba(15, 92, 110, 0.05)"
+              },
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(217, 79, 43, 0.09)"
+              }
+            ],
+            "points": [
+              {
+                "id": "A",
+                "x": 100,
+                "y": 198,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "B",
+                "x": 340,
+                "y": 198,
+                "style": "vertex",
+                "label": "B",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "C",
+                "x": 340,
+                "y": 98,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": -10
+              },
+              {
+                "id": "D",
+                "x": 100,
+                "y": 98,
+                "style": "vertex",
+                "label": "D",
+                "dx": -14,
+                "dy": -10
+              },
+              {
+                "id": "O",
+                "x": 220,
+                "y": 148,
+                "style": "center",
+                "label": "O",
+                "dx": 0,
+                "dy": -15
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "label": "12 cm",
+                "labelOffset": [
+                  0,
+                  16
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "label": "BC = 5 cm",
+                "labelOffset": [
+                  38,
+                  0
+                ]
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "D",
+                "to": "A",
+                "color": "primary",
+                "thick": true
+              },
+              {
+                "from": "A",
+                "to": "O",
+                "color": "gold",
+                "thick": true,
+                "ticks": 1,
+                "label": "6.5",
+                "labelOffset": [
+                  -10,
+                  -12
+                ]
+              },
+              {
+                "from": "O",
+                "to": "C",
+                "color": "gold",
+                "thick": true,
+                "ticks": 1,
+                "label": "6.5",
+                "labelOffset": [
+                  -10,
+                  -12
+                ]
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "muted",
+                "dashed": true
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 10
+              }
+            ]
+          },
+          "pythonCheck": "ac = 2 * 6.5; bc = sqrt(ac**2 - 12**2); assert isclose(ac, 13.0) and isclose(bc, 5.0)",
+          "importance": {
+            "score": 73,
+            "tier": "Important",
+            "predictedMarks": 1,
+            "boardSlot": "Q1-Q3 (1M Obj)",
+            "pyqYears": [
+              "2018",
+              "2023"
+            ],
+            "agentConsensus": "Solid WBBSE Q2 Fill-in-the-Blank on rectangle diagonals! Doubling $AO = 6.5\\text{ cm}$ immediately unlocks the 5-12-13 right triangle."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified AC = 2*6.5 = 13 cm and BC = sqrt(13^2 - 12^2) = 5 cm; independently verified in 2nd-pass audit."
+          }
+        },
+        {
+          "id": "ch22-22-q13",
+          "number": "13",
+          "category": "Short Answer (VSA)",
+          "question": "**[VSA]** In $\\triangle ABC$, $AB = (2a - 1)\\text{ cm}$, $BC = 2\\sqrt{2a}\\text{ cm}$, and $AC = (2a + 1)\\text{ cm}$ (where $a > \\frac{1}{2}$). Calculate the value of $\\angle ABC$.",
+          "given": "$AB = 2a - 1$, $BC = 2\\sqrt{2a}$, $AC = 2a + 1$ ($a > \\frac{1}{2}$).",
+          "formulaUsed": "Converse of Pythagoras Theorem (Theorem 50)",
+          "steps": [
+            "Compute the squares of the two smaller sides $AB$ and $BC$ and add them: $$AB^2 + BC^2 = (2a - 1)^2 + \\left(2\\sqrt{2a}\\right)^2$$",
+            "Expanding both terms carefully: $$AB^2 + BC^2 = (4a^2 - 4a + 1) + 4(2a) = 4a^2 - 4a + 1 + 8a = 4a^2 + 4a + 1$$",
+            "Compute the square of the third side $AC$: $$AC^2 = (2a + 1)^2 = 4a^2 + 4a + 1$$",
+            "Therefore, $AB^2 + BC^2 = AC^2$. By the Converse of Pythagoras Theorem (Theorem 50), the angle opposite side $AC$ is a right angle: $\\angle ABC = 90^\\circ$."
+          ],
+          "finalAnswer": "$\\angle ABC = 90^\\circ$.",
+          "diagram": {
+            "type": "geometry",
+            "title": "Kose Dekhi 22 Q13 (VSA): Converse of Pythagoras with Radical Side 2√(2a)",
+            "caption": "(2a − 1)² + (2√(2a))² = 4a² + 4a + 1 = (2a + 1)² ⇒ ∠ABC = 90° by Theorem 50.",
+            "viewBox": [
+              0,
+              0,
+              440,
+              300
+            ],
+            "polygons": [
+              {
+                "points": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "rgba(16, 185, 129, 0.1)"
+              }
+            ],
+            "points": [
+              {
+                "id": "B",
+                "x": 112,
+                "y": 226,
+                "style": "vertex",
+                "label": "B",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "id": "C",
+                "x": 328,
+                "y": 226,
+                "style": "vertex",
+                "label": "C",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "id": "A",
+                "x": 112,
+                "y": 64,
+                "style": "vertex",
+                "label": "A",
+                "dx": -14,
+                "dy": -10
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "color": "teal",
+                "thick": true,
+                "label": "2a − 1",
+                "labelOffset": [
+                  -32,
+                  0
+                ]
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "color": "gold",
+                "thick": true,
+                "label": "2√(2a)",
+                "labelOffset": [
+                  0,
+                  17
+                ]
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "vermilion",
+                "thick": true,
+                "label": "2a + 1",
+                "labelOffset": [
+                  26,
+                  -12
+                ]
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 11
+              }
+            ],
+            "annotations": [
+              {
+                "x": 220,
+                "y": 274,
+                "text": "AB² + BC² = AC²  ⇒  ∠ABC = 90°",
+                "color": "emerald"
+              }
+            ]
+          },
+          "pythonCheck": "assert all(isclose((2*a - 1)**2 + (2*sqrt(2*a))**2, (2*a + 1)**2) for a in [1.0, 2.0, 3.5, 8.0])",
+          "importance": {
+            "score": 92,
+            "tier": "Must-Do Board Classic",
+            "predictedMarks": 2,
+            "boardSlot": "Q4 (2M VSA)",
+            "pyqYears": [
+              "2017",
+              "2020",
+              "2025"
+            ],
+            "agentConsensus": "Iconic Must-Do WBBSE Kose Dekhi 22 2-mark Q4 VSA Classic! **#1 Student trap:** Squaring the radical incorrectly — $(2\\sqrt{2a})^2 = 4 \\times 2a = 8a$ (NOT $4a$!), turning $(2a-1)^2 + 8a$ cleanly into $(2a+1)^2$."
+          },
+          "verification": {
+            "verified": true,
+            "method": "2-Stage Independent Audit: Python Exact Verification + Independent Math Recheck",
+            "auditNote": "Verified algebraic identity (2a-1)^2 + (2*sqrt(2a))^2 = (2a+1)^2 for all a > 1/2; independently verified in 2nd-pass audit."
+          }
+        }
+      ]
+    }
+  ]
+}

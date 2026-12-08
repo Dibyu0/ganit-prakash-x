@@ -270,6 +270,8 @@ export interface MapPointingDiagramSpec {
   caption?: string;
   /** Optional focus zoom region */
   focus?: 'india' | 'bengal';
+  /** High-res pre-rendered atlas plate slug, e.g. "geography-2026" or "history-2025" */
+  imageSlug?: string;
   points?: MapPointMarker[];
   paths?: MapPathFeature[];
   regions?: MapRegionFeature[];

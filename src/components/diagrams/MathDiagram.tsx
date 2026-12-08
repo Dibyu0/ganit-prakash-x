@@ -104,7 +104,7 @@ export const MathDiagram: React.FC<Props> = ({ spec, compact = false }) => {
           onClick={() => setExpanded(false)}
         >
           <div
-            className="w-full max-w-3xl rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-2xl"
+            className="w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-3 mb-3">

@@ -113,9 +113,13 @@ export const PyqQuestionCard: React.FC<Props> = ({ q, subject, year, highlight =
 
   const diagramSpec = useMemo(() => {
     if (!q.diagram) return undefined;
-    if (!concealed) return q.diagram;
-    return concealPyqDiagram(q.diagram, tr('চিত্র / মানচিত্র', 'Figure / Map'));
-  }, [q.diagram, concealed, tr]);
+    const baseSpec: DiagramSpec =
+      q.diagram.type === 'map-india' && !q.diagram.imageSlug
+        ? { ...q.diagram, imageSlug: `${subject.id}-${year}` }
+        : q.diagram;
+    if (!concealed) return baseSpec;
+    return concealPyqDiagram(baseSpec, tr('চিত্র / মানচিত্র', 'Figure / Map'));
+  }, [q.diagram, subject.id, year, concealed, tr]);
 
   const handleOptionTap = (idx: number) => {
     if (!isMcq) return;
